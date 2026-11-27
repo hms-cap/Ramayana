@@ -284,6 +284,7 @@ def cw_target_uid(cw: dict) -> str:
 _CW: dict = {}                       # work id -> {"vu": {...}, "ce": {...}}
 _SARGA_CW: dict = {}
 WORDS: dict[str, list] = {}          # Rāmāyaṇa: CE verse uid -> word units
+ANVAYA: dict[tuple[str, int, int], dict[int, dict]] = {}  # Rāmāyaṇa: (ed, k, s) -> {v: {a, kn, en}}
 MBH_WORDS: dict[tuple, str] = {}     # Mahābhārata: (parva, adhyāya) -> words.json text (built while reading, to keep memory low)
 MBH_WORD_UIDS: set[str] = set()      # Pune verse uids that have words
 GLOSS: dict[str, str] = {}
@@ -309,6 +310,49 @@ def _words_json(verses: dict, lemmas: set) -> str:
                        "gloss": {l: GLOSS[l] for l in sorted(lemmas) if l in GLOSS},
                        "kn": {l: GLOSS_KN[l] for l in sorted(lemmas) if l in GLOSS_KN}},
                       ensure_ascii=False, separators=(",", ":"))
+
+
+def load_anvaya() -> None:
+    """Load Rāmāyaṇa Anvaya & Tātparya JSON files (data/ram/anvaya/{vu,ce}/k*/s*.json)."""
+    base = ROOT / "data" / "ram" / "anvaya"
+    if not base.exists():
+        return
+    for ed in ("vu", "ce"):
+        ed_dir = base / ed
+        if not ed_dir.exists():
+            continue
+        for f in sorted(ed_dir.glob("k*/s*.json")):
+            k = int(f.parent.name[1:])
+            s = int(f.stem[1:])
+            raw = json.loads(f.read_text(encoding="utf-8"))
+            verses = {}
+            for vn, entry in raw.items():
+                if not isinstance(entry, dict) or not entry.get("anvaya_iast"):
+                    continue
+                verses[int(vn)] = {
+                    "a": iast_to_slp1(entry["anvaya_iast"]),
+                    "kn": entry.get("tatparya_kn", ""),
+                    "en": entry.get("tatparya_en", ""),
+                }
+            if verses:
+                ANVAYA[(ed, k, s)] = verses
+
+
+def _anvaya_for_verse(W: dict, ed_id: str, k: int, s: int, v: dict) -> dict | None:
+    """Return {url, vn, note} for a Rāmāyaṇa verse's Anvaya/Tātparya, or None."""
+    if W["id"] != "ram":
+        return None
+    local = ANVAYA.get((ed_id, k, s))
+    if local and v["v"] in local:
+        return {"url": "anvaya.json", "vn": v["v"], "note": ""}
+    if ed_id == "ce":
+        cw = v.get("crosswalk")
+        if cw and len(cw["links"]) == 1 and cw["status"] in ("match", "variant", "partial", "regrouped"):
+            oe, tk, ts, tv = uid_ref(cw_target_uid(cw))
+            if oe == "vu" and tv in ANVAYA.get(("vu", tk, ts), {}):
+                return {"url": cw["links"][0]["path"].split("#")[0] + "anvaya.json", "vn": tv,
+                        "note": "" if cw["status"] == "match" else cw["status"]}
+    return None
 
 
 def load_words() -> None:
@@ -539,6 +583,9 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
                         words[v["v"]] = WORDS[v["uid"]]
                 for v in verses:
                     v["has_words"] = v["v"] in words
+            anvaya_local = ANVAYA.get((ed["id"], k, s)) if W["id"] == "ram" else None
+            for v in verses:
+                v["asrc"] = _anvaya_for_verse(W, ed["id"], k, s, v)
             other_id = "ce" if ed["id"] == "vu" else "vu"
             page.write_text(env.get_template("sarga.html").render(**ctx(
                 3, ed=summary, kanda=unit_info(W, k), s=s,
@@ -559,6 +606,11 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
             if words:
                 lemmas = {l for us in words.values() for u in us for l in u["l"]}
                 (page.parent / "words.json").write_text(_words_json(words, lemmas), encoding="utf-8")
+            if anvaya_local:
+                (page.parent / "anvaya.json").write_text(
+                    json.dumps({"verses": anvaya_local}, ensure_ascii=False, separators=(",", ":")),
+                    encoding="utf-8",
+                )
             for v in verses:
                 index_rows.append([k, s, v["v"], v["slp1"]])
 
@@ -617,6 +669,7 @@ def build(out: Path, only: str | None = None) -> None:
     shutil.copytree(ROOT / "site" / "static", out / "static")
     sources = json.loads((ROOT / "etl" / "sources.json").read_text(encoding="utf-8"))
     load_words()
+    load_anvaya()
     (out / "data").mkdir(exist_ok=True)
     (out / "data" / "grammar.json").write_text(
         json.dumps(grammar.as_json(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -1373,6 +1426,7 @@ if __name__ == "__main__":
         shutil.rmtree(out / "static"); shutil.copytree(ROOT / "site" / "static", out / "static")
         shutil.rmtree(out / "appendix" / "characters", ignore_errors=True)
         load_words()
+        load_anvaya()
         e = make_env()
         ram = build_work_base()
         build_appendix(out, e, ram)

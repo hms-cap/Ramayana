@@ -167,25 +167,42 @@
     }
     return "";
   }
-  function renderWords(box, units) {
+  function renderAnvayaHTML(at, note) {
+    if (!at) return "";
+    var T = window.Translit, sc = scriptNow(), sav = !!prefs.savarna;
+    var anv = at.a && T ? T.render(at.a, sc, sav) : "";
+    var lblA = sc === "knda" ? "ಅನ್ವಯ" : sc === "deva" ? "अन्वयः" : "Anvaya";
+    var h = '<div class="at-box">';
+    if (anv) h += '<div class="at-row"><span class="at-lbl">' + lblA + '</span><p class="at-anv">' + esc(anv) + '</p></div>';
+    if (at.kn) h += '<div class="at-row"><span class="at-lbl" lang="kn">ತಾತ್ಪರ್ಯ</span><p class="at-kn" lang="kn">' + esc(at.kn) + '</p></div>';
+    if (at.en) h += '<div class="at-row"><span class="at-lbl">Meaning</span><p class="at-en" lang="en">' + esc(at.en) + '</p></div>';
+    if (note && ANOTES[note]) h += '<p class="wbw-note wbw-warn">' + esc(ANOTES[note]) + '</p>';
+    h += '<p class="wbw-note">Anvaya &amp; Tātparya drafted with AI assistance; not yet reviewed by a scholar.</p></div>';
+    return h;
+  }
+  function renderStudy(box, at, units) {
     var T = window.Translit, sc = scriptNow(), en = sc === "iast", sav = !!prefs.savarna;
-    var h = '<ol class="wbw-list">';
-    units.forEach(function (u) {
-      var word = u.f.map(function (f) { return T.render(f, sc, sav); }).join("-");
-      var lem = u.l.map(function (l) { return T.render(l, "deva", false); }).join("-");
-      var gl = u.l.map(function (l) { return wordsData.gloss[l]; }).filter(Boolean);
-      var kn = sc === "knda" && wordsData.kn ? u.l.map(function (l) { return wordsData.kn[l]; }).filter(Boolean) : [];
-      h += '<li data-l="' + esc(u.l.join(" ")) + '"><span class="w" role="button" tabindex="0" aria-expanded="false" title="Dictionary entry">' + esc(word) + '</span>' +
-        '<span class="lem" lang="sa-Deva">' + esc(lem) + '</span>' +
-        '<span class="gr">' + esc(describe(u.t, en)) + '</span>' +
-        (kn.length ? '<span class="mean mean-kn" lang="kn">' + kn.map(esc).join(" + ") + '</span>' : "") +
-        (gl.length ? '<span class="mean" lang="en">' + gl.map(esc).join(" + ") + '</span>' : "") + charLink(u, sc) + '</li>';
-    });
-    box.innerHTML = h + '</ol>' +
-      '<p class="wbw-note">Analysis: Digital Corpus of Sanskrit. Meanings are dictionary senses of each base word, chosen automatically (Apte, 1890, and project notes); they are not a translation of this verse. ' +
-      (sc === "knda" && wordsData.kn && Object.keys(wordsData.kn).length ? 'Kannada meanings, where shown, are written for this project and have not yet been reviewed by a Kannada reader. ' : '') +
-      '<a href="' + root_href() + 'about/#words">About this data</a></p>' +
-      (box.dataset.note ? '<p class="wbw-note wbw-warn">' + esc(NOTES[box.dataset.note]) + '</p>' : "");
+    var h = renderAnvayaHTML(at, box.dataset.anote || "");
+    if (units && wordsData) {
+      h += '<ol class="wbw-list">';
+      units.forEach(function (u) {
+        var word = u.f.map(function (f) { return T.render(f, sc, sav); }).join("-");
+        var lem = u.l.map(function (l) { return T.render(l, "deva", false); }).join("-");
+        var gl = u.l.map(function (l) { return wordsData.gloss[l]; }).filter(Boolean);
+        var kn = sc === "knda" && wordsData.kn ? u.l.map(function (l) { return wordsData.kn[l]; }).filter(Boolean) : [];
+        h += '<li data-l="' + esc(u.l.join(" ")) + '"><span class="w" role="button" tabindex="0" aria-expanded="false" title="Dictionary entry">' + esc(word) + '</span>' +
+          '<span class="lem" lang="sa-Deva">' + esc(lem) + '</span>' +
+          '<span class="gr">' + esc(describe(u.t, en)) + '</span>' +
+          (kn.length ? '<span class="mean mean-kn" lang="kn">' + kn.map(esc).join(" + ") + '</span>' : "") +
+          (gl.length ? '<span class="mean" lang="en">' + gl.map(esc).join(" + ") + '</span>' : "") + charLink(u, sc) + '</li>';
+      });
+      h += '</ol>' +
+        '<p class="wbw-note">Analysis: Digital Corpus of Sanskrit. Meanings are dictionary senses of each base word, chosen automatically (Apte, 1890, and project notes); they are not a translation of this verse. ' +
+        (sc === "knda" && wordsData.kn && Object.keys(wordsData.kn).length ? 'Kannada meanings, where shown, are written for this project and have not yet been reviewed by a Kannada reader. ' : '') +
+        '<a href="' + root_href() + 'about/#words">About this data</a></p>' +
+        (box.dataset.note ? '<p class="wbw-note wbw-warn">' + esc(NOTES[box.dataset.note]) + '</p>' : "");
+    }
+    box.innerHTML = h || "No study notes for this verse.";
     box.dataset.script = sc;
   }
   function wroot_href() { return document.querySelector(".reader").dataset.wroot || root_href(); }
@@ -198,41 +215,60 @@
     partial: "Only part of this verse is in the " + CE_NAME + " verse analysed here, so some words may not match.",
     regrouped: "The lines of this verse are grouped differently in the " + CE_NAME + " text, so some words may not match."
   };
+  var ANOTES = {
+    variant: "Anvaya & Tātparya are from the Traditional Text counterpart, which reads slightly differently.",
+    partial: "Anvaya & Tātparya are from the Traditional Text counterpart, which only partly matches this verse.",
+    regrouped: "Anvaya & Tātparya are from the Traditional Text counterpart, where lines are grouped differently."
+  };
   function toggleWords(li) {
     var src = li.querySelector(".vtext"), box = li.querySelector(".wbw");
-    if (!src || !src.dataset.words || !box) return;
+    if (!src || (!src.dataset.words && !src.dataset.anvaya) || !box) return;
     var open = !box.hidden;
     box.hidden = open; src.setAttribute("aria-expanded", open ? "false" : "true");
     li.querySelectorAll(".wbw-btn, .wbw-ic").forEach(function (b) { b.setAttribute("aria-expanded", open ? "false" : "true"); });
     li.classList.toggle("wbw-on", !open);
     if (open) return;
-    var wurl = src.dataset.words === "words.json" ? "words.json" : wroot_href() + src.dataset.words;
-    var vnum = src.dataset.vn;
-    box.dataset.words = wurl; box.dataset.vn = vnum; box.dataset.note = src.dataset.wnote || "";
-    Promise.all([loadWords(wurl), grammarData || loadJSON(root_href() + "data/grammar.json"), loadChars()]).then(function (r) {
-      wordsData = r[0]; grammarData = r[1];
-      var units = wordsData.verses[vnum];
-      if (units) renderWords(box, units); else box.textContent = "No word analysis for this verse.";
-    }, function () { box.textContent = "Could not load the word analysis."; });
+    var wurl = src.dataset.words ? (src.dataset.words === "words.json" ? "words.json" : wroot_href() + src.dataset.words) : "";
+    var aurl = src.dataset.anvaya ? (src.dataset.anvaya === "anvaya.json" ? "anvaya.json" : wroot_href() + src.dataset.anvaya) : "";
+    box.dataset.words = wurl; box.dataset.vn = src.dataset.vn || ""; box.dataset.note = src.dataset.wnote || "";
+    box.dataset.anvaya = aurl; box.dataset.avn = src.dataset.avn || ""; box.dataset.anote = src.dataset.anote || "";
+    var reqs = [
+      wurl ? loadWords(wurl).catch(function () { return null; }) : Promise.resolve(null),
+      wurl ? (grammarData || loadJSON(root_href() + "data/grammar.json")) : Promise.resolve(grammarData),
+      wurl ? loadChars() : Promise.resolve(null),
+      aurl ? loadWords(aurl).catch(function () { return null; }) : Promise.resolve(null)
+    ];
+    Promise.all(reqs).then(function (r) {
+      if (r[0]) wordsData = r[0];
+      if (r[1]) grammarData = r[1];
+      var units = r[0] && r[0].verses ? r[0].verses[box.dataset.vn] : null;
+      var at = r[3] && r[3].verses ? r[3].verses[box.dataset.avn] : null;
+      renderStudy(box, at, units);
+    }, function () { box.textContent = "Could not load the study notes."; });
   }
   // click the verse text (not while selecting text, not on links) or press Enter / Space on it
   document.addEventListener("click", function (e) {
-    var src = e.target.closest(".vtext[data-words]");
+    var src = e.target.closest(".vtext[data-words], .vtext[data-anvaya]");
     if (!src || e.target.closest("a")) return;
     var sel = window.getSelection && String(window.getSelection());
     if (sel && sel.length > 0) return;
     toggleWords(src.closest(".verse"));
   });
   document.addEventListener("keydown", function (e) {
-    var src = e.target.closest && e.target.closest(".vtext[data-words]");
+    var src = e.target.closest && e.target.closest(".vtext[data-words], .vtext[data-anvaya]");
     if (src && e.target === src && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); toggleWords(src.closest(".verse")); }
   });
   document.addEventListener("prefs-changed", function () {
     document.querySelectorAll(".wbw:not([hidden])").forEach(function (box) {
-      if (!box.dataset.words) return;
-      loadWords(box.dataset.words).then(function (w) {
-        wordsData = w; var units = w.verses[box.dataset.vn];
-        if (units) renderWords(box, units);
+      if (!box.dataset.words && !box.dataset.anvaya) return;
+      Promise.all([
+        box.dataset.words ? loadWords(box.dataset.words).catch(function () { return null; }) : Promise.resolve(null),
+        box.dataset.anvaya ? loadWords(box.dataset.anvaya).catch(function () { return null; }) : Promise.resolve(null)
+      ]).then(function (r) {
+        if (r[0]) wordsData = r[0];
+        var units = r[0] && r[0].verses ? r[0].verses[box.dataset.vn] : null;
+        var at = r[1] && r[1].verses ? r[1].verses[box.dataset.avn] : null;
+        renderStudy(box, at, units);
       });
     });
   });
