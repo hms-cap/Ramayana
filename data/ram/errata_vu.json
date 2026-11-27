@@ -1,0 +1,3917 @@
+{
+ "_comment": "Corrections to transliteration, typing, and sandhi errors in data/normalized/vu.jsonl (Rāmāyaṇa). Applied idempotently by etl/apply_ram_errata.py.",
+ "errata": [
+  {
+   "uid": "VU-1-001-002",
+   "ref": "1.1.2",
+   "from": "dhṛḍhavrataḥ",
+   "to": "dṛḍhavrataḥ",
+   "kind": "transliteration",
+   "note": "spurious aspiration on initial d"
+  },
+  {
+   "uid": "VU-1-001-003",
+   "ref": "1.1.3",
+   "from": "kaśca eka priyadarśanaḥ",
+   "to": "kaścaikapriyadarśanaḥ",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi (ca + eka -> caika); restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-004",
+   "ref": "1.1.4",
+   "from": "kaḥ anasūyakaḥ",
+   "to": "ko 'nasūyakaḥ",
+   "kind": "sandhi",
+   "note": "broken visarga + a sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-005",
+   "ref": "1.1.5",
+   "from": "etat icchāmi aham",
+   "to": "etad icchāmy aham",
+   "kind": "sandhi",
+   "note": "broken consonant and yaṇ sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-006",
+   "ref": "1.1.6",
+   "from": "ca etat",
+   "to": "caitat",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-006",
+   "ref": "1.1.6",
+   "from": "ca āmaṃtrya",
+   "to": "cāmaṃtrya",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-007",
+   "ref": "1.1.7",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-007",
+   "ref": "1.1.7",
+   "from": "taiḥ uktaḥ",
+   "to": "tair yuktaḥ",
+   "kind": "transliteration",
+   "note": "missing y and broken visarga sandhi (taiḥ guṇaiḥ yuktaḥ)"
+  },
+  {
+   "uid": "VU-1-001-007",
+   "ref": "1.1.7",
+   "from": "vakṣṣyāmi aham",
+   "to": "vakṣyāmy aham",
+   "kind": "transliteration",
+   "note": "doubled ṣṣ typo in vakṣṣyāmi and broken yaṇ sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-008",
+   "ref": "1.1.8",
+   "from": "niyata ātmā",
+   "to": "niyatātmā",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-009",
+   "ref": "1.1.9",
+   "from": "vāṅgmī",
+   "to": "vāgmī",
+   "kind": "transliteration",
+   "note": "spurious ṅ before g in vāgmī (vāc + min)"
+  },
+  {
+   "uid": "VU-1-001-011",
+   "ref": "1.1.11",
+   "from": "vibhakta aṃgaḥ",
+   "to": "vibhaktāṃgaḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-013",
+   "ref": "1.1.13",
+   "from": "dhatā",
+   "to": "dhātā",
+   "kind": "transliteration",
+   "note": "missing long ā in dhātā"
+  },
+  {
+   "uid": "VU-1-001-015",
+   "ref": "1.1.15",
+   "from": "śāstra artha tattvajño",
+   "to": "śāstrārtha tattvajñaḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi and ungrammatical o-sandhi before smṛtimān; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-016",
+   "ref": "1.1.16",
+   "from": "aryaḥ",
+   "to": "āryaḥ",
+   "kind": "transliteration",
+   "note": "missing long ā in āryaḥ"
+  },
+  {
+   "uid": "VU-1-001-016",
+   "ref": "1.1.16",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-016",
+   "ref": "1.1.16",
+   "from": "sarvadā abhigataḥ",
+   "to": "sarvadābhigataḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-017",
+   "ref": "1.1.17",
+   "from": "kausalya ānaṃda",
+   "to": "kausalyānaṃda",
+   "kind": "sandhi",
+   "note": "missing long ā and broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-018",
+   "ref": "1.1.18",
+   "from": "kāla agni",
+   "to": "kālāgni",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 8-syllable pāda c"
+  },
+  {
+   "uid": "VU-1-001-018",
+   "ref": "1.1.18",
+   "from": "pṛthvī",
+   "to": "pṛthivī",
+   "kind": "transliteration",
+   "note": "missing i in pṛthivī; restores 8-syllable pāda d"
+  },
+  {
+   "uid": "VU-1-001-019",
+   "ref": "1.1.19",
+   "from": "iva aparaḥ",
+   "to": "ivāparaḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-020",
+   "ref": "1.1.20",
+   "from": "jyeṣṭam śreṣṭa",
+   "to": "jyeṣṭham śreṣṭha",
+   "kind": "transliteration",
+   "note": "missing aspiration in ṭh of jyeṣṭha and śreṣṭha"
+  },
+  {
+   "uid": "VU-1-001-021",
+   "ref": "1.1.21",
+   "from": "bhāryā atha",
+   "to": "bhāryātha",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-021",
+   "ref": "1.1.21",
+   "from": "tasya abhiṣeka",
+   "to": "tasyābhiṣeka",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores Anuṣṭubh syllable count"
+  },
+  {
+   "uid": "VU-1-001-022",
+   "ref": "1.1.22",
+   "from": "bharatasya abhiṣecanam",
+   "to": "bharatasyābhiṣecanam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-025",
+   "ref": "1.1.25",
+   "from": "lakṣmaṇaḥ anujagāma",
+   "to": "lakṣmaṇo 'nujagāma",
+   "kind": "sandhi",
+   "note": "broken visarga + a sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-025",
+   "ref": "1.1.25",
+   "from": "sumitra ānaṃda",
+   "to": "sumitrānaṃda",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-028",
+   "ref": "1.1.28",
+   "from": "sītāpya anugatā",
+   "to": "sītāpy anugatā",
+   "kind": "transliteration",
+   "note": "stray a in sītāpya; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-029",
+   "ref": "1.1.29",
+   "from": "niṣāda adhipatim",
+   "to": "niṣādādhipatim",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-029",
+   "ref": "1.1.29",
+   "from": "śṛngibera",
+   "to": "śṛṅgibera",
+   "kind": "transliteration",
+   "note": "missing dot on ṅ before g"
+  },
+  {
+   "uid": "VU-1-001-030",
+   "ref": "1.1.30",
+   "from": "bahu udakāḥ",
+   "to": "bahūdakāḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-030",
+   "ref": "1.1.30",
+   "from": "guheana",
+   "to": "guhena",
+   "kind": "transliteration",
+   "note": "spurious a in guheana; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-032",
+   "ref": "1.1.32",
+   "from": "śoka āturaḥ",
+   "to": "śokāturaḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-034",
+   "ref": "1.1.34",
+   "from": "na icchat",
+   "to": "naicchat",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-036",
+   "ref": "1.1.36",
+   "from": "vacaḥ abravīt",
+   "to": "vaco 'bravīt",
+   "kind": "sandhi",
+   "note": "broken visarga + a sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-037",
+   "ref": "1.1.37",
+   "from": "ca asya",
+   "to": "cāsya",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-037",
+   "ref": "1.1.37",
+   "from": "ca icchat",
+   "to": "caicchat",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-038",
+   "ref": "1.1.38",
+   "from": "anavāpya eva",
+   "to": "anavāpyaiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-038",
+   "ref": "1.1.38",
+   "from": "bharata agrajaḥ",
+   "to": "bharatāgrajaḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-039",
+   "ref": "1.1.39",
+   "from": "grāme akarot",
+   "to": "grāme 'karot",
+   "kind": "sandhi",
+   "note": "broken pūrvarūpa sandhi; restores Anuṣṭubh syllable count"
+  },
+  {
+   "uid": "VU-1-001-039",
+   "ref": "1.1.39",
+   "from": "rāma āgamana",
+   "to": "rāmāgamana",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-040",
+   "ref": "1.1.40",
+   "from": "tatra āgamanam",
+   "to": "tatrāgamanam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-041",
+   "ref": "1.1.41",
+   "from": "mahāaraṇyam",
+   "to": "mahāraṇyam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-042",
+   "ref": "1.1.42",
+   "from": "ca api agastyam",
+   "to": "cāpy agastyam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha and yaṇ sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-042",
+   "ref": "1.1.42",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores Anuṣṭubh syllable count"
+  },
+  {
+   "uid": "VU-1-001-042",
+   "ref": "1.1.42",
+   "from": "jagrāha aindram",
+   "to": "jagrāhaindram",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-043",
+   "ref": "1.1.43",
+   "from": "ca akṣaya",
+   "to": "cākṣaya",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-044",
+   "ref": "1.1.44",
+   "from": "vadhāya asura",
+   "to": "vadhāyāsura",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-044",
+   "ref": "1.1.44",
+   "from": "ṛṣayaḥ abhyāgaman",
+   "to": "ṛṣayo 'bhyāgaman",
+   "kind": "sandhi",
+   "note": "broken visarga + a sandhi; restores Anuṣṭubh syllable count"
+  },
+  {
+   "uid": "VU-1-001-046",
+   "ref": "1.1.46",
+   "from": "tatra eva",
+   "to": "tatraiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-047",
+   "ref": "1.1.47",
+   "from": "ca eva dūṣaṇam ca eva",
+   "to": "caiva dūṣaṇam caiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-048",
+   "ref": "1.1.48",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores Anuṣṭubh syllable count"
+  },
+  {
+   "uid": "VU-1-001-048",
+   "ref": "1.1.48",
+   "from": "pada anugān",
+   "to": "padānugān",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-049",
+   "ref": "1.1.49",
+   "from": "nihatāni asan",
+   "to": "nihatāny āsan",
+   "kind": "sandhi",
+   "note": "broken yaṇ sandhi and missing long ā in āsan; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-052",
+   "ref": "1.1.52",
+   "from": "nṛpa ātmajau",
+   "to": "nṛpātmajau",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-052",
+   "ref": "1.1.52",
+   "from": "tasya āśrama",
+   "to": "tasyāśrama",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-054",
+   "ref": "1.1.54",
+   "from": "tena eva",
+   "to": "tenaiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-054",
+   "ref": "1.1.54",
+   "from": "vilalāpa ākula indriyaḥ",
+   "to": "vilalāpākulendriyaḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha and guṇa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-056",
+   "ref": "1.1.56",
+   "from": "ca asya",
+   "to": "cāsya",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-057",
+   "ref": "1.1.57",
+   "from": "abhigaccha iti",
+   "to": "abhigaccheti",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-057",
+   "ref": "1.1.57",
+   "from": "saḥ abhya gacchan",
+   "to": "so 'bhyagacchan",
+   "kind": "sandhi",
+   "note": "broken visarga + a sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-058",
+   "ref": "1.1.58",
+   "from": "daśaratha ātmajaḥ",
+   "to": "daśarathātmajaḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-059",
+   "ref": "1.1.59",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-060",
+   "ref": "1.1.60",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-061",
+   "ref": "1.1.61",
+   "from": "ca eva agni",
+   "to": "caivāgni",
+   "kind": "sandhi",
+   "note": "broken vṛddhi and savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-061",
+   "ref": "1.1.61",
+   "from": "vaira anukathanam",
+   "to": "vairānukathanam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-062",
+   "ref": "1.1.62",
+   "from": "rāmāya āveditam",
+   "to": "rāmāyāveditam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-063",
+   "ref": "1.1.63",
+   "from": "ca āsīt",
+   "to": "cāsīt",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-065",
+   "ref": "1.1.65",
+   "from": "ca asti",
+   "to": "cāsthi",
+   "kind": "transliteration",
+   "note": "broken savarṇadīrgha sandhi and deaspirated th in asthi (bone); restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-065",
+   "ref": "1.1.65",
+   "from": "pāda aṃguṣṭena",
+   "to": "pādāṃguṣṭhena",
+   "kind": "transliteration",
+   "note": "broken savarṇadīrgha sandhi and missing aspiration in ṭh of aṃguṣṭha; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-066",
+   "ref": "1.1.66",
+   "from": "sapta ekena mahā iṣuṇā",
+   "to": "saptaikena maheṣuṇā",
+   "kind": "sandhi",
+   "note": "broken vṛddhi and guṇa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-068",
+   "ref": "1.1.68",
+   "from": "tataḥ agarjat",
+   "to": "tato 'garjat",
+   "kind": "sandhi",
+   "note": "broken visarga + a sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-069",
+   "ref": "1.1.69",
+   "from": "tatra enam śareṇa ekena",
+   "to": "tatrainam śareṇaikena",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-071",
+   "ref": "1.1.71",
+   "from": "janaka ātmajām",
+   "to": "janakātmajām",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-072",
+   "ref": "1.1.72",
+   "from": "lavaṇa arṇavam",
+   "to": "lavaṇārṇavam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-074",
+   "ref": "1.1.74",
+   "from": "nivedayitvā abhijñānam",
+   "to": "nivedayitvābhijñānam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-075",
+   "ref": "1.1.75",
+   "from": "sena agragān",
+   "to": "senāgragān",
+   "kind": "sandhi",
+   "note": "missing ā in senā and broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-076",
+   "ref": "1.1.76",
+   "from": "astreṇa unmuktam",
+   "to": "astreṇonmuktam",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-078",
+   "ref": "1.1.78",
+   "from": "saḥ abhigamya",
+   "to": "so 'bhigamya",
+   "kind": "sandhi",
+   "note": "broken visarga + a sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-078",
+   "ref": "1.1.78",
+   "from": "sītā iti",
+   "to": "sīteti",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-079",
+   "ref": "1.1.79",
+   "from": "mahā udadheḥ",
+   "to": "mahodadheḥ",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-080",
+   "ref": "1.1.80",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-080",
+   "ref": "1.1.80",
+   "from": "ca ātmānam",
+   "to": "cātmānam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-083",
+   "ref": "1.1.83",
+   "from": "tataḥ agni",
+   "to": "tato 'gni",
+   "kind": "sandhi",
+   "note": "broken visarga + a sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-085",
+   "ref": "1.1.85",
+   "from": "rākṣasa indram",
+   "to": "rākṣasendram",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-086",
+   "ref": "1.1.86",
+   "from": "varām prāpya",
+   "to": "varān prāpya",
+   "kind": "transliteration",
+   "note": "m typo for n in accusative plural varān"
+  },
+  {
+   "uid": "VU-1-001-087",
+   "ref": "1.1.87",
+   "from": "bharadvāja āśramam",
+   "to": "bharadvājāśramam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-087",
+   "ref": "1.1.87",
+   "from": "bharatasya aṃtikam",
+   "to": "bharatasyāṃtikam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-088",
+   "ref": "1.1.88",
+   "from": "samārūhya",
+   "to": "samāruhya",
+   "kind": "transliteration",
+   "note": "spurious long ū in samāruhya"
+  },
+  {
+   "uid": "VU-1-001-089",
+   "ref": "1.1.89",
+   "from": "sahito anaghaḥ",
+   "to": "sahito 'naghaḥ",
+   "kind": "sandhi",
+   "note": "broken pūrvarūpa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-090",
+   "ref": "1.1.90",
+   "from": "hi arogaḥ",
+   "to": "hy arogaḥ",
+   "kind": "sandhi",
+   "note": "broken yaṇ sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-091",
+   "ref": "1.1.91",
+   "from": "ca avidhavā",
+   "to": "cāvidhavā",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-092",
+   "ref": "1.1.92",
+   "from": "bhayam kincit na api",
+   "to": "bhayam kiṃcit nāpi",
+   "kind": "sandhi",
+   "note": "missing anusvāra in kiṃcit and broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-092",
+   "ref": "1.1.92",
+   "from": "ca agnijam bhayam kincit na apsu",
+   "to": "cāgnijam bhayam kiṃcit nāpsu",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi and missing anusvāra in kiṃcit; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-093",
+   "ref": "1.1.93",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-095",
+   "ref": "1.1.95",
+   "from": "brāhmaṇebho",
+   "to": "brāhmaṇebhyo",
+   "kind": "transliteration",
+   "note": "dropped y in dative plural brāhmaṇebhyo"
+  },
+  {
+   "uid": "VU-1-001-095",
+   "ref": "1.1.95",
+   "from": "vidvabhyo",
+   "to": "vidvadbhyo",
+   "kind": "transliteration",
+   "note": "dropped d in dative plural vidvadbhyo"
+  },
+  {
+   "uid": "VU-1-001-096",
+   "ref": "1.1.96",
+   "from": "loke asmin",
+   "to": "loke 'smin",
+   "kind": "sandhi",
+   "note": "broken pūrvarūpa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-001-096",
+   "ref": "1.1.96",
+   "from": "sthāpa iṣyati",
+   "to": "sthāpayiṣyati",
+   "kind": "transliteration",
+   "note": "dropped y in sthāpayiṣyati"
+  },
+  {
+   "uid": "VU-1-001-100",
+   "ref": "1.1.100",
+   "from": "śūdro api",
+   "to": "śūdro 'pi",
+   "kind": "sandhi",
+   "note": "broken pūrvarūpa sandhi; restores 11-syllable Upendravajrā pāda (Upajāti)"
+  },
+  {
+   "uid": "VU-1-002-002",
+   "ref": "1.2.2",
+   "from": "āpṛcchaiva abhyanujñātaḥ",
+   "to": "āpṛcchyaivābhyanujñātaḥ",
+   "kind": "transliteration",
+   "note": "Dropped 'y' in āpṛcchyaiva and broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-003",
+   "ref": "1.2.3",
+   "from": "jāhnavyāt",
+   "to": "jāhnavyāḥ",
+   "kind": "transliteration",
+   "note": "Feminine ī-stem ablative/genitive is jāhnavyāḥ, not jāhnavyāt"
+  },
+  {
+   "uid": "VU-1-002-005",
+   "ref": "1.2.5",
+   "from": "prasanna ambu",
+   "to": "prasannāmbu",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-006",
+   "ref": "1.2.6",
+   "from": "eva avagāhiṣye",
+   "to": "evāvagāhiṣye",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-007",
+   "ref": "1.2.7",
+   "from": "prayacchata",
+   "to": "prāyacchata",
+   "kind": "transliteration",
+   "note": "Missing imperfect augment ā (pra+a-yacchata → prāyacchata)"
+  },
+  {
+   "uid": "VU-1-002-009",
+   "ref": "1.2.9",
+   "from": "krauṅcayoḥ",
+   "to": "krauñcayoḥ",
+   "kind": "transliteration",
+   "note": "Palatal nasal ñ required before c (krauñca, not krauṅca)"
+  },
+  {
+   "uid": "VU-1-002-009",
+   "ref": "1.2.9",
+   "from": "tasya abhyāśe",
+   "to": "tasyābhyāśe",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-013",
+   "ref": "1.2.13",
+   "from": "tathā vidhim",
+   "to": "tathāvidham",
+   "kind": "transliteration",
+   "note": "Vowel typo i→a (tathāvidham agreeing with dvijam)"
+  },
+  {
+   "uid": "VU-1-002-013",
+   "ref": "1.2.13",
+   "from": "ṛśeḥ dharmātmānaḥ",
+   "to": "ṛṣeḥ dharmātmanaḥ",
+   "kind": "transliteration",
+   "note": "Sibilant typo ṛśeḥ→ṛṣeḥ and long-vowel typo dharmātmānaḥ→dharmātmanaḥ (gen. sg.)"
+  },
+  {
+   "uid": "VU-1-002-014",
+   "ref": "1.2.14",
+   "from": "abraiit",
+   "to": "abravīt",
+   "kind": "transliteration",
+   "note": "Transliteration typo i→v in abravīt"
+  },
+  {
+   "uid": "VU-1-002-014",
+   "ref": "1.2.14",
+   "from": "adharmo ayam",
+   "to": "adharmo 'yam",
+   "kind": "sandhi",
+   "note": "Broken pūrvarūpa sandhi (o+a→o'); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-014",
+   "ref": "1.2.14",
+   "from": "krauncīm",
+   "to": "krauñcīm",
+   "kind": "transliteration",
+   "note": "Missing diacritic on palatal nasal ñ before c"
+  },
+  {
+   "uid": "VU-1-002-015",
+   "ref": "1.2.15",
+   "from": "krauṅca mithunāt",
+   "to": "krauñca mithunād",
+   "kind": "transliteration",
+   "note": "Palatal ñ before c (krauñca) and jaśtva sandhi t→d before eka"
+  },
+  {
+   "uid": "VU-1-002-015",
+   "ref": "1.2.15",
+   "from": "pratiṣṭhāmtva",
+   "to": "pratiṣṭhāṃ tva",
+   "kind": "transliteration",
+   "note": "Missing word space and anusvāra before tva(m)"
+  },
+  {
+   "uid": "VU-1-002-016",
+   "ref": "1.2.16",
+   "from": "tasya evam",
+   "to": "tasyaivam",
+   "kind": "sandhi",
+   "note": "Broken vṛddhi sandhi (a+e→ai); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-016",
+   "ref": "1.2.16",
+   "from": "śokārtena asya",
+   "to": "śokārtenāsya",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-017",
+   "ref": "1.2.17",
+   "from": "ca eva abravīt",
+   "to": "caivābravīt",
+   "kind": "sandhi",
+   "note": "Broken vṛddhi and savarṇa-dīrgha sandhi; restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-017",
+   "ref": "1.2.17",
+   "from": "śiśyam",
+   "to": "śiṣyam",
+   "kind": "transliteration",
+   "note": "Sibilant typo ś→ṣ in śiṣyam"
+  },
+  {
+   "uid": "VU-1-002-018",
+   "ref": "1.2.18",
+   "from": "baddhaḥ akṣara",
+   "to": "baddho 'kṣara",
+   "kind": "sandhi",
+   "note": "Broken utva/pūrvarūpa sandhi (aḥ+a→o'); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-018",
+   "ref": "1.2.18",
+   "from": "na anyathā",
+   "to": "nānyathā",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-019",
+   "ref": "1.2.19",
+   "from": "tuṣṭoaḥ abhavat",
+   "to": "tuṣṭo 'bhavat",
+   "kind": "transliteration",
+   "note": "Stray aḥ in tuṣṭoaḥ and broken pūrvarūpa sandhi (o+a→o'); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-021",
+   "ref": "1.2.21",
+   "from": "pṛṣṭhataḥ anujagāma",
+   "to": "pṛṣṭhato 'nujagāma",
+   "kind": "sandhi",
+   "note": "Broken utva/pūrvarūpa sandhi (aḥ+a→o'); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-022",
+   "ref": "1.2.22",
+   "from": "ca anyāḥ",
+   "to": "cānyāḥ",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-022",
+   "ref": "1.2.22",
+   "from": "praviśya āśrama",
+   "to": "praviśyāśrama",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+ā→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-023",
+   "ref": "1.2.23",
+   "from": "brahmo",
+   "to": "brahmā",
+   "kind": "transliteration",
+   "note": "Vowel typo o→ā in nom. sg. brahmā"
+  },
+  {
+   "uid": "VU-1-002-024",
+   "ref": "1.2.24",
+   "from": "prānjaliḥ",
+   "to": "prāñjaliḥ",
+   "kind": "transliteration",
+   "note": "Missing diacritic on palatal nasal ñ before j"
+  },
+  {
+   "uid": "VU-1-002-024",
+   "ref": "1.2.24",
+   "from": "sahasā utthāya",
+   "to": "sahasotthāya",
+   "kind": "sandhi",
+   "note": "Broken guṇa sandhi (ā+u→o); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-025",
+   "ref": "1.2.25",
+   "from": "ca enam",
+   "to": "cainam",
+   "kind": "sandhi",
+   "note": "Broken vṛddhi sandhi (a+e→ai); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-025",
+   "ref": "1.2.25",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Broken vṛddhi sandhi (a+e→ai); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-025",
+   "ref": "1.2.25",
+   "from": "pādya arghya āsana",
+   "to": "pādyārghyāsana",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi in compound; restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-026",
+   "ref": "1.2.26",
+   "from": "atha upaviśya",
+   "to": "athopaviśya",
+   "kind": "sandhi",
+   "note": "Broken guṇa sandhi (a+u→o); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-026",
+   "ref": "1.2.26",
+   "from": "parama arcite",
+   "to": "paramārcite",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-026",
+   "ref": "1.2.26",
+   "from": "sandideśa āsanam",
+   "to": "sandideśāsanam",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+ā→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-027",
+   "ref": "1.2.27",
+   "from": "so'pi upāviśat",
+   "to": "so 'py upāviśat",
+   "kind": "sandhi",
+   "note": "Broken yaṇ sandhi (i+u→yu); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-028",
+   "ref": "1.2.28",
+   "from": "gatena eva",
+   "to": "gatenaiva",
+   "kind": "sandhi",
+   "note": "Broken vṛddhi sandhi (a+e→ai); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-029",
+   "ref": "1.2.29",
+   "from": "krauncam",
+   "to": "krauñcam",
+   "kind": "transliteration",
+   "note": "Missing diacritic on palatal nasal ñ before c"
+  },
+  {
+   "uid": "VU-1-002-029",
+   "ref": "1.2.29",
+   "from": "krauncīm",
+   "to": "krauñcīm",
+   "kind": "transliteration",
+   "note": "Missing diacritic on palatal nasal ñ before c"
+  },
+  {
+   "uid": "VU-1-002-031",
+   "ref": "1.2.31",
+   "from": "evāstvayām",
+   "to": "eva tvayā",
+   "kind": "transliteration",
+   "note": "Corrupted eva tvayā (stray s/m); compare CE śloka eva tvayā baddho"
+  },
+  {
+   "uid": "VU-1-002-031",
+   "ref": "1.2.31",
+   "from": "na atra",
+   "to": "nātra",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-031",
+   "ref": "1.2.31",
+   "from": "pravṛtte ayam",
+   "to": "pravṛtteyam",
+   "kind": "sandhi",
+   "note": "Broken guṇa sandhi of pravṛttā + iyam → pravṛtteyam; restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-034",
+   "ref": "1.2.34",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Broken vṛddhi sandhi (a+e→ai); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-035",
+   "ref": "1.2.35",
+   "from": "tat ca api aviditam",
+   "to": "tac cāpy aviditam",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha and yaṇ sandhi (ca+api+aviditam → cāpy aviditam); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-038",
+   "ref": "1.2.38",
+   "from": "iti uktvā",
+   "to": "ity uktvā",
+   "kind": "sandhi",
+   "note": "Broken yaṇ sandhi (i+u→yu); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-038",
+   "ref": "1.2.38",
+   "from": "tatra eva antaradhīyata",
+   "to": "tatraivāntaradhīyata",
+   "kind": "sandhi",
+   "note": "Broken vṛddhi and savarṇa-dīrgha sandhi; restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-040",
+   "ref": "1.2.40",
+   "from": "saḥ anuvyāharaṇāt",
+   "to": "so 'nuvyāharaṇāt",
+   "kind": "sandhi",
+   "note": "Broken utva/pūrvarūpa sandhi (aḥ+a→o'); restores Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-002-042",
+   "ref": "1.2.42",
+   "from": "manoramaiḥtadā asya",
+   "to": "manoramaiḥ tadāsya",
+   "kind": "sandhi",
+   "note": "Missing word space and broken savarṇa-dīrgha sandhi (tadā+asya→tadāsya); restores Vaṃśastha"
+  },
+  {
+   "uid": "VU-1-002-042",
+   "ref": "1.2.42",
+   "from": "sama akṣaraiḥ",
+   "to": "samākṣaraiḥ",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (a+a→ā); restores Vaṃśastha"
+  },
+  {
+   "uid": "VU-1-002-042",
+   "ref": "1.2.42",
+   "from": "vṛtta artha",
+   "to": "vṛttārtha",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi in compound; restores Vaṃśastha"
+  },
+  {
+   "uid": "VU-1-002-042",
+   "ref": "1.2.42",
+   "from": "yaśasvinoyaśaskaram",
+   "to": "yaśasvino yaśaskaram",
+   "kind": "transliteration",
+   "note": "Missing word space; restores Vaṃśastha"
+  },
+  {
+   "uid": "VU-1-002-043",
+   "ref": "1.2.43",
+   "from": "munipraṇītamdaśa",
+   "to": "munipraṇītam / daśa",
+   "kind": "transliteration",
+   "note": "Missing space and pāda break; restores Puṣpitāgrā"
+  },
+  {
+   "uid": "VU-1-002-043",
+   "ref": "1.2.43",
+   "from": "niśāmaya adhvam",
+   "to": "niśāmayadhvam",
+   "kind": "transliteration",
+   "note": "Spurious space/a in 2pl. impv. niśāmayadhvam; restores Puṣpitāgrā"
+  },
+  {
+   "uid": "VU-1-002-043",
+   "ref": "1.2.43",
+   "from": "yogamsama madhuropanata artha",
+   "to": "yogam / sama madhuropanatārtha",
+   "kind": "sandhi",
+   "note": "Missing space/pāda break and broken savarṇa-dīrgha sandhi (a+a→ā); restores Puṣpitāgrā"
+  },
+  {
+   "uid": "VU-1-003-001",
+   "ref": "1.3.1",
+   "from": "dharma ardha",
+   "to": "dharmārtha",
+   "kind": "transliteration",
+   "note": "Fix typo 'ardha' -> 'artha' and savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-002",
+   "ref": "1.3.2",
+   "from": "dharmeṇa anveṣate",
+   "to": "dharmeṇānveṣate",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-002",
+   "ref": "1.3.2",
+   "from": "prācīna agreṣu",
+   "to": "prācīnāgreṣu",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-002",
+   "ref": "1.3.2",
+   "from": "upaspṛsya udakam",
+   "to": "upaspṛśyodakam",
+   "kind": "transliteration",
+   "note": "Fix 's' -> 'ś' in upaspṛśya and apply guṇa sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-004",
+   "ref": "1.3.4",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-004",
+   "ref": "1.3.4",
+   "from": "gatiryāyat ca",
+   "to": "gatir yā yacca",
+   "kind": "sandhi",
+   "note": "Restore word boundary in 'gatir yā' and apply ścutva sandhi 'yat ca' -> 'yacca'"
+  },
+  {
+   "uid": "VU-1-003-005",
+   "ref": "1.3.5",
+   "from": "ca anvavekṣata",
+   "to": "cānvavekṣata",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-006",
+   "ref": "1.3.6",
+   "from": "pāṇāva āmalakam",
+   "to": "pāṇāv āmalakam",
+   "kind": "sandhi",
+   "note": "Fix ayādi sandhi 'pāṇau āmalakam' -> 'pāṇāv āmalakam' to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-007",
+   "ref": "1.3.7",
+   "from": "dṛśṭvā",
+   "to": "dṛṣṭvā",
+   "kind": "transliteration",
+   "note": "Fix palatal 'ś' -> retroflex 'ṣ' before 'ṭ'"
+  },
+  {
+   "uid": "VU-1-003-007",
+   "ref": "1.3.7",
+   "from": "mahāmatiḥabhirāmasya",
+   "to": "mahāmatiḥ abhirāmasya",
+   "kind": "sandhi",
+   "note": "Restore missing half-verse word boundary between 'mahāmatiḥ' and 'abhirāmasya'"
+  },
+  {
+   "uid": "VU-1-003-007",
+   "ref": "1.3.7",
+   "from": "tāttvato",
+   "to": "tattvato",
+   "kind": "transliteration",
+   "note": "Fix vowel length typo 'tāttvato' -> 'tattvato'"
+  },
+  {
+   "uid": "VU-1-003-011",
+   "ref": "1.3.11",
+   "from": "kathāḥ ca anyāḥ",
+   "to": "kathāś cānyāḥ",
+   "kind": "sandhi",
+   "note": "Apply visarga and savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-012",
+   "ref": "1.3.12",
+   "from": "tatha'bhiṣekam",
+   "to": "tathābhiṣekam",
+   "kind": "sandhi",
+   "note": "Fix 'tathā + abhiṣekam' savarṇadīrgha sandhi erroneously written with apostrophe"
+  },
+  {
+   "uid": "VU-1-003-013",
+   "ref": "1.3.13",
+   "from": "ca abhiṣekasya",
+   "to": "cābhiṣekasya",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-013",
+   "ref": "1.3.13",
+   "from": "ca āśrayam",
+   "to": "cāśrayam",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-014",
+   "ref": "1.3.14",
+   "from": "niṣāda adhipa",
+   "to": "niṣādādhipa",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-015",
+   "ref": "1.3.15",
+   "from": "bharadvāja abhyanujñāt citrakūṭasya",
+   "to": "bharadvājābhyanujñānāc citrakūṭasya",
+   "kind": "transliteration",
+   "note": "Restore dropped syllable '-nā-' in 'abhyanujñānāt' and apply sandhi"
+  },
+  {
+   "uid": "VU-1-003-015",
+   "ref": "1.3.15",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-016",
+   "ref": "1.3.16",
+   "from": "bharata agamanam",
+   "to": "bharatāgamanam",
+   "kind": "transliteration",
+   "note": "Fix 'agamanam' -> 'āgamanam' and apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-017",
+   "ref": "1.3.17",
+   "from": "pādukā agrya abhiṣekam",
+   "to": "pādukāgryābhiṣekam",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-018",
+   "ref": "1.3.18",
+   "from": "aṅgarāgsya ca arpaṇam",
+   "to": "aṅgarāgasya cārpaṇam",
+   "kind": "transliteration",
+   "note": "Restore dropped 'a' in 'aṅgarāgasya' and apply savarṇadīrgha sandhi 'cārpaṇam'"
+  },
+  {
+   "uid": "VU-1-003-018",
+   "ref": "1.3.18",
+   "from": "samākhyā ca",
+   "to": "samākhyāṃ ca",
+   "kind": "transliteration",
+   "note": "Restore missing accusative anusvāra 'samākhyāṃ'"
+  },
+  {
+   "uid": "VU-1-003-019",
+   "ref": "1.3.19",
+   "from": "ca api agastyasya",
+   "to": "cāpy agastyasya",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha and yaṇ sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-019",
+   "ref": "1.3.19",
+   "from": "śūrpaṇakhāḥ ca",
+   "to": "śūrpaṇakhyāś ca",
+   "kind": "transliteration",
+   "note": "Fix genitive singular 'śūrpaṇakhyāḥ' (missing 'y') and apply visarga sandhi"
+  },
+  {
+   "uid": "VU-1-003-020",
+   "ref": "1.3.20",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-020",
+   "ref": "1.3.20",
+   "from": "kharaḥ triśirasaḥ utthānam",
+   "to": "kharatriśirasor utthānam",
+   "kind": "transliteration",
+   "note": "Fix dvandva genitive dual 'kharatriśirasoḥ' and visarga-r sandhi before 'utthānam'"
+  },
+  {
+   "uid": "VU-1-003-021",
+   "ref": "1.3.21",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-021",
+   "ref": "1.3.21",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-022",
+   "ref": "1.3.22",
+   "from": "hanumad darśanam",
+   "to": "hanumad darśanam tathā",
+   "kind": "transliteration",
+   "note": "Restore omitted final word 'tathā' to complete 8-syllable pāda d"
+  },
+  {
+   "uid": "VU-1-003-022",
+   "ref": "1.3.22",
+   "from": "pampāyam",
+   "to": "pampāyām",
+   "kind": "transliteration",
+   "note": "Fix locative singular vowel length 'pampāyām'"
+  },
+  {
+   "uid": "VU-1-003-022",
+   "ref": "1.3.22",
+   "from": "phala mūla aśanam",
+   "to": "phalamūlāśanam",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-022",
+   "ref": "1.3.22",
+   "from": "pralāpam ca eva",
+   "to": "pralāpam caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-022",
+   "ref": "1.3.22",
+   "from": "śabarī darśanam ca eva",
+   "to": "śabarī darśanam caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-024",
+   "ref": "1.3.24",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-024",
+   "ref": "1.3.24",
+   "from": "sugīva",
+   "to": "sugrīva",
+   "kind": "transliteration",
+   "note": "Restore dropped 'r' in 'sugrīva'"
+  },
+  {
+   "uid": "VU-1-003-025",
+   "ref": "1.3.25",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-026",
+   "ref": "1.3.26",
+   "from": "prāyopaveśanam ca api",
+   "to": "prāyopaveśanam cāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-026",
+   "ref": "1.3.26",
+   "from": "saṃpāteḥ ca api",
+   "to": "saṃpāteḥ cāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-026",
+   "ref": "1.3.26",
+   "from": "ṛkṣsya",
+   "to": "ṛkṣasya",
+   "kind": "transliteration",
+   "note": "Restore dropped 'a' in 'ṛkṣasya'"
+  },
+  {
+   "uid": "VU-1-003-027",
+   "ref": "1.3.27",
+   "from": "parvata ārohaṇam ca api",
+   "to": "parvatārohaṇam cāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-027",
+   "ref": "1.3.27",
+   "from": "sāgarsya api",
+   "to": "sāgarasyāpi",
+   "kind": "transliteration",
+   "note": "Restore dropped 'a' in 'sāgarasya' and apply savarṇadīrgha sandhi"
+  },
+  {
+   "uid": "VU-1-003-027",
+   "ref": "1.3.27",
+   "from": "vacanāt ca eva",
+   "to": "vacanāc caiva",
+   "kind": "sandhi",
+   "note": "Apply ścutva and vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-028",
+   "ref": "1.3.28",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-029",
+   "ref": "1.3.29",
+   "from": "ekasya api",
+   "to": "ekasyāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-030",
+   "ref": "1.3.30",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-030",
+   "ref": "1.3.30",
+   "from": "rāvaṇasya api",
+   "to": "rāvaṇasyāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-031",
+   "ref": "1.3.31",
+   "from": "abhijñana",
+   "to": "abhijñāna",
+   "kind": "transliteration",
+   "note": "Fix vowel length typo 'abhijñana' -> 'abhijñāna'"
+  },
+  {
+   "uid": "VU-1-003-031",
+   "ref": "1.3.31",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-031",
+   "ref": "1.3.31",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-032",
+   "ref": "1.3.32",
+   "from": "tatha eva",
+   "to": "tathaiva",
+   "kind": "sandhi",
+   "note": "Fix 'tathā + eva' vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-033",
+   "ref": "1.3.33",
+   "from": "dāha abhigarjanam",
+   "to": "dāhābhigarjanam",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-033",
+   "ref": "1.3.33",
+   "from": "eva atha",
+   "to": "evātha",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-034",
+   "ref": "1.3.34",
+   "from": "rāghava āsvāsanam",
+   "to": "rāghavāśvāsanam",
+   "kind": "transliteration",
+   "note": "Fix 's' -> 'ś' in āśvāsanam and apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-035",
+   "ref": "1.3.35",
+   "from": "laṃkā avarodhanam",
+   "to": "laṃkāvarodhanam",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-037",
+   "ref": "1.3.37",
+   "from": "vibhīṣaṇa abhiṣekam",
+   "to": "vibhīṣaṇābhiṣekam",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-038",
+   "ref": "1.3.38",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Apply vṛddhi sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-038",
+   "ref": "1.3.38",
+   "from": "rāma abhiṣeka abhyudayam",
+   "to": "rāmābhiṣekābhyudayam",
+   "kind": "sandhi",
+   "note": "Apply savarṇadīrgha sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-003-039",
+   "ref": "1.3.39",
+   "from": "tat cakāra uttare",
+   "to": "tac cakārottare",
+   "kind": "sandhi",
+   "note": "Apply ścutva and guṇa sandhi to restore 8-syllable metre"
+  },
+  {
+   "uid": "VU-1-004-002",
+   "ref": "1.4.2",
+   "from": "tathā uttaram",
+   "to": "tathottaram",
+   "kind": "sandhi",
+   "note": "Guna sandhi (ā + u -> o) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-003",
+   "ref": "1.4.3",
+   "from": "konvetat",
+   "to": "ko nv etat",
+   "kind": "transliteration",
+   "note": "Separate words in sandhi-joined phrase ko nv etat."
+  },
+  {
+   "uid": "VU-1-004-003",
+   "ref": "1.4.3",
+   "from": "saha uttaram",
+   "to": "sahottaram",
+   "kind": "sandhi",
+   "note": "Guna sandhi (a + u -> o) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-004",
+   "ref": "1.4.4",
+   "from": "cintayāmānasya",
+   "to": "cintayamānasya",
+   "kind": "transliteration",
+   "note": "Present participle of cintayati is cintayamāna (short a), not cintayāmāna."
+  },
+  {
+   "uid": "VU-1-004-005",
+   "ref": "1.4.5",
+   "from": "dadarśa āśrama",
+   "to": "dadarśāśrama",
+   "kind": "sandhi",
+   "note": "Savarna-dīrgha sandhi (a + ā -> ā) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-005",
+   "ref": "1.4.5",
+   "from": "yaśaśvinau",
+   "to": "yaśasvinau",
+   "kind": "transliteration",
+   "note": "Typing slip ś for s in yaśasvinau."
+  },
+  {
+   "uid": "VU-1-004-006",
+   "ref": "1.4.6",
+   "from": "pariniṣṭitau",
+   "to": "pariniṣṭhitau",
+   "kind": "transliteration",
+   "note": "Missing aspiration in pariniṣṭhitau."
+  },
+  {
+   "uid": "VU-1-004-006",
+   "ref": "1.4.6",
+   "from": "tau agrāhayata",
+   "to": "tāv agrāhayata",
+   "kind": "sandhi",
+   "note": "Vowel sandhi (au + a -> āv a) fixes unbroken hiatus."
+  },
+  {
+   "uid": "VU-1-004-007",
+   "ref": "1.4.7",
+   "from": "iti evam",
+   "to": "ity evam",
+   "kind": "sandhi",
+   "note": "Yan-sandhi (i + e -> ye) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-008",
+   "ref": "1.4.8",
+   "from": "mathuram",
+   "to": "madhuram",
+   "kind": "transliteration",
+   "note": "Typing slip t for d in madhuram."
+  },
+  {
+   "uid": "VU-1-004-009",
+   "ref": "1.4.9",
+   "from": "etat agāyatām",
+   "to": "etad agāyatām",
+   "kind": "sandhi",
+   "note": "Jastva voicing sandhi (t + a -> d a)."
+  },
+  {
+   "uid": "VU-1-004-009",
+   "ref": "1.4.9",
+   "from": "virādibhī",
+   "to": "vīrādibhī",
+   "kind": "transliteration",
+   "note": "Short i for long ī in vīrādibhī."
+  },
+  {
+   "uid": "VU-1-004-010",
+   "ref": "1.4.10",
+   "from": "gandharvāḥ iva",
+   "to": "gandharvāv iva",
+   "kind": "sandhi",
+   "note": "Dual gandharvau + iva -> gandharvāv iva agreeing with dual bhrātarau rūpiṇau."
+  },
+  {
+   "uid": "VU-1-004-011",
+   "ref": "1.4.11",
+   "from": "biṃbāt iva uthītau",
+   "to": "biṃbād ivoddhṛtau",
+   "kind": "sandhi",
+   "note": "Fixes voicing sandhi (t + i -> d i), guna sandhi (a + u -> o), and garbled uthītau -> uddhṛtau, restoring 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-011",
+   "ref": "1.4.11",
+   "from": "tathā aparau",
+   "to": "tathāparau",
+   "kind": "sandhi",
+   "note": "Savarna-dīrgha sandhi (ā + a -> ā) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-013",
+   "ref": "1.4.13",
+   "from": "yathā upadeśam",
+   "to": "yathopadeśam",
+   "kind": "sandhi",
+   "note": "Guna sandhi (ā + u -> o) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-014",
+   "ref": "1.4.14",
+   "from": "bhavita ātmanām",
+   "to": "bhāvitātmanām",
+   "kind": "sandhi",
+   "note": "Fixes missing long ā in bhāvita and savarna-dīrgha sandhi (a + ā -> ā), restoring 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-014",
+   "ref": "1.4.14",
+   "from": "lakṣṇa",
+   "to": "lakṣaṇa",
+   "kind": "transliteration",
+   "note": "Dropped vowel a in lakṣaṇa; restoring it gives 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-014",
+   "ref": "1.4.14",
+   "from": "mahātmanau",
+   "to": "mahātmānau",
+   "kind": "transliteration",
+   "note": "Missing long ā in dual nominative mahātmānau."
+  },
+  {
+   "uid": "VU-1-004-015",
+   "ref": "1.4.15",
+   "from": "tat śrutvā",
+   "to": "tac chrutvā",
+   "kind": "sandhi",
+   "note": "Schutva/chatva consonant sandhi (t + ś -> c ch)."
+  },
+  {
+   "uid": "VU-1-004-016",
+   "ref": "1.4.16",
+   "from": "sādhviti",
+   "to": "sādhv iti",
+   "kind": "transliteration",
+   "note": "Separate words sādhv iti."
+  },
+  {
+   "uid": "VU-1-004-018",
+   "ref": "1.4.18",
+   "from": "api etat",
+   "to": "apy etat",
+   "kind": "sandhi",
+   "note": "Yan-sandhi (i + e -> ye) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-020",
+   "ref": "1.4.20",
+   "from": "tau agāyatām",
+   "to": "tāv agāyatām",
+   "kind": "sandhi",
+   "note": "Vowel sandhi (au + a -> āv a) fixes unbroken hiatus."
+  },
+  {
+   "uid": "VU-1-004-021",
+   "ref": "1.4.21",
+   "from": "tathā aparaḥ",
+   "to": "tathāparaḥ",
+   "kind": "sandhi",
+   "note": "Savarna-dīrgha sandhi (ā + a -> ā) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-022",
+   "ref": "1.4.22",
+   "from": "brusīmanyaḥ",
+   "to": "bṛsīm anyaḥ",
+   "kind": "transliteration",
+   "note": "Transliteration slip ru for ṛ in bṛsīm and missing word space."
+  },
+  {
+   "uid": "VU-1-004-022",
+   "ref": "1.4.22",
+   "from": "pradān",
+   "to": "prādān",
+   "kind": "transliteration",
+   "note": "Missing long ā in aorist prādāt (prādān before m)."
+  },
+  {
+   "uid": "VU-1-004-022",
+   "ref": "1.4.22",
+   "from": "prādat",
+   "to": "prādāt",
+   "kind": "transliteration",
+   "note": "Short a for long ā in aorist prādāt."
+  },
+  {
+   "uid": "VU-1-004-025",
+   "ref": "1.4.25",
+   "from": "brusīm",
+   "to": "bṛsīm",
+   "kind": "transliteration",
+   "note": "Transliteration slip ru for ṛ in bṛsīm."
+  },
+  {
+   "uid": "VU-1-004-025",
+   "ref": "1.4.25",
+   "from": "tadā avadan",
+   "to": "tadāvadan",
+   "kind": "sandhi",
+   "note": "Savarna-dīrgha sandhi (ā + a -> ā) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-026",
+   "ref": "1.4.26",
+   "from": "ca evam",
+   "to": "caivam",
+   "kind": "sandhi",
+   "note": "Vriddhi sandhi (a + e -> ai) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-029",
+   "ref": "1.4.29",
+   "from": "ca ānīya",
+   "to": "cānīya",
+   "kind": "sandhi",
+   "note": "Savarna-dīrgha sandhi (a + ā -> ā) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-030",
+   "ref": "1.4.30",
+   "from": "puja arhau",
+   "to": "pūjārhau",
+   "kind": "sandhi",
+   "note": "Fixes vowel lengths in pūjā and savarna-dīrgha sandhi (ā + a -> ā), restoring Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-031",
+   "ref": "1.4.31",
+   "from": "bhrātarau ubhau",
+   "to": "bhrātarāv ubhau",
+   "kind": "sandhi",
+   "note": "Vowel sandhi (au + u -> āv u) fixes unbroken hiatus."
+  },
+  {
+   "uid": "VU-1-004-031",
+   "ref": "1.4.31",
+   "from": "samanvita",
+   "to": "samanvitaḥ",
+   "kind": "transliteration",
+   "note": "Missing nominative singular visarga ḥ in samanvitaḥ."
+  },
+  {
+   "uid": "VU-1-004-033",
+   "ref": "1.4.33",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "Savarna-dīrgha sandhi (a + ā -> ā) restores Anuṣṭubh 8-syllable pāda."
+  },
+  {
+   "uid": "VU-1-004-034",
+   "ref": "1.4.34",
+   "from": "layavat atyartham",
+   "to": "layavad atyartham",
+   "kind": "sandhi",
+   "note": "Jastva voicing sandhi (t + a -> d a)."
+  },
+  {
+   "uid": "VU-1-004-035",
+   "ref": "1.4.35",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "Vriddhi sandhi (a + e -> ai) restores 12-syllable Vaṃśastha pāda."
+  },
+  {
+   "uid": "VU-1-004-035",
+   "ref": "1.4.35",
+   "from": "lakṣaṇānvitaukuśī",
+   "to": "lakṣaṇānvitau kuśī",
+   "kind": "transliteration",
+   "note": "Missing word space between pāda a and pāda b."
+  },
+  {
+   "uid": "VU-1-004-035",
+   "ref": "1.4.35",
+   "from": "mamā api",
+   "to": "mamāpi",
+   "kind": "sandhi",
+   "note": "Fixes typo mamā and savarna-dīrgha sandhi (a + a -> ā), restoring 12-syllable Vaṃśastha pāda."
+  },
+  {
+   "uid": "VU-1-004-035",
+   "ref": "1.4.35",
+   "from": "pracakṣatemahānubhāvam",
+   "to": "pracakṣate mahānubhāvam",
+   "kind": "transliteration",
+   "note": "Missing word space between pāda c and pāda d."
+  },
+  {
+   "uid": "VU-1-004-036",
+   "ref": "1.4.36",
+   "from": "babhūva",
+   "to": "babhūva ha",
+   "kind": "transliteration",
+   "note": "Missing final particle ha required to complete 12-syllable Vaṃśastha pāda d."
+  },
+  {
+   "uid": "VU-1-004-036",
+   "ref": "1.4.36",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "Savarna-dīrgha sandhi (a + a -> ā) restores 12-syllable Vaṃśastha pāda."
+  },
+  {
+   "uid": "VU-1-004-036",
+   "ref": "1.4.36",
+   "from": "pracoditauagāyatām",
+   "to": "pracoditāv agāyatām",
+   "kind": "sandhi",
+   "note": "Missing space and vowel sandhi (au + a -> āv a) at pāda boundary."
+  },
+  {
+   "uid": "VU-1-004-036",
+   "ref": "1.4.36",
+   "from": "śanairbubhūṣaya āsaktamanā",
+   "to": "śanair bubhūṣayāsaktamanā",
+   "kind": "sandhi",
+   "note": "Missing space at pāda boundary, vowel length in bubhūṣayā, and savarna-dīrgha sandhi (ā + ā -> ā) restoring 12-syllable Vaṃśastha pāda."
+  },
+  {
+   "uid": "VU-1-005-001",
+   "ref": "1.5.1",
+   "from": "nṛpāṇam",
+   "to": "nṛpāṇām",
+   "kind": "transliteration",
+   "note": "missing macron on ā in genitive plural nṛpāṇām"
+  },
+  {
+   "uid": "VU-1-005-001",
+   "ref": "1.5.1",
+   "from": "prajapatim",
+   "to": "prajāpatim",
+   "kind": "transliteration",
+   "note": "missing macron on ā in prajāpatim"
+  },
+  {
+   "uid": "VU-1-005-003",
+   "ref": "1.5.3",
+   "from": "ākhyanam",
+   "to": "ākhyānam",
+   "kind": "transliteration",
+   "note": "missing macron on ā in ākhyānam"
+  },
+  {
+   "uid": "VU-1-005-004",
+   "ref": "1.5.4",
+   "from": "kāma artha",
+   "to": "kāmārtha",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-005",
+   "ref": "1.5.5",
+   "from": "niviṣṭa sarayū",
+   "to": "niviṣṭaḥ sarayū",
+   "kind": "transliteration",
+   "note": "missing visarga in nominative singular niviṣṭaḥ"
+  },
+  {
+   "uid": "VU-1-005-006",
+   "ref": "1.5.6",
+   "from": "mānava indreṇa",
+   "to": "mānavendreṇa",
+   "kind": "sandhi",
+   "note": "guṇa sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-006",
+   "ref": "1.5.6",
+   "from": "tatra āsīt loka",
+   "to": "tatrāsīl loka",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha and parasavarṇa sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-008",
+   "ref": "1.5.8",
+   "from": "puṣpa avakīrṇena",
+   "to": "puṣpāvakīrṇena",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-010",
+   "ref": "1.5.10",
+   "from": "toraṇavartī",
+   "to": "toraṇavatīm",
+   "kind": "transliteration",
+   "note": "typo toraṇavartī for fem. acc. sg. toraṇavatīm"
+  },
+  {
+   "uid": "VU-1-005-010",
+   "ref": "1.5.10",
+   "from": "vibhakta antarāpaṇām",
+   "to": "vibhaktāntarāpaṇām",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-010",
+   "ref": "1.5.10",
+   "from": "yaṃtra ayudhavatīm",
+   "to": "yaṃtrāyudhavatīm",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (with āyudha) restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-012",
+   "ref": "1.5.12",
+   "from": "sanghaiḥ",
+   "to": "saṅghaiḥ",
+   "kind": "transliteration",
+   "note": "velar nasal ṅ before gh instead of dental n"
+  },
+  {
+   "uid": "VU-1-005-012",
+   "ref": "1.5.12",
+   "from": "udyāna āmra",
+   "to": "udyānāmra",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-013",
+   "ref": "1.5.13",
+   "from": "durāsadam",
+   "to": "durāsadām",
+   "kind": "transliteration",
+   "note": "missing macron on ā in fem. acc. sg. durāsadām"
+  },
+  {
+   "uid": "VU-1-005-013",
+   "ref": "1.5.13",
+   "from": "vājīvāraṇa",
+   "to": "vājivāraṇa",
+   "kind": "transliteration",
+   "note": "compound stem of vājin is short vāji-, not vājī-"
+  },
+  {
+   "uid": "VU-1-005-014",
+   "ref": "1.5.14",
+   "from": "sanghaiḥ",
+   "to": "saṅghaiḥ",
+   "kind": "transliteration",
+   "note": "velar nasal ṅ before gh instead of dental n"
+  },
+  {
+   "uid": "VU-1-005-014",
+   "ref": "1.5.14",
+   "from": "āvṛtam",
+   "to": "āvṛtām",
+   "kind": "transliteration",
+   "note": "missing macron on ā in fem. acc. sg. āvṛtām"
+  },
+  {
+   "uid": "VU-1-005-015",
+   "ref": "1.5.15",
+   "from": "indrasya iva amarāvatīm",
+   "to": "indrasyevāmarāvatīm",
+   "kind": "sandhi",
+   "note": "guṇa and savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-016",
+   "ref": "1.5.16",
+   "from": "aṣṭāpada ākārām",
+   "to": "aṣṭāpadākārām",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-016",
+   "ref": "1.5.16",
+   "from": "citram",
+   "to": "citrām",
+   "kind": "transliteration",
+   "note": "missing macron on ā in fem. acc. sg. citrām"
+  },
+  {
+   "uid": "VU-1-005-017",
+   "ref": "1.5.17",
+   "from": "rasaḥ udakām",
+   "to": "rasodakām",
+   "kind": "sandhi",
+   "note": "spurious visarga and broken guṇa sandhi in compound; restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-018",
+   "ref": "1.5.18",
+   "from": "mṛdangaiḥ",
+   "to": "mṛdaṅgaiḥ",
+   "kind": "transliteration",
+   "note": "velar nasal ṅ before g instead of dental n"
+  },
+  {
+   "uid": "VU-1-005-019",
+   "ref": "1.5.19",
+   "from": "tapasa adhigatam",
+   "to": "tapasādhigatam",
+   "kind": "sandhi",
+   "note": "missing ā in tapasā and broken savarṇadīrgha sandhi; restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-005-022",
+   "ref": "1.5.22",
+   "from": "āvasayamāsa",
+   "to": "āvāsayāmāsa",
+   "kind": "transliteration",
+   "note": "missing macrons on vā and yā in periphrastic causative perfect āvāsayāmāsa"
+  },
+  {
+   "uid": "VU-1-005-023",
+   "ref": "1.5.23",
+   "from": "mahātmabhiḥmaharṣi",
+   "to": "mahātmabhiḥ maharṣi",
+   "kind": "transliteration",
+   "note": "missing space between words"
+  },
+  {
+   "uid": "VU-1-005-023",
+   "ref": "1.5.23",
+   "from": "āvṛtāmdvijottamaiḥ",
+   "to": "āvṛtām dvijottamaiḥ",
+   "kind": "transliteration",
+   "note": "missing space between words"
+  },
+  {
+   "uid": "VU-1-006-002",
+   "ref": "1.6.2",
+   "from": "ikṣvākūṇam",
+   "to": "ikṣvākūṇām",
+   "kind": "transliteration",
+   "note": "missing macron on ā in genitive plural ikṣvākūṇām"
+  },
+  {
+   "uid": "VU-1-006-003",
+   "ref": "1.6.3",
+   "from": "ca anyaiḥ",
+   "to": "cānyaiḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-003",
+   "ref": "1.6.3",
+   "from": "nihata amitro",
+   "to": "nihatāmitro",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-003",
+   "ref": "1.6.3",
+   "from": "vaiśravaṇa upamaḥ",
+   "to": "vaiśravaṇopamaḥ",
+   "kind": "sandhi",
+   "note": "guṇa sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-003",
+   "ref": "1.6.3",
+   "from": "vijita indriyaḥ",
+   "to": "vijitendriyaḥ",
+   "kind": "sandhi",
+   "note": "guṇa sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-005",
+   "ref": "1.6.5",
+   "from": "anuṣṭitā",
+   "to": "anutiṣṭhatā",
+   "kind": "transliteration",
+   "note": "corrupt anuṣṭitā for present participle instrumental anutiṣṭhatā; restores grammar and Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-005",
+   "ref": "1.6.5",
+   "from": "indreṇa iva amarāvatī",
+   "to": "indreṇevāmarāvatī",
+   "kind": "sandhi",
+   "note": "guṇa and savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-005",
+   "ref": "1.6.5",
+   "from": "śreṣṭā",
+   "to": "śreṣṭhā",
+   "kind": "transliteration",
+   "note": "missing aspiration h in śreṣṭhā"
+  },
+  {
+   "uid": "VU-1-006-006",
+   "ref": "1.6.6",
+   "from": "dharmātmano",
+   "to": "dharmātmāno",
+   "kind": "transliteration",
+   "note": "missing macron on ā in nominative plural dharmātmāno"
+  },
+  {
+   "uid": "VU-1-006-006",
+   "ref": "1.6.6",
+   "from": "tuṣṭhāḥ",
+   "to": "tuṣṭāḥ",
+   "kind": "transliteration",
+   "note": "spurious aspiration h in tuṣṭāḥ"
+  },
+  {
+   "uid": "VU-1-006-007",
+   "ref": "1.6.7",
+   "from": "hi asiddharthaḥ agavā aśva",
+   "to": "hy asiddhārtho 'gavāśva",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi, missing macron in asiddhārtho, pūrvarūpa sandhi, and compound savarṇadīrgha sandhi restore Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-007",
+   "ref": "1.6.7",
+   "from": "na alpa",
+   "to": "nālpa",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-008",
+   "ref": "1.6.8",
+   "from": "na avidvān",
+   "to": "nāvidvān",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-009",
+   "ref": "1.6.9",
+   "from": "iva amalāḥ",
+   "to": "ivāmalāḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-010",
+   "ref": "1.6.10",
+   "from": "na akuṇḍalī",
+   "to": "nākuṇḍalī",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-010",
+   "ref": "1.6.10",
+   "from": "na aliptāṅgo",
+   "to": "nānuliptāṅgo",
+   "kind": "transliteration",
+   "note": "dropped syllable nu in anuliptāṅgo and broken savarṇadīrgha sandhi; restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-010",
+   "ref": "1.6.10",
+   "from": "na alpabhogavān",
+   "to": "nālpabhogavān",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-010",
+   "ref": "1.6.10",
+   "from": "na amukuṭī",
+   "to": "nāmukuṭī",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-010",
+   "ref": "1.6.10",
+   "from": "na amṛṣṭo",
+   "to": "nāmṛṣṭo",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-010",
+   "ref": "1.6.10",
+   "from": "na asragvī",
+   "to": "nāsragvī",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-010",
+   "ref": "1.6.10",
+   "from": "na asugandhaḥ",
+   "to": "nāsugandhaḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-011",
+   "ref": "1.6.11",
+   "from": "na adātā",
+   "to": "nādātā",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-011",
+   "ref": "1.6.11",
+   "from": "na ahastābharaṇo",
+   "to": "nāhastābharaṇo",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-011",
+   "ref": "1.6.11",
+   "from": "na amṛṣṭa",
+   "to": "nāmṛṣṭa",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-011",
+   "ref": "1.6.11",
+   "from": "na api anaṅdaniṣkadhṛk",
+   "to": "nāpy anaṅgadaniṣkadhṛk",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha/yaṇ sandhi and dropped syllable ga in aṅgada; restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-011",
+   "ref": "1.6.11",
+   "from": "na api anātmavān",
+   "to": "nāpy anātmavān",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha and yaṇ sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-011",
+   "ref": "1.6.11",
+   "from": "vā api",
+   "to": "vāpi",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-012",
+   "ref": "1.6.12",
+   "from": "asīt",
+   "to": "āsīt",
+   "kind": "transliteration",
+   "note": "missing macron on ā in imperfect verb āsīt"
+  },
+  {
+   "uid": "VU-1-006-012",
+   "ref": "1.6.12",
+   "from": "na anāhita agnīḥ",
+   "to": "nānāhitāgniḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi and short i in agniḥ restore Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-012",
+   "ref": "1.6.12",
+   "from": "na ayajvā",
+   "to": "nāyajvā",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-012",
+   "ref": "1.6.12",
+   "from": "na ca āvṛtto",
+   "to": "na cāvṛtto",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-013",
+   "ref": "1.6.13",
+   "from": "dāna adhyana",
+   "to": "dānādhyayana",
+   "kind": "transliteration",
+   "note": "dropped syllable ya in adhyayana and broken savarṇadīrgha sandhi"
+  },
+  {
+   "uid": "VU-1-006-014",
+   "ref": "1.6.14",
+   "from": "na anṛtī",
+   "to": "nānṛtī",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-014",
+   "ref": "1.6.14",
+   "from": "na asūyako",
+   "to": "nāsūyako",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-014",
+   "ref": "1.6.14",
+   "from": "na avidvān",
+   "to": "nāvidvān",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-014",
+   "ref": "1.6.14",
+   "from": "na ca aśakto",
+   "to": "na cāśakto",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-014",
+   "ref": "1.6.14",
+   "from": "vā api",
+   "to": "vāpi",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-015",
+   "ref": "1.6.15",
+   "from": "cittao",
+   "to": "citto",
+   "kind": "transliteration",
+   "note": "garbled vowel ao for o in cittovā/citto"
+  },
+  {
+   "uid": "VU-1-006-015",
+   "ref": "1.6.15",
+   "from": "na asahasradaḥ",
+   "to": "nāsahasradaḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-015",
+   "ref": "1.6.15",
+   "from": "na avrato",
+   "to": "nāvrato",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-015",
+   "ref": "1.6.15",
+   "from": "na aṣaḍaṃga vit na asti",
+   "to": "nāṣaḍaṃgavid atrāsīt",
+   "kind": "transliteration",
+   "note": "corrupt vit na asti for vid atrāsīt and broken savarṇadīrgha sandhi; restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-015",
+   "ref": "1.6.15",
+   "from": "vā api",
+   "to": "vāpi",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-016",
+   "ref": "1.6.16",
+   "from": "na api arūpavān",
+   "to": "nāpy arūpavān",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha and yaṇ sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-016",
+   "ref": "1.6.16",
+   "from": "na api rājanya abhaktimān",
+   "to": "nāpi rājany abhaktimān",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi and yaṇ sandhi rājani + abhaktimān -> rājany abhaktimān restore Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-016",
+   "ref": "1.6.16",
+   "from": "na aśrīmān",
+   "to": "nāśrīmān",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-017",
+   "ref": "1.6.17",
+   "from": "devatā atithi",
+   "to": "devatātithi",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-017",
+   "ref": "1.6.17",
+   "from": "vadānyaḥ",
+   "to": "vadānyāḥ",
+   "kind": "transliteration",
+   "note": "missing macron on ā in nominative plural vadānyāḥ"
+  },
+  {
+   "uid": "VU-1-006-017",
+   "ref": "1.6.17",
+   "from": "varṇeṣu agrya",
+   "to": "varṇeṣv agrya",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-018",
+   "ref": "1.6.18",
+   "from": "dīrgha āyuṣo",
+   "to": "dīrghāyuṣo",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-019",
+   "ref": "1.6.19",
+   "from": "ca āsīt",
+   "to": "cāsīt",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-020",
+   "ref": "1.6.20",
+   "from": "tena ikṣvāku",
+   "to": "tenekṣvāku",
+   "kind": "sandhi",
+   "note": "guṇa sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-022",
+   "ref": "1.6.22",
+   "from": "ca haya uttamaiḥ",
+   "to": "ca hayottamaiḥ",
+   "kind": "sandhi",
+   "note": "guṇa sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-022",
+   "ref": "1.6.22",
+   "from": "harihaya uttamaiḥ",
+   "to": "harihayottamaiḥ",
+   "kind": "sandhi",
+   "note": "guṇa sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-023",
+   "ref": "1.6.23",
+   "from": "parvatoupamaiḥ",
+   "to": "parvatopamaiḥ",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi ou -> o restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-025",
+   "ref": "1.6.25",
+   "from": "ca eva",
+   "to": "caiva",
+   "kind": "sandhi",
+   "note": "vṛddhi sandhi restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-025",
+   "ref": "1.6.25",
+   "from": "thathā",
+   "to": "tathā",
+   "kind": "transliteration",
+   "note": "spurious aspiration in tathā"
+  },
+  {
+   "uid": "VU-1-006-027",
+   "ref": "1.6.27",
+   "from": "śamita amitro",
+   "to": "śamitāmitro",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-006-028",
+   "ref": "1.6.28",
+   "from": "saṃkulāmśaśāsa",
+   "to": "saṃkulām śaśāsa",
+   "kind": "transliteration",
+   "note": "missing space between words"
+  },
+  {
+   "uid": "VU-1-006-028",
+   "ref": "1.6.28",
+   "from": "toraṇa argalāmgṛhaiḥ",
+   "to": "toraṇārgalām gṛhaiḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores Vaṃśastha/Indravaṃśā metre and separates argalām gṛhaiḥ"
+  },
+  {
+   "uid": "VU-1-007-001",
+   "ref": "1.7.1",
+   "from": "ikṣhvakostu",
+   "to": "ikṣvākos tu",
+   "kind": "transliteration",
+   "note": "fix ITRANS 'kṣh' -> 'kṣ', missing macron on ā in ikṣvākoḥ, and separate particle tu"
+  },
+  {
+   "uid": "VU-1-007-001",
+   "ref": "1.7.1",
+   "from": "maṃtrajñāḥ ca iṅgitajñāḥ ca",
+   "to": "maṃtrajñāś ceṅgitajñāś ca",
+   "kind": "sandhi",
+   "note": "visarga and guṇa sandhi (ca + iṅgitajñāḥ -> ceṅgitajñāḥ) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-001",
+   "ref": "1.7.1",
+   "from": "tasya amātyā",
+   "to": "tasyāmātyā",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-002",
+   "ref": "1.7.2",
+   "from": "tasya amātyā",
+   "to": "tasyāmātyā",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-002",
+   "ref": "1.7.2",
+   "from": "śucayaḥ ca anuraktāḥ ca",
+   "to": "śucayaś cānuraktāś ca",
+   "kind": "sandhi",
+   "note": "visarga and savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-003",
+   "ref": "1.7.3",
+   "from": "sumaṃtraḥ ca aṣṭamo arthavit",
+   "to": "sumaṃtraś cāṣṭamo 'rthavit",
+   "kind": "sandhi",
+   "note": "visarga, savarṇadīrgha (ca + aṣṭamo), and pūrvarūpa (aṣṭamo + arthavit) sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-003",
+   "ref": "1.7.3",
+   "from": "vijayo surāṣṭro",
+   "to": "vijayaḥ surāṣṭro",
+   "kind": "sandhi",
+   "note": "visarga before 's' cannot become 'o'; restore nominative singular vijayaḥ"
+  },
+  {
+   "uid": "VU-1-007-004",
+   "ref": "1.7.4",
+   "from": "dvau abhimatau",
+   "to": "dvāv abhimatau",
+   "kind": "sandhi",
+   "note": "ayādi sandhi (dvau + abhimatau -> dvāv abhimatau)"
+  },
+  {
+   "uid": "VU-1-007-004",
+   "ref": "1.7.4",
+   "from": "tasyāḥ tām",
+   "to": "tasyāstām",
+   "kind": "transliteration",
+   "note": "spurious visarga and word split for tasya + āstām (tasyāstām, 'his two were')"
+  },
+  {
+   "uid": "VU-1-007-004",
+   "ref": "1.7.4",
+   "from": "tathā apare",
+   "to": "tathāpare",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-005",
+   "ref": "1.7.5",
+   "from": "kāśaypo api atha",
+   "to": "kāśyapo 'py atha",
+   "kind": "transliteration",
+   "note": "fix transposed letters in kāśaypo -> kāśyapo and apply pūrvarūpa + yaṇ sandhi to restore 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-005",
+   "ref": "1.7.5",
+   "from": "suyajño api atha",
+   "to": "suyajño 'py atha",
+   "kind": "sandhi",
+   "note": "pūrvarūpa and yaṇ sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-007",
+   "ref": "1.7.7",
+   "from": "dhṛḍha",
+   "to": "dṛḍha",
+   "kind": "transliteration",
+   "note": "erroneous aspiration 'dhṛḍha' for 'dṛḍha'"
+  },
+  {
+   "uid": "VU-1-007-007",
+   "ref": "1.7.7",
+   "from": "mahātmanaḥ",
+   "to": "mahātmānaḥ",
+   "kind": "transliteration",
+   "note": "missing macron on ā in nominative plural mahātmānaḥ"
+  },
+  {
+   "uid": "VU-1-007-008",
+   "ref": "1.7.8",
+   "from": "kāma artha",
+   "to": "kāmārtha",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-008",
+   "ref": "1.7.8",
+   "from": "pūrva abhibhāṣiṇaḥ",
+   "to": "pūrvābhibhāṣiṇaḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-009",
+   "ref": "1.7.9",
+   "from": "cāreṇa api",
+   "to": "cāreṇāpi",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-009",
+   "ref": "1.7.9",
+   "from": "kiṃcat",
+   "to": "kiṃcit",
+   "kind": "transliteration",
+   "note": "typo 'kiṃcat' for indeclinable 'kiṃcit'"
+  },
+  {
+   "uid": "VU-1-007-009",
+   "ref": "1.7.9",
+   "from": "vā api",
+   "to": "vāpi",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-009",
+   "ref": "1.7.9",
+   "from": "śveṣu",
+   "to": "sveṣu",
+   "kind": "transliteration",
+   "note": "palatal ś instead of dental s in 'sveṣu' (among their own)"
+  },
+  {
+   "uid": "VU-1-007-010",
+   "ref": "1.7.10",
+   "from": "suteṣu api",
+   "to": "suteṣv api",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-010",
+   "ref": "1.7.10",
+   "from": "vyvahāreṣu",
+   "to": "vyavahāreṣu",
+   "kind": "transliteration",
+   "note": "missing 'a' in vyavahāreṣu restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-011",
+   "ref": "1.7.11",
+   "from": "ca api",
+   "to": "cāpi",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-014",
+   "ref": "1.7.14",
+   "from": "na āsīt",
+   "to": "nāsīt",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-015",
+   "ref": "1.7.15",
+   "from": "eva asīt",
+   "to": "evāsīt",
+   "kind": "sandhi",
+   "note": "missing macron on ā in āsīt and broken savarṇadīrgha sandhi; restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-015",
+   "ref": "1.7.15",
+   "from": "tatra āsīt",
+   "to": "tatrāsīt",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-016",
+   "ref": "1.7.16",
+   "from": "hitārthaḥ ca",
+   "to": "hitārthaṃ ca",
+   "kind": "transliteration",
+   "note": "spurious visarga for anusvāra in adverbial accusative hitārthaṃ ('for the king's welfare')"
+  },
+  {
+   "uid": "VU-1-007-016",
+   "ref": "1.7.16",
+   "from": "su vāsasa",
+   "to": "su vāsasaḥ",
+   "kind": "transliteration",
+   "note": "missing nominative plural visarga in suvāsasaḥ"
+  },
+  {
+   "uid": "VU-1-007-017",
+   "ref": "1.7.17",
+   "from": "videśeṣu api vijñātā",
+   "to": "videśeṣv api vijñātāḥ",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (videśeṣu + api) restores 8-syllable Anuṣṭubh pāda, plus missing nominative plural visarga in vijñātāḥ"
+  },
+  {
+   "uid": "VU-1-007-018",
+   "ref": "1.7.18",
+   "from": "na ca āsan",
+   "to": "na cāsan",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-018",
+   "ref": "1.7.18",
+   "from": "tatvajñāḥ",
+   "to": "tattvajñāḥ",
+   "kind": "transliteration",
+   "note": "missing geminate t in tattvajñāḥ (tad + tva)"
+  },
+  {
+   "uid": "VU-1-007-022",
+   "ref": "1.7.22",
+   "from": "pṛthvīm",
+   "to": "pṛthivīm",
+   "kind": "transliteration",
+   "note": "missing 'i' in pṛthivīm restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-023",
+   "ref": "1.7.23",
+   "from": "na adhyagacchat",
+   "to": "nādhyagacchat",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-007-024",
+   "ref": "1.7.24",
+   "from": "iva uditaḥ arkaḥ",
+   "to": "ivodito 'rkaḥ",
+   "kind": "sandhi",
+   "note": "guṇa (iva + uditaḥ), utva and pūrvarūpa (uditaḥ + arkaḥ) sandhi restores 11-syllable Upajāti pāda"
+  },
+  {
+   "uid": "VU-1-007-024",
+   "ref": "1.7.24",
+   "from": "maṃtra hiteḥ niviṣṭaiḥvṛto",
+   "to": "maṃtra hitaiḥ niviṣṭair vṛto",
+   "kind": "transliteration",
+   "note": "fix vowel typo hiteḥ -> hitaiḥ (instr. pl.), missing space before vṛto, and visarga-r sandhi"
+  },
+  {
+   "uid": "VU-1-007-024",
+   "ref": "1.7.24",
+   "from": "yuktaḥtejomayaiḥ",
+   "to": "yuktas tejomayaiḥ",
+   "kind": "transliteration",
+   "note": "missing space between yuktaḥ and tejomayaiḥ, plus visarga-s sandhi"
+  },
+  {
+   "uid": "VU-1-008-001",
+   "ref": "1.8.1",
+   "from": "ca evam",
+   "to": "caivam",
+   "kind": "sandhi",
+   "note": "vṛddhi sandhi (a + e -> ai) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-001",
+   "ref": "1.8.1",
+   "from": "na asīt",
+   "to": "nāsīt",
+   "kind": "sandhi",
+   "note": "missing macron on āsīt and broken savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-001",
+   "ref": "1.8.1",
+   "from": "tapya mānasya",
+   "to": "tapyamānasya",
+   "kind": "transliteration",
+   "note": "remove spurious space inside single word tapyamānasya"
+  },
+  {
+   "uid": "VU-1-008-002",
+   "ref": "1.8.2",
+   "from": "buddhiḥ āsīn",
+   "to": "buddhir āsīn",
+   "kind": "sandhi",
+   "note": "visarga after i before vowel ā becomes r"
+  },
+  {
+   "uid": "VU-1-008-002",
+   "ref": "1.8.2",
+   "from": "tasya evam",
+   "to": "tasyaivam",
+   "kind": "sandhi",
+   "note": "vṛddhi sandhi (a + e -> ai) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-002",
+   "ref": "1.8.2",
+   "from": "yajāmi aham",
+   "to": "yajāmy aham",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (i + a -> ya) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-003",
+   "ref": "1.8.3",
+   "from": "kṛta ātmabhiḥ",
+   "to": "kṛtātmabhiḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-003",
+   "ref": "1.8.3",
+   "from": "sarvaiḥ api",
+   "to": "sarvair api",
+   "kind": "sandhi",
+   "note": "visarga after ai before vowel a becomes r"
+  },
+  {
+   "uid": "VU-1-008-005",
+   "ref": "1.8.5",
+   "from": "sam ānayat",
+   "to": "samānayat",
+   "kind": "transliteration",
+   "note": "remove spurious space between upasarga sam and verb ānayat"
+  },
+  {
+   "uid": "VU-1-008-006",
+   "ref": "1.8.6",
+   "from": "ca api anye",
+   "to": "cāpy anye",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha and yaṇ sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-007",
+   "ref": "1.8.7",
+   "from": "dharma artha",
+   "to": "dharmārtha",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-008",
+   "ref": "1.8.8",
+   "from": "lālasya mānasya",
+   "to": "lālapyamānasya",
+   "kind": "transliteration",
+   "note": "OCR/typing slip lālasya mānasya for intensive participle lālapyamānasya"
+  },
+  {
+   "uid": "VU-1-008-008",
+   "ref": "1.8.8",
+   "from": "yakṣhyāmi iti",
+   "to": "yakṣyāmīti",
+   "kind": "sandhi",
+   "note": "spurious h in ṣh and broken savarṇadīrgha sandhi (i + i -> ī) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-009",
+   "ref": "1.8.9",
+   "from": "buddhiḥ atra",
+   "to": "buddhir atra",
+   "kind": "sandhi",
+   "note": "visarga after i before vowel a becomes r"
+  },
+  {
+   "uid": "VU-1-008-009",
+   "ref": "1.8.9",
+   "from": "icchami",
+   "to": "icchāmi",
+   "kind": "transliteration",
+   "note": "missing macron on ā in 1st sg. present icchāmi"
+  },
+  {
+   "uid": "VU-1-008-009",
+   "ref": "1.8.9",
+   "from": "prāpsyāmi aham",
+   "to": "prāpsyāmy aham",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (i + a -> ya) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-009",
+   "ref": "1.8.9",
+   "from": "tat aham",
+   "to": "tad aham",
+   "kind": "sandhi",
+   "note": "jaśtva sandhi (t -> d before vowel a)"
+  },
+  {
+   "uid": "VU-1-008-010",
+   "ref": "1.8.10",
+   "from": "sādhu iti",
+   "to": "sādhv iti",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (u + i -> vi) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-011",
+   "ref": "1.8.11",
+   "from": "turagaḥ ca",
+   "to": "turagaś ca",
+   "kind": "sandhi",
+   "note": "visarga before c becomes ś"
+  },
+  {
+   "uid": "VU-1-008-011",
+   "ref": "1.8.11",
+   "from": "ūcuḥ ca",
+   "to": "ūcuś ca",
+   "kind": "sandhi",
+   "note": "visarga before c becomes ś"
+  },
+  {
+   "uid": "VU-1-008-012",
+   "ref": "1.8.12",
+   "from": "sarayvāḥ ca uttare",
+   "to": "sarayvāś cottare",
+   "kind": "sandhi",
+   "note": "visarga sandhi and guṇa sandhi (ca + uttare -> cottare) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-013",
+   "ref": "1.8.13",
+   "from": "buddhiḥ iyam",
+   "to": "buddhir iyam",
+   "kind": "sandhi",
+   "note": "visarga after i before vowel i becomes r"
+  },
+  {
+   "uid": "VU-1-008-013",
+   "ref": "1.8.13",
+   "from": "dharmikī",
+   "to": "dhārmikī",
+   "kind": "transliteration",
+   "note": "missing vṛddhi macron on ā in fem. adj. dhārmikī"
+  },
+  {
+   "uid": "VU-1-008-014",
+   "ref": "1.8.14",
+   "from": "locana",
+   "to": "locanaḥ",
+   "kind": "transliteration",
+   "note": "missing visarga in masc. nom. sg. bahuvrīhi locanaḥ"
+  },
+  {
+   "uid": "VU-1-008-014",
+   "ref": "1.8.14",
+   "from": "vacanāt iha",
+   "to": "vacanād iha",
+   "kind": "sandhi",
+   "note": "jaśtva sandhi (t -> d before vowel i)"
+  },
+  {
+   "uid": "VU-1-008-015",
+   "ref": "1.8.15",
+   "from": "samartha adhiṣṭhitaḥ ca aśvaḥ",
+   "to": "samarthādhiṣṭhitaś cāśvaḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha and visarga sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-015",
+   "ref": "1.8.15",
+   "from": "sarayvāḥ ca uttare",
+   "to": "sarayvāś cottare",
+   "kind": "sandhi",
+   "note": "visarga sandhi and guṇa sandhi (ca + uttare -> cottare) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-015",
+   "ref": "1.8.15",
+   "from": "saḥ upādhyāyo",
+   "to": "sopādhyāyo",
+   "kind": "sandhi",
+   "note": "visarga drop and guṇa sandhi (sa + upādhyāyo -> sopādhyāyo) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-016",
+   "ref": "1.8.16",
+   "from": "sarveṇa api",
+   "to": "sarveṇāpi",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-016",
+   "ref": "1.8.16",
+   "from": "śāntayaḥ ca api",
+   "to": "śāntayaś cāpi",
+   "kind": "sandhi",
+   "note": "visarga and savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-017",
+   "ref": "1.8.17",
+   "from": "cchidram",
+   "to": "chidram",
+   "kind": "transliteration",
+   "note": "spurious doubled cch at beginning of line/word; should be chidram"
+  },
+  {
+   "uid": "VU-1-008-017",
+   "ref": "1.8.17",
+   "from": "na aparātho",
+   "to": "nāparādho",
+   "kind": "sandhi",
+   "note": "typo aparātho for aparādho and broken savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-017",
+   "ref": "1.8.17",
+   "from": "yadi asmin",
+   "to": "yady asmin",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (i + a -> ya) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-018",
+   "ref": "1.8.18",
+   "from": "kratureṣa",
+   "to": "kratur eṣa",
+   "kind": "transliteration",
+   "note": "missing space between separate words kratur and eṣa"
+  },
+  {
+   "uid": "VU-1-008-018",
+   "ref": "1.8.18",
+   "from": "tadyathā",
+   "to": "tad yathā",
+   "kind": "transliteration",
+   "note": "missing space between separate words tad and yathā"
+  },
+  {
+   "uid": "VU-1-008-019",
+   "ref": "1.8.19",
+   "from": "pratipūjitā",
+   "to": "pratipūjitāḥ",
+   "kind": "transliteration",
+   "note": "missing visarga in masc. nom. pl. pratipūjitāḥ"
+  },
+  {
+   "uid": "VU-1-008-019",
+   "ref": "1.8.19",
+   "from": "sādhaneṣu iti",
+   "to": "sādhaneṣv iti",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (u + i -> vi) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-019",
+   "ref": "1.8.19",
+   "from": "tathā iti ca abruvan",
+   "to": "tatheti cābruvan",
+   "kind": "sandhi",
+   "note": "guṇa and savarṇadīrgha sandhi restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-020",
+   "ref": "1.8.20",
+   "from": "dvijāḥ te",
+   "to": "dvijās te",
+   "kind": "sandhi",
+   "note": "visarga before t becomes s"
+  },
+  {
+   "uid": "VU-1-008-020",
+   "ref": "1.8.20",
+   "from": "varthayato",
+   "to": "vardhayanto",
+   "kind": "transliteration",
+   "note": "typing slip th for dh and missing nasal n in masc. nom. pl. participle vardhayanto"
+  },
+  {
+   "uid": "VU-1-008-021",
+   "ref": "1.8.21",
+   "from": "anujñātāḥ tataḥ",
+   "to": "anujñātās tataḥ",
+   "kind": "sandhi",
+   "note": "visarga before t becomes s"
+  },
+  {
+   "uid": "VU-1-008-021",
+   "ref": "1.8.21",
+   "from": "yathā āgatam",
+   "to": "yathāgatam",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (ā + ā -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-022",
+   "ref": "1.8.22",
+   "from": "iti uktvā",
+   "to": "ity uktvā",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (i + u -> yu) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-008-022",
+   "ref": "1.8.22",
+   "from": "ṛtvigbhiḥ upasaṃdiṣṭo",
+   "to": "ṛtvigbhir upasaṃdiṣṭo",
+   "kind": "sandhi",
+   "note": "visarga after i before vowel u becomes r"
+  },
+  {
+   "uid": "VU-1-008-024",
+   "ref": "1.8.24",
+   "from": "mukha padmān aśobhanta",
+   "to": "mukhapadmāny aśobhanta",
+   "kind": "sandhi",
+   "note": "typo/missing -y in neuter nom. pl. mukhapadmāni + aśobhanta -> mukhapadmāny aśobhanta"
+  },
+  {
+   "uid": "VU-1-008-024",
+   "ref": "1.8.24",
+   "from": "tena ati kāntena",
+   "to": "tenātikāntena",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi in compound atikāntena restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-009-003",
+   "ref": "1.9.3",
+   "from": "putrāagamam",
+   "to": "putrāgamam",
+   "kind": "transliteration",
+   "note": "spurious a after ā in putrāgamam; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-005",
+   "ref": "1.9.5",
+   "from": "na anyam",
+   "to": "nānyam",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-005",
+   "ref": "1.9.5",
+   "from": "pitra anuvartanāt",
+   "to": "pitranuvartanāt",
+   "kind": "sandhi",
+   "note": "broken yaṇ sandhi (pitṛ + anuvartanāt); restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-006",
+   "ref": "1.9.6",
+   "from": "tasya evam",
+   "to": "tasyaivam",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-008",
+   "ref": "1.9.8",
+   "from": "āṅgeṣu",
+   "to": "aṅgeṣu",
+   "kind": "transliteration",
+   "note": "spurious macron on initial a for the Aṅga country (cf. aṅgādhipena in 1.9.18)"
+  },
+  {
+   "uid": "VU-1-009-009",
+   "ref": "1.9.9",
+   "from": "bhayāavahā",
+   "to": "bhayāvahā",
+   "kind": "transliteration",
+   "note": "spurious a after ā in bhayāvahā; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-010",
+   "ref": "1.9.10",
+   "from": "śruta saṃvṛddhān",
+   "to": "śrutavṛddhān",
+   "kind": "transliteration",
+   "note": "spurious saṃ- in śrutavṛddhān ('mature in Vedic learning'); restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-011",
+   "ref": "1.9.11",
+   "from": "iti uktāḥ",
+   "to": "ity uktāḥ",
+   "kind": "sandhi",
+   "note": "broken yaṇ sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-012",
+   "ref": "1.9.12",
+   "from": "sarva upāyaiḥ iha ānaya",
+   "to": "sarvopāyair ihānaya",
+   "kind": "sandhi",
+   "note": "broken guṇa, visarga-r, and savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-014",
+   "ref": "1.9.14",
+   "from": "iha ānetum",
+   "to": "ihānetum",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-014",
+   "ref": "1.9.14",
+   "from": "kena upāyena",
+   "to": "kenopāyena",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-015",
+   "ref": "1.9.15",
+   "from": "amātyām ca",
+   "to": "amātyāṃś ca",
+   "kind": "transliteration",
+   "note": "wrong acc. pl. ending -ām instead of -āṃś before ca (agrees with masc. pl. satkṛtān)"
+  },
+  {
+   "uid": "VU-1-009-016",
+   "ref": "1.9.16",
+   "from": "vinata ānanāḥ",
+   "to": "vinatānanāḥ",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi in compound; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-017",
+   "ref": "1.9.17",
+   "from": "tasya upāyām ca",
+   "to": "tasyopāyāṃś ca",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi and wrong acc. pl. ending -ām instead of -āṃś before ca; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-017",
+   "ref": "1.9.17",
+   "from": "vakṣṣyanti",
+   "to": "vakṣyanti",
+   "kind": "transliteration",
+   "note": "doubled ṣṣ typo in vakṣyanti"
+  },
+  {
+   "uid": "VU-1-009-018",
+   "ref": "1.9.18",
+   "from": "aṅgādhipena eva",
+   "to": "aṅgādhipenaiva",
+   "kind": "sandhi",
+   "note": "broken vṛddhi sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-018",
+   "ref": "1.9.18",
+   "from": "ca asmai",
+   "to": "cāsmai",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi; restores 16-syllable Anuṣṭubh"
+  },
+  {
+   "uid": "VU-1-009-018",
+   "ref": "1.9.18",
+   "from": "deva śāntā",
+   "to": "devaḥ śāntā",
+   "kind": "transliteration",
+   "note": "missing visarga in nom. sg. devaḥ (subject of avarṣayat)"
+  },
+  {
+   "uid": "VU-1-009-020",
+   "ref": "1.9.20",
+   "from": "yathā ṛṣyaśṛṅgaḥ tu ānīto",
+   "to": "yatharṣyaśṛṅgas tv ānīto",
+   "kind": "sandhi",
+   "note": "broken guṇa, visarga-s, and yaṇ sandhi; restores 8-syllable pāda c"
+  },
+  {
+   "uid": "VU-1-009-020",
+   "ref": "1.9.20",
+   "from": "yena upāyena sa uccatām",
+   "to": "yenopāyena socyatām",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi, typo uccatām -> ucyatām, and ārṣa sandhi sa + ucyatām -> socyatām; restores 8-syllable pāda d"
+  },
+  {
+   "uid": "VU-1-010-001",
+   "ref": "1.10.1",
+   "from": "maṃtribhiḥtanme",
+   "to": "maṃtribhiḥ / tanme",
+   "kind": "transliteration",
+   "note": "missing space and line break between second and third half-verses"
+  },
+  {
+   "uid": "VU-1-010-001",
+   "ref": "1.10.1",
+   "from": "provāca idam",
+   "to": "provācedam",
+   "kind": "sandhi",
+   "note": "guṇa sandhi (a + i -> e) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-001",
+   "ref": "1.10.1",
+   "from": "yathā ṛṣyaśṛṅgaḥ tu ānīto",
+   "to": "yatharṣyaśṛṅgas tv ānīto",
+   "kind": "sandhi",
+   "note": "guṇa sandhi (ā + ṛ -> ar) and yaṇ sandhi (u + ā -> v ā) restore 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-001",
+   "ref": "1.10.1",
+   "from": "yena upāyena",
+   "to": "yenopāyena",
+   "kind": "sandhi",
+   "note": "guṇa sandhi (a + u -> o) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-002",
+   "ref": "1.10.2",
+   "from": "asmābhiḥ abhicintitaḥ",
+   "to": "asmābhir abhicintitaḥ",
+   "kind": "sandhi",
+   "note": "visarga repha sandhi (ḥ + a -> r a)"
+  },
+  {
+   "uid": "VU-1-010-002",
+   "ref": "1.10.2",
+   "from": "nirapāyo ayam",
+   "to": "nirapāyo 'yam",
+   "kind": "sandhi",
+   "note": "pūrvarūpa sandhi (o + a -> o') restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-002",
+   "ref": "1.10.2",
+   "from": "saha amātyaḥ",
+   "to": "sahāmātyaḥ",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-002",
+   "ref": "1.10.2",
+   "from": "uvāca idam",
+   "to": "uvācedam",
+   "kind": "sandhi",
+   "note": "guṇa sandhi (a + i -> e) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-004",
+   "ref": "1.10.4",
+   "from": "ca adhyavasīyatām",
+   "to": "cādhyavasīyatām",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-004",
+   "ref": "1.10.4",
+   "from": "indriyārthaiḥ abhimataiḥ",
+   "to": "indriyārthair abhimataiḥ",
+   "kind": "sandhi",
+   "note": "visarga repha sandhi (ḥ + a -> r a)"
+  },
+  {
+   "uid": "VU-1-010-004",
+   "ref": "1.10.4",
+   "from": "pramāthibhi",
+   "to": "pramāthibhiḥ",
+   "kind": "transliteration",
+   "note": "missing visarga in instrumental plural pramāthibhiḥ"
+  },
+  {
+   "uid": "VU-1-010-005",
+   "ref": "1.10.5",
+   "from": "vividha upāyaiḥ āneṣyanti iha",
+   "to": "vividhopāyair āneṣyantīha",
+   "kind": "sandhi",
+   "note": "guṇa, repha, and savarṇadīrgha sandhis restore Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-010-006",
+   "ref": "1.10.6",
+   "from": "tathā iti",
+   "to": "tatheti",
+   "kind": "sandhi",
+   "note": "guṇa sandhi (ā + i -> e) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-007",
+   "ref": "1.10.7",
+   "from": "āśramasya avidūre asmin",
+   "to": "āśramasyāvidūre 'smin",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha and pūrvarūpa sandhis restore 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-008",
+   "ref": "1.10.8",
+   "from": "na aticakrāma ca āśramāt",
+   "to": "nāticakrāma cāśramāt",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhis restore 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-009",
+   "ref": "1.10.9",
+   "from": "yacca anyat",
+   "to": "yac cānyat",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-010",
+   "ref": "1.10.10",
+   "from": "ca apaśyat",
+   "to": "cāpaśyat",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-013",
+   "ref": "1.10.13",
+   "from": "akhyātum",
+   "to": "ākhyātum",
+   "kind": "transliteration",
+   "note": "missing macron on ā in infinitive ākhyātum"
+  },
+  {
+   "uid": "VU-1-010-014",
+   "ref": "1.10.14",
+   "from": "tasya aham",
+   "to": "tasyāham",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-014",
+   "ref": "1.10.14",
+   "from": "vibhāṇḍako asmākam",
+   "to": "vibhāṇḍako 'smākam",
+   "kind": "sandhi",
+   "note": "pūrvarūpa sandhi (o + a -> o') restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-015",
+   "ref": "1.10.15",
+   "from": "iha āśrama",
+   "to": "ihāśrama",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + ā -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-016",
+   "ref": "1.10.16",
+   "from": "matirāsa",
+   "to": "matir āsa",
+   "kind": "transliteration",
+   "note": "missing space between matir and āsa"
+  },
+  {
+   "uid": "VU-1-010-016",
+   "ref": "1.10.16",
+   "from": "tat āśrama",
+   "to": "tad āśrama",
+   "kind": "sandhi",
+   "note": "jaśtva voicing sandhi (t + ā -> d ā)"
+  },
+  {
+   "uid": "VU-1-010-016",
+   "ref": "1.10.16",
+   "from": "tato aṃganaḥ",
+   "to": "tato 'ṅganāḥ",
+   "kind": "sandhi",
+   "note": "pūrvarūpa sandhi (o + a -> o') restores metre, and missing macron in fem. nom. pl. aṅganāḥ"
+  },
+  {
+   "uid": "VU-1-010-019",
+   "ref": "1.10.19",
+   "from": "mā aciram",
+   "to": "mā ciram",
+   "kind": "transliteration",
+   "note": "spurious a- in idiomatic mā ciram ('without delay'); restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-019",
+   "ref": "1.10.19",
+   "from": "phalāni imāni",
+   "to": "phalānīmāni",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (i + i -> ī) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-020",
+   "ref": "1.10.20",
+   "from": "bhakṣyām ca",
+   "to": "bhakṣyāṃś ca",
+   "kind": "transliteration",
+   "note": "typo m for ṃś in masc. acc. pl. bhakṣyān before ca"
+  },
+  {
+   "uid": "VU-1-010-021",
+   "ref": "1.10.21",
+   "from": "ca āsvādya",
+   "to": "cāsvādya",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + ā -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-021",
+   "ref": "1.10.21",
+   "from": "phalāni iti",
+   "to": "phalānīti",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (i + i -> ī) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-022",
+   "ref": "1.10.22",
+   "from": "sma apadeśāt",
+   "to": "smāpadeśāt",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-023",
+   "ref": "1.10.23",
+   "from": "ca āsīt",
+   "to": "cāsīt",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + ā -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-023",
+   "ref": "1.10.23",
+   "from": "kāśyapasya ātmajo",
+   "to": "kāśyapasyātmajo",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + ā -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-024",
+   "ref": "1.10.24",
+   "from": "manasā vicintayan",
+   "to": "manasācintayan",
+   "kind": "sandhi",
+   "note": "broken savarṇadīrgha sandhi (manasā + ācintayan) and spurious vi-; restores Anuṣṭubh metre"
+  },
+  {
+   "uid": "VU-1-010-024",
+   "ref": "1.10.24",
+   "from": "tato'pare dyuḥ",
+   "to": "tato'paredyuḥ",
+   "kind": "transliteration",
+   "note": "compound adverb aparedyuḥ split erroneously into two words"
+  },
+  {
+   "uid": "VU-1-010-025",
+   "ref": "1.10.25",
+   "from": "dṛṣṭvā eva",
+   "to": "dṛṣṭvaiva",
+   "kind": "sandhi",
+   "note": "vṛddhi sandhi (ā + e -> ai) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-026",
+   "ref": "1.10.26",
+   "from": "ca abruvan",
+   "to": "cābruvan",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-026",
+   "ref": "1.10.26",
+   "from": "ehi āśrama",
+   "to": "ehy āśrama",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (i + ā -> y ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-027",
+   "ref": "1.10.27",
+   "from": "citrāṇi atra",
+   "to": "citrāṇy atra",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (i + a -> y a) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-027",
+   "ref": "1.10.27",
+   "from": "phalani",
+   "to": "phalāni",
+   "kind": "transliteration",
+   "note": "missing macron on ā in neuter nom. pl. phalāni"
+  },
+  {
+   "uid": "VU-1-010-027",
+   "ref": "1.10.27",
+   "from": "tatra api eṣa",
+   "to": "tatrāpy eṣa",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha (a + a -> ā) and yaṇ (i + e -> y e) sandhis restore 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-029",
+   "ref": "1.10.29",
+   "from": "ca ānīyamāne",
+   "to": "cānīyamāne",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + ā -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-030",
+   "ref": "1.10.30",
+   "from": "prati udgamya",
+   "to": "pratyudgamya",
+   "kind": "sandhi",
+   "note": "yaṇ sandhi (i + u -> yu) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-030",
+   "ref": "1.10.30",
+   "from": "varṣeṇa eva āgatam",
+   "to": "varṣeṇaivāgatam",
+   "kind": "sandhi",
+   "note": "vṛddhi and vowel sandhi restore 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-031",
+   "ref": "1.10.31",
+   "from": "manyuḥ āviśet",
+   "to": "manyur āviśet",
+   "kind": "sandhi",
+   "note": "visarga repha sandhi (ḥ + ā -> r ā)"
+  },
+  {
+   "uid": "VU-1-010-031",
+   "ref": "1.10.31",
+   "from": "vipreindrāt",
+   "to": "viprendrāt",
+   "kind": "sandhi",
+   "note": "broken guṇa sandhi (vipra + indrāt -> viprendrāt, written ei); restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-032",
+   "ref": "1.10.32",
+   "from": "praveśya asmai",
+   "to": "praveśyāsmai",
+   "kind": "sandhi",
+   "note": "savarṇadīrgha sandhi (a + a -> ā) restores 8-syllable Anuṣṭubh pāda"
+  },
+  {
+   "uid": "VU-1-010-033",
+   "ref": "1.10.33",
+   "from": "mahātejā",
+   "to": "mahātejāḥ",
+   "kind": "transliteration",
+   "note": "missing visarga in nom. sg. masc. mahātejāḥ"
+  },
+  {
+   "uid": "VU-1-010-033",
+   "ref": "1.10.33",
+   "from": "śantāyā",
+   "to": "śāntayā",
+   "kind": "transliteration",
+   "note": "swapped vowel lengths in instr. sg. fem. śāntayā (agreeing with bhāryayā)"
+  }
+ ]
+}
