@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.26.3 — 2026-11-29
+- **Anvaya & Tātparya polish**: Moved the AI-drafted disclaimer from individual verses to the About page (`#anvaya`), and made English Tātparya opt-in via Settings (`English Tātparya`, off by default).
+
 ## 0.26.2 — 2026-11-29
 - **Service Worker (`site/sw.js`)**: Use network-first (with `vr-data` offline fallback) for HTML page navigations so updated sarga pages (Anvaya/Tātparya/Pada-artha pill toggles and newly restored sargas) appear immediately without stale cache.
 

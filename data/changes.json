@@ -1,5 +1,12 @@
 [
  [
+  "0.26.3",
+  "2026-11-29",
+  [
+   "Moved the Anvaya & Tātparya AI-drafted note to About, and made English Tātparya an opt-in toggle in Settings (off by default)."
+  ]
+ ],
+ [
   "0.26.2",
   "2026-11-29",
   [

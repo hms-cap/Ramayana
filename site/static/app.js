@@ -194,9 +194,9 @@
     var h = '<div class="at-box">';
     if (anv) h += '<div class="at-row"><span class="at-lbl">' + lblA + '</span><p class="at-anv">' + esc(anv) + '</p></div>';
     if (mask.tatparya && at.kn) h += '<div class="at-row"><span class="at-lbl" lang="kn">ತಾತ್ಪರ್ಯ</span><p class="at-kn" lang="kn">' + esc(at.kn) + '</p></div>';
-    if (mask.tatparya && at.en) h += '<div class="at-row"><span class="at-lbl">Meaning</span><p class="at-en" lang="en">' + esc(at.en) + '</p></div>';
+    if (mask.tatparya && at.en && prefs.enTatparya) h += '<div class="at-row"><span class="at-lbl">Meaning</span><p class="at-en" lang="en">' + esc(at.en) + '</p></div>';
     if (note && ANOTES[note]) h += '<p class="wbw-note wbw-warn">' + esc(ANOTES[note]) + '</p>';
-    h += '<p class="wbw-note">Anvaya &amp; Tātparya drafted with AI assistance; not yet reviewed by a scholar.</p></div>';
+    h += '</div>';
     return h;
   }
   function renderStudy(box, at, units) {
