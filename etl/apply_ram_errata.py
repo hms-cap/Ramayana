@@ -37,12 +37,17 @@ def compute_meter(lines: list[list[str]]) -> str | None:
     return m["name"] if isinstance(m, dict) else m
 
 
-def merge_staging(ed: str) -> int:
-    """Merge staging files for edition `ed` into data/ram/errata_{ed}.json."""
+def merge_staging(ed: str, k: int | None = None, s_start: int | None = None, s_end: int | None = None) -> int:
+    """Merge staging files for edition `ed` (optionally filtered by k and s range) into data/ram/errata_{ed}.json."""
     if not STAGING_DIR.exists():
         return 0
-    prefix = f"{ed}_"
-    files = sorted(STAGING_DIR.glob(f"{prefix}*.json"))
+    if k is not None and s_start is not None and s_end is not None:
+        files = [STAGING_DIR / f"{ed}_k{k}_s{s:03d}.json" for s in range(s_start, s_end + 1)]
+        files = [f for f in files if f.exists()]
+    elif k is not None:
+        files = sorted(STAGING_DIR.glob(f"{ed}_k{k}_s*.json"))
+    else:
+        files = sorted(STAGING_DIR.glob(f"{ed}_*.json"))
     if not files:
         return 0
     errata_path = RAM_DIR / f"errata_{ed}.json"
@@ -160,7 +165,9 @@ def apply_edition(ed: str, strict: bool = False) -> None:
         if strict:
             raise SystemExit(f"[{ed}] {n_mis} errata mismatches")
     if touched:
-        norm_path.write_text("\n".join(out) + "\n", encoding="utf-8")
+        tmp = norm_path.with_suffix(".jsonl.tmp")
+        tmp.write_text("\n".join(out) + "\n", encoding="utf-8")
+        tmp.replace(norm_path)
     print(
         f"[{ed}] {n_app} applied, {n_pre} already present, {n_mis} mismatches, "
         f"{touched} records updated, {meter_fixed} metres restored"
@@ -171,12 +178,15 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--merge", action="store_true", help="Merge staging files before applying")
     ap.add_argument("--ed", choices=("vu", "ce", "all"), default="all")
+    ap.add_argument("--k", type=int, help="Only merge staging files for this Kāṇḍa")
+    ap.add_argument("--s-start", type=int, help="Start sarga (with --k)")
+    ap.add_argument("--s-end", type=int, help="End sarga (with --k)")
     ap.add_argument("--strict", action="store_true")
     args = ap.parse_args()
     eds = ("vu", "ce") if args.ed == "all" else (args.ed,)
     for ed in eds:
         if args.merge:
-            merge_staging(ed)
+            merge_staging(ed, k=args.k, s_start=args.s_start, s_end=args.s_end)
         apply_edition(ed, strict=args.strict)
 
 
