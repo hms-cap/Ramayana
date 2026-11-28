@@ -39,11 +39,22 @@ self.addEventListener('fetch', (e) => {
   }
   e.respondWith((async () => {
     const c = await caches.open(DATA);
+    if (r.mode === 'navigate') {
+      try {
+        const res = await fetch(r);
+        if (res.ok) c.put(r, res.clone());
+        return res;
+      } catch (err) {
+        const hit = await c.match(r, { ignoreSearch: true });
+        if (hit) return hit;
+        return new Response(OFFLINE, { headers: { 'content-type': 'text/html; charset=utf-8' }, status: 503 });
+      }
+    }
     const hit = await c.match(r, { ignoreSearch: true });
     const net = fetch(r).then((res) => { if (res.ok) c.put(r, res.clone()); return res; }).catch(() => null);
     if (hit) { e.waitUntil(net); return hit; }
     const res = await net;
     if (res) return res;
-    return r.mode === 'navigate' ? new Response(OFFLINE, { headers: { 'content-type': 'text/html; charset=utf-8' }, status: 503 }) : Response.error();
+    return Response.error();
   })());
 });

@@ -1,1 +1,1 @@
-self.VRAMAYANA = { version: '0.26.1', released: '2026-11-29' };
+self.VRAMAYANA = { version: '0.26.2', released: '2026-11-29' };

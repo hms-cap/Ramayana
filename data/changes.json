@@ -1,5 +1,12 @@
 [
  [
+  "0.26.2",
+  "2026-11-29",
+  [
+   "Service worker: load updated sarga pages fresh from the network when online so new study toggles and Anvaya appear immediately."
+  ]
+ ],
+ [
   "0.26.1",
   "2026-11-29",
   [

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.26.2 — 2026-11-29
+- **Service Worker (`site/sw.js`)**: Use network-first (with `vr-data` offline fallback) for HTML page navigations so updated sarga pages (Anvaya/Tātparya/Pada-artha pill toggles and newly restored sargas) appear immediately without stale cache.
+
 ## 0.26.1 — 2026-11-29
 - **Anvaya / Tātparya / Pada-artha pill toggles**: Added script-aware capsule buttons (`● ಅನ್ವಯ`, `◆ ತಾತ್ಪರ್ಯ`, `≡ ಪದಾರ್ಥ` / Devanāgarī / IAST) in the sarga header on Rāmāyaṇa pages, persisted across sargas via `vr-prefs`, matching the Kāvya reader.
 
