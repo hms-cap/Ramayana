@@ -152210,6 +152210,22 @@
    "note": "Devanāgarī OCR/transliteration error 'stra' for 'śru' in aśrubindubhiḥ ('with copious teardrops'), matching Sanskrit sense and CE 'aśrubindubhiḥ'."
   },
   {
+   "uid": "VU-6-131-062",
+   "ref": "6.131.62",
+   "from": "yodhaiścaivābhyaṣiñcaste",
+   "to": "yodhaiścaivābhyaṣiñcaṃste",
+   "kind": "transliteration",
+   "note": "Missing anusvāra in 3rd pl. impf. verb abhyaṣiñcan + te -> abhyaṣiñcaṃste (not 2nd sg. abhyaṣiñcas)"
+  },
+  {
+   "uid": "VU-6-131-082",
+   "ref": "6.131.82",
+   "from": "yasmin netāni",
+   "to": "yasminn etāni",
+   "kind": "sandhi",
+   "note": "Misplaced word boundary in ṅamuṭ sandhi: yasmin + etāni -> yasminn etāni"
+  },
+  {
    "uid": "VU-7-001-007",
    "ref": "7.1.7",
    "from": "viṣṭitāḥ",
