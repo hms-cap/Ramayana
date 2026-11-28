@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.26.1 — 2026-11-29
+- **Anvaya / Tātparya / Pada-artha pill toggles**: Added script-aware capsule buttons (`● ಅನ್ವಯ`, `◆ ತಾತ್ಪರ್ಯ`, `≡ ಪದಾರ್ಥ` / Devanāgarī / IAST) in the sarga header on Rāmāyaṇa pages, persisted across sargas via `vr-prefs`, matching the Kāvya reader.
+
 ## 0.26.0 — 2026-11-28
 - **Vālmīki Rāmāyaṇa Anvaya & Tātparya**: Added Sanskrit prose order (`anvaya_iast`, rendered in Kannada, Devanāgarī, or IAST) and Kannada & English meanings (`tatparya_kn`, `tatparya_en`) for all **23,630 verses** across all **648 sargas** of the Traditional Vulgate (`data/ram/anvaya/vu/`), plus all **471 CE-only** verses (`data/ram/anvaya/ce/`) and crosswalk resolution for the Baroda Critical Edition.
 - **Restored Yuddha Kāṇḍa ending (Sargas 129–131)**: Restored the missing final 3 sargas (244 ślokas, including Bharata's reunion and Śrī Rāma's Paṭṭābhiṣeka & Phalaśruti) from Sanskrit Wikisource (`etl/restore_yuddha_end.py`) and updated the edition crosswalk.
