@@ -1,5 +1,14 @@
 [
  [
+  "0.26.0",
+  "2026-11-28",
+  [
+   "Vālmīki Rāmāyaṇa: Anvaya (in your script) and Kannada & English Tātparya for every verse across all 648 sargas, plus the Baroda Critical Edition.",
+   "Restored the missing final 3 sargas of Yuddha Kāṇḍa (244 ślokas: Bharata's reunion, Śrī Rāma Paṭṭābhiṣeka, and Phalaśruti).",
+   "Fixed 19,393 transliteration and sandhi slips in the Traditional Text, restoring over 6,700 verse metres."
+  ]
+ ],
+ [
   "0.25.0",
   "2026-11-18",
   [

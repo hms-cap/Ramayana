@@ -463,6 +463,14 @@ body.story-open { overflow: hidden; }
 .vtext[data-words]:hover { background: color-mix(in srgb, var(--accent-soft) 55%, transparent); }
 .verse.wbw-on .vtext { background: color-mix(in srgb, var(--accent-soft) 70%, transparent); }
 .body > .wbw { margin: 0.5rem 0 0.2rem; padding: 0.7rem 0.9rem; background: var(--paper-2); border-radius: 6px; }
+.at-box { margin: 0 0 0.75rem; padding-bottom: 0.65rem; border-bottom: 1px solid var(--rule, rgba(0,0,0,.12)); display: grid; gap: 0.45rem; }
+.at-box:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+.at-row { display: grid; gap: 0.15rem; }
+.at-lbl { font: 600 0.75rem var(--f-ui, sans-serif); letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+.at-anv, .at-kn, .at-en { margin: 0; line-height: 1.55; }
+.at-anv { font-size: 1.05rem; }
+.at-kn { font-size: 1rem; }
+.at-en { font-size: 0.95rem; color: var(--muted); }
 .wbw-warn { color: var(--absent); }
 
 .wbw-ic { all: unset; box-sizing: border-box; display: grid; place-items: center; width: 30px; height: 30px; margin: -4px -3px -4px auto; flex: none; border-radius: 50%; color: var(--accent); cursor: pointer; }

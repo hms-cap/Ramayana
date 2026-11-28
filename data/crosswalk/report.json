@@ -1,20 +1,20 @@
 {
  "vulgate_verses": {
-  "match": 15570,
-  "partial": 1614,
-  "regrouped": 2170,
-  "absent": 3942,
-  "variant": 90
+  "match": 15815,
+  "partial": 1546,
+  "regrouped": 2217,
+  "absent": 3971,
+  "variant": 81
  },
  "ce_verses": {
-  "match": 15366,
-  "regrouped": 2242,
-  "partial": 611,
-  "variant": 71,
-  "absent": 471
+  "match": 15609,
+  "regrouped": 2259,
+  "partial": 542,
+  "variant": 63,
+  "absent": 288
  },
- "vulgate_sargas_mapped": 624,
- "vulgate_sargas_total": 645,
+ "vulgate_sargas_mapped": 627,
+ "vulgate_sargas_total": 648,
  "vulgate_sargas_unmapped": [
   "2.35",
   "3.62",
@@ -38,7 +38,7 @@
   "7.59",
   "7.98"
  ],
- "ce_sargas_mapped": 600,
+ "ce_sargas_mapped": 603,
  "thresholds": {
   "match": 0.55,
   "variant": 0.38,
