@@ -347,11 +347,12 @@ def _anvaya_for_verse(W: dict, ed_id: str, k: int, s: int, v: dict) -> dict | No
         return {"url": "anvaya.json", "vn": v["v"], "note": ""}
     if ed_id == "ce":
         cw = v.get("crosswalk")
-        if cw and len(cw["links"]) == 1 and cw["status"] in ("match", "variant", "partial", "regrouped"):
+        if cw and cw.get("links") and cw["status"] in ("match", "variant", "partial", "regrouped"):
             oe, tk, ts, tv = uid_ref(cw_target_uid(cw))
             if oe == "vu" and tv in ANVAYA.get(("vu", tk, ts), {}):
+                note = "" if (cw["status"] == "match" and len(cw["links"]) == 1) else cw["status"]
                 return {"url": cw["links"][0]["path"].split("#")[0] + "anvaya.json", "vn": tv,
-                        "note": "" if cw["status"] == "match" else cw["status"]}
+                        "note": note}
     return None
 
 

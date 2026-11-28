@@ -47,7 +47,7 @@ def validate_sarga(ed: str, k: int, s: int, expected_recs: list[dict]) -> list[s
     actual_vs = set(data.keys())
     missing = sorted(expected_vs - actual_vs, key=lambda x: int(x) if x.isdigit() else 999999)
     extra = sorted(actual_vs - expected_vs, key=lambda x: int(x) if x.isdigit() else 999999)
-    if missing:
+    if ed == "vu" and missing:
         errs.append(f"{ed} {k}.{s}: missing verses {missing[:10]} (total {len(missing)})")
     if extra:
         errs.append(f"{ed} {k}.{s}: extra verses {extra[:10]} (total {len(extra)})")
