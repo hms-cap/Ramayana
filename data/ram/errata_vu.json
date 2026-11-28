@@ -94928,6 +94928,974 @@
    "to": "bhagavānṛṣiḥ",
    "kind": "transliteration",
    "note": "Restore missing long ā in nominative singular bhagavānṛṣiḥ (modifying vasiṣṭhaḥ, matching all other VU occurrences)"
+  },
+  {
+   "uid": "VU-7-056-002",
+   "ref": "7.56.2",
+   "from": "kākutsya",
+   "to": "kākutstha",
+   "kind": "transliteration",
+   "note": "OCR/transliteration typo in patronymic kākutstha (tsth -> tsy)"
+  },
+  {
+   "uid": "VU-7-056-008",
+   "ref": "7.56.8",
+   "from": "sarvakāryaṇi",
+   "to": "sarvakāryāṇi",
+   "kind": "transliteration",
+   "note": "missing macron on ā in neuter plural kāryāṇi; restores Anuṣṭubh pathyā cadence"
+  },
+  {
+   "uid": "VU-7-056-009",
+   "ref": "7.56.9",
+   "from": "teja praviśa",
+   "to": "tejaḥ praviśa",
+   "kind": "transliteration",
+   "note": "dropped visarga on neuter acc. sg. tejaḥ before praviśa"
+  },
+  {
+   "uid": "VU-7-057-002",
+   "ref": "7.57.2",
+   "from": "jagmurdevasammatau",
+   "to": "jagmaturdevasammatau",
+   "kind": "transliteration",
+   "note": "missing '-at-' syllable: dual subject 'tau dvijapārthivau' requires dual 'jagmatur' (also restores 8-syllable Anuṣṭubh pāda d)"
+  },
+  {
+   "uid": "VU-7-057-006",
+   "ref": "7.57.6",
+   "from": "urvasyāḥ",
+   "to": "urvaśyāḥ",
+   "kind": "transliteration",
+   "note": "dental 's' instead of palatal 'ś' in Urvaśī (urvaśyāḥ)"
+  },
+  {
+   "uid": "VU-7-057-019",
+   "ref": "7.57.19",
+   "from": "mathyāmānāyāṃ",
+   "to": "mathyamānāyāṃ",
+   "kind": "transliteration",
+   "note": "erroneous long 'ā' in passive stem mathyamānāyāṃ (also restores L-G-G-G odd-pāda Anuṣṭubh cadence)"
+  },
+  {
+   "uid": "VU-7-059-005",
+   "ref": "7.59.5",
+   "from": "rājanka",
+   "to": "rājan kaḥ",
+   "kind": "transliteration",
+   "note": "Restore missing visarga and word boundary in 'rājanka' -> 'rājan kaḥ' (printed Vulgate: प्रतिगृह्णातु वै राजन् कः सहाश्नाति भोजनम्)"
+  },
+  {
+   "uid": "VU-7-060-014",
+   "ref": "7.60.14",
+   "from": "dvidārthaṃ",
+   "to": "dvijārthaṃ",
+   "kind": "transliteration",
+   "note": "Fix typo 'dvidārthaṃ' -> 'dvijārthaṃ' (sarvam etad dvijārthaṃ me)"
+  },
+  {
+   "uid": "VU-7-061-009",
+   "ref": "7.61.9",
+   "from": "nāśamepyati",
+   "to": "nāśameṣyati",
+   "kind": "transliteration",
+   "note": "Transliteration typo 'p' for 'ṣ' (प/ष confusion): 'nāśamepyati' -> 'nāśameṣyati' (nāśam eṣyati, 'it will perish')."
+  },
+  {
+   "uid": "VU-7-062-007",
+   "ref": "7.62.7",
+   "from": "bhrāta'n",
+   "to": "bhrātṝn",
+   "kind": "transliteration",
+   "note": "Fix mangled vowel ṝ rendered as a' in accusative plural bhrātṝn, matching Sanskrit grammar and CE."
+  },
+  {
+   "uid": "VU-7-063-013",
+   "ref": "7.63.13",
+   "from": "tatho 'bhiṣeko",
+   "to": "tato 'bhiṣeko",
+   "kind": "transliteration",
+   "note": "aspiration typo 'tatho' for 'tato' (tataḥ + abhiṣeko -> tato 'bhiṣeko); 'tatho' is ungrammatical (cf. CE 'tato 'bhiṣeko')"
+  },
+  {
+   "uid": "VU-7-063-026",
+   "ref": "7.63.26",
+   "from": "pūjyamāna punaḥ",
+   "to": "pūjyamānaṃ punaḥ",
+   "kind": "transliteration",
+   "note": "dropped anusvāra on acc. sg. 'pūjyamānaṃ' modifying 'taṃ' (śūlaṃ), also restoring the 4th heavy syllable (cf. CE 'pūjyamānaṃ punaḥ punaḥ')"
+  },
+  {
+   "uid": "VU-7-063-027",
+   "ref": "7.63.27",
+   "from": "gahītvā",
+   "to": "gṛhītvā",
+   "kind": "transliteration",
+   "note": "dropped vocalic 'ṛ' in gerund 'gṛhītvā' from √grah (cf. CE 'gṛhītvā')"
+  },
+  {
+   "uid": "VU-7-064-005",
+   "ref": "7.64.5",
+   "from": "nagettama",
+   "to": "narottama",
+   "kind": "transliteration",
+   "note": "Typo for 'narottama' ('best of men', vocative addressing Śatrughna), matching Sanskrit grammar and CE 'narottama'."
+  },
+  {
+   "uid": "VU-7-064-009",
+   "ref": "7.64.9",
+   "from": "mūtyuranyo",
+   "to": "mṛtyuranyo",
+   "kind": "transliteration",
+   "note": "Vowel slip 'ū' for 'ṛ' in 'mṛtyuranyo' ('mṛtyuḥ anyaḥ', 'other death'), matching Sanskrit grammar and CE 'mṛtyur anyo'."
+  },
+  {
+   "uid": "VU-7-064-010",
+   "ref": "7.64.10",
+   "from": "grīṣmo 'payāte",
+   "to": "grīṣme 'payāte",
+   "kind": "transliteration",
+   "note": "Vowel typo 'o' for 'e' in locative absolute 'grīṣme 'payāte' ('when summer has passed'), agreeing with locative 'apayāte'."
+  },
+  {
+   "uid": "VU-7-064-010",
+   "ref": "7.64.10",
+   "from": "sahi kālo",
+   "to": "sa hi kālo",
+   "kind": "transliteration",
+   "note": "Dropped word space between 'sa' and particle 'hi' (cf. line 1 'sa hi' and CE 'sa hi kālo')."
+  },
+  {
+   "uid": "VU-7-064-011",
+   "ref": "7.64.11",
+   "from": "puratkṛtya",
+   "to": "puraskṛtya",
+   "kind": "transliteration",
+   "note": "Consonant typo 't' for 's' in gerund 'puraskṛtya' ('placing in front'), matching Sanskrit grammar and CE 'puraskṛtya'."
+  },
+  {
+   "uid": "VU-7-064-011",
+   "ref": "7.64.11",
+   "from": "saunikāḥ",
+   "to": "sainikāḥ",
+   "kind": "transliteration",
+   "note": "Vowel typo 'au' for 'ai' in 'sainikāḥ' ('soldiers'; 'saunika' means butcher), matching context and CE 'sainikāḥ'."
+  },
+  {
+   "uid": "VU-7-065-006",
+   "ref": "7.65.6",
+   "from": "pādyamardhyaṃ",
+   "to": "pādyamarghyaṃ",
+   "kind": "transliteration",
+   "note": "Transliteration typo 'dh' for 'gh' (ध/घ confusion): 'pādyamardhyaṃ' -> 'pādyamarghyaṃ' (pādyam arghyaṃ ca, cf. CE 'pādyam arghyaṃ ca')."
+  },
+  {
+   "uid": "VU-7-065-014",
+   "ref": "7.65.14",
+   "from": "vigatāmārṣo",
+   "to": "vigatāmarṣo",
+   "kind": "transliteration",
+   "note": "Spurious vowel lengthening in compound 'vigata + amarṣa' -> 'vigatāmarṣo' (not 'vigatāmārṣo'; cf. CE 'vigatāmarṣo')."
+  },
+  {
+   "uid": "VU-7-065-015",
+   "ref": "7.65.15",
+   "from": "sahāyaṃ tasya",
+   "to": "sahāyas tasya",
+   "kind": "transliteration",
+   "note": "Corrupted nominative ending 'sahāyaṃ' -> 'sahāyas' (sahāyaḥ tasya rakṣasaḥ, subject of 'akarot' and 'abravīt'; cf. CE 'sahāyas tasya rakṣasaḥ')."
+  },
+  {
+   "uid": "VU-7-065-017",
+   "ref": "7.65.17",
+   "from": "tadrākṣas",
+   "to": "tadrakṣas",
+   "kind": "transliteration",
+   "note": "Spurious vowel lengthening in neuter noun 'tat rakṣas' -> 'tadrakṣas' ('rākṣas' is not a valid Sanskrit stem)."
+  },
+  {
+   "uid": "VU-7-065-036",
+   "ref": "7.65.36",
+   "from": "matprāsādācca",
+   "to": "matprasādācca",
+   "kind": "transliteration",
+   "note": "Spurious vowel lengthening 'matprāsādācca' ('from my palace') -> 'matprasādācca' ('by my grace', cf. CE 'matprasādāc ca')."
+  },
+  {
+   "uid": "VU-7-066-013",
+   "ref": "7.66.13",
+   "from": "laghuvikramaḥ",
+   "to": "laghuvikramā",
+   "kind": "transliteration",
+   "note": "Fem. nom. sg. required to agree with rātriḥ (vyatītā vārṣikī rātriḥ śrāvaṇī laghuvikramā); śatrughnasya is genitive. Matches Sanskrit grammar, Vulgate editions, and CE."
+  },
+  {
+   "uid": "VU-7-067-004",
+   "ref": "7.67.4",
+   "from": "tacchṛṇaṣva",
+   "to": "tacchṛṇuṣva",
+   "kind": "transliteration",
+   "note": "fix typo 'a' for 'u' in śṛṇuṣva (2sg imperative Ātmanepada of √śru; cf. CE tac chṛṇuṣva)"
+  },
+  {
+   "uid": "VU-7-068-017",
+   "ref": "7.68.17",
+   "from": "tiṣṭhaṃ tvaṃ",
+   "to": "tiṣṭha tvaṃ",
+   "kind": "transliteration",
+   "note": "spurious anusvāra on 2nd sg. imperative tiṣṭha before tvaṃ"
+  },
+  {
+   "uid": "VU-7-069-001",
+   "ref": "7.69.1",
+   "from": "krodhāmāhārayattīvraṃ",
+   "to": "krodhamāhārayattīvraṃ",
+   "kind": "transliteration",
+   "note": "Fix spurious vowel lengthening 'krodhām' -> 'krodham' (masculine acc. sg. object of āhārayat; cf. CE 'krodham āhārayat tīvraṃ')."
+  },
+  {
+   "uid": "VU-7-069-028",
+   "ref": "7.69.28",
+   "from": "eṣā eva tanuḥ",
+   "to": "eṣā caiva tanuḥ",
+   "kind": "transliteration",
+   "note": "Fix ungrammatical hiatus 'eṣā eva' -> 'eṣā caiva' (dropped consonant 'c' in 'caiva'; 'eṣaiva' would leave the pāda short at 7 syllables, whereas 'eṣā caiva' restores grammar and 8-syllable meter, cf. CE 'eṣā caiva tanuḥ')."
+  },
+  {
+   "uid": "VU-7-069-032",
+   "ref": "7.69.32",
+   "from": "akāśamāvṛtaṃ",
+   "to": "ākāśamāvṛtaṃ",
+   "kind": "transliteration",
+   "note": "Restore missing initial long vowel 'ā' in 'ākāśam' ('sky', cf. CE 'ākāśam āvṛtaṃ')."
+  },
+  {
+   "uid": "VU-7-069-032",
+   "ref": "7.69.32",
+   "from": "dadarśa lakṣaṇaṃ punaḥ",
+   "to": "dadarśa lavaṇaṃ punaḥ",
+   "kind": "transliteration",
+   "note": "Fix transliteration/OCR typo 'lakṣaṇaṃ' -> 'lavaṇaṃ' (Śatrughna sees Lavaṇa again and challenges him in v. 33; cf. CE 'dadarśa lavaṇaṃ punaḥ')."
+  },
+  {
+   "uid": "VU-7-070-005",
+   "ref": "7.70.5",
+   "from": "rasyā",
+   "to": "ramyā",
+   "kind": "transliteration",
+   "note": "fix OCR/transliteration typo 'rasyā' -> 'ramyā' (Devanāgarī स/म confusion; cf. v6 'purī ramyā' and CE 'madhupurīṃ ramyāṃ')"
+  },
+  {
+   "uid": "VU-7-070-009",
+   "ref": "7.70.9",
+   "from": "sā purā",
+   "to": "sā purī",
+   "kind": "transliteration",
+   "note": "fix OCR/transliteration typo 'purā' -> 'purī' (Devanāgarī ा/ी confusion; feminine noun 'purī' required by 'sā ... divyasaṅkāśā ... niviṣṭā', cf. CE 'sā purī')"
+  },
+  {
+   "uid": "VU-7-071-001",
+   "ref": "7.71.1",
+   "from": "śatraghno",
+   "to": "śatrughno",
+   "kind": "transliteration",
+   "note": "transliteration typo in proper name śatrughno (a -> u; matches CE)"
+  },
+  {
+   "uid": "VU-7-071-004",
+   "ref": "7.71.4",
+   "from": "pādyamardhyaṃ",
+   "to": "pādyamarghyaṃ",
+   "kind": "transliteration",
+   "note": "OCR/transliteration typo dh for gh in arghyaṃ (guest-offering water)"
+  },
+  {
+   "uid": "VU-7-071-014",
+   "ref": "7.71.14",
+   "from": "yathākṛmam",
+   "to": "yathākramam",
+   "kind": "transliteration",
+   "note": "OCR/transliteration typo kṛ for kra in yathākramam"
+  },
+  {
+   "uid": "VU-7-071-020",
+   "ref": "7.71.20",
+   "from": "gītabandhaṃ śriyo",
+   "to": "gītabandhāśrayo",
+   "kind": "transliteration",
+   "note": "OCR/transliteration corruption of gītabandhāśrayo (composed in song, modifying svapnaḥ)"
+  },
+  {
+   "uid": "VU-7-074-026",
+   "ref": "7.74.26",
+   "from": "śuddho",
+   "to": "śūdro",
+   "kind": "transliteration",
+   "note": "Devanāgarī OCR/typing slip śūdro (शूद्रो) -> śuddho (शुद्धो); context and CE confirm 'na śūdro labhate dharmam'"
+  },
+  {
+   "uid": "VU-7-074-031",
+   "ref": "7.74.31",
+   "from": "ṣaṅbhāgasya",
+   "to": "ṣaḍbhāgasya",
+   "kind": "transliteration",
+   "note": "Devanāgarī ḍ/ṅ slip (षड्भागस्य -> षङ्भागस्य); ṣaṭ + bhāgasya -> ṣaḍbhāgasya"
+  },
+  {
+   "uid": "VU-7-076-002",
+   "ref": "7.76.2",
+   "from": "pārthaye",
+   "to": "prārthaye",
+   "kind": "transliteration",
+   "note": "Missing 'r' in prārthaye ('I desire/seek')."
+  },
+  {
+   "uid": "VU-7-076-010",
+   "ref": "7.76.10",
+   "from": "ipsitaṃ",
+   "to": "īpsitaṃ",
+   "kind": "transliteration",
+   "note": "Missing macron on ī in īpsitaṃ ('desired')."
+  },
+  {
+   "uid": "VU-7-076-013",
+   "ref": "7.76.13",
+   "from": "pratyucū",
+   "to": "pratyūcū",
+   "kind": "transliteration",
+   "note": "Missing macron on ū in pratyūcū (perfect 3pl prati + ūcuḥ before r)."
+  },
+  {
+   "uid": "VU-7-077-012",
+   "ref": "7.77.12",
+   "from": "svargiṇaṃ ta vimāne",
+   "to": "svargiṇaṃ tatra vimāne",
+   "kind": "transliteration",
+   "note": "Restore dropped syllable 'tra' in 'tatra' ('there'); 'ta vimāne' leaves the pāda short at 7 syllables with meter: null, whereas 'tatra vimāne' restores grammar and the 8-syllable Anuṣṭubh pāda (cf. CE 'atyarthaṃ svargiṇaṃ tatra vimāne raghunandana')."
+  },
+  {
+   "uid": "VU-7-078-019",
+   "ref": "7.78.19",
+   "from": "kṛcchrādvimokṣyate",
+   "to": "kṛcchrādvimokṣyase",
+   "kind": "transliteration",
+   "note": "Devanāgarī त/स OCR/transliteration slip (विमोक्ष्यसे -> विमोक्ष्यते); Brahmā directly addresses Śveta ('śveta' vocative), requiring 2nd sg. future 'vimokṣyase' (cf. CE 'vimokṣyase')."
+  },
+  {
+   "uid": "VU-7-078-021",
+   "ref": "7.78.21",
+   "from": "āhāraṃ garhitaṃ svaśarīraṃ",
+   "to": "āhāraṃ garhitaṃ kurmi svaśarīraṃ",
+   "kind": "transliteration",
+   "note": "Restore dropped finite verb 'kurmi' in pāda c; without it the pāda has 6 syllables (meter: null) and lacks a verb, matching grammar and CE ('āhāraṃ garhitaṃ kurmi svaśarīraṃ dvijottama')."
+  },
+  {
+   "uid": "VU-7-079-003",
+   "ref": "7.79.3",
+   "from": "sa katha rājā",
+   "to": "sa kathaṃ rājā",
+   "kind": "transliteration",
+   "note": "Missing anusvāra in kathaṃ (required by grammar and Anuṣṭubh metre)"
+  },
+  {
+   "uid": "VU-7-079-006",
+   "ref": "7.79.6",
+   "from": "pūrvaṃkaṃ",
+   "to": "pūrvake",
+   "kind": "transliteration",
+   "note": "OCR/transliteration corruption of pūrvake (spurious anusvāra on pūrva and -aṃ for -e; cf. Vulgate & CE pūrvake rājye)"
+  },
+  {
+   "uid": "VU-7-080-012",
+   "ref": "7.80.12",
+   "from": "tava mā yācitaḥ",
+   "to": "tava māṃ yācitaḥ",
+   "kind": "transliteration",
+   "note": "Missing anusvāra in māṃ ('me', 1st sg. acc. pronoun); 'dāsyate ... tava māṃ yācitaḥ pitā' ('when asked, my father will give me to you')."
+  },
+  {
+   "uid": "VU-7-080-018",
+   "ref": "7.80.18",
+   "from": "pratīkṣanti",
+   "to": "pratīkṣantī",
+   "kind": "transliteration",
+   "note": "Missing long vowel macron on final ī in feminine present participle pratīkṣantī (agreeing with sā arajā and parallel to rudantī)."
+  },
+  {
+   "uid": "VU-7-081-009",
+   "ref": "7.81.9",
+   "from": "sarvasatvāni",
+   "to": "sarvasattvāni",
+   "kind": "transliteration",
+   "note": "Orthographic/transliteration slip 'satva' -> 'sattva' (sat + tva), matching verse 15 'sattvā' and CE 'sarvasattvāni'."
+  },
+  {
+   "uid": "VU-7-081-012",
+   "ref": "7.81.12",
+   "from": "so ' 'śramāvasatho",
+   "to": "so ''śramāvasatho",
+   "kind": "sandhi",
+   "note": "Remove extraneous space inside double avagraha (praśleṣa of ā after so preserving 8-syllable Anuṣṭubh)."
+  },
+  {
+   "uid": "VU-7-082-005",
+   "ref": "7.82.5",
+   "from": "kṛtvā ' 'hnikamarindamaḥ",
+   "to": "kṛtvāhnikamarindamaḥ",
+   "kind": "sandhi",
+   "note": "Broken double-avagraha spacing noise (' '); savarṇadīrgha sandhi of kṛtvā + āhnikam is kṛtvāhnikam, matching CE."
+  },
+  {
+   "uid": "VU-7-082-013",
+   "ref": "7.82.13",
+   "from": "avyāgraḥ",
+   "to": "avyagraḥ",
+   "kind": "transliteration",
+   "note": "Spurious vowel lengthening in avyāgraḥ (not a valid Sanskrit word); should be avyagraḥ (calm/unagitated, from vi-agra), matching Sanskrit grammar, CE 7.73.12, and VU 2.34.31 / 7.82.15."
+  },
+  {
+   "uid": "VU-7-083-011",
+   "ref": "7.83.11",
+   "from": "lokānāthaṃ",
+   "to": "lokanāthaṃ",
+   "kind": "transliteration",
+   "note": "Spurious macron on a in lokānāthaṃ; compound stem is loka + nātha (lokanāthaṃ, 'lord of the worlds', cf. Vulgate & CE lokanāthaṃ)."
+  },
+  {
+   "uid": "VU-7-083-020",
+   "ref": "7.83.20",
+   "from": "grāhya lakṣmaṇapūrvaja",
+   "to": "grāhyaṃ lakṣmaṇapūrvaja",
+   "kind": "transliteration",
+   "note": "Missing anusvāra in grāhyaṃ (neuter nominative singular agreeing with śubhaṃ vākyaṃ)."
+  },
+  {
+   "uid": "VU-7-084-007",
+   "ref": "7.84.7",
+   "from": "prabhūnāni",
+   "to": "prabhūtāni",
+   "kind": "transliteration",
+   "note": "Typo 'prabhūnāni' for 'prabhūtāni' (abundant; n/t confusion)"
+  },
+  {
+   "uid": "VU-7-084-009",
+   "ref": "7.84.9",
+   "from": "samuptannā",
+   "to": "samutpannā",
+   "kind": "transliteration",
+   "note": "Transposition typo 'samuptannā' for 'samutpannā' (arose)"
+  },
+  {
+   "uid": "VU-7-084-012",
+   "ref": "7.84.12",
+   "from": "lokāḥ vṛtreṇa",
+   "to": "lokā vṛtreṇa",
+   "kind": "sandhi",
+   "note": "Visarga drops before voiced consonant 'v' (lokāḥ + vṛtreṇa -> lokā vṛtreṇa)"
+  },
+  {
+   "uid": "VU-7-084-016",
+   "ref": "7.84.16",
+   "from": "syāpraśāntam",
+   "to": "syātpraśāntam",
+   "kind": "transliteration",
+   "note": "Missing 't' of optative 'syāt' before 'praśāntam'"
+  },
+  {
+   "uid": "VU-7-085-011",
+   "ref": "7.85.11",
+   "from": "te paśyaṃstejasā",
+   "to": "te 'paśyaṃstejasā",
+   "kind": "sandhi",
+   "note": "Restored omitted avagraha in pūrvarūpa sandhi 'te + apaśyan' -> 'te 'paśyaṃs' (finite imperfect verb 'they saw', cf. CE 'te 'paśyaṃs tejasā')."
+  },
+  {
+   "uid": "VU-7-085-016",
+   "ref": "7.85.16",
+   "from": "brahmahatyā ' 'śu",
+   "to": "brahmahatyāśu",
+   "kind": "sandhi",
+   "note": "Removed spurious `' '` in savarṇadīrgha sandhi 'brahmahatyā + āśu' -> 'brahmahatyāśu' (cf. CE 'brahmahatyāśu')."
+  },
+  {
+   "uid": "VU-7-086-009",
+   "ref": "7.86.9",
+   "from": "brahmahatyayāḥ",
+   "to": "brahmahatyāyāḥ",
+   "kind": "transliteration",
+   "note": "Missing long ā macron in feminine genitive singular of brahmahatyā (brahmahatyāyāḥ, matching grammar and CE)."
+  },
+  {
+   "uid": "VU-7-086-015",
+   "ref": "7.86.15",
+   "from": "vaśiṣye",
+   "to": "vasiṣye",
+   "kind": "transliteration",
+   "note": "Palatal ś instead of dental s in 1st sg. future of √vas ('to dwell': vasiṣye, cf. vasiṣyāmi in v. 14 and CE vasiṣye)."
+  },
+  {
+   "uid": "VU-7-087-003",
+   "ref": "7.87.3",
+   "from": "mahāśayāḥ",
+   "to": "mahāyaśāḥ",
+   "kind": "transliteration",
+   "note": "Transposition typo (śa-yā -> ya-śā) in epithet of singular 'putraḥ ... ilaḥ'; 'mahāśayāḥ' is plural and ungrammatical here, whereas 'mahāyaśāḥ' (illustrious) is nom. sg. masc."
+  },
+  {
+   "uid": "VU-7-087-010",
+   "ref": "7.87.10",
+   "from": "māhāsenastaṃ",
+   "to": "mahāsenastaṃ",
+   "kind": "transliteration",
+   "note": "Spurious lengthening of initial vowel in 'mahāsenaḥ' (Skanda); restoring 'mahāsenastaṃ' fixes Sanskrit orthography and the 5th syllable (laghu) of pāda C in Anuṣṭubh (cf. CE 'mahāsenas taṃ')."
+  },
+  {
+   "uid": "VU-7-087-011",
+   "ref": "7.87.11",
+   "from": "deveśa śailarājasutāṃ",
+   "to": "deveśaḥ śailarājasutāṃ",
+   "kind": "transliteration",
+   "note": "Dropped visarga on nom. sg. 'deveśaḥ' modifying 'haraḥ' (Śiva); 'deveśa' would be vocative, which does not fit Rāma narrating to Lakṣmaṇa (cf. CE 'devadeveśaḥ')."
+  },
+  {
+   "uid": "VU-7-087-015",
+   "ref": "7.87.15",
+   "from": "ātmanaṃ",
+   "to": "ātmānaṃ",
+   "kind": "transliteration",
+   "note": "Missing macron on second 'ā' in acc. sg. of 'ātman' ('ātmānaṃ', cf. v. 12 'ātmānam', v. 16 ''tmānaṃ', and CE 'ātmānaṃ')."
+  },
+  {
+   "uid": "VU-7-087-022",
+   "ref": "7.87.22",
+   "from": "bhāminī",
+   "to": "bhāmini",
+   "kind": "transliteration",
+   "note": "Vocative sg. of ī-stem 'bhāminī' is 'bhāmini' (short -i), matching vocatives 'īśe' and 'varade' and CE 'bhāmini'."
+  },
+  {
+   "uid": "VU-7-087-022",
+   "ref": "7.87.22",
+   "from": "devī",
+   "to": "devi",
+   "kind": "transliteration",
+   "note": "Vocative sg. of 'devī' is 'devi' (short -i), required with 2nd sg. imperative 'bhaja' and vocative 'amoghadarśane' (cf. v. 26 'devi' and CE 'devi')."
+  },
+  {
+   "uid": "VU-7-088-006",
+   "ref": "7.88.6",
+   "from": "vigāhvāśu",
+   "to": "vigāhyāśu",
+   "kind": "transliteration",
+   "note": "Transliteration/OCR typo 'hv' for 'hy' in gerund 'vigāhya' + 'āśu' -> 'vigāhyāśu' (cf. CE 'vigāhyāśu')."
+  },
+  {
+   "uid": "VU-7-088-011",
+   "ref": "7.88.11",
+   "from": "sahagaiḥ",
+   "to": "saha taiḥ",
+   "kind": "transliteration",
+   "note": "Transliteration/OCR typo 'sahagaiḥ' for 'saha taiḥ' ('with those' former men, agreeing with 'pūrvapuruṣaiḥ'; cf. CE 'saha taiḥ')."
+  },
+  {
+   "uid": "VU-7-088-012",
+   "ref": "7.88.12",
+   "from": "tadā ' 'mbhasi",
+   "to": "tadāmbhasi",
+   "kind": "sandhi",
+   "note": "Remove extraneous spaced double-avagraha (' ') in savarṇadīrgha sandhi 'tadā + ambhasi' -> 'tadāmbhasi' (cf. CE 'tadāmbhasi')."
+  },
+  {
+   "uid": "VU-7-088-012",
+   "ref": "7.88.12",
+   "from": "tadā ' 'tmānaṃ",
+   "to": "tadātmānaṃ",
+   "kind": "sandhi",
+   "note": "Remove extraneous spaced double-avagraha (' ') in savarṇadīrgha sandhi 'tadā + ātmānam' -> 'tadātmānaṃ' (cf. CE 'tadātmānaṃ')."
+  },
+  {
+   "uid": "VU-7-088-023",
+   "ref": "7.88.23",
+   "from": "bharta'n",
+   "to": "bhartṝn",
+   "kind": "transliteration",
+   "note": "Fix garbled vowel 'ṝ' rendered as \"a'\" in acc. pl. 'bhartṝn' ('husbands'; cf. CE 'bhartṝn')."
+  },
+  {
+   "uid": "VU-7-089-022",
+   "ref": "7.89.22",
+   "from": "śudā",
+   "to": "śubhā",
+   "kind": "transliteration",
+   "note": "Transliteration typo: 'śudā' should be 'śubhā' (meaning 'auspicious/lovely', matching 'strī' and CE reading)"
+  },
+  {
+   "uid": "VU-7-089-024",
+   "ref": "7.89.24",
+   "from": "samavarṇabham",
+   "to": "samavarṇābham",
+   "kind": "sandhi",
+   "note": "Broken savarṇa-dīrgha sandhi (varṇa + ābha -> varṇābha); restoring long 'ā' also restores the Anuṣṭubh meter"
+  },
+  {
+   "uid": "VU-7-090-010",
+   "ref": "7.90.10",
+   "from": "bālhipateḥ",
+   "to": "bāhlipateḥ",
+   "kind": "transliteration",
+   "note": "Transposition typo 'lh' for 'hl' in bāhlipateḥ (cf. v. 17 bāhlipateścaiva, v. 21 bāhlim, v. 22 bāhliṃ, and CE bāhli pateḥ)."
+  },
+  {
+   "uid": "VU-7-090-014",
+   "ref": "7.90.14",
+   "from": "purapurañjayaḥ",
+   "to": "parapurañjayaḥ",
+   "kind": "transliteration",
+   "note": "Vowel typo 'pu' for 'pa' in compound parapurañjayaḥ ('conqueror of enemy cities', cf. all other occurrences in VU and CE parapuraṃjayaḥ)."
+  },
+  {
+   "uid": "VU-7-090-022",
+   "ref": "7.90.22",
+   "from": "purapurañjayaḥ",
+   "to": "parapurañjayaḥ",
+   "kind": "transliteration",
+   "note": "Vowel typo 'pu' for 'pa' in compound parapurañjayaḥ ('conqueror of enemy cities', cf. all other occurrences in VU and CE parapuraṃjayaḥ)."
+  },
+  {
+   "uid": "VU-7-091-024",
+   "ref": "7.91.24",
+   "from": "māta'stathā",
+   "to": "mātṝstathā",
+   "kind": "transliteration",
+   "note": "Fix garbled vowel ṝ rendered as a' in feminine accusative plural mātṝḥ + tathā -> mātṝstathā ('mothers')."
+  },
+  {
+   "uid": "VU-7-092-003",
+   "ref": "7.92.3",
+   "from": "prabarṣamatulaṃ",
+   "to": "praharṣamatulaṃ",
+   "kind": "transliteration",
+   "note": "Transliteration/OCR typo 'b' for 'h' in 'praharṣamatulaṃ' ('matchless joy', cf. CE 'praharṣam atulaṃ')."
+  },
+  {
+   "uid": "VU-7-092-009",
+   "ref": "7.92.9",
+   "from": "lakṣmaṇenāguptā",
+   "to": "lakṣmaṇenābhiguptā",
+   "kind": "transliteration",
+   "note": "Dropped syllable 'bhi' in 'abhiguptā' ('protected by Lakṣmaṇa'); restoring 'lakṣmaṇenābhiguptā' fixes the Sanskrit word and restores the 8-syllable Anuṣṭubh pāda (cf. CE 'lakṣmaṇenābhiguptā')."
+  },
+  {
+   "uid": "VU-7-092-012",
+   "ref": "7.92.12",
+   "from": "bhatatyoṣṭhād",
+   "to": "bhavatyoṣṭhād",
+   "kind": "transliteration",
+   "note": "Transliteration typo 't' for 'v' in 'bhavaty oṣṭhād' ('issuing from the lips')."
+  },
+  {
+   "uid": "VU-7-092-013",
+   "ref": "7.92.13",
+   "from": "kṛrśataḥ",
+   "to": "karśitaḥ",
+   "kind": "transliteration",
+   "note": "Transliteration/OCR corruption 'kṛrśataḥ' (impossible cluster 'ṛrś') for 'karśitaḥ' ('emaciated/afflicted'), restoring Sanskrit grammar and the Anuṣṭubh pathyā cadence (˘ ¯ ˘ ×)."
+  },
+  {
+   "uid": "VU-7-092-013",
+   "ref": "7.92.13",
+   "from": "vā 'pyatha",
+   "to": "vāpyatha",
+   "kind": "sandhi",
+   "note": "Remove spurious spaced avagraha in 'vā + api + atha' -> 'vāpyatha' (savarṇa-dīrgha followed by yaṇ sandhi has no elided 'a-', cf. CE 'vāpy atha')."
+  },
+  {
+   "uid": "VU-7-093-012",
+   "ref": "7.93.12",
+   "from": "phalamūlopajīvinā",
+   "to": "phalamūlopajīvinām",
+   "kind": "transliteration",
+   "note": "Missing final 'm' in genitive plural phalamūlopajīvinām agreeing with āśramasthānām (cf. CE phalamūlopabhoginām)"
+  },
+  {
+   "uid": "VU-7-093-015",
+   "ref": "7.93.15",
+   "from": "bhaviti",
+   "to": "bhavati",
+   "kind": "transliteration",
+   "note": "Transliteration typo 'bhaviti' for 3sg present 'bhavati' (cf. CE bhavati)"
+  },
+  {
+   "uid": "VU-7-094-002",
+   "ref": "7.94.2",
+   "from": "pūrvācāryavijirmitām",
+   "to": "pūrvācāryavinirmitām",
+   "kind": "transliteration",
+   "note": "OCR/transliteration typo 'j' for 'n' in pūrvācāryavinirmitām ('fashioned by the ancient preceptor')."
+  },
+  {
+   "uid": "VU-7-094-014",
+   "ref": "7.94.14",
+   "from": "śrota'ṇāṃ",
+   "to": "śrotṝṇāṃ",
+   "kind": "transliteration",
+   "note": "Garbled vowel 'a'' for long vocalic 'ṝ' in genitive plural śrotṝṇāṃ ('of the listeners', matching CE śrotṝṇāṃ)."
+  },
+  {
+   "uid": "VU-7-094-025",
+   "ref": "7.94.25",
+   "from": "yajñasaṃvidham",
+   "to": "yajñasaṃnidhim",
+   "kind": "transliteration",
+   "note": "OCR/transliteration typo 'yajñasaṃvidham' for 'yajñasaṃnidhim' ('vicinity of the sacrifice', governed by samprāptaḥ; matching CE yajñasaṃnidhim)."
+  },
+  {
+   "uid": "VU-7-094-026",
+   "ref": "7.94.26",
+   "from": "caturviśatsahasrakam",
+   "to": "caturviṃśatsahasrakam",
+   "kind": "transliteration",
+   "note": "Dropped anusvāra 'ṃ' in numeral caturviṃśat ('twenty-four thousand')."
+  },
+  {
+   "uid": "VU-7-094-028",
+   "ref": "7.94.28",
+   "from": "pratiṣṭhā ' 'jīvitaṃ",
+   "to": "pratiṣṭhājīvitaṃ",
+   "kind": "sandhi",
+   "note": "Remove extraneous spaced double-avagraha (' ') in savarṇadīrgha sandhi pratiṣṭhā + ājīvitaṃ -> pratiṣṭhājīvitaṃ."
+  },
+  {
+   "uid": "VU-7-094-029",
+   "ref": "7.94.29",
+   "from": "sottarāṇi mahātmanā",
+   "to": "",
+   "kind": "transliteration",
+   "note": "Remove stray duplicated pāda fragment carried over from 7.94.27b, restoring 2-line Anuṣṭubh verse and meter."
+  },
+  {
+   "uid": "VU-7-095-004",
+   "ref": "7.95.4",
+   "from": "pariṣado madhye rāmo vacanamabravīt",
+   "to": "",
+   "kind": "transliteration",
+   "note": "Remove stray truncated duplicate pāda fragment carried over from 7.95.2b ('tasyāḥ pariṣado madhye rāmo vacanamabravīt'); restores 16-syllable Anuṣṭubh metre."
+  },
+  {
+   "uid": "VU-7-095-007",
+   "ref": "7.95.7",
+   "from": "rāgavasyaitadvacaḥ",
+   "to": "rāghavasyaitadvacaḥ",
+   "kind": "transliteration",
+   "note": "Missing aspiration h in gh of rāghavasya ('rāgavasyaitadvacaḥ' -> 'rāghavasyaitadvacaḥ'), confirmed by grammar and CE."
+  },
+  {
+   "uid": "VU-7-095-007",
+   "ref": "7.95.7",
+   "from": "samprayayurbāṭaṃ",
+   "to": "samprayayurvāṭaṃ",
+   "kind": "transliteration",
+   "note": "b/v confusion in vāṭaṃ ('bāṭaṃ' -> 'vāṭaṃ', hermitage enclosure), confirmed by 21 other occurrences of vāṭa in VU and CE."
+  },
+  {
+   "uid": "VU-7-097-004",
+   "ref": "7.97.4",
+   "from": "tadbhāvankṣantumarhati",
+   "to": "tadbhavānkṣantumarhati",
+   "kind": "transliteration",
+   "note": "Transposed vowel length in pronoun 'bhavān' ('tadbhāvan' -> 'tadbhavān', 'Your Reverence ought to forgive', cf. CE 'tad bhavān kṣantum arhati')."
+  },
+  {
+   "uid": "VU-7-097-015",
+   "ref": "7.97.15",
+   "from": "yathā 'haṃ",
+   "to": "yathāhaṃ",
+   "kind": "sandhi",
+   "note": "Remove spurious spaced avagraha in savarṇa-dīrgha sandhi 'yathā + ahaṃ' -> 'yathāhaṃ' (no elided 'a-', cf. CE 'yathāhaṃ')."
+  },
+  {
+   "uid": "VU-7-099-009",
+   "ref": "7.99.9",
+   "from": "vājimeghān",
+   "to": "vājimedhān",
+   "kind": "transliteration",
+   "note": "fix Devanāgarī gh/dh OCR confusion: vājimeghān -> vājimedhān (horse sacrifices)"
+  },
+  {
+   "uid": "VU-7-099-018",
+   "ref": "7.99.18",
+   "from": "māta'ṇām",
+   "to": "mātṝṇām",
+   "kind": "transliteration",
+   "note": "restore corrupted ṝ vowel (a' -> ṝ) in genitive plural mātṝṇām"
+  },
+  {
+   "uid": "VU-7-099-019",
+   "ref": "7.99.19",
+   "from": "pita'n",
+   "to": "pitṝn",
+   "kind": "transliteration",
+   "note": "restore corrupted ṝ vowel (a' -> ṝ) in accusative plural pitṝn"
+  },
+  {
+   "uid": "VU-7-100-012",
+   "ref": "7.100.12",
+   "from": "mahāboho",
+   "to": "mahābāho",
+   "kind": "transliteration",
+   "note": "Transliteration/typing typo: 'mahāboho' -> 'mahābāho' (vocative 'O mighty-armed one', matching CE 'mahābāho')."
+  },
+  {
+   "uid": "VU-7-103-002",
+   "ref": "7.103.2",
+   "from": "yaśaśvinam",
+   "to": "yaśasvinam",
+   "kind": "transliteration",
+   "note": "palatal ś instead of dental s before v in yaśasvinam"
+  },
+  {
+   "uid": "VU-7-103-008",
+   "ref": "7.103.8",
+   "from": "dīpyapānaṃ",
+   "to": "dīpyamānaṃ",
+   "kind": "transliteration",
+   "note": "OCR/transliteration typo p instead of m in present participle dīpyamānaṃ"
+  },
+  {
+   "uid": "VU-7-104-001",
+   "ref": "7.104.1",
+   "from": "mahāsatva",
+   "to": "mahāsattva",
+   "kind": "transliteration",
+   "note": "Missing second 't' in sattva (sat + tva -> mahāsattva; compare sattvau in v. 5)"
+  },
+  {
+   "uid": "VU-7-104-010",
+   "ref": "7.104.10",
+   "from": "bhrāta'ṇāṃ",
+   "to": "bhrātṝṇāṃ",
+   "kind": "transliteration",
+   "note": "OCR/transliteration garble a' instead of long vocalic ṝ in genitive plural bhrātṝṇāṃ"
+  },
+  {
+   "uid": "VU-7-104-019",
+   "ref": "7.104.19",
+   "from": "hadgato",
+   "to": "hṛdgato",
+   "kind": "transliteration",
+   "note": "Missing vocalic ṛ diacritic in hṛdgato (hṛd + gataḥ)"
+  },
+  {
+   "uid": "VU-7-106-006",
+   "ref": "7.106.6",
+   "from": "durvāsobhigamaṃ",
+   "to": "durvāso 'bhigamaṃ",
+   "kind": "sandhi",
+   "note": "Restore missing avagraha in pūrvarūpa sandhi (durvāsas + abhigamam -> durvāso 'bhigamaṃ, cf. CE durvāso'bhigamaṃ)."
+  },
+  {
+   "uid": "VU-7-106-009",
+   "ref": "7.106.9",
+   "from": "kṛtāḥ",
+   "to": "kṛthāḥ",
+   "kind": "transliteration",
+   "note": "Missing aspiration 'h' in 2sg aorist injunctive middle 'kṛthāḥ' with prohibitive 'mā' ('mā pratijñāṃ vṛthā kṛthāḥ', cf. CE 'kṛthāḥ')."
+  },
+  {
+   "uid": "VU-7-107-008",
+   "ref": "7.107.8",
+   "from": "svargāyākhyātu",
+   "to": "svargāyākhyāntu",
+   "kind": "transliteration",
+   "note": "Dropped nasal 'n' in 3rd pl. imperative ākhyāntu (CE: svargāyākhyāntu); plural subject dūtās tvaritavikramāḥ and parallel plural gacchantu require ākhyāntu rather than singular ākhyātu."
+  },
+  {
+   "uid": "VU-7-108-008",
+   "ref": "7.108.8",
+   "from": "abravīdraghanandanaḥ",
+   "to": "abravīdraghunandanaḥ",
+   "kind": "transliteration",
+   "note": "Typo 'a' for 'u' in raghunandanaḥ (cf. CE raghunandanaḥ)"
+  },
+  {
+   "uid": "VU-7-108-011",
+   "ref": "7.108.11",
+   "from": "vaideśe",
+   "to": "vaidiśe",
+   "kind": "transliteration",
+   "note": "Typo 'e' for 'i' in vaidiśe (locative of Vaidiśa, cf. vaidiśam in v. 9 and CE vaidiśe)"
+  },
+  {
+   "uid": "VU-7-108-025",
+   "ref": "7.108.25",
+   "from": "vānarendramathovācaṃ",
+   "to": "vānarendramathovāca",
+   "kind": "transliteration",
+   "note": "Spurious trailing anusvāra ṃ on finite perfect verb uvāca (atha + uvāca)"
+  },
+  {
+   "uid": "VU-7-109-003",
+   "ref": "7.109.3",
+   "from": "vidhivaddharmaṃ",
+   "to": "vidhivaddharmyaṃ",
+   "kind": "transliteration",
+   "note": "Dropped 'y' in adjective dharmyaṃ ('righteous, conformable to dharma') modifying mahāprāsthānikaṃ vidhim (cf. CE vidhivad dharmyaṃ)."
+  },
+  {
+   "uid": "VU-7-109-004",
+   "ref": "7.109.4",
+   "from": "brahmamāvartayanparam",
+   "to": "brahma cāvartayanparam",
+   "kind": "transliteration",
+   "note": "Ungrammatical 'brahmam' (neuter brahman takes nom/acc sg 'brahma', not 'brahmam'); restore 'brahma cāvartayanparam' ('and reciting the supreme Veda', preserving 8-syllable Anuṣṭubh meter, cf. CE 'brahma cāvartayan param')."
+  },
+  {
+   "uid": "VU-7-109-007",
+   "ref": "7.109.7",
+   "from": "tathā ' 'yudhāni",
+   "to": "tathāyudhāni",
+   "kind": "sandhi",
+   "note": "Remove extraneous spaced double-avagraha (' ') in savarṇadīrgha sandhi tathā + āyudhāni -> tathāyudhāni."
+  },
+  {
+   "uid": "VU-7-109-014",
+   "ref": "7.109.14",
+   "from": "anvagachaṃstaṃ",
+   "to": "anvagacchaṃstaṃ",
+   "kind": "transliteration",
+   "note": "Dropped 'c' in geminated 'cch' of imperfect 3rd pl. anvagacchan (anu + √gam, cf. gacchantam in the same pāda)."
+  },
+  {
+   "uid": "VU-7-109-017",
+   "ref": "7.109.17",
+   "from": "vā 'pi",
+   "to": "vāpi",
+   "kind": "sandhi",
+   "note": "Remove spurious spaced avagraha in savarṇadīrgha sandhi vā + api -> vāpi (no elided 'a-', cf. CE vāpi)."
+  },
+  {
+   "uid": "VU-7-110-012",
+   "ref": "7.110.12",
+   "from": "āṃ viśālākṣīṃ tava pūrvaparigrahām",
+   "to": "",
+   "kind": "transliteration",
+   "note": "Remove stray truncated duplicate fragment of 7.110.10b ('ṛte māyāṃ viśālākṣīṃ tava pūrvaparigrahām') prepended to verse 12; restores 2-line Anuṣṭubh and resolves meter: null."
+  },
+  {
+   "uid": "VU-7-110-022",
+   "ref": "7.110.22",
+   "from": "pita'n",
+   "to": "pitṝn",
+   "kind": "transliteration",
+   "note": "Restore corrupted vocalic ṝ vowel ('a'' -> 'ṝ') in accusative plural pitṝn (svān pitṝn pratipedire, 'rejoined their own fathers')."
+  },
+  {
+   "uid": "VU-7-111-001",
+   "ref": "7.111.1",
+   "from": "vālmīkīnā",
+   "to": "vālmīkinā",
+   "kind": "transliteration",
+   "note": "Erroneous long ī in vālmīkīnā (stem is vālmīki, instr. sg. vālmīkinā, cf. v. 15 and CE vālmīkinā); also fixes laghu 5th syllable in even Anuṣṭubh pāda."
   }
  ]
 }

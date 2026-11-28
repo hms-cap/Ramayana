@@ -22056,14 +22056,14 @@
 {"uid":"VU-7-055-020","k":7,"s":55,"v":20,"lines":[["tasmāttavāpi brahmarṣe cetanena vinā kṛtaḥ"],["dehaḥ suruciraprakhyo bhaviṣyati na saṃśayaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-055-021","k":7,"s":55,"v":21,"lines":[["iti roṣavaśādubhau tadānīmanyonyaṃ śapitau nṛpadvijendrau"],["sahasaiva babhūvaturvidehau tattulyādhigataprabhāvavantau"]],"meter":"Triṣṭubh"}
 {"uid":"VU-7-056-001","k":7,"s":56,"v":1,"lines":[["rāmasya bhāṣitaṃ śrutvā lakṣmaṇaḥ paravīrahā"],["uvāca prāñjalirvākyaṃ rāghavaṃ dīptatejasam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-056-002","k":7,"s":56,"v":2,"lines":[["nikṣiptadehau kākutsya kathaṃ tau dvijapārthivau"],["punardehena saṃyogaṃ jagmaturdevasammatau"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-056-002","k":7,"s":56,"v":2,"lines":[["nikṣiptadehau kākutstha kathaṃ tau dvijapārthivau"],["punardehena saṃyogaṃ jagmaturdevasammatau"]],"meter":"Anuṣṭubh","corrected":[["kākutsya","kākutstha"]]}
 {"uid":"VU-7-056-003","k":7,"s":56,"v":3,"lines":[["lakṣmaṇenaivamuktastu rāmaścekṣvākunandanaḥ"],["pratyuvāca mahātejā lakṣmaṇaṃ puruṣarṣabhaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-056-004","k":7,"s":56,"v":4,"lines":[["tau parasparaśāpena dehāvutsṛjya dhārmikau"],["abhūtāṃ nṛpaviprarṣī vāyubhūtau tapodhanau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-056-005","k":7,"s":56,"v":5,"lines":[["aśarīraḥ śarīrasya kṛte 'nyasya mahāmuniḥ"],["vasiṣṭhaḥ sumahātejā jagāma piturantikam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-056-006","k":7,"s":56,"v":6,"lines":[["so 'bhivādya tataḥ pādau devadevasya dharmavit"],["pitāmahamathovāca vāyubhūta idaṃ vacaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-056-007","k":7,"s":56,"v":7,"lines":[["bhagavannimiśāpena videhatvamupāgamam"],["lokanātha mahādeva aṇḍajo 'pi tvamabjajaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-056-008","k":7,"s":56,"v":8,"lines":[["sarveṣāṃ dehahīnānāṃ mahadduḥkhaṃ bhaviṣyati"],["lupyante sarvakāryaṇi hīnadehasya vai prabho"],["dehasyānyasya sadbhāve prasādaṃ kartumarhasi"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-056-009","k":7,"s":56,"v":9,"lines":[["tamuvāca tato brahmā svayambhūramitaprabhaḥ"],["mitrāvaruṇajaṃ teja praviśa tvaṃ mahāyaśaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-056-008","k":7,"s":56,"v":8,"lines":[["sarveṣāṃ dehahīnānāṃ mahadduḥkhaṃ bhaviṣyati"],["lupyante sarvakāryāṇi hīnadehasya vai prabho"],["dehasyānyasya sadbhāve prasādaṃ kartumarhasi"]],"meter":"Anuṣṭubh","corrected":[["sarvakāryaṇi","sarvakāryāṇi"]]}
+{"uid":"VU-7-056-009","k":7,"s":56,"v":9,"lines":[["tamuvāca tato brahmā svayambhūramitaprabhaḥ"],["mitrāvaruṇajaṃ tejaḥ praviśa tvaṃ mahāyaśaḥ"]],"meter":"Anuṣṭubh","corrected":[["teja praviśa","tejaḥ praviśa"]]}
 {"uid":"VU-7-056-010","k":7,"s":56,"v":10,"lines":[["ayonijastvaṃ bhavitā tatrāpi dvijasattama"],["dharmeṇa mahatā yuktaḥ punareṣyasi me vaśam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-056-011","k":7,"s":56,"v":11,"lines":[["evamuktastu devena cābhivādya pradakṣiṇam"],["kṛtvā pitāmahaṃ tūrṇaṃ prayayau varuṇālayam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-056-012","k":7,"s":56,"v":12,"lines":[["tameva kālaṃ mitro 'pi varuṇatvamakārayat"],["kṣīrodena sahopetaḥ pūjyamānaḥ surottamaiḥ"]],"meter":"Anuṣṭubh"}
@@ -22085,11 +22085,11 @@
 {"uid":"VU-7-056-028","k":7,"s":56,"v":28,"lines":[["vajramutsṛjya vṛtrāya bhrānte 'tha tridiveśvare"],["śataṃ varṣasahasrāṇi yenendratvaṃ praśāsitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-056-029","k":7,"s":56,"v":29,"lines":[["sā tena śāpena jagāma bhūmiṃ tadorvaśī cārudatī sunetrā"],["bahūni varṣāṇyavasacca subhrūḥ śāpakṣayādindrasado yayau ca"]],"meter":"Upajāti"}
 {"uid":"VU-7-057-001","k":7,"s":57,"v":1,"lines":[["tāṃ śrutvā divyasaṅkāśāṃ kathāmadbhutadarśanām"],["lakṣmaṇaḥ paramaprīto rāghavaṃ vākyamabravīt"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-057-002","k":7,"s":57,"v":2,"lines":[["nikṣiptadehau kākutstha kathaṃ tau dvijapārthivau"],["punardehena saṃyogaṃ jagmurdevasammatau"]],"meter":null}
+{"uid":"VU-7-057-002","k":7,"s":57,"v":2,"lines":[["nikṣiptadehau kākutstha kathaṃ tau dvijapārthivau"],["punardehena saṃyogaṃ jagmaturdevasammatau"]],"meter":"Anuṣṭubh","corrected":[["jagmurdevasammatau","jagmaturdevasammatau"]]}
 {"uid":"VU-7-057-003","k":7,"s":57,"v":3,"lines":[["tasya tadbhāṣitaṃ śrutvā rāmaḥ satyaparākramaḥ"],["tāṃ kathāṃ kathayāmāsa vasiṣṭhasya mahātmanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-057-004","k":7,"s":57,"v":4,"lines":[["yastu kumbho raghuśreṣṭha tejaḥpūrṇo mahātmanoḥ"],["tasmiṃstejomayau viprau sambhūtāvṛṣisattamau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-057-005","k":7,"s":57,"v":5,"lines":[["pūrvaṃ samabhavattatra hyagastyo bhagavānṛṣiḥ"],["nāhaṃ sutastavetyuktvā mitraṃ tasmādapākramat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-057-006","k":7,"s":57,"v":6,"lines":[["taddhi tejastu mitrasya urvasyāḥ pūrvamāhitam"],["tasminsamabhavatkumbhe tattejo yatra vāruṇam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-057-006","k":7,"s":57,"v":6,"lines":[["taddhi tejastu mitrasya urvaśyāḥ pūrvamāhitam"],["tasminsamabhavatkumbhe tattejo yatra vāruṇam"]],"meter":"Anuṣṭubh","corrected":[["urvasyāḥ","urvaśyāḥ"]]}
 {"uid":"VU-7-057-007","k":7,"s":57,"v":7,"lines":[["kasyacittvatha kālasya mitrāvaruṇasambhavaḥ"],["vasiṣṭhastejasā yukto jajñe ikṣvākudaivatam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-057-008","k":7,"s":57,"v":8,"lines":[["tamikṣvākurmahātejā jātamātramaninditam"],["vavre purodhasaṃ saumya vaṃśasyāsya bhavāya naḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-057-009","k":7,"s":57,"v":9,"lines":[["evaṃ tvapūrvadehasya vasiṣṭhasya mahātmanaḥ"],["kathito nirgamaḥ saumya nimeḥ śṛṇu yathā 'bhavat"]],"meter":"Anuṣṭubh"}
@@ -22102,7 +22102,7 @@
 {"uid":"VU-7-057-016","k":7,"s":57,"v":16,"lines":[["tvatkṛte ca nimiṣyanti cakṣūṃṣi pṛthivīpate"],["vāyubhūtena caratā viśramārthaṃ muhurmuhuḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-057-017","k":7,"s":57,"v":17,"lines":[["evamuktvā tu vibudhāḥ sarve jagmuryathāgatam"],["ṛṣayo 'pi mahātmāno nimerdehaṃ samāharan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-057-018","k":7,"s":57,"v":18,"lines":[["araṇiṃ tatra nikṣipya mathanaṃ cakrurojasā"],["mantrahomairmahātmānaḥ putrahetornimestadā"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-057-019","k":7,"s":57,"v":19,"lines":[["araṇyāṃ mathyāmānāyāṃ prādurbhūto mahātapāḥ"],["mathanānmithirityāhurjananājjanako 'bhavat"],["yasmādvidehātsambhūto vaidehastu tataḥ smṛtaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-057-019","k":7,"s":57,"v":19,"lines":[["araṇyāṃ mathyamānāyāṃ prādurbhūto mahātapāḥ"],["mathanānmithirityāhurjananājjanako 'bhavat"],["yasmādvidehātsambhūto vaidehastu tataḥ smṛtaḥ"]],"meter":"Anuṣṭubh","corrected":[["mathyāmānāyāṃ","mathyamānāyāṃ"]]}
 {"uid":"VU-7-057-020","k":7,"s":57,"v":20,"lines":[["evaṃ videharājaśca janakaḥ pūrvako 'bhavat"],["mithirnāma mahātejāstenāyaṃ maithilo 'bhavat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-058-001","k":7,"s":58,"v":1,"lines":[["evaṃ bruvati rāme tu lakṣmaṇaḥ paravīrahā"],["pratyuvāca mahātmānaṃ jvalantamiva tejasā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-058-002","k":7,"s":58,"v":2,"lines":[["mahadadbhutamāścaryaṃ videhasya purātanam"],["nirvṛttaṃ rājaśārdūla vasiṣṭhasya nimessaha"]],"meter":"Anuṣṭubh"}
@@ -22133,7 +22133,7 @@
 {"uid":"VU-7-059-002","k":7,"s":59,"v":2,"lines":[["yado tvamasi dharmajño madarthaṃ pratigṛhyatām"],["jarāṃ paramikāṃ putra bhogai raṃsye mahāyaśaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-059-003","k":7,"s":59,"v":3,"lines":[["na tāvatkṛtakṛtyo 'smi viṣayeṣu nararṣabha"],["anubhūya tadā kāmaṃ tataḥ prāpsyāmyahaṃ jarām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-059-004","k":7,"s":59,"v":4,"lines":[["yadustadvacanaṃ śrutvā pratyuvāca nararṣabham"],["putraste dayitaḥ pūruḥ pratigṛhṇātu vai jarām"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-059-005","k":7,"s":59,"v":5,"lines":[["bahiṣkṛto 'hamartheṣu sannikarṣācca pārthiva"],["pratigṛhṇātu vai rājanka sahāśnāti bhojanam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-059-005","k":7,"s":59,"v":5,"lines":[["bahiṣkṛto 'hamartheṣu sannikarṣācca pārthiva"],["pratigṛhṇātu vai rājan kaḥ sahāśnāti bhojanam"]],"meter":"Anuṣṭubh","corrected":[["rājanka","rājan kaḥ"]]}
 {"uid":"VU-7-059-006","k":7,"s":59,"v":6,"lines":[["tasya tadvacanaṃ śrutvā rājā pūrumathābravīt"],["iyaṃ jarā mahābāho madarthaṃ pratigṛhyatām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-059-007","k":7,"s":59,"v":7,"lines":[["nāhuṣeṇaivamuktastu pūruḥ prāñjalirabravīt"],["dhanyo 'smyanugṛhīto 'smi śāsane 'smi tava sthitaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-059-008","k":7,"s":59,"v":8,"lines":[["pūrorvacanamājñāya nāhuṣaḥ parayā mudā"],["praharṣamatulaṃ lebhe jarāṃ saṅkrāmayacca tām"]],"meter":"Anuṣṭubh"}
@@ -22165,7 +22165,7 @@
 {"uid":"VU-7-060-011","k":7,"s":60,"v":11,"lines":[["rāmasya bhāṣitaṃ śrutvā sarva eva maharṣayaḥ"],["bṛsīṣu rucirākhyāsu niṣeduḥ kāñcanīṣu te"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-060-012","k":7,"s":60,"v":12,"lines":[["upaviṣṭānṛṣīṃstatra dṛṣṭvā parapurañjayaḥ"],["prayataḥ prāñjalirbhūtvā rāghavo vākyamabravīt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-060-013","k":7,"s":60,"v":13,"lines":[["kimāgamanakāryaṃ vaḥ kiṃ karomi samāhitaḥ"],["ājñāpyo 'haṃ maharṣīṇāṃ sarvakāmakaraḥ sukham"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-060-014","k":7,"s":60,"v":14,"lines":[["idaṃ rājyaṃ ca sakalaṃ jīvitaṃ ca hṛdi sthitam"],["sarvametaddvidārthaṃ me satyametadbravīmi vaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-060-014","k":7,"s":60,"v":14,"lines":[["idaṃ rājyaṃ ca sakalaṃ jīvitaṃ ca hṛdi sthitam"],["sarvametaddvijārthaṃ me satyametadbravīmi vaḥ"]],"meter":"Anuṣṭubh","corrected":[["dvidārthaṃ","dvijārthaṃ"]]}
 {"uid":"VU-7-060-015","k":7,"s":60,"v":15,"lines":[["tasya tadvacanaṃ śrutvā sādhukāro mahānabhūt"],["ṛṣīṇāmugratapasāṃ yamunātīravāsinām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-060-016","k":7,"s":60,"v":16,"lines":[["ūcuśca te mahātmāno harṣeṇa mahatā vṛtāḥ"],["upapannaṃ naraśreṣṭha tavaiva bhuvi nānyataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-060-017","k":7,"s":60,"v":17,"lines":[["bahavaḥ pārthivā rājannatikrāntā mahābalāḥ"],["kāryasya gauravaṃ matvā pratijñāṃ nābhyarocayan"]],"meter":"Anuṣṭubh"}
@@ -22178,7 +22178,7 @@
 {"uid":"VU-7-061-006","k":7,"s":61,"v":6,"lines":[["rudraḥ prīto 'bhavattasmai varaṃ dātuṃ yayau ca saḥ"],["bahumānācca rudreṇa dattastasyādbhuto varaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-061-007","k":7,"s":61,"v":7,"lines":[["śūlaṃ śūlādviniṣkṛṣya mahāvīryaṃ mahāprabham"],["dadau mahātmā suprīto vākyaṃ caitaduvāca ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-061-008","k":7,"s":61,"v":8,"lines":[["tvayāyamatulo dharmo matprasādakaraḥ kṛtaḥ"],["prītyā paramayā yukto dadāmyāyudhamuttamam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-061-009","k":7,"s":61,"v":9,"lines":[["yāvatsuraiśca vipraiśca na virudhyermahāsura"],["tāvacchūlaṃ tavedaṃ syādanyathā nāśamepyati"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-061-009","k":7,"s":61,"v":9,"lines":[["yāvatsuraiśca vipraiśca na virudhyermahāsura"],["tāvacchūlaṃ tavedaṃ syādanyathā nāśameṣyati"]],"meter":"Anuṣṭubh","corrected":[["nāśamepyati","nāśameṣyati"]]}
 {"uid":"VU-7-061-010","k":7,"s":61,"v":10,"lines":[["yaśca tvāmabhiyuñjīta yuddhāya vigatajvaraḥ"],["taṃ śūlo bhasmasātkṛtvā punareṣyati te karam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-061-011","k":7,"s":61,"v":11,"lines":[["evaṃ rudrādvaraṃ labdhvā bhūya eva mahāsuraḥ"],["praṇipatya mahādevaṃ vākyametaduvāca ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-061-012","k":7,"s":61,"v":12,"lines":[["bhagavanmama vaṃśasya śūlametadanuttamam"],["bhavettu satataṃ deva surāṇāmīśvaro hyasi"]],"meter":"Anuṣṭubh"}
@@ -22201,7 +22201,7 @@
 {"uid":"VU-7-062-004","k":7,"s":62,"v":4,"lines":[["hatvā bahusahasrāṇi siṃhavyāghramṛgadvipān"],["mānuṣāṃścaiva kurute nityamāhāramāhnikam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-062-005","k":7,"s":62,"v":5,"lines":[["tato 'ntarāṇi sattvāni khādate sa mahābalaḥ"],["saṃhāre samanuprāpte vyāditāsya ivāntakaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-062-006","k":7,"s":62,"v":6,"lines":[["tacchrutvā rāghavo vākyamuvāca sa mahāmunīn"],["ghātayiṣyāmi tadrakṣo hyapagacchatu vo bhayam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-062-007","k":7,"s":62,"v":7,"lines":[["pratijñāya tathā teṣāṃ munīnāmugratejasām"],["sa bhrāta'nsahitānsarvānuvāca raghunandanaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-062-007","k":7,"s":62,"v":7,"lines":[["pratijñāya tathā teṣāṃ munīnāmugratejasām"],["sa bhrātṝnsahitānsarvānuvāca raghunandanaḥ"]],"meter":"Anuṣṭubh","corrected":[["bhrāta'n","bhrātṝn"]]}
 {"uid":"VU-7-062-008","k":7,"s":62,"v":8,"lines":[["ko hantā lavaṇaṃ vīraḥ kasyāṃśaḥ sa vidhīyatām"],["bharatasya mahābāhoḥ śatrughnasya ca dhīmataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-062-009","k":7,"s":62,"v":9,"lines":[["rāghaveṇaivamuktastu bharato vākyamabravīt"],["ahamenaṃ vadhiṣyāmi mamāṃśaḥ sa vidhīyatām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-062-010","k":7,"s":62,"v":10,"lines":[["bharatasya vacaḥ śrutvā dhairyaśauryasamanvitam"],["lakṣmaṇāvarajastasthau hitvā sauvarṇamāsanam"]],"meter":"Anuṣṭubh"}
@@ -22228,7 +22228,7 @@
 {"uid":"VU-7-063-010","k":7,"s":63,"v":10,"lines":[["sambhārānabhiṣekasya ānayadhvaṃ samāhitāḥ"],["adyaiva puruṣavyāghramabhiṣekṣyāmi rāghavam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-063-011","k":7,"s":63,"v":11,"lines":[["purohitaṃ ca kākutsthaṃ naigamānṛtvijastathā"],["mantriṇaścaiva tānsarvānānayadhvaṃ mamājñayā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-063-012","k":7,"s":63,"v":12,"lines":[["rājñaḥ śāsanamājñāya tathā 'kurvanmahārathāḥ"],["abhiṣekasamārambhaṃ puraskṛtya purodhasam"],["praviṣṭā rājabhavanaṃ rājāno brāhmaṇāstathā"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-063-013","k":7,"s":63,"v":13,"lines":[["tatho 'bhiṣeko vavṛdhe śatrughnasya mahātmanaḥ"],["sampraharṣakaraḥ śrīmānrāghavasya purasya ca"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-063-013","k":7,"s":63,"v":13,"lines":[["tato 'bhiṣeko vavṛdhe śatrughnasya mahātmanaḥ"],["sampraharṣakaraḥ śrīmānrāghavasya purasya ca"]],"meter":"Anuṣṭubh","corrected":[["tatho 'bhiṣeko","tato 'bhiṣeko"]]}
 {"uid":"VU-7-063-014","k":7,"s":63,"v":14,"lines":[["abhiṣiktastu śatrughno babhau cādityasannibhaḥ"],["abhiṣiktaḥ purā skandaḥ sendrairiva marudgaṇaiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-063-015","k":7,"s":63,"v":15,"lines":[["abhiṣikte tu śatrughne rāmeṇākliṣṭakarmaṇā"],["paurāḥ pramuditāścāsanbrāhmaṇāśca bahuśrutāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-063-016","k":7,"s":63,"v":16,"lines":[["kausalyā ca sumitrā ca maṅgalaṃ kekayī tathā"],["cakrustā rājabhavane yāścānyā rājayoṣitaḥ"]],"meter":"Anuṣṭubh"}
@@ -22241,8 +22241,8 @@
 {"uid":"VU-7-063-023","k":7,"s":63,"v":23,"lines":[["tau hatvā janabhogārthaṃ kaiṭabhaṃ tu madhuṃ tathā"],["anena śaramukhyena tato lokāṃścakāra saḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-063-024","k":7,"s":63,"v":24,"lines":[["nāyaṃ mayā śaraḥ pūrvaṃ rāvaṇasya vadhārthinā"],["muktaḥ śatrughna bhūtānāṃ mahāṃstrāso bhavediti"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-063-025","k":7,"s":63,"v":25,"lines":[["yacca tasya mahacchūlaṃ tryambakeṇa mahātmanā"],["dattaṃ śatruvināśāya madhorāyudhamuttamam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-063-026","k":7,"s":63,"v":26,"lines":[["sa taṃ nikṣipya bhavane pūjyamāna punaḥ punaḥ"],["diśaḥ sarvāḥ samāsādya prāpnotyāhāramuttamam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-063-027","k":7,"s":63,"v":27,"lines":[["yadā tu yuddhamākāṅkṣan kaścidenaṃ samāhvayet"],["tadā śūlaṃ gahītvā taṃ bhasma rakṣaḥ karoti hi"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-063-026","k":7,"s":63,"v":26,"lines":[["sa taṃ nikṣipya bhavane pūjyamānaṃ punaḥ punaḥ"],["diśaḥ sarvāḥ samāsādya prāpnotyāhāramuttamam"]],"meter":"Anuṣṭubh","corrected":[["pūjyamāna punaḥ","pūjyamānaṃ punaḥ"]]}
+{"uid":"VU-7-063-027","k":7,"s":63,"v":27,"lines":[["yadā tu yuddhamākāṅkṣan kaścidenaṃ samāhvayet"],["tadā śūlaṃ gṛhītvā taṃ bhasma rakṣaḥ karoti hi"]],"meter":"Anuṣṭubh","corrected":[["gahītvā","gṛhītvā"]]}
 {"uid":"VU-7-063-028","k":7,"s":63,"v":28,"lines":[["sa tvaṃ puruṣaśārdūla tamāyudhavinākṛtam"],["apraviṣṭaṃ puraṃ pūrvaṃ dvāri tiṣṭha dhṛtāyudhaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-063-029","k":7,"s":63,"v":29,"lines":[["apraviṣṭaṃ ca bhavanaṃ yuddhāya puruṣarṣabha"],["āhvayethā mahābāho tato hantāsi rākṣasam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-063-030","k":7,"s":63,"v":30,"lines":[["anyathā kriyamāṇe tu avadhyaḥ sa bhaviṣyati"],["yadi tvevaṃ kṛte vīra vināśamupayāsyati"]],"meter":"Anuṣṭubh"}
@@ -22251,13 +22251,13 @@
 {"uid":"VU-7-064-002","k":7,"s":64,"v":2,"lines":[["imānyaśvasahasrāṇi catvāri puruṣarṣabha"],["rathānāṃ dve sahasre ca gajānāṃ śatamuttamam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-064-003","k":7,"s":64,"v":3,"lines":[["antarā paṇavīthyaśca nānāpaṇyopaśobhitāḥ"],["anugacchantu kākutsthaṃ tathaiva naṭanartakāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-064-004","k":7,"s":64,"v":4,"lines":[["hiraṇyasya suvarṇasya niyutaṃ puruṣarṣabha"],["ādāya gaccha śatrughna paryāptadhanavāhanaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-064-005","k":7,"s":64,"v":5,"lines":[["balaṃ ca subhṛtaṃ vīra hṛṣṭapuṣṭamanuddhatam"],["sambhāṣāsampradānena rañjayasva nagettama"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-064-005","k":7,"s":64,"v":5,"lines":[["balaṃ ca subhṛtaṃ vīra hṛṣṭapuṣṭamanuddhatam"],["sambhāṣāsampradānena rañjayasva narottama"]],"meter":"Anuṣṭubh","corrected":[["nagettama","narottama"]]}
 {"uid":"VU-7-064-006","k":7,"s":64,"v":6,"lines":[["na hyarthāstatra tiṣṭhanti na dārā na ca bāndhavāḥ"],["suprīto bhṛtyavargaśca yatra tiṣṭhasi rāghava"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-064-007","k":7,"s":64,"v":7,"lines":[["tato hṛṣṭajanākīrṇāṃ prasthāpya mahatīṃ camūm"],["eka eva dhanuṣpāṇirgaccha tvaṃ madhuno vanam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-064-008","k":7,"s":64,"v":8,"lines":[["yathā tvāṃ na prajānāti gacchantaṃ yuddhakāṅkṣiṇam"],["lavaṇastu madhoḥ putrastathā gaccheraśaṅkitam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-064-009","k":7,"s":64,"v":9,"lines":[["na tasya mūtyuranyo 'sti kaściddhi puruṣarṣabha"],["darśanaṃ yo 'bhigaccheta sa vadhyo lavaṇena hi"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-064-010","k":7,"s":64,"v":10,"lines":[["sa hi grīṣmo 'payāte tu varṣārātra upāgate"],["hanyāstvaṃ lavaṇaṃ saumya sahi kālo 'sya durmateḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-064-011","k":7,"s":64,"v":11,"lines":[["maharṣīṃstu puratkṛtya prayāntu tava saunikāḥ"],["yathā grīṣmāvaśeṣeṇa tareyurjāhnavījalam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-064-009","k":7,"s":64,"v":9,"lines":[["na tasya mṛtyuranyo 'sti kaściddhi puruṣarṣabha"],["darśanaṃ yo 'bhigaccheta sa vadhyo lavaṇena hi"]],"meter":"Anuṣṭubh","corrected":[["mūtyuranyo","mṛtyuranyo"]]}
+{"uid":"VU-7-064-010","k":7,"s":64,"v":10,"lines":[["sa hi grīṣme 'payāte tu varṣārātra upāgate"],["hanyāstvaṃ lavaṇaṃ saumya sa hi kālo 'sya durmateḥ"]],"meter":"Anuṣṭubh","corrected":[["grīṣmo 'payāte","grīṣme 'payāte"],["sahi kālo","sa hi kālo"]]}
+{"uid":"VU-7-064-011","k":7,"s":64,"v":11,"lines":[["maharṣīṃstu puraskṛtya prayāntu tava sainikāḥ"],["yathā grīṣmāvaśeṣeṇa tareyurjāhnavījalam"]],"meter":"Anuṣṭubh","corrected":[["puratkṛtya","puraskṛtya"],["saunikāḥ","sainikāḥ"]]}
 {"uid":"VU-7-064-012","k":7,"s":64,"v":12,"lines":[["tatra sthāpya balaṃ sarvaṃ nadītīre samāhitaḥ"],["agrato dhanuṣā sārdhaṃ gaccha tvaṃ laghuvikramaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-064-013","k":7,"s":64,"v":13,"lines":[["evamuktastu rāmeṇa śatrughnastānmahābalān"],["senāmukhyānsamānīya tato vākyamuvāca ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-064-014","k":7,"s":64,"v":14,"lines":[["ete vo gaṇitā vāsā yatra tatra nivatsyatha"],["sthātavyaṃ cāvirodhena yathā bādhā na kasyacit"]],"meter":"Anuṣṭubh"}
@@ -22270,7 +22270,7 @@
 {"uid":"VU-7-065-003","k":7,"s":65,"v":3,"lines":[["so 'bhivādya mahātmānaṃ vālmīkiṃ munisattamam"],["kṛtāñjaliratho bhūtvā vākyametaduvāca ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-004","k":7,"s":65,"v":4,"lines":[["bhagavanvastumicchāmi guroḥ kṛtyādihāgataḥ"],["śvaḥ prabhāte gamiṣyāmi pratīcīṃ vāruṇīṃ diśam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-005","k":7,"s":65,"v":5,"lines":[["śatrughnasya vacaḥ śrutvā prahasya munipuṅgavaḥ"],["pratyuvāca mahātmānaṃ svāgataṃ te mahāyaśaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-065-006","k":7,"s":65,"v":6,"lines":[["svamāśramamidaṃ saumya rāghavāṇāṃ kulasya hi"],["āsanaṃ pādyamardhyaṃ ca nirviśaṅkaḥ pratīccha me"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-065-006","k":7,"s":65,"v":6,"lines":[["svamāśramamidaṃ saumya rāghavāṇāṃ kulasya hi"],["āsanaṃ pādyamarghyaṃ ca nirviśaṅkaḥ pratīccha me"]],"meter":"Anuṣṭubh","corrected":[["pādyamardhyaṃ","pādyamarghyaṃ"]]}
 {"uid":"VU-7-065-007","k":7,"s":65,"v":7,"lines":[["pratigṛhya tadā pūjāṃ phalamūlaṃ ca bhojanam"],["bhakṣayāmāsa kākutsthastṛptiṃ ca paramāṃ gataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-008","k":7,"s":65,"v":8,"lines":[["sa bhuktvā phalamūlaṃ ca maharṣiṃ tamuvāca ha"],["iyaṃ yajñavibhūtiste kasyāśramasamīpataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-009","k":7,"s":65,"v":9,"lines":[["tattasya bhāṣitaṃ śrutvā vālmīkirvākyamabravīt"],["śatrughna śṛṇu yasyedaṃ babhūvāyatanaṃ purā"]],"meter":"Anuṣṭubh"}
@@ -22278,10 +22278,10 @@
 {"uid":"VU-7-065-011","k":7,"s":65,"v":11,"lines":[["sa bāla eva saudāso mṛgayāmupacakrame"],["cañcūryamāṇaṃ dadṛśe sa śūro rākṣasadvayam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-012","k":7,"s":65,"v":12,"lines":[["śārdūlarūpiṇau ghorau mṛgānbahusahasraśaḥ"],["bhakṣamāṇāvasantuṣṭau paryāptiṃ naiva jagmatuḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-013","k":7,"s":65,"v":13,"lines":[["sa tu tau rākṣasau dṛṣṭvā nirmṛgaṃ ca vanaṃ kṛtam"],["krodhena mahatā ' 'viṣṭo jaghānaikaṃ maheṣuṇā"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-065-014","k":7,"s":65,"v":14,"lines":[["vinipātya tamekaṃ tu saudāsaḥ puruṣarṣabhaḥ"],["vijvaro vigatāmārṣo hataṃ rakṣo hyudaikṣata"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-065-015","k":7,"s":65,"v":15,"lines":[["nirīkṣamāṇaṃ taṃ dṛṣṭvā sahāyaṃ tasya rakṣasaḥ"],["santāpamakarodghoraṃ saudāsaṃ cedamabravīt"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-065-014","k":7,"s":65,"v":14,"lines":[["vinipātya tamekaṃ tu saudāsaḥ puruṣarṣabhaḥ"],["vijvaro vigatāmarṣo hataṃ rakṣo hyudaikṣata"]],"meter":"Anuṣṭubh","corrected":[["vigatāmārṣo","vigatāmarṣo"]]}
+{"uid":"VU-7-065-015","k":7,"s":65,"v":15,"lines":[["nirīkṣamāṇaṃ taṃ dṛṣṭvā sahāyas tasya rakṣasaḥ"],["santāpamakarodghoraṃ saudāsaṃ cedamabravīt"]],"meter":"Anuṣṭubh","corrected":[["sahāyaṃ tasya","sahāyas tasya"]]}
 {"uid":"VU-7-065-016","k":7,"s":65,"v":16,"lines":[["yasmādanaparādhaṃ tvaṃ sahāyaṃ mama jaghnivān"],["tasmāttavāpi pāpiṣṭha pradāsyāmi pratikriyām"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-065-017","k":7,"s":65,"v":17,"lines":[["evamuktvā tu tadrākṣastatraivāntaradhīyata"],["kālaparyāyayogena rājā mitrasaho 'bhavat"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-065-017","k":7,"s":65,"v":17,"lines":[["evamuktvā tu tadrakṣastatraivāntaradhīyata"],["kālaparyāyayogena rājā mitrasaho 'bhavat"]],"meter":"Anuṣṭubh","corrected":[["tadrākṣas","tadrakṣas"]]}
 {"uid":"VU-7-065-018","k":7,"s":65,"v":18,"lines":[["rājāpi yajate yajñamasyāśramasamīpataḥ"],["aśvamedhaṃ mahāyajñaṃ taṃ vasiṣṭho 'bhyapālayat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-019","k":7,"s":65,"v":19,"lines":[["tatra yajño mahānāsīdbahuvarṣagaṇāyutaḥ"],["samṛddhaḥ parayā lakṣmyā devayajñasamo 'bhavat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-020","k":7,"s":65,"v":20,"lines":[["athāvasāne yajñasya pūrvavairamanusmaran"],["vasiṣṭharūpī rājānamiti hovāca rākṣasaḥ"]],"meter":"Anuṣṭubh"}
@@ -22300,7 +22300,7 @@
 {"uid":"VU-7-065-033","k":7,"s":65,"v":33,"lines":[["sa rājā saha patnyā vai praṇipatya muhurmuhuḥ"],["punarvasiṣṭhaṃ provāca yaduktaṃ brahmarūpiṇā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-034","k":7,"s":65,"v":34,"lines":[["tacchrutvā pārthivendrasya rakṣasā vikṛtaṃ ca tat"],["punaḥ provāca rājānaṃ vasiṣṭhaḥ puruṣarṣabham"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-035","k":7,"s":65,"v":35,"lines":[["mayā roṣaparītena yadidaṃ vyāhṛtaṃ vacaḥ"],["naitacchakyaṃ vṛthā kartuṃ pradāsyāmi ca te varam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-065-036","k":7,"s":65,"v":36,"lines":[["kālo dvādaśa varṣāṇi śāpasyānto bhaviṣyati"],["matprāsādācca rājendra vyatītaṃ na smariṣyasi"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-065-036","k":7,"s":65,"v":36,"lines":[["kālo dvādaśa varṣāṇi śāpasyānto bhaviṣyati"],["matprasādācca rājendra vyatītaṃ na smariṣyasi"]],"meter":"Anuṣṭubh","corrected":[["matprāsādācca","matprasādācca"]]}
 {"uid":"VU-7-065-037","k":7,"s":65,"v":37,"lines":[["evaṃ sa rājā taṃ śāpamupabhujyārisūdanaḥ"],["pratilebhe punā rājyaṃ prajāścaivānvapālayat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-038","k":7,"s":65,"v":38,"lines":[["tasya kalmāṣapādasya yajñasyāyatanaṃ śubham"],["āśramasya samīpe 'sya yanmāṃ pṛcchasi rāghava"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-065-039","k":7,"s":65,"v":39,"lines":[["tasya tāṃ pārthivendrasya kathāṃ śrutvā sudāruṇām"],["viveśa parṇaśālāyāṃ maharṣimabhivādya ca"]],"meter":"Anuṣṭubh"}
@@ -22316,7 +22316,7 @@
 {"uid":"VU-7-066-010","k":7,"s":66,"v":10,"lines":[["tāṃ rakṣāṃ jagṛhustāśca munihastātsamāhitāḥ"],["akurvaṃśca tato rakṣāṃ tayorvigatakalmaṣāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-066-011","k":7,"s":66,"v":11,"lines":[["tathā tāṃ kriyamāṇāṃ ca vṛddhābhirjanma nāma ca"],["saṅkīrtanaṃ ca rāmasya sītāyāḥ prasavau śubhau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-066-012","k":7,"s":66,"v":12,"lines":[["ardharātre tu śatrughnaḥ śuśrāva sumahatpriyam"],["parṇaśālāṃ tato gatvā mātardiṣṭyeti cābravīt"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-066-013","k":7,"s":66,"v":13,"lines":[["tathā tasya prahṛṣṭasya śatrughnasya mahātmanaḥ"],["vyatītā vārṣikī rātriḥ śrāvaṇī laghuvikramaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-066-013","k":7,"s":66,"v":13,"lines":[["tathā tasya prahṛṣṭasya śatrughnasya mahātmanaḥ"],["vyatītā vārṣikī rātriḥ śrāvaṇī laghuvikramā"]],"meter":"Anuṣṭubh","corrected":[["laghuvikramaḥ","laghuvikramā"]]}
 {"uid":"VU-7-066-014","k":7,"s":66,"v":14,"lines":[["prabhāte sumahāvīryaḥ kṛtvā paurvāhṇikīṃ kriyām"],["muniṃ prāñjalirāmantrya yayau paścānmukhaḥ punaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-066-015","k":7,"s":66,"v":15,"lines":[["sa gatvā yamunātīraṃ saptarātroṣitaḥ pathi"],["ṛṣīṇāṃ puṇyakīrtīnāmāśrame vāsamabhyayāt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-066-016","k":7,"s":66,"v":16,"lines":[["sa tatra munibhiḥ sārdhaṃ bhārgavapramukhairnṛpaḥ"],["kathābhirabhirūpābhirvāsaṃ cakre mahāyaśāḥ"]],"meter":"Anuṣṭubh"}
@@ -22324,7 +22324,7 @@
 {"uid":"VU-7-067-001","k":7,"s":67,"v":1,"lines":[["atha rātryāṃ pravṛttāyāṃ śatrughno bhṛgunandanam"],["papraccha cyavanaṃ vipraṃ lavaṇasya yathā balam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-067-002","k":7,"s":67,"v":2,"lines":[["śūlasya ca balaṃ brahmanke ca pūrvaṃ vināśitāḥ"],["anena śūlamukhyena dvandvayuddhamupāgatāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-067-003","k":7,"s":67,"v":3,"lines":[["tasya tadvacanaṃ śrutvā śatrughnasya mahātmanaḥ"],["pratyuvāca mahātejāścyavano raghunandanam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-067-004","k":7,"s":67,"v":4,"lines":[["asaṅkhyeyāni karmāṇi yānyasya raghunandana"],["ikṣvākuvaṃśaprabhave yadvṛttaṃ tacchṛṇaṣva me"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-067-004","k":7,"s":67,"v":4,"lines":[["asaṅkhyeyāni karmāṇi yānyasya raghunandana"],["ikṣvākuvaṃśaprabhave yadvṛttaṃ tacchṛṇuṣva me"]],"meter":"Anuṣṭubh","corrected":[["tacchṛṇaṣva","tacchṛṇuṣva"]]}
 {"uid":"VU-7-067-005","k":7,"s":67,"v":5,"lines":[["ayodhyāyāṃ purā rājā yuvanāśvasuto balī"],["māndhāteti sa vikhyātastriṣu lokeṣu vīryavān"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-067-006","k":7,"s":67,"v":6,"lines":[["sa kṛtvā pṛthivīṃ kṛtsnāṃ śāsane pṛthivīpatiḥ"],["suralokamito jetumudyogamakaronnṛpaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-067-007","k":7,"s":67,"v":7,"lines":[["indrasya ca bhayaṃ tīvraṃ surāṇāṃ ca mahātmanām"],["māndhātari kṛtodyoge devalokajigīṣayā"]],"meter":"Anuṣṭubh"}
@@ -22363,11 +22363,11 @@
 {"uid":"VU-7-068-014","k":7,"s":68,"v":14,"lines":[["mama mātṛṣvasurbhrātā rāvaṇo rākṣasādhipaḥ"],["hato rāmeṇa durbuddhe strīhetoḥ puruṣādhama"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-068-015","k":7,"s":68,"v":15,"lines":[["tacca sarvaṃ mayā kṣāntaṃ rāvaṇasya kulakṣayam"],["avajñāṃ purataḥ kṛtvā mayā yūyaṃ viśeṣataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-068-016","k":7,"s":68,"v":16,"lines":[["nihatāśca hi me sarve paribhūtāstṛṇaṃ yathā"],["bhūtāścaiva bhaviṣyāśca yūyaṃ ca puruṣādhamāḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-068-017","k":7,"s":68,"v":17,"lines":[["tasya te yuddhakāmasya yuddhaṃ dāsyāmi durmate"],["tiṣṭhaṃ tvaṃ ca muhūrtaṃ tu yāvadāyudhamānaye"],["īpsitaṃ yādṛśaṃ tubhyaṃ sajjaye yāvadāyudham"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-068-017","k":7,"s":68,"v":17,"lines":[["tasya te yuddhakāmasya yuddhaṃ dāsyāmi durmate"],["tiṣṭha tvaṃ ca muhūrtaṃ tu yāvadāyudhamānaye"],["īpsitaṃ yādṛśaṃ tubhyaṃ sajjaye yāvadāyudham"]],"meter":"Anuṣṭubh","corrected":[["tiṣṭhaṃ tvaṃ","tiṣṭha tvaṃ"]]}
 {"uid":"VU-7-068-018","k":7,"s":68,"v":18,"lines":[["tamuvācāśu śatrughnaḥ kva me jīvangamiṣyasi"],["śatruryadṛcchayā dṛṣṭo na moktavyaḥ kṛtātmanā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-068-019","k":7,"s":68,"v":19,"lines":[["yo hi viklavayā buddhyā prasaraṃ śatrave dadau"],["sa hato mandabuddhitvādyathā kāpuruṣastathā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-068-020","k":7,"s":68,"v":20,"lines":[["tasmātsudṛṣṭaṃ kuru jīvalokaṃ śaraiḥ śitaistvāṃ vividhairnayāmi"],["yamasya gehābhimukhaṃ hi pāpaṃ ripuṃ trilokasya ca rāghavasya"]],"meter":"Upajāti"}
-{"uid":"VU-7-069-001","k":7,"s":69,"v":1,"lines":[["tacchrutvā bhāṣitaṃ tasya śatrughnasya mahātmanaḥ"],["krodhāmāhārayattīvraṃ tiṣṭha tiṣṭheti cābravīt"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-069-001","k":7,"s":69,"v":1,"lines":[["tacchrutvā bhāṣitaṃ tasya śatrughnasya mahātmanaḥ"],["krodhamāhārayattīvraṃ tiṣṭha tiṣṭheti cābravīt"]],"meter":"Anuṣṭubh","corrected":[["krodhāmāhārayattīvraṃ","krodhamāhārayattīvraṃ"]]}
 {"uid":"VU-7-069-002","k":7,"s":69,"v":2,"lines":[["pāṇau pāṇiṃ viniṣpiṣya dantānkaṭakaṭāyya ca"],["lavaṇo raghuśārdūlamāhvayāmāsa cāsakṛt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-069-003","k":7,"s":69,"v":3,"lines":[["taṃ bruvāṇaṃ tathā vākyaṃ lavaṇaṃ ghoradarśanam"],["śatrughno devaśatrughna idaṃ vacanamabravīt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-069-004","k":7,"s":69,"v":4,"lines":[["na śatrughnastathā jāto yathā 'nye nirjitāstvayā"],["tadadya bāṇābhihato vraja tvaṃ yamasādanam"]],"meter":"Anuṣṭubh"}
@@ -22394,11 +22394,11 @@
 {"uid":"VU-7-069-025","k":7,"s":69,"v":25,"lines":[["vadhāya lavaṇasyājau śaraḥ śatrughnadhāritaḥ"],["tejasā tasya sammūḍhāḥ sarve smaḥ surasattamāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-069-026","k":7,"s":69,"v":26,"lines":[["eṣa pūrvasya devasya lokakartuḥ sanātanaḥ"],["śarastejomayo vatsā yena vai bhayamāgatam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-069-027","k":7,"s":69,"v":27,"lines":[["eṣa vai kaiṭabhasyārthe madhunaśca mahāśaraḥ"],["sṛṣṭo mahātmanā tena vadhārthe daityayostayoḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-069-028","k":7,"s":69,"v":28,"lines":[["eka eva prajānāti viṣṇustejomayaṃ śaram"],["eṣā eva tanuḥ pūrvā viṣṇostasya mahātmanaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-069-028","k":7,"s":69,"v":28,"lines":[["eka eva prajānāti viṣṇustejomayaṃ śaram"],["eṣā caiva tanuḥ pūrvā viṣṇostasya mahātmanaḥ"]],"meter":"Anuṣṭubh","corrected":[["eṣā eva tanuḥ","eṣā caiva tanuḥ"]]}
 {"uid":"VU-7-069-029","k":7,"s":69,"v":29,"lines":[["ito gacchata paśyadhvaṃ vadhyamānaṃ mahātmanā"],["rāmānujena vīreṇa lavaṇaṃ rākṣasottamam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-069-030","k":7,"s":69,"v":30,"lines":[["tasya te devadevasya niśamya vacanaṃ surāḥ"],["ājagmuryatra yudhyete śatrughnalavaṇāvubhau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-069-031","k":7,"s":69,"v":31,"lines":[["taṃ śaraṃ divyasaṅkāśaṃ śatrughnakaradhāritam"],["dadṛśuḥ sarvabhūtāni yugāntāgnimivotthitam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-069-032","k":7,"s":69,"v":32,"lines":[["akāśamāvṛtaṃ dṛṣṭvā devairhi raghunandanaḥ"],["siṃhanādaṃ bhṛśaṃ kṛtvā dadarśa lakṣaṇaṃ punaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-069-032","k":7,"s":69,"v":32,"lines":[["ākāśamāvṛtaṃ dṛṣṭvā devairhi raghunandanaḥ"],["siṃhanādaṃ bhṛśaṃ kṛtvā dadarśa lavaṇaṃ punaḥ"]],"meter":"Anuṣṭubh","corrected":[["akāśamāvṛtaṃ","ākāśamāvṛtaṃ"],["dadarśa lakṣaṇaṃ punaḥ","dadarśa lavaṇaṃ punaḥ"]]}
 {"uid":"VU-7-069-033","k":7,"s":69,"v":33,"lines":[["āhūtaśca punastena śatrughnena mahātmanā"],["lavaṇaḥ krodhasaṃyukto yuddhāya samupasthitaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-069-034","k":7,"s":69,"v":34,"lines":[["ākarṇātsa vikṛṣyātha taddhanurdhanvināṃ varaḥ"],["taṃ mumoca mahābāṇaṃ lavaṇasya mahorasi"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-069-035","k":7,"s":69,"v":35,"lines":[["urastasya vidāryāśu praviveśa rasātalam"]],"meter":"Anuṣṭubh"}
@@ -22411,11 +22411,11 @@
 {"uid":"VU-7-070-002","k":7,"s":70,"v":2,"lines":[["diṣṭyā te vijayo vatsa diṣṭyā lavaṇarākṣasaḥ"],["hataḥ puruṣaśārdūla varaṃ varaya suvrata"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-070-003","k":7,"s":70,"v":3,"lines":[["varadāstu mahābāho sarva eva samāgatāḥ"],["vijayākāṅkṣiṇastubhyamamoghaṃ darśanaṃ hi naḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-070-004","k":7,"s":70,"v":4,"lines":[["devānāṃ bhāṣitaṃ śrutvā śūro mūrdhni kṛtāñjaliḥ"],["pratyuvāca mahābāhuḥ śatrughnaḥ prayatātmavān"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-070-005","k":7,"s":70,"v":5,"lines":[["iyaṃ madhupurī rasyā madhurā devanirmitā"],["niveśaṃ prāpnuyācchīghrameṣa me 'stu varaḥ paraḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-070-005","k":7,"s":70,"v":5,"lines":[["iyaṃ madhupurī ramyā madhurā devanirmitā"],["niveśaṃ prāpnuyācchīghrameṣa me 'stu varaḥ paraḥ"]],"meter":"Anuṣṭubh","corrected":[["rasyā","ramyā"]]}
 {"uid":"VU-7-070-006","k":7,"s":70,"v":6,"lines":[["taṃ devāḥ prītamanaso bāḍhamityeva rāghavam"],["bhaviṣyati purī ramyā śūrasenā na saṃśayaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-070-007","k":7,"s":70,"v":7,"lines":[["te tathoktvā mahātmāno divamāruruhustadā"],["śatrughno 'pi mahātejāstāṃ senāṃ samupānayat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-070-008","k":7,"s":70,"v":8,"lines":[["sā senā śīghramāgacchacchrutvā śatrughnaśāsanam"],["niveśanaṃ ca śatrughnaḥ śrāvaṇena samārabhat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-070-009","k":7,"s":70,"v":9,"lines":[["sā purā divyasaṅkāśā varṣe dvādaśame śubhe"],["niviṣṭā śūrasenānāṃ viṣayaścākutobhayaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-070-009","k":7,"s":70,"v":9,"lines":[["sā purī divyasaṅkāśā varṣe dvādaśame śubhe"],["niviṣṭā śūrasenānāṃ viṣayaścākutobhayaḥ"]],"meter":"Anuṣṭubh","corrected":[["sā purā","sā purī"]]}
 {"uid":"VU-7-070-010","k":7,"s":70,"v":10,"lines":[["kṣetrāṇi sasyayuktāni kāle varṣati vāsavaḥ"],["arogavīrapuruṣā śatrughnabhujapālitā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-070-011","k":7,"s":70,"v":11,"lines":[["ardhacandrapratīkāśā yamunātīraśobhitā"],["śobhitā gṛhamukhyaiśca catvarāpaṇavīthikaiḥ"],["cāturvarṇyasamāyuktā nānāvāṇijyaśobhitā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-070-012","k":7,"s":70,"v":12,"lines":[["yacca tena purā śubhraṃ lavaṇena kṛtaṃ mahat"],["tacchobhayati śatrughno nānāvarṇopaśobhitām"]],"meter":"Anuṣṭubh"}
@@ -22424,10 +22424,10 @@
 {"uid":"VU-7-070-015","k":7,"s":70,"v":15,"lines":[["tāṃ samṛddhāṃ samṛddhārthaḥ śatrughno bharatānujaḥ"],["nirīkṣya paramaprītaḥ paraṃ harṣamupāgamat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-070-016","k":7,"s":70,"v":16,"lines":[["tasya buddhiḥ samutpannā niveśya madhurāṃ purīm"],["rāmapādau nirīkṣe 'haṃ varṣe dvādaśa āgate"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-070-017","k":7,"s":70,"v":17,"lines":[["tataḥ sa tāmamarapuropamāṃ purīṃ niveśya vai vividhajanābhisaṃvṛtām"],["narādhipo raghupatipādadarśane dadhe matiṃ raghukulavaṃśavardhanaḥ"]],"meter":null}
-{"uid":"VU-7-071-001","k":7,"s":71,"v":1,"lines":[["tato dvādaśame varṣe śatraghno rāmapālitām"],["ayodhyāṃ cakame gantumalpabhṛtyabalānugaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-071-001","k":7,"s":71,"v":1,"lines":[["tato dvādaśame varṣe śatrughno rāmapālitām"],["ayodhyāṃ cakame gantumalpabhṛtyabalānugaḥ"]],"meter":"Anuṣṭubh","corrected":[["śatraghno","śatrughno"]]}
 {"uid":"VU-7-071-002","k":7,"s":71,"v":2,"lines":[["tato mantripurogāṃśca balamukhyānnivartya ca"],["jagāma hayamukhyaiśca rathānāṃ ca śatena saḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-003","k":7,"s":71,"v":3,"lines":[["sa gatvā gaṇitānvāsānsaptāṣṭau raghunandanaḥ"],["vālmīkyāśramamāgatya vāsaṃ cakre mahāyaśāḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-071-004","k":7,"s":71,"v":4,"lines":[["so 'bhivādya tataḥ pādau vālmīkeḥ puruṣarṣabhaḥ"],["pādyamardhyaṃ tathātithyaṃ jagrāha munihastataḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-071-004","k":7,"s":71,"v":4,"lines":[["so 'bhivādya tataḥ pādau vālmīkeḥ puruṣarṣabhaḥ"],["pādyamarghyaṃ tathātithyaṃ jagrāha munihastataḥ"]],"meter":"Anuṣṭubh","corrected":[["pādyamardhyaṃ","pādyamarghyaṃ"]]}
 {"uid":"VU-7-071-005","k":7,"s":71,"v":5,"lines":[["bahurūpāḥ sumadhurāḥ kathāstatra sahasraśaḥ"],["kathayāmāsa sa muniḥ śatrughnāya mahātmane"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-006","k":7,"s":71,"v":6,"lines":[["uvāca ca munirvākyaṃ lavaṇasya vadhāśritam"],["suduṣkaraṃ kṛtaṃ karma lavaṇaṃ nighnatā tvayā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-007","k":7,"s":71,"v":7,"lines":[["bahavaḥ pārthivāḥ saumya hatāḥ sabalavāhanāḥ"],["lavaṇena mahābāho yudhyamānā mahābalāḥ"]],"meter":"Anuṣṭubh"}
@@ -22437,13 +22437,13 @@
 {"uid":"VU-7-071-011","k":7,"s":71,"v":11,"lines":[["tacca yuddhaṃ mayā dṛṣṭaṃ yathāvatpuruṣarṣabha"],["sabhāyāṃ vāsavasyātha upaviṣṭena rāghava"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-012","k":7,"s":71,"v":12,"lines":[["mamāpi paramā prītirhṛdi śatrughna vartate"],["upāghrāsyāmi te mūrdhni snehasyaiṣā parā gatiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-013","k":7,"s":71,"v":13,"lines":[["ityuktvā mūrdhni śatrughnamupāghrāya mahāmuniḥ"],["ātithyamakarottasya ye ca tasya padānugāḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-071-014","k":7,"s":71,"v":14,"lines":[["sa bhuktavānnaraśreṣṭho gītamādhuryamuttamam"],["śuśrāva rāmacaritaṃ tasminkāle yathākṛmam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-071-014","k":7,"s":71,"v":14,"lines":[["sa bhuktavānnaraśreṣṭho gītamādhuryamuttamam"],["śuśrāva rāmacaritaṃ tasminkāle yathākramam"]],"meter":"Anuṣṭubh","corrected":[["yathākṛmam","yathākramam"]]}
 {"uid":"VU-7-071-015","k":7,"s":71,"v":15,"lines":[["tantrīlayasamāyuktaṃ tristhānakaraṇānvitam"],["saṃskṛtaṃ lakṣaṇopetaṃ samatālasamanvitam"],["śuśrāva rāmacaritaṃ tasminkāle purā kṛtam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-016","k":7,"s":71,"v":16,"lines":[["tānyakṣarāṇi satyāni yathāvṛttāni pūrvaśaḥ"],["śrutvā puruṣaśārdūlo visañjño bāṣpalocanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-017","k":7,"s":71,"v":17,"lines":[["sa muhūrtamivāsañjño viniḥśvasya muhurmuhuḥ"],["tasmin gīte yathāvṛttaṃ vartamānamivāśṛṇot"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-018","k":7,"s":71,"v":18,"lines":[["padānugāśca ye rājñastāṃ śrutvā gītisampadam"],["avāṅmukhāśca dīnāśca hyāścaryamiti cābruvan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-019","k":7,"s":71,"v":19,"lines":[["parasparaṃ ca ye tatra sainikāḥ sambabhāṣire"],["kimidaṃ kva ca vartāmaḥ kimetatsvapnadarśanam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-071-020","k":7,"s":71,"v":20,"lines":[["artho yo naḥ purā dṛṣṭastamāśramapade punaḥ"],["śṛṇumaḥ kimidaṃ svapno gītabandhaṃ śriyo bhavet"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-071-020","k":7,"s":71,"v":20,"lines":[["artho yo naḥ purā dṛṣṭastamāśramapade punaḥ"],["śṛṇumaḥ kimidaṃ svapno gītabandhāśrayo bhavet"]],"meter":"Anuṣṭubh","corrected":[["gītabandhaṃ śriyo","gītabandhāśrayo"]]}
 {"uid":"VU-7-071-021","k":7,"s":71,"v":21,"lines":[["vismayaṃ te paraṃ gatvā śatrughnamidamabruvan"],["sādhu pṛccha naraśreṣṭha vālmīkiṃ munipuṅgavam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-022","k":7,"s":71,"v":22,"lines":[["śatrughnastvabravītsarvānkautūhalasamanvitān"],["sainikā na kṣamo 'smākaṃ paripraṣṭumihedṛśaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-071-023","k":7,"s":71,"v":23,"lines":[["āścaryāṇi bahūnīha bhavantyasyāśrame muneḥ"],["na tu kautūhalādyuktamanveṣṭuṃ taṃ mahāmunim"]],"meter":"Anuṣṭubh"}
@@ -22513,12 +22513,12 @@
 {"uid":"VU-7-074-023","k":7,"s":74,"v":23,"lines":[["tataḥ pādamadharmassa dvitīyamavatārayat"],["tato dvāparasañjñā 'sya yugasya samajāyata"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-074-024","k":7,"s":74,"v":24,"lines":[["tasmindvāparasañjñe tu vartamāne yugakṣaye"],["adharmaścānṛtaṃ caiva vavṛdhe puruṣarṣabha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-074-025","k":7,"s":74,"v":25,"lines":[["tasmindvāparasaṅkhyāte tapo vaiśyānsamāviśat"],["tribhyo yugebhyastrīnvarṇānkramādvai tapa āviśat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-074-026","k":7,"s":74,"v":26,"lines":[["tribhyo yugebhyastrīnvarṇāndharmaśca pariniṣṭhitaḥ"],["na śuddho labhate dharmaṃ yugatastu nararṣabha"],["hīnavarṇo nṛpaśreṣṭha tapyate sumahattapaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-074-026","k":7,"s":74,"v":26,"lines":[["tribhyo yugebhyastrīnvarṇāndharmaśca pariniṣṭhitaḥ"],["na śūdro labhate dharmaṃ yugatastu nararṣabha"],["hīnavarṇo nṛpaśreṣṭha tapyate sumahattapaḥ"]],"meter":"Anuṣṭubh","corrected":[["śuddho","śūdro"]]}
 {"uid":"VU-7-074-027","k":7,"s":74,"v":27,"lines":[["bhaviṣyacchūdrayonyāṃ vai tapaścaryā kalau yuge"],["adharmaḥ paramo rājandvāpare śūdrajanmanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-074-028","k":7,"s":74,"v":28,"lines":[["sa vai viṣayaparyante tava rājanmahātapāḥ"],["adya tapyati durbuddhistena bālavadho hyayam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-074-029","k":7,"s":74,"v":29,"lines":[["yo hyadharmamakāryaṃ vā viṣaye pārthivasya tu"],["karoti cāśrīmūlaṃ tatpure vā durmatirnaraḥ"],["kṣipraṃ ca narakaṃ yāti sa ca rājā na saṃśayaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-074-030","k":7,"s":74,"v":30,"lines":[["adhītasya ca taptasya karmaṇaḥ sukṛtasya ca"],["ṣaṣṭhaṃ bhajati bhāgaṃ tu prajā dharmeṇa pālayan"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-074-031","k":7,"s":74,"v":31,"lines":[["ṣaṅbhāgasya na bhoktā 'sau rakṣate na prajāḥ katham"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-074-031","k":7,"s":74,"v":31,"lines":[["ṣaḍbhāgasya na bhoktā 'sau rakṣate na prajāḥ katham"]],"meter":"Anuṣṭubh","corrected":[["ṣaṅbhāgasya","ṣaḍbhāgasya"]]}
 {"uid":"VU-7-074-032","k":7,"s":74,"v":32,"lines":[["sa tvaṃ puruṣaśārdūla mārgasva viṣayaṃ svakam"],["duṣkṛtaṃ yatra paśyethāstatra yatnaṃ samācara"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-074-033","k":7,"s":74,"v":33,"lines":[["evaṃ ceddharmavṛddhiśca nṛṇāṃ cāyurvivardhanam"],["bhaviṣyati naraśreṣṭha bālasyāsya ca jīvitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-075-001","k":7,"s":75,"v":1,"lines":[["nāradasya tu tadvākyaṃ śrutvā 'mṛtamayaṃ tadā"],["praharṣamatulaṃ lebhe lakṣmaṇaṃ cedamabravīt"]],"meter":"Anuṣṭubh"}
@@ -22541,7 +22541,7 @@
 {"uid":"VU-7-075-018","k":7,"s":75,"v":18,"lines":[["brāhmaṇo vā 'si bhadraṃ te kṣatriyo vā 'si durjayaḥ"],["vaiśyastṛtīyavarṇo vā śūdro vā satyavāgbhava"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-075-019","k":7,"s":75,"v":19,"lines":[["ityevamuktaḥ sa narādhipena hyavākchirā dāśarathāya tasmai"],["uvāca jātiṃ nṛpapuṅgavāya yatkāraṇe caiva tapaḥprayatnaḥ"]],"meter":"Upajāti"}
 {"uid":"VU-7-076-001","k":7,"s":76,"v":1,"lines":[["tasya tadvacanaṃ śrutvā rāmasyākliṣṭakarmaṇaḥ"],["avākchirāstathābhūtvā vākyametaduvāca ha"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-076-002","k":7,"s":76,"v":2,"lines":[["śūdrayonyāṃ prasūto 'smi śambūko nāma nāmataḥ"],["devatvaṃ pārthaye rāma saśarīro mahāyaśaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-076-002","k":7,"s":76,"v":2,"lines":[["śūdrayonyāṃ prasūto 'smi śambūko nāma nāmataḥ"],["devatvaṃ prārthaye rāma saśarīro mahāyaśaḥ"]],"meter":"Anuṣṭubh","corrected":[["pārthaye","prārthaye"]]}
 {"uid":"VU-7-076-003","k":7,"s":76,"v":3,"lines":[["na mithyā 'haṃ vade rāma devalokajigīṣayā"],["śūdraṃ māṃ viddhi kākutstha tapa ugraṃ samāsthitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-076-004","k":7,"s":76,"v":4,"lines":[["bhāṣatastasya śūdrasya khaḍgaṃ suruciraprabham"],["niṣkṛṣya kośādvimalaṃ śiraściccheda rāghavaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-076-005","k":7,"s":76,"v":5,"lines":[["tasmiñchūdre hate devāḥ sendrāḥ sāgnipurogamāḥ"],["sādhu sādhviti kākutsthaṃ praśaśaṃsurmuhurmuhuḥ"]],"meter":"Anuṣṭubh"}
@@ -22549,10 +22549,10 @@
 {"uid":"VU-7-076-007","k":7,"s":76,"v":7,"lines":[["suprītāścābruvanrāmaṃ devāḥ satyaparākramam"],["surakāryamidaṃ saumya sukṛtaṃ te mahāmate"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-076-008","k":7,"s":76,"v":8,"lines":[["gṛhāṇa ca varaṃ saumya yattvamicchasyarindama"],["svargabhāṅnahi śūdro 'yaṃ tvatkṛte raghunandana"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-076-009","k":7,"s":76,"v":9,"lines":[["devānāṃ bhāṣitaṃ śrutvā rāghavaḥ susamāhitaḥ"],["uvāca prāñjalirvākyaṃ sahasrākṣaṃ purandaram"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-076-010","k":7,"s":76,"v":10,"lines":[["yadi devāḥ prasannā me dvijaputraḥ sa jīvatu"],["diśantu varametaṃ me ipsitaṃ paramaṃ mama"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-076-010","k":7,"s":76,"v":10,"lines":[["yadi devāḥ prasannā me dvijaputraḥ sa jīvatu"],["diśantu varametaṃ me īpsitaṃ paramaṃ mama"]],"meter":"Anuṣṭubh","corrected":[["ipsitaṃ","īpsitaṃ"]]}
 {"uid":"VU-7-076-011","k":7,"s":76,"v":11,"lines":[["mamāpacārādyāto 'sau brāhmaṇasyaikaputrakaḥ"],["aprāptakālaḥ kālena nīto vaivasvatakṣayam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-076-012","k":7,"s":76,"v":12,"lines":[["taṃ jīvayatha bhadraṃ vo nānṛtaṃ kartumarhatha"],["dvijasya saṃśruto 'rtho me jīvayiṣyāmi te sutam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-076-013","k":7,"s":76,"v":13,"lines":[["rāghavasya tu tadvākyaṃ śrutvā vibudhasattamāḥ"],["pratyucū rāghavaṃ prītā devāḥ prītisamanvitam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-076-013","k":7,"s":76,"v":13,"lines":[["rāghavasya tu tadvākyaṃ śrutvā vibudhasattamāḥ"],["pratyūcū rāghavaṃ prītā devāḥ prītisamanvitam"]],"meter":"Anuṣṭubh","corrected":[["pratyucū","pratyūcū"]]}
 {"uid":"VU-7-076-014","k":7,"s":76,"v":14,"lines":[["nirvṛto bhava kākutstha so 'sminnahani bālakaḥ"],["jīvitaṃ prāptavānbhūyaḥ sametaścāpi bandhubhiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-076-015","k":7,"s":76,"v":15,"lines":[["yasminmuhūrte kākutstha śūdro 'yaṃ vinipātitaḥ"],["tasminmuhūrte bālo 'sau jīvena samayujyata"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-076-016","k":7,"s":76,"v":16,"lines":[["svasti prāpnuhi bhadraṃ te sādhu yāma nararṣabha"],["agastyasyāśramapadaṃ draṣṭumicchāma rāghava"]],"meter":"Anuṣṭubh"}
@@ -22603,7 +22603,7 @@
 {"uid":"VU-7-077-009","k":7,"s":77,"v":9,"lines":[["paṅkibhedena puṣṭāṅgaṃ samāśritasarovaram"],["tiṣṭhantaṃ parayā lakṣmyā tasmiṃstoyāśaye nṛpa"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-077-010","k":7,"s":77,"v":10,"lines":[["tamarthaṃ cintayāno 'haṃ muhūrtaṃ tatra rāghava"],["uṣito 'smi sarastīre kinnvidaṃ syāditi prabho"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-077-011","k":7,"s":77,"v":11,"lines":[["athāpaśyaṃ muhūrtena divyamadbhutadarśanam"],["vimānaṃ paramodāraṃ haṃsayuktaṃ manojavam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-077-012","k":7,"s":77,"v":12,"lines":[["atyarthaṃ svargiṇaṃ ta vimāne raghunandana"],["upāste 'psarasāṃ vīra sahasraṃ divyabhūṣaṇam"]],"meter":null}
+{"uid":"VU-7-077-012","k":7,"s":77,"v":12,"lines":[["atyarthaṃ svargiṇaṃ tatra vimāne raghunandana"],["upāste 'psarasāṃ vīra sahasraṃ divyabhūṣaṇam"]],"meter":"Anuṣṭubh","corrected":[["svargiṇaṃ ta vimāne","svargiṇaṃ tatra vimāne"]]}
 {"uid":"VU-7-077-013","k":7,"s":77,"v":13,"lines":[["gāyanti divyageyāni vādayanti tathā 'parāḥ"],["kṣvelayanti tathā cānyā nṛtyanti ca tathā 'parāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-077-014","k":7,"s":77,"v":14,"lines":[["aparāścandraraśmyābhairhemadaṇḍaiśca cāmaraiḥ"],["dodhūyurvadanaṃ tasya puṇḍarīkanibhekṣaṇam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-077-015","k":7,"s":77,"v":15,"lines":[["tataḥ siṃhāsanaṃ tyaktvā merukūṭamivāṃśumān"],["paśyato me tadā rāma vimānādavaruhya ca"],["taṃ śavaṃ bhakṣayāmāsa sa svargī raghunandana"]],"meter":"Anuṣṭubh"}
@@ -22632,9 +22632,9 @@
 {"uid":"VU-7-078-016","k":7,"s":78,"v":16,"lines":[["tṛptirna te 'sti sūkṣmā 'pi vane satvaniṣevite"],["purā tu bhikṣamāṇāya bhikṣā vai yataye nṛpa"],["na hi dattā tvayendrābha yasmādatithaye 'pi vai"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-078-017","k":7,"s":78,"v":17,"lines":[["dattaṃ na te 'sti sūkṣmo 'pi tapa eva niṣevase"],["tena svargagato vatsa bādhyase kṣutpipāsayā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-078-018","k":7,"s":78,"v":18,"lines":[["sa tvaṃ supuṣṭamāhāraiḥ svaśarīramanuttamam"],["bhakṣayitvāmṛtarasaṃ tena tṛptirbhaviṣyati"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-078-019","k":7,"s":78,"v":19,"lines":[["yadā tu tadvanaṃ śveta agastyaḥ sumahānṛṣiḥ"],["āgamiṣyati durdharṣastadā kṛcchrādvimokṣyate"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-078-019","k":7,"s":78,"v":19,"lines":[["yadā tu tadvanaṃ śveta agastyaḥ sumahānṛṣiḥ"],["āgamiṣyati durdharṣastadā kṛcchrādvimokṣyase"]],"meter":"Anuṣṭubh","corrected":[["kṛcchrādvimokṣyate","kṛcchrādvimokṣyase"]]}
 {"uid":"VU-7-078-020","k":7,"s":78,"v":20,"lines":[["sa hi tārayituṃ saumya śaktaḥ suragaṇānapi"],["kiṃ punastvāṃ mahābāho kṣutpipāsāvaśaṃ gatam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-078-021","k":7,"s":78,"v":21,"lines":[["so 'haṃ bhagavataḥ śrutvā devadevasya niścayam"],["āhāraṃ garhitaṃ svaśarīraṃ dvijottama"]],"meter":null}
+{"uid":"VU-7-078-021","k":7,"s":78,"v":21,"lines":[["so 'haṃ bhagavataḥ śrutvā devadevasya niścayam"],["āhāraṃ garhitaṃ kurmi svaśarīraṃ dvijottama"]],"meter":"Anuṣṭubh","corrected":[["āhāraṃ garhitaṃ svaśarīraṃ","āhāraṃ garhitaṃ kurmi svaśarīraṃ"]]}
 {"uid":"VU-7-078-022","k":7,"s":78,"v":22,"lines":[["bahūnvarṣagaṇānbrahmanbhujyamānamidaṃ mayā"],["kṣayaṃ nābhyeti brahmarṣe tṛptiścāpi mamottamā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-078-023","k":7,"s":78,"v":23,"lines":[["tasya me kṛcchrabhūtasya kṛcchrādasmādvimocaya"],["anyeṣāṃ na gatirhyatra kumbhayonimṛte dvijam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-078-024","k":7,"s":78,"v":24,"lines":[["idamābharaṇaṃ saumya tāraṇārthaṃ dvijottama"],["pratigṛhṇīṣva bhadraṃ te prasādaṃ kartumarhasi"]],"meter":"Anuṣṭubh"}
@@ -22646,10 +22646,10 @@
 {"uid":"VU-7-078-030","k":7,"s":78,"v":30,"lines":[["tenedaṃ śakratulyena divyamābharaṇaṃ mama"],["tasminnimitte kākutstha dattamadbhutadarśanam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-079-001","k":7,"s":79,"v":1,"lines":[["tadadbhutatamaṃ vākyaṃ śrutvāgastyasya rāghavaḥ"],["gauravādvismayāccaiva punaḥ praṣṭuṃ pracakrame"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-079-002","k":7,"s":79,"v":2,"lines":[["bhagavaṃstadvanaṃ ghoraṃ tapastapyati yatra saḥ"],["śveto vaidarbhako rājā kathaṃ syādamṛgadvijam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-079-003","k":7,"s":79,"v":3,"lines":[["tadvanaṃ sa katha rājā śūnyaṃ manujavarjitam"],["tapaścartuṃ praviṣṭaḥ sa śrotumicchāmi tattvataḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-079-003","k":7,"s":79,"v":3,"lines":[["tadvanaṃ sa kathaṃ rājā śūnyaṃ manujavarjitam"],["tapaścartuṃ praviṣṭaḥ sa śrotumicchāmi tattvataḥ"]],"meter":"Anuṣṭubh","corrected":[["sa katha rājā","sa kathaṃ rājā"]]}
 {"uid":"VU-7-079-004","k":7,"s":79,"v":4,"lines":[["rāmasya vacanaṃ śrutvā kautūhalasamanvitam"],["vākyaṃ paramatejasvī vaktumevopacakrame"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-079-005","k":7,"s":79,"v":5,"lines":[["purā kṛtayuge rāma manurdaṇḍadharaḥ prabhuḥ"],["tasya putro mahānāsīdikṣvākuḥ kulanandanaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-079-006","k":7,"s":79,"v":6,"lines":[["taṃ putraṃ pūrvaṃkaṃ rājye nikṣipya bhuvi durjayam"],["pṛthivyāṃ rājavaṃśānāṃ bhava kartetyuvāca ha"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-079-006","k":7,"s":79,"v":6,"lines":[["taṃ putraṃ pūrvake rājye nikṣipya bhuvi durjayam"],["pṛthivyāṃ rājavaṃśānāṃ bhava kartetyuvāca ha"]],"meter":"Anuṣṭubh","corrected":[["pūrvaṃkaṃ","pūrvake"]]}
 {"uid":"VU-7-079-007","k":7,"s":79,"v":7,"lines":[["tathaiveti pratijñātaṃ pituḥ putreṇa rāghava"],["tataḥ paramasantuṣṭo manuḥ putramuvāca ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-079-008","k":7,"s":79,"v":8,"lines":[["prīto 'smi paramodāra tvaṃ kartā 'si na saṃśayaḥ"],["daṇḍena ca prajā rakṣa mā ca daṇḍamakāraṇe"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-079-009","k":7,"s":79,"v":9,"lines":[["aparādhiṣu yo daṇḍaḥ pātyate mānaveṣu vai"],["sa daṇḍo vidhivanmuktaḥ svargaṃ nayati pārthivam"]],"meter":"Anuṣṭubh"}
@@ -22675,13 +22675,13 @@
 {"uid":"VU-7-080-009","k":7,"s":80,"v":9,"lines":[["mā māṃ spṛśa balādrājankanyā pitṛvaśā hyaham"],["guruḥ pitā me rājendra tvaṃ ca śiṣyo mahātmanaḥ"],["vyasanaṃ sumahatkruddhaḥ sa te dadyānmahātapāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-080-010","k":7,"s":80,"v":10,"lines":[["yadi vānyanmayā kāryaṃ dharmadṛṣṭena satpathā"],["varayasva naraśreṣṭha pitaraṃ me mahādyutim"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-080-011","k":7,"s":80,"v":11,"lines":[["anyathā tu phalaṃ tubhyaṃ bhavedghorābhisaṃhitam"],["krodhena hi pitā me 'sau trailokyamapi nirdahet"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-080-012","k":7,"s":80,"v":12,"lines":[["dāsyate cānavadyāṅga tava mā yācitaḥ pitā"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-080-012","k":7,"s":80,"v":12,"lines":[["dāsyate cānavadyāṅga tava māṃ yācitaḥ pitā"]],"meter":"Anuṣṭubh","corrected":[["tava mā yācitaḥ","tava māṃ yācitaḥ"]]}
 {"uid":"VU-7-080-013","k":7,"s":80,"v":13,"lines":[["evaṃ bruvāṇāmarajāṃ daṇḍaḥ kāmavaśaṃ gataḥ"],["pratyuvāca madonmattaḥ śirasyādhāya cāñjalim"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-080-014","k":7,"s":80,"v":14,"lines":[["prasādaṃ kuru suśroṇi na kālaṃ kṣeptumarhasi"],["tvatkṛte hi mama prāṇā vidīryante varānane"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-080-015","k":7,"s":80,"v":15,"lines":[["tvāṃ prāpya me vadho vā syācchāpo vā yadi dāruṇaḥ"],["bhaktaṃ bhajasva māṃ bhīru bhajamānaṃ suvihvalam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-080-016","k":7,"s":80,"v":16,"lines":[["evamuktvā tu tāṃ kanyāṃ dorbhyāṃ gṛhya balādbalī"],["visphurantīṃ yathākāmaṃ maithunāyopacakrame"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-080-017","k":7,"s":80,"v":17,"lines":[["etamarthaṃ mahāghoraṃ daṇḍaḥ kṛtvā sudāruṇam"],["nagaraṃ prayayāvāśu madhumantamanuttamam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-080-018","k":7,"s":80,"v":18,"lines":[["arajā 'pi rudantī sā āśramasyāvidūrataḥ"],["pratīkṣanti susaṃtrastā pitaraṃ devasannibham"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-080-018","k":7,"s":80,"v":18,"lines":[["arajā 'pi rudantī sā āśramasyāvidūrataḥ"],["pratīkṣantī susaṃtrastā pitaraṃ devasannibham"]],"meter":"Anuṣṭubh","corrected":[["pratīkṣanti","pratīkṣantī"]]}
 {"uid":"VU-7-081-001","k":7,"s":81,"v":1,"lines":[["sa muhūrtādupaśrutya devarṣiramitaprabhaḥ"],["svamāśramaṃ śiṣyavṛtaḥ kṣudhārtaḥ sannyavartata"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-081-002","k":7,"s":81,"v":2,"lines":[["so 'paśyadarajāṃ dīnāṃ rajasā samabhiplutām"],["jyotsnāmiva grahagrastāṃ pratyūṣe na virājatīm"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-081-003","k":7,"s":81,"v":3,"lines":[["tasya roṣaḥ samabhavatkṣudhārtasya viśeṣataḥ"],["nirdahanniva lokāṃstrīñchiṣyāṃścaitaduvāca ha"]],"meter":"Anuṣṭubh"}
@@ -22690,10 +22690,10 @@
 {"uid":"VU-7-081-006","k":7,"s":81,"v":6,"lines":[["yasmātsa kṛtavānpāpamīdṛśaṃ ghorasaṃhitam"],["tasmātprāpsyati durmedhāḥ phalaṃ pāpasya karmaṇaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-081-007","k":7,"s":81,"v":7,"lines":[["saptarātreṇa rājāsau sabhṛtyabalavāhanaḥ"],["pāpakarmasamācāro vadhaṃ prāpsyati durmatiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-081-008","k":7,"s":81,"v":8,"lines":[["samantādyojanaśataṃ viṣayaṃ cāsya durmateḥ"],["dhakṣyate pāṃsuvarṣeṇa mahatā pākaśāsanaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-081-009","k":7,"s":81,"v":9,"lines":[["sarvasatvāni yānīha sthāvarāṇi carāṇi ca"],["mahatā pāṃsuvarṣeṇa vilayaṃ sarvato 'gaman"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-081-009","k":7,"s":81,"v":9,"lines":[["sarvasattvāni yānīha sthāvarāṇi carāṇi ca"],["mahatā pāṃsuvarṣeṇa vilayaṃ sarvato 'gaman"]],"meter":"Anuṣṭubh","corrected":[["sarvasatvāni","sarvasattvāni"]]}
 {"uid":"VU-7-081-010","k":7,"s":81,"v":10,"lines":[["daṇḍasya viṣayo yāvattāvatsarvasamucchrayam"],["pāṃsuvarṣamivālakṣyaṃ saptarātraṃ bhaviṣyati"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-081-011","k":7,"s":81,"v":11,"lines":[["ityuktvā krodhatāmrākṣastadāśramanivāsinam"],["janaṃ janapadānteṣu sthīyatāmiti cābravīt"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-081-012","k":7,"s":81,"v":12,"lines":[["śrutvā tūśanaso vākyaṃ so ' 'śramāvasatho janaḥ"],["niṣkrānto viṣayāttasmātsthānaṃ cakre 'tha bāhyataḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-081-012","k":7,"s":81,"v":12,"lines":[["śrutvā tūśanaso vākyaṃ so ''śramāvasatho janaḥ"],["niṣkrānto viṣayāttasmātsthānaṃ cakre 'tha bāhyataḥ"]],"meter":"Anuṣṭubh","corrected":[["so ' 'śramāvasatho","so ''śramāvasatho"]]}
 {"uid":"VU-7-081-013","k":7,"s":81,"v":13,"lines":[["sa tathoktvā munijanamarajāmidamabravīt"],["ihaiva vasa durmedhe āśrame susamāhitā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-081-014","k":7,"s":81,"v":14,"lines":[["idaṃ yojanaparyantaṃ saraḥ suruciraprabham"],["araje vijvarā bhuṅkṣva kālaścātra pratīkṣyatām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-081-015","k":7,"s":81,"v":15,"lines":[["tvatsamīpe ca ye sattvā vāsameṣyanti tāṃ niśām"],["avadhyāḥ pāṃsuvarṣeṇa te bhaviṣyanti nityadā"]],"meter":"Anuṣṭubh"}
@@ -22708,7 +22708,7 @@
 {"uid":"VU-7-082-002","k":7,"s":82,"v":2,"lines":[["tatrodakamupaspṛśya sandhyāmanvāsya paścimām"],["āśramaṃ prāviśadrāmaḥ kumbhayonermahātmanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-082-003","k":7,"s":82,"v":3,"lines":[["tasyāgastyo bahuguṇaṃ kandamūlaṃ tathauṣadhim"],["śālyādīni pavitrāṇi bhojanārthamakalpayat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-082-004","k":7,"s":82,"v":4,"lines":[["sa bhuktavānnaraśreṣṭhastadannamamṛtopamam"],["prītaśca parituṣṭaśca tāṃ rātriṃ samupāviśat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-082-005","k":7,"s":82,"v":5,"lines":[["prabhāte kālyamutthāya kṛtvā ' 'hnikamarindamaḥ"],["ṛṣiṃ samupacakrāma gamanāya raghūttamaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-082-005","k":7,"s":82,"v":5,"lines":[["prabhāte kālyamutthāya kṛtvāhnikamarindamaḥ"],["ṛṣiṃ samupacakrāma gamanāya raghūttamaḥ"]],"meter":"Anuṣṭubh","corrected":[["kṛtvā ' 'hnikamarindamaḥ","kṛtvāhnikamarindamaḥ"]]}
 {"uid":"VU-7-082-006","k":7,"s":82,"v":6,"lines":[["abhivādyābravīdrāmo maharṣiṃ kumbhasambhavam"],["āpṛcche svāṃ purīṃ gantuṃ māmanujñātumarhasi"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-082-007","k":7,"s":82,"v":7,"lines":[["dhanyo 'smyanugṛhīto 'smi darśanena mahātmanaḥ"],["draṣṭuṃ caivāgamiṣyāmi pāvanārthamihātmanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-082-008","k":7,"s":82,"v":8,"lines":[["tathā vadati kākutsthe vākyamadbhutadarśanam"],["uvāca paramaprīto dharmanetrastapodhanaḥ"]],"meter":"Anuṣṭubh"}
@@ -22716,7 +22716,7 @@
 {"uid":"VU-7-082-010","k":7,"s":82,"v":10,"lines":[["muhūrtamapi rāma tvāṃ ye ca paśyanti kecana"],["pāvitāḥ svargabhūtāśca pūjyāste sarvadaivataiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-082-011","k":7,"s":82,"v":11,"lines":[["ye ca tvāṃ ghoracakṣurbhiḥ paśyanti prāṇino bhuvi"],["hatāste yamadaṇḍena sadyo nirayagāminaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-082-012","k":7,"s":82,"v":12,"lines":[["īdṛśastvaṃ raghuśreṣṭha pāvanaḥ sarvadehinām"],["bhuvi tvāṃ kathayanto 'pi siddhimeṣyanti rāghava"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-082-013","k":7,"s":82,"v":13,"lines":[["gaccha cāriṣṭamavyāgraḥ panthānamakutobhayam"],["praśādhi rājyaṃ dharmeṇa gatirhi jagato bhavān"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-082-013","k":7,"s":82,"v":13,"lines":[["gaccha cāriṣṭamavyagraḥ panthānamakutobhayam"],["praśādhi rājyaṃ dharmeṇa gatirhi jagato bhavān"]],"meter":"Anuṣṭubh","corrected":[["avyāgraḥ","avyagraḥ"]]}
 {"uid":"VU-7-082-014","k":7,"s":82,"v":14,"lines":[["evamuktastu muninā prāñjaliḥ pragraho nṛpaḥ"],["abhyavādayata prājñastamṛṣiṃ puṇyaśālinam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-082-015","k":7,"s":82,"v":15,"lines":[["abhivādya muniśreṣṭhaṃ tāṃśca sarvāṃstapodhanān"],["adhyārohattadavyagraḥ puṣpakaṃ hemabhūṣitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-082-016","k":7,"s":82,"v":16,"lines":[["taṃ prayāntaṃ munigaṇā hyāśīrvādaiḥ samantataḥ"],["apūjayanmahendrābhaṃ sahasrākṣamivāmarāḥ"]],"meter":"Anuṣṭubh"}
@@ -22734,7 +22734,7 @@
 {"uid":"VU-7-083-008","k":7,"s":83,"v":8,"lines":[["asminnahani yacchreyaścintyatāṃ tanmayā saha"],["hitaṃ cāyatiyuktaṃ ca prayatau kartumarhathaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-083-009","k":7,"s":83,"v":9,"lines":[["śrutvā tu rāghavasyaitadvākyaṃ vākyaviśāradaḥ"],["bharataḥ prāñjalirbhūtvā vākyametaduvāca ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-083-010","k":7,"s":83,"v":10,"lines":[["tvayi dharmaḥ paraḥ sādho tvayi sarvā vasundharā"],["pratiṣṭhitā mahābāho yaśaścāmitavikrama"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-083-011","k":7,"s":83,"v":11,"lines":[["mahīpālāśca sarve tvāṃ prajāpatimivāmarāḥ"],["nirīkṣante mahātmānaṃ lokānāthaṃ yathā vayam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-083-011","k":7,"s":83,"v":11,"lines":[["mahīpālāśca sarve tvāṃ prajāpatimivāmarāḥ"],["nirīkṣante mahātmānaṃ lokanāthaṃ yathā vayam"]],"meter":"Anuṣṭubh","corrected":[["lokānāthaṃ","lokanāthaṃ"]]}
 {"uid":"VU-7-083-012","k":7,"s":83,"v":12,"lines":[["putrāśca pitṛvadrājanpaśyanti tvāṃ mahābala"],["pṛthivyā gatibhūto 'si prāṇināmapi rāghava"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-083-013","k":7,"s":83,"v":13,"lines":[["sa tvamevaṃvidhaṃ yajñamāhartāsi kathaṃ nṛpa"],["pṛthivyāṃ rājavaṃśānāṃ vināśo yatra dṛśyate"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-083-014","k":7,"s":83,"v":14,"lines":[["pṛthivyāṃ ye ca puruṣā rājanpauruṣamāgatāḥ"],["sarveṣāṃ bhavitā tatra saṅkṣayaḥ sarvakopajaḥ"]],"meter":"Anuṣṭubh"}
@@ -22743,23 +22743,23 @@
 {"uid":"VU-7-083-017","k":7,"s":83,"v":17,"lines":[["uvāca ca śubhaṃ vākyaṃ kaikeyyānandavardhanam"],["prīto 'smi parituṣṭo 'smi tavādya vacane 'nagha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-083-018","k":7,"s":83,"v":18,"lines":[["idaṃ vacanamaklībaṃ tvayā dharmasamāhitam"],["vyāhṛtaṃ puruṣavyāghra pṛthivyāḥ paripālanam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-083-019","k":7,"s":83,"v":19,"lines":[["eṣyadasmadabhiprāyādrājasūyātkratūttamāt"],["nivartayāmi dharmajña tava suvyāhṛtena ca"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-083-020","k":7,"s":83,"v":20,"lines":[["lokapīḍākaraṃ karma na kartavyaṃ vicakṣaṇaiḥ"],["bālānāṃ tu śubhaṃ vākyaṃ grāhya lakṣmaṇapūrvaja"],["tasmācchṛṇomi te vākyaṃ sādhu yuktaṃ mahāmate"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-083-020","k":7,"s":83,"v":20,"lines":[["lokapīḍākaraṃ karma na kartavyaṃ vicakṣaṇaiḥ"],["bālānāṃ tu śubhaṃ vākyaṃ grāhyaṃ lakṣmaṇapūrvaja"],["tasmācchṛṇomi te vākyaṃ sādhu yuktaṃ mahāmate"]],"meter":"Anuṣṭubh","corrected":[["grāhya lakṣmaṇapūrvaja","grāhyaṃ lakṣmaṇapūrvaja"]]}
 {"uid":"VU-7-084-001","k":7,"s":84,"v":1,"lines":[["tathoktavati rāme tu bharate ca mahātmani"],["lakṣmaṇo 'tha śubhaṃ vākyamuvāca raghunandanam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-002","k":7,"s":84,"v":2,"lines":[["aśvamedho mahāyajñaḥ pāvanaḥ sarvapāpmanām"],["pāvanastava durdharṣo rocatāṃ raghunandana"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-003","k":7,"s":84,"v":3,"lines":[["śrūyate hi purāvṛttaṃ vāsave sumahātmani"],["brahmahatyāvṛtaḥ śakro hayamedhena pāvitaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-004","k":7,"s":84,"v":4,"lines":[["purā kila mahābāho devāsurasamāgame"],["vṛtro nāma mahānāsīddaiteyo lokasammataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-005","k":7,"s":84,"v":5,"lines":[["vistīrṇo yojanaśatamucchritastriguṇaṃ tataḥ"],["anurāgeṇa lokāṃstrīnsnehātpaśyati sarvataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-006","k":7,"s":84,"v":6,"lines":[["dharmajñaśca kṛtajñaśca buddhyā ca pariniṣṭhitaḥ"],["śaśāsa pṛthivīṃ sphītāṃ dharmeṇa susamāhitaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-084-007","k":7,"s":84,"v":7,"lines":[["tasminpraśāsati tadā sarvakāmadughā mahī"],["rasavanti prabhūnāni mūlāni ca phalāni ca"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-084-007","k":7,"s":84,"v":7,"lines":[["tasminpraśāsati tadā sarvakāmadughā mahī"],["rasavanti prabhūtāni mūlāni ca phalāni ca"]],"meter":"Anuṣṭubh","corrected":[["prabhūnāni","prabhūtāni"]]}
 {"uid":"VU-7-084-008","k":7,"s":84,"v":8,"lines":[["akṛṣṭapacyā pṛthivī susampannā mahātmanaḥ"],["sa rājyaṃ tādṛśaṃ bhuṅkte sphītamadbhutadarśanam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-084-009","k":7,"s":84,"v":9,"lines":[["tasya buddhiḥ samuptannā tapaḥ kuryāmanuttamam"],["tapo hi paramaṃ śreyaḥ sammohamitaratsukham"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-084-009","k":7,"s":84,"v":9,"lines":[["tasya buddhiḥ samutpannā tapaḥ kuryāmanuttamam"],["tapo hi paramaṃ śreyaḥ sammohamitaratsukham"]],"meter":"Anuṣṭubh","corrected":[["samuptannā","samutpannā"]]}
 {"uid":"VU-7-084-010","k":7,"s":84,"v":10,"lines":[["sa nikṣipya sutaṃ jyeṣṭhaṃ paureṣu madhureśvaram"],["tapa ugraṃ samātiṣṭhattāpayansarvadevatāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-011","k":7,"s":84,"v":11,"lines":[["tapastapyati vṛtre tu vāsavaḥ paramārtavat"],["viṣṇuṃ samupasaṅkramya vākyametaduvāca ha"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-084-012","k":7,"s":84,"v":12,"lines":[["tapasyatā mahābāho lokāḥ vṛtreṇa nirjitāḥ"],["balavānsa hi dharmātmā nainaṃ śakṣyāmi śāsitum"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-084-012","k":7,"s":84,"v":12,"lines":[["tapasyatā mahābāho lokā vṛtreṇa nirjitāḥ"],["balavānsa hi dharmātmā nainaṃ śakṣyāmi śāsitum"]],"meter":"Anuṣṭubh","corrected":[["lokāḥ vṛtreṇa","lokā vṛtreṇa"]]}
 {"uid":"VU-7-084-013","k":7,"s":84,"v":13,"lines":[["yadyasau tapa ātiṣṭhedbhūya evāsureśvara"],["yāvallokā dhariṣyanti tāvadasya vaśānugāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-014","k":7,"s":84,"v":14,"lines":[["taṃ cainaṃ paramodāramupekṣasi mahābalam"],["kṣaṇaṃ hi na bhavedvṛtraḥ kruddhe tvayi sureśvara"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-015","k":7,"s":84,"v":15,"lines":[["yadā hi prītisaṃyogaṃ tvayā viṣṇo samāgataḥ"],["tadāprabhṛti lokānāṃ nāthatvamupalabdhavān"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-084-016","k":7,"s":84,"v":16,"lines":[["sa tvaṃ prasādaṃ lokānāṃ kuruṣva susamāhitaḥ"],["tvatkṛtena hi sarvaṃ syāpraśāntamarujaṃ jagat"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-084-016","k":7,"s":84,"v":16,"lines":[["sa tvaṃ prasādaṃ lokānāṃ kuruṣva susamāhitaḥ"],["tvatkṛtena hi sarvaṃ syātpraśāntamarujaṃ jagat"]],"meter":"Anuṣṭubh","corrected":[["syāpraśāntam","syātpraśāntam"]]}
 {"uid":"VU-7-084-017","k":7,"s":84,"v":17,"lines":[["ime hi sarve viṣṇo tvāṃ nirīkṣante divaukasaḥ"],["vṛtraghātena mahatā teṣāṃ sāhyaṃ kuruṣva ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-084-018","k":7,"s":84,"v":18,"lines":[["tvayā hi nityaśaḥ sāhyaṃ kṛtameṣāṃ mahātmanām"],["asahyamidamanyeṣāmagatīnāṃ gatirbhavān"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-085-001","k":7,"s":85,"v":1,"lines":[["lakṣmaṇasya tu tadvākyaṃ śrutvā śatrunibarhaṇaḥ"],["vṛtraghātamaśeṣeṇa kathayetyāha suvrata"]],"meter":"Anuṣṭubh"}
@@ -22772,12 +22772,12 @@
 {"uid":"VU-7-085-008","k":7,"s":85,"v":8,"lines":[["tathā bruvati deveśe devā vākyamathābruvan"],["evametanna sandeho yathā vadasi daityahan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-085-009","k":7,"s":85,"v":9,"lines":[["bhadraṃ te 'stu gamiṣyāmo vṛtrāsuravadhaiṣiṇaḥ"],["bhajasva paramodāra vāsavaṃ svena tejasā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-085-010","k":7,"s":85,"v":10,"lines":[["tataḥ sarve mahātmānaḥ sahasrākṣapurogamāḥ"],["tadāraṇyamupākrāmanyatra vṛtro mahāsuraḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-085-011","k":7,"s":85,"v":11,"lines":[["te paśyaṃstejasā bhūtaṃ tapyantamasurottamam"],["pibantamiva lokāṃstrīnnirdahantamivāmbaram"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-085-011","k":7,"s":85,"v":11,"lines":[["te 'paśyaṃstejasā bhūtaṃ tapyantamasurottamam"],["pibantamiva lokāṃstrīnnirdahantamivāmbaram"]],"meter":"Anuṣṭubh","corrected":[["te paśyaṃstejasā","te 'paśyaṃstejasā"]]}
 {"uid":"VU-7-085-012","k":7,"s":85,"v":12,"lines":[["dṛṣṭvaiva cāsuraśreṣṭhaṃ devāstrāsamupāgaman"],["kathamenaṃ vadhiṣyāmaḥ kathaṃ na syātparājayaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-085-013","k":7,"s":85,"v":13,"lines":[["teṣāṃ cintayatāṃ tatra sahasrākṣaḥ purandaraḥ"],["vajraṃ pragṛhya pāṇibhyāṃ prāhiṇodvṛtramūrdhani"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-085-014","k":7,"s":85,"v":14,"lines":[["kālāgnineva ghoreṇa taptenaiva mahārciṣā"],["patatā vṛtraśirasā jagattrāsamupāgamat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-085-015","k":7,"s":85,"v":15,"lines":[["asambhāvyaṃ vadhaṃ tasya vṛtrasya vibudhādhipaḥ"],["cintayāno jagāmāśu lokasyāntaṃ mahāyaśāḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-085-016","k":7,"s":85,"v":16,"lines":[["tamindraṃ brahmahatyā ' 'śu gacchantamanugacchati"],["apataccāsya gātreṣu tamindraṃ duḥkhamāviśat"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-085-016","k":7,"s":85,"v":16,"lines":[["tamindraṃ brahmahatyāśu gacchantamanugacchati"],["apataccāsya gātreṣu tamindraṃ duḥkhamāviśat"]],"meter":"Anuṣṭubh","corrected":[["brahmahatyā ' 'śu","brahmahatyāśu"]]}
 {"uid":"VU-7-085-017","k":7,"s":85,"v":17,"lines":[["hatārayaḥ pranaṣṭendrā devāḥ sāgnipurogamāḥ"],["viṣṇuṃ tribhuvaneśānaṃ muhurmuhurapūjayan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-085-018","k":7,"s":85,"v":18,"lines":[["tvaṃ gatiḥ parameśāna pūrvajo jagataḥ pitā"],["rakṣārthaṃ sarvabhūtānāṃ viṣṇutvamupajagmivān"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-085-019","k":7,"s":85,"v":19,"lines":[["hataścāyaṃ tvayā vṛtro brahmahatyā ca vāsavam"],["bādhate suraśārdūla mokṣaṃ tasyā vinirdiśa"]],"meter":"Anuṣṭubh"}
@@ -22792,13 +22792,13 @@
 {"uid":"VU-7-086-006","k":7,"s":86,"v":6,"lines":[["kṣīyamāṇe tu loke 'sminsambhrāntamanasaḥ surāḥ"],["yaduktaṃ viṣṇunā pūrvaṃ taṃ yajñaṃ samupānayan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-086-007","k":7,"s":86,"v":7,"lines":[["tataḥ sarve suragaṇāḥ sopādhyāyāḥ saharṣibhiḥ"],["taṃ deśaṃ samupājagmuryatrendro bhayamohitaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-086-008","k":7,"s":86,"v":8,"lines":[["te tu dṛṣṭvā sahasrākṣamāvṛtaṃ brahmahatyayā"],["taṃ puraskṛtya deveśamaśvamedhamupākraman"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-086-009","k":7,"s":86,"v":9,"lines":[["tato 'śvamedhaḥ sumahānmahendrasya mahātmanaḥ"],["vavṛdhe brahmahatyayāḥ pāvanārthaṃ nareśvara"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-086-009","k":7,"s":86,"v":9,"lines":[["tato 'śvamedhaḥ sumahānmahendrasya mahātmanaḥ"],["vavṛdhe brahmahatyāyāḥ pāvanārthaṃ nareśvara"]],"meter":"Anuṣṭubh","corrected":[["brahmahatyayāḥ","brahmahatyāyāḥ"]]}
 {"uid":"VU-7-086-010","k":7,"s":86,"v":10,"lines":[["tato yajñe samāpte tu brahmahatyā mahātmanaḥ"],["abhigamyābravīdvākyaṃ kva me sthānaṃ vidhāsyatha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-086-011","k":7,"s":86,"v":11,"lines":[["te tāmūcustadā devāstuṣṭāḥ prītisamanvitāḥ"],["caturdhā vibhajātmānamātmanaiva durāsade"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-086-012","k":7,"s":86,"v":12,"lines":[["devānāṃ bhāṣitaṃ śrutvā brahmahatyā mahātmanām"],["sannidhau sthānamanyatra varayāmāsa durvasā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-086-013","k":7,"s":86,"v":13,"lines":[["ekenāṃśena vatsyāmi pūrṇodāsu nadīṣu vai"],["caturo vārṣikānmāsāndarpaghnī kāmavāriṇī"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-086-014","k":7,"s":86,"v":14,"lines":[["bhūmyāmahaṃ sarvakālamekenāṃśena sarvadā"],["vasiṣyāmi na sandehaḥ satyenaitadbravīmi vaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-086-015","k":7,"s":86,"v":15,"lines":[["yo 'yamaṃśastṛtīyo me strīṣu yauvanaśāliṣu"],["trirātraṃ darpapūrṇāsu vaśiṣye darpaghātinī"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-086-015","k":7,"s":86,"v":15,"lines":[["yo 'yamaṃśastṛtīyo me strīṣu yauvanaśāliṣu"],["trirātraṃ darpapūrṇāsu vasiṣye darpaghātinī"]],"meter":"Anuṣṭubh","corrected":[["vaśiṣye","vasiṣye"]]}
 {"uid":"VU-7-086-016","k":7,"s":86,"v":16,"lines":[["hantāro brāhmaṇānye tu mṛṣāpūrvamadūṣakān"],["tāṃścaturthena bhāgena saṃśrayiṣye surarṣabhāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-086-017","k":7,"s":86,"v":17,"lines":[["pratyūcustāṃ tato devā yathā vadasi durvase"],["tathā bhavatu tatsarvaṃ sādhayasva yadīpsitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-086-018","k":7,"s":86,"v":18,"lines":[["tataḥ prītyā 'nvitā devāḥ sahasrākṣaṃ vavandire"],["vijvaraḥ sa ca pūtātmā vāsavaḥ samapadyata"]],"meter":"Anuṣṭubh"}
@@ -22807,26 +22807,26 @@
 {"uid":"VU-7-086-021","k":7,"s":86,"v":21,"lines":[["iti lakṣmaṇavākyamuttamaṃ nṛpatiratīva manoharaṃ mahātmā"],["paritoṣamavāpa hṛṣṭacetā niśamayyendrasamānavikramaujāḥ"]],"meter":null}
 {"uid":"VU-7-087-001","k":7,"s":87,"v":1,"lines":[["tacchrutvā lakṣmaṇenoktaṃ vākyaṃ vākyaviśāradaḥ"],["pratyuvāca mahātejāḥ prahasanrāghavo vacaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-002","k":7,"s":87,"v":2,"lines":[["evameva naraśreṣṭha yathā vadasi lakṣmaṇa"],["vṛtraghātamaśeṣeṇa vājimedhaphalaṃ ca yat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-087-003","k":7,"s":87,"v":3,"lines":[["śrūyate hi purā saumya kardamasya prajāpateḥ"],["putro bāhlīśvaraḥ śrīmānilo nāma mahāśayāḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-087-003","k":7,"s":87,"v":3,"lines":[["śrūyate hi purā saumya kardamasya prajāpateḥ"],["putro bāhlīśvaraḥ śrīmānilo nāma mahāyaśāḥ"]],"meter":"Anuṣṭubh","corrected":[["mahāśayāḥ","mahāyaśāḥ"]]}
 {"uid":"VU-7-087-004","k":7,"s":87,"v":4,"lines":[["sa rājā pṛthivīṃ sarvāṃ vaśe kṛtvā sudhārmikaḥ"],["rājyaṃ caiva naravyāghra putravatparyapālayat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-005","k":7,"s":87,"v":5,"lines":[["suraiśca paramodārairdaiteyaiśca mahādhanaiḥ"],["nāgarākṣasagandharvairyakṣaiśca sumahātmabhiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-006","k":7,"s":87,"v":6,"lines":[["pūjyate nityaśaḥ saumya bhayārtai raghunandana"],["abibhyaṃśca trayo lokāḥ saroṣasya mahātmanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-007","k":7,"s":87,"v":7,"lines":[["sa rājā tādṛśo hyāsīddharme vīrye ca niṣṭhitaḥ"],["buddhyā ca paramodāro bāhlīkeśo mahāyaśāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-008","k":7,"s":87,"v":8,"lines":[["sa pracakre mahābāhurmṛgayāṃ rucire vane"],["caitre manorame māsi sabhṛtyabalavāhanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-009","k":7,"s":87,"v":9,"lines":[["prajaghne ca nṛpo 'raṇye mṛgāñchatasahasraśaḥ"],["hatvaiva tṛptirnābhūcca rājñastasya mahātmanaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-087-010","k":7,"s":87,"v":10,"lines":[["nānāmṛgāṇāmayutaṃ vadhyamānaṃ mahātmanā"],["yatra jāto māhāsenastaṃ deśamupacakrame"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-087-011","k":7,"s":87,"v":11,"lines":[["tasminpradeśe deveśa śailarājasutāṃ haraḥ"],["ramayāmāsa durdharṣaḥ sarvairanucaraiḥ saha"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-087-010","k":7,"s":87,"v":10,"lines":[["nānāmṛgāṇāmayutaṃ vadhyamānaṃ mahātmanā"],["yatra jāto mahāsenastaṃ deśamupacakrame"]],"meter":"Anuṣṭubh","corrected":[["māhāsenastaṃ","mahāsenastaṃ"]]}
+{"uid":"VU-7-087-011","k":7,"s":87,"v":11,"lines":[["tasminpradeśe deveśaḥ śailarājasutāṃ haraḥ"],["ramayāmāsa durdharṣaḥ sarvairanucaraiḥ saha"]],"meter":"Anuṣṭubh","corrected":[["deveśa śailarājasutāṃ","deveśaḥ śailarājasutāṃ"]]}
 {"uid":"VU-7-087-012","k":7,"s":87,"v":12,"lines":[["kṛtvā strīrūpamātmānamumeśo gopatidhvajaḥ"],["devyāḥ priyacikīrṣuḥ saṃstasminparvatanirjhare"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-013","k":7,"s":87,"v":13,"lines":[["ye tu tatra vanoddeśe sattvāḥ puruṣavādinaḥ"],["vṛkṣāḥ puruṣanāmānaste 'bhavan strījanāstadā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-014","k":7,"s":87,"v":14,"lines":[["yacca kiñcana tatsarvaṃ nārīsañjñaṃ babhūva ha"],["etasminnantare rājā sa ilaḥ kardamātmajaḥ"],["nighnanmṛgasahasrāṇi taṃ deśamupacakrame"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-087-015","k":7,"s":87,"v":15,"lines":[["sa dṛṣṭvā strīkṛtaṃ sarvaṃ savyālamṛgapakṣakam"],["ātmanaṃ strīkṛtaṃ caiva sānugaṃ raghunandana"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-087-015","k":7,"s":87,"v":15,"lines":[["sa dṛṣṭvā strīkṛtaṃ sarvaṃ savyālamṛgapakṣakam"],["ātmānaṃ strīkṛtaṃ caiva sānugaṃ raghunandana"]],"meter":"Anuṣṭubh","corrected":[["ātmanaṃ","ātmānaṃ"]]}
 {"uid":"VU-7-087-016","k":7,"s":87,"v":16,"lines":[["tasya duḥkhaṃ mahaccāsīddṛṣṭvā ' 'tmānaṃ tathāgatam"],["umāpateśca tatkarma jñātvā trāsamupāgamat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-017","k":7,"s":87,"v":17,"lines":[["tato devaṃ mahātmānaṃ śitikaṇṭhaṃ kapardinam"],["jagāma śaraṇaṃ rājā sabhṛtyabalavāhanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-018","k":7,"s":87,"v":18,"lines":[["tataḥ prahasya varadaḥ saha devyā maheśvaraḥ"],["prajāpatisutaṃ vākyamuvāca varadaḥ svayam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-019","k":7,"s":87,"v":19,"lines":[["uttiṣṭhottiṣṭha rājarṣe kārdameya mahābala"],["puruṣatvamṛte saumya varaṃ varaya suvrata"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-020","k":7,"s":87,"v":20,"lines":[["tataḥ sa rājā duḥkhārtaḥ pratyākhyāto mahātmanā"],["na ca jagrāha strībhūto varamanyaṃ surottamāt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-021","k":7,"s":87,"v":21,"lines":[["tataḥ śokena mahatā śailarājasutāṃ nṛpaḥ"],["praṇipatya hyumāṃ devīṃ sarveṇaivāntarātmanā"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-087-022","k":7,"s":87,"v":22,"lines":[["īśe varāṇāṃ varade lokānāmasi bhāminī"],["amoghadarśane devī bhaja saumyena cakṣuṣā"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-087-022","k":7,"s":87,"v":22,"lines":[["īśe varāṇāṃ varade lokānāmasi bhāmini"],["amoghadarśane devi bhaja saumyena cakṣuṣā"]],"meter":"Anuṣṭubh","corrected":[["bhāminī","bhāmini"],["devī","devi"]]}
 {"uid":"VU-7-087-023","k":7,"s":87,"v":23,"lines":[["hṛdgataṃ tasya rājarṣervijñāya harasannidhau"],["pratyuvāca śubhaṃ vākyaṃ devī rudrasya saṃmatā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-024","k":7,"s":87,"v":24,"lines":[["ardhasya devo varado varārdhasya tava hyaham"],["tasmādardhaṃ gṛhāṇa tvaṃ strīpuṃsoryāvadicchasi"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-087-025","k":7,"s":87,"v":25,"lines":[["tadadbhutataraṃ śrutvā devyā varamanuttamam"],["samprahṛṣṭamanā bhūtvā rājā vākyamathābravīt"]],"meter":"Anuṣṭubh"}
@@ -22839,13 +22839,13 @@
 {"uid":"VU-7-088-003","k":7,"s":88,"v":3,"lines":[["kathaṃ sa rājā strībhūto vartayāmāsa durgatiḥ"],["puruṣaḥ sa yadā bhūtaḥ kāṃ vṛttiṃ vartayatyasau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-004","k":7,"s":88,"v":4,"lines":[["tayostadbhāṣitaṃ śrutvā kautūhalasamanvitam"],["kathayāmāsa kākutsthastasya rājño yathāgatam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-005","k":7,"s":88,"v":5,"lines":[["tameva prathamaṃ māsaṃ strībhūtā lokasundarī"],["tābhiḥ parivṛtā strībhirye ca pūrvapadānugāḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-088-006","k":7,"s":88,"v":6,"lines":[["tatkānanaṃ vigāhvāśu vijahre lokasundarī"],["drumagulmalatākīrṇaṃ padbhyāṃ padmadalekṣaṇā"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-088-006","k":7,"s":88,"v":6,"lines":[["tatkānanaṃ vigāhyāśu vijahre lokasundarī"],["drumagulmalatākīrṇaṃ padbhyāṃ padmadalekṣaṇā"]],"meter":"Anuṣṭubh","corrected":[["vigāhvāśu","vigāhyāśu"]]}
 {"uid":"VU-7-088-007","k":7,"s":88,"v":7,"lines":[["vāhanāni ca sarvāṇi sā tyaktvā vai samantataḥ"],["parvatābhogavivare tasminreme ilā tadā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-008","k":7,"s":88,"v":8,"lines":[["atha tasminvanoddeśe parvatasyāvidūrataḥ"],["saraḥ suruciraprakhyaṃ nānāpakṣigaṇairyutam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-009","k":7,"s":88,"v":9,"lines":[["dadarśa sā tvilā tasminbudhaṃ somasutaṃ tadā"],["jvalantaṃ svena vapuṣā pūrṇasomamivoditam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-010","k":7,"s":88,"v":10,"lines":[["tapantaṃ ca tapastīvramambhomadhye durāsadam"],["yaśaskaraṃ kāmakaraṃ kāruṇye paryavasthitam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-088-011","k":7,"s":88,"v":11,"lines":[["sā taṃ jalāśayaṃ sarvaṃ kṣobhayāmāsa vismitā"],["sahagaiḥ pūrvapuruṣaiḥ strībhūtai raghunandana"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-088-012","k":7,"s":88,"v":12,"lines":[["budhastu tāṃ samīkṣyaiva kāmabāṇavaśaṃ gataḥ"],["nopalebhe tadā ' 'tmānaṃ sañcacāla tadā ' 'mbhasi"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-088-011","k":7,"s":88,"v":11,"lines":[["sā taṃ jalāśayaṃ sarvaṃ kṣobhayāmāsa vismitā"],["saha taiḥ pūrvapuruṣaiḥ strībhūtai raghunandana"]],"meter":"Anuṣṭubh","corrected":[["sahagaiḥ","saha taiḥ"]]}
+{"uid":"VU-7-088-012","k":7,"s":88,"v":12,"lines":[["budhastu tāṃ samīkṣyaiva kāmabāṇavaśaṃ gataḥ"],["nopalebhe tadātmānaṃ sañcacāla tadāmbhasi"]],"meter":"Anuṣṭubh","corrected":[["tadā ' 'mbhasi","tadāmbhasi"],["tadā ' 'tmānaṃ","tadātmānaṃ"]]}
 {"uid":"VU-7-088-013","k":7,"s":88,"v":13,"lines":[["ilāṃ nirīkṣamāṇastu trailokyābhyadhikāṃ śubhām"],["cintāṃ samabhyatikrāmat kā nviyaṃ devatādhikā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-014","k":7,"s":88,"v":14,"lines":[["na devīṣu na nāgīṣu nāsurīṣvapsaraḥsu ca"],["dṛṣṭapūrvā mayā kācidrūpeṇānena śobhitā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-015","k":7,"s":88,"v":15,"lines":[["sadṛśīyaṃ mama bhavedyadi nānyaparigrahaḥ"],["iti buddhiṃ samāsthāya jalātkūlamupāgamat"]],"meter":"Anuṣṭubh"}
@@ -22856,7 +22856,7 @@
 {"uid":"VU-7-088-020","k":7,"s":88,"v":20,"lines":[["tadvākyamavyaktapadaṃ tāsāṃ strīṇāṃ niśamya ca"],["vidyāmāvartanīṃ puṇyāmāvartayata sa dvijaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-021","k":7,"s":88,"v":21,"lines":[["so 'rthaṃ viditvā sakalaṃ tasya rājño yathāgatam"],["sarvā eva striyastāśca babhāṣe munipuṅgavaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-088-022","k":7,"s":88,"v":22,"lines":[["atra kimpuruṣīrbhūtvā śailarodhasi vatsyatha"],["āvāsastu girāvasmiñchīghrameva vidhīyatām"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-088-023","k":7,"s":88,"v":23,"lines":[["mūlapatraphalaiḥ sarvā vartayiṣyatha nityadā"],["striyaḥ kimpuruṣānnāma bharta'nsamupalapsyatha"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-088-023","k":7,"s":88,"v":23,"lines":[["mūlapatraphalaiḥ sarvā vartayiṣyatha nityadā"],["striyaḥ kimpuruṣānnāma bhartṝnsamupalapsyatha"]],"meter":"Anuṣṭubh","corrected":[["bharta'n","bhartṝn"]]}
 {"uid":"VU-7-088-024","k":7,"s":88,"v":24,"lines":[["tāḥ śrutvā somaputrasya vācaṃ kimpuruṣīkṛtāḥ"],["upāsāñcakrire śailaṃ vadhvastā bahulāstadā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-089-001","k":7,"s":89,"v":1,"lines":[["śrutvā kimpuruṣotpattiṃ lakṣmaṇo bharatastadā"],["āścaryamiti cābrūtāmubhau rāmaṃ janeśvaram"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-089-002","k":7,"s":89,"v":2,"lines":[["atha rāmaḥ kathāmetāṃ bhūya eva mahāyaśāḥ"],["kathayāmāsa dharmātmā prajāpatisutasya vai"]],"meter":"Anuṣṭubh"}
@@ -22879,9 +22879,9 @@
 {"uid":"VU-7-089-019","k":7,"s":89,"v":19,"lines":[["tathā bruvati rājendre budhaḥ paramamadbhutam"],["sāntvapūrvamathovāca vāsasta iha rocatām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-089-020","k":7,"s":89,"v":20,"lines":[["na santāpastvayā kāryaḥ kārdameya mahābala"],["saṃvatsaroṣitasyeha kārayiṣyāmi te hitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-089-021","k":7,"s":89,"v":21,"lines":[["tasya tadvacanaṃ śrutvā budhasyākliṣṭakarmaṇaḥ"],["vāsāya vidadhe buddhiṃ yaduktaṃ brahmavādinā"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-089-022","k":7,"s":89,"v":22,"lines":[["māsaṃ sa strī tadā bhūtvā ramayatyaniśaṃ śudā"],["māsaṃ puruṣabhāvena dharmabuddhiṃ cakāra saḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-089-022","k":7,"s":89,"v":22,"lines":[["māsaṃ sa strī tadā bhūtvā ramayatyaniśaṃ śubhā"],["māsaṃ puruṣabhāvena dharmabuddhiṃ cakāra saḥ"]],"meter":"Anuṣṭubh","corrected":[["śudā","śubhā"]]}
 {"uid":"VU-7-089-023","k":7,"s":89,"v":23,"lines":[["tataḥ sā navame māsi ilā somasutātsutam"],["janayāmāsa suśroṇī purūravasamūrjitam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-089-024","k":7,"s":89,"v":24,"lines":[["jātamātraṃ tu suśroṇī piturhaste nyaveśayat"],["budhasya samavarṇabhamilā putraṃ mahābalam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-089-024","k":7,"s":89,"v":24,"lines":[["jātamātraṃ tu suśroṇī piturhaste nyaveśayat"],["budhasya samavarṇābhamilā putraṃ mahābalam"]],"meter":"Anuṣṭubh","corrected":[["samavarṇabham","samavarṇābham"]]}
 {"uid":"VU-7-089-025","k":7,"s":89,"v":25,"lines":[["budhastu puruṣībhūtaṃ sa vai saṃvatsarāntaram"],["kathābhī ramayāmāsa dharmayuktābhirātmavān"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-001","k":7,"s":90,"v":1,"lines":[["tathoktavati rāme tu tasya janma tadadbhutam"],["uvāca lakṣmaṇo bhūyo bharataśca mahāyaśāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-002","k":7,"s":90,"v":2,"lines":[["ilā sā somaputrasya saṃvatsaramathoṣitā"],["akarotkiṃ naraśreṣṭha tattvaṃ śaṃsitumarhasi"]],"meter":"Anuṣṭubh"}
@@ -22892,11 +22892,11 @@
 {"uid":"VU-7-090-007","k":7,"s":90,"v":7,"lines":[["ayaṃ rājā mahābāhuḥ kardamasya ilaḥ sutaḥ"],["jānītainaṃ yathābhūtaṃ śreyo hyatra vidhīyatām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-008","k":7,"s":90,"v":8,"lines":[["teṣāṃ saṃvadatāmeva tamāśramamupāgamat"],["kardamastu mahātejā dvijaiḥ saha mahātmabhiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-009","k":7,"s":90,"v":9,"lines":[["pulastyaśca kratuścaiva vaṣaṭkārastathaiva ca"],["oṅkāraśca mahātejāstamāśramamupāgamat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-090-010","k":7,"s":90,"v":10,"lines":[["te sarve hṛṣṭamanasaḥ parasparasamāgame"],["hitaiṣiṇo bālhipateḥ pṛthagvākyānyathābruvan"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-090-010","k":7,"s":90,"v":10,"lines":[["te sarve hṛṣṭamanasaḥ parasparasamāgame"],["hitaiṣiṇo bāhlipateḥ pṛthagvākyānyathābruvan"]],"meter":"Anuṣṭubh","corrected":[["bālhipateḥ","bāhlipateḥ"]]}
 {"uid":"VU-7-090-011","k":7,"s":90,"v":11,"lines":[["kardamastvabravīdvākyaṃ sutārthaṃ paramaṃ hitam"],["dvijāḥ śṛṇuta madvākyaṃ yacchreyaḥ pārthivasya hi"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-012","k":7,"s":90,"v":12,"lines":[["nānyaṃ paśyāmi bhaiṣajyamantarā vṛṣabhadhvajam"],["nāśvamedhātparo yajñaḥ priyaścaiva mahātmanaḥ"],["tasmādyajāmahe sarve pārthivārthe durāsadam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-013","k":7,"s":90,"v":13,"lines":[["kardamenaivamuktāstu sarva eva dvijarṣabhāḥ"],["rocayanti sma taṃ yajñaṃ rudrasyārādhanaṃ prati"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-090-014","k":7,"s":90,"v":14,"lines":[["saṃvartasya tu rājarṣeḥ śiṣyaḥ purapurañjayaḥ"],["marutta iti vikhyātastaṃ yajñaṃ samupāharat"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-090-014","k":7,"s":90,"v":14,"lines":[["saṃvartasya tu rājarṣeḥ śiṣyaḥ parapurañjayaḥ"],["marutta iti vikhyātastaṃ yajñaṃ samupāharat"]],"meter":"Anuṣṭubh","corrected":[["purapurañjayaḥ","parapurañjayaḥ"]]}
 {"uid":"VU-7-090-015","k":7,"s":90,"v":15,"lines":[["tato yajño mahānāsīdbudhāśramasamīpataḥ"],["rudraśca paramaṃ toṣamājagāma mahāyaśāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-016","k":7,"s":90,"v":16,"lines":[["atha yajñe samāpte tu prītaḥ paramayā mudā"],["umāpatirdvijānsarvānuvāca ilasannidhau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-017","k":7,"s":90,"v":17,"lines":[["prīto 'smi hayamedhena bhaktyā ca dvijasattamāḥ"],["asya bāhlipateścaiva kiṃ karomi priyaṃ śubham"]],"meter":"Anuṣṭubh"}
@@ -22904,7 +22904,7 @@
 {"uid":"VU-7-090-019","k":7,"s":90,"v":19,"lines":[["tataḥ prīto mahādevaḥ puruṣatvaṃ dadau punaḥ"],["ilāyai sumahātejā dattvā cāntaradhīyata"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-020","k":7,"s":90,"v":20,"lines":[["nivṛtte hayamedhe ca gataścādarśanaṃ haraḥ"],["yathāgataṃ dvijāḥ sarve hyagacchandīrghadarśinaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-021","k":7,"s":90,"v":21,"lines":[["rājā tu bāhlimutsṛjya madhyadeśe hyanuttamam"],["niveśayāmāsa puraṃ pratiṣṭhānaṃ yaśaskaram"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-090-022","k":7,"s":90,"v":22,"lines":[["śaśabinduśca rājarṣirbāhliṃ purapurañjayaḥ"],["pratiṣṭhāne ilo rājā prajāpatisuto balī"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-090-022","k":7,"s":90,"v":22,"lines":[["śaśabinduśca rājarṣirbāhliṃ parapurañjayaḥ"],["pratiṣṭhāne ilo rājā prajāpatisuto balī"]],"meter":"Anuṣṭubh","corrected":[["purapurañjayaḥ","parapurañjayaḥ"]]}
 {"uid":"VU-7-090-023","k":7,"s":90,"v":23,"lines":[["sa kāle prāptavām̐llokamilo brāhmamanuttamam"],["ailaḥ purūravā rājā pratiṣṭhānamavāptavān"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-090-024","k":7,"s":90,"v":24,"lines":[["īdṛśo hyaśvamedhasya prabhāvaḥ puruṣarṣabhau"],["strībhūtaḥ pauruṣaṃ lebhe yaccānyadapi durlabham"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-091-001","k":7,"s":91,"v":1,"lines":[["etadākhyāya kākutstho bhrātṛbhyāmamitaprabhaḥ"],["lakṣmaṇaṃ punarevāha dharmayuktamidaṃ vacaḥ"]],"meter":"Anuṣṭubh"}
@@ -22930,22 +22930,22 @@
 {"uid":"VU-7-091-021","k":7,"s":91,"v":21,"lines":[["suvarṇakoṭyo bahulā hiraṇyasya śatottarāḥ"],["agrato bharataḥ kṛtvā gacchatvagre samādhinā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-091-022","k":7,"s":91,"v":22,"lines":[["antarā paṇyavīthyaśca sarve ca naṭanartakāḥ"],["sūdā nāryaśca bahavo nityaṃ yauvanaśālinaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-091-023","k":7,"s":91,"v":23,"lines":[["bharatena tu sārdhaṃ te yāntu sainyāni cāgrataḥ"],["naigamā balavṛddhāśca dvijāśca susamāhitāḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-091-024","k":7,"s":91,"v":24,"lines":[["karmāntikānvardhakinaḥ kośādhyakṣāṃśca naigamān"],["mama māta'stathā sarvāḥ kumārāntaḥpurāṇi ca"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-091-024","k":7,"s":91,"v":24,"lines":[["karmāntikānvardhakinaḥ kośādhyakṣāṃśca naigamān"],["mama mātṝstathā sarvāḥ kumārāntaḥpurāṇi ca"]],"meter":"Anuṣṭubh","corrected":[["māta'stathā","mātṝstathā"]]}
 {"uid":"VU-7-091-025","k":7,"s":91,"v":25,"lines":[["kāñcanīṃ mama patnīṃ ca dīkṣāyāṃ jñāṃśca karmaṇi"],["agrato bharataḥ kṛtvā gacchatvagre mahāyaśāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-091-026","k":7,"s":91,"v":26,"lines":[["upakāryā mahārhāśca pārthivānāṃ mahaujasām"],["sānugānāṃ naraśreṣṭho vyādideśa mahābalaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-001","k":7,"s":92,"v":1,"lines":[["tatsarvamakhilenāśu prasthāpya bharatāgrajaḥ"],["hayaṃ lakṣaṇasampannaṃ kṛṣṇasāraṃ mumoca ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-002","k":7,"s":92,"v":2,"lines":[["ṛtvigbhirlakṣmaṇaṃ sārdhamaśvatantre niyojya ca"],["tato 'bhyagacchatkākutsthaḥ saha sainyena naimiśam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-092-003","k":7,"s":92,"v":3,"lines":[["yajñavāṭaṃ mahābāhurdṛṣṭvā paramamadbhutam"],["prabarṣamatulaṃ lebhe śrīmāniti vaco 'bravīt"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-092-003","k":7,"s":92,"v":3,"lines":[["yajñavāṭaṃ mahābāhurdṛṣṭvā paramamadbhutam"],["praharṣamatulaṃ lebhe śrīmāniti vaco 'bravīt"]],"meter":"Anuṣṭubh","corrected":[["prabarṣamatulaṃ","praharṣamatulaṃ"]]}
 {"uid":"VU-7-092-004","k":7,"s":92,"v":4,"lines":[["naimiṣe vasatastasya sarva eva narādhipāḥ"],["āninyurupahārāṃśca tānrāmaḥ pratyapūjayat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-005","k":7,"s":92,"v":5,"lines":[["upakāryā mahārhāśca pārthivānāṃ mahātmanām"],["sānugānāṃ naraśreṣṭho vyādideśa mahāmatiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-006","k":7,"s":92,"v":6,"lines":[["annapānāni vastrāṇi sānugānāṃ mahātmanām"],["bharataḥ sandadāvāśu śatrughnasahitastadā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-007","k":7,"s":92,"v":7,"lines":[["vānarāśca mahātmānaḥ sugrīvasahitāstadā"],["viprāṇāṃ praṇatāḥ sarve cakrire pariveṣaṇam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-008","k":7,"s":92,"v":8,"lines":[["bibhīṣaṇaśca rakṣobhirbahubhiḥ sragvibhirvṛtaḥ"],["ṛṣīṇāmugratapasāṃ pūjāṃ cakre mahātmanām"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-092-009","k":7,"s":92,"v":9,"lines":[["evaṃ suvihito yajño hayamedho 'bhyavartata"],["lakṣmaṇenāguptā ca hayacaryā pravartata"],["īdṛśaṃ rājasiṃhasya yajñapravaramuttamam"]],"meter":null}
+{"uid":"VU-7-092-009","k":7,"s":92,"v":9,"lines":[["evaṃ suvihito yajño hayamedho 'bhyavartata"],["lakṣmaṇenābhiguptā ca hayacaryā pravartata"],["īdṛśaṃ rājasiṃhasya yajñapravaramuttamam"]],"meter":"Anuṣṭubh","corrected":[["lakṣmaṇenāguptā","lakṣmaṇenābhiguptā"]]}
 {"uid":"VU-7-092-010","k":7,"s":92,"v":10,"lines":[["nānyaḥ śabdo 'bhavattatra hayamedhe mahātmanaḥ"],["chandato dehi visrabdho yāvattuṣyanti yācakāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-011","k":7,"s":92,"v":11,"lines":[["tāvatsarvāṇi dattāni kratumadhye mahātmanaḥ"],["vividhāni ca gauḍāni khāṇḍavāni tathaiva ca"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-092-012","k":7,"s":92,"v":12,"lines":[["na nissṛtaṃ bhatatyoṣṭhādvacanaṃ yāvadarthinām"],["tāvadvānararakṣobhirdattamevābhyadṛśyata"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-092-013","k":7,"s":92,"v":13,"lines":[["na kaścinmalinastatra dīno vā 'pyatha kṛrśataḥ"],["tasminyajñavare rājño hṛṣṭapuṣṭajanāvṛte"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-092-012","k":7,"s":92,"v":12,"lines":[["na nissṛtaṃ bhavatyoṣṭhādvacanaṃ yāvadarthinām"],["tāvadvānararakṣobhirdattamevābhyadṛśyata"]],"meter":"Anuṣṭubh","corrected":[["bhatatyoṣṭhād","bhavatyoṣṭhād"]]}
+{"uid":"VU-7-092-013","k":7,"s":92,"v":13,"lines":[["na kaścinmalinastatra dīno vāpyatha karśitaḥ"],["tasminyajñavare rājño hṛṣṭapuṣṭajanāvṛte"]],"meter":"Anuṣṭubh","corrected":[["kṛrśataḥ","karśitaḥ"],["vā 'pyatha","vāpyatha"]]}
 {"uid":"VU-7-092-014","k":7,"s":92,"v":14,"lines":[["ye ca tatra mahātmāno munayaścirajīvinaḥ"],["nāsmaraṃstādṛśaṃ yajñaṃ nāpyāsīt sa kadācana"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-015","k":7,"s":92,"v":15,"lines":[["yaḥ kṛtyavānsuvarṇena suvarṇaṃ labhate sma saḥ"],["vittārthī labhate vittaṃ ratnārthī ratnameva ca"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-092-016","k":7,"s":92,"v":16,"lines":[["rajatānāṃ suvarṇānāmaśmanāmatha vāsasām"],["aniśaṃ dīyamānānāṃ rāśiḥ samupadṛśyate"]],"meter":"Anuṣṭubh"}
@@ -22963,16 +22963,16 @@
 {"uid":"VU-7-093-009","k":7,"s":93,"v":9,"lines":[["na yāsyathaḥ śramaṃ vatsau bhakṣayitvā phalāni vai"],["mūlāni ca sumṛṣṭāni nagarādbahirāsyathaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-093-010","k":7,"s":93,"v":10,"lines":[["yadi śabdāpayedrāmaḥ śravaṇāya mahīpatiḥ"],["ṛṣīṇāmupaviṣṭānāṃ tato geyaṃ pravartatām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-093-011","k":7,"s":93,"v":11,"lines":[["divase viṃśatiḥ sargā geyā madhurayā girā"],["pramāṇairbahubhistatra yathoddiṣṭā mayā purā"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-093-012","k":7,"s":93,"v":12,"lines":[["lobhaścāpi na kartavyaḥ svalpo 'pi dhanakāṅkṣayā"],["kiṃ dhanenāśramasthānāṃ phalamūlopajīvinā"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-093-012","k":7,"s":93,"v":12,"lines":[["lobhaścāpi na kartavyaḥ svalpo 'pi dhanakāṅkṣayā"],["kiṃ dhanenāśramasthānāṃ phalamūlopajīvinām"]],"meter":"Anuṣṭubh","corrected":[["phalamūlopajīvinā","phalamūlopajīvinām"]]}
 {"uid":"VU-7-093-013","k":7,"s":93,"v":13,"lines":[["yadi pṛcchetsa kākutstho yuvāṃ kasyeti dārakau"],["āvāṃ vālmīkiśiṣyau svo brūtamevaṃ narādhipam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-093-014","k":7,"s":93,"v":14,"lines":[["imāstantrīḥ sumadhurāḥ sthānaṃ vā 'pūrvadarśanam"],["mūrcchayitvā sumadhuraṃ gāyatāṃ vigatajvarau"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-093-015","k":7,"s":93,"v":15,"lines":[["ādiprabhṛti geyaṃ syānna cāvajñāya pārthivam"],["pitā hi sarvabhūtānāṃ rājā bhaviti dharmataḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-093-015","k":7,"s":93,"v":15,"lines":[["ādiprabhṛti geyaṃ syānna cāvajñāya pārthivam"],["pitā hi sarvabhūtānāṃ rājā bhavati dharmataḥ"]],"meter":"Anuṣṭubh","corrected":[["bhaviti","bhavati"]]}
 {"uid":"VU-7-093-016","k":7,"s":93,"v":16,"lines":[["tadyuvāṃ hṛṣṭamanasau śvaḥ prabhāte samāsthitau"],["gāyethāṃ madhuraṃ geyaṃ tantrīlayasamanvitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-093-017","k":7,"s":93,"v":17,"lines":[["iti sandiśya bahuśo muniḥ prācetasastadā"],["vālmīkiḥ paramodārastūṣṇīmāsīnmahāyaśāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-093-018","k":7,"s":93,"v":18,"lines":[["sandiṣṭau muninā tena tāvubhau maithilīsutau"],["tathaiva karavāveti nirjagmaturarindamau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-093-019","k":7,"s":93,"v":19,"lines":[["tāmadbhutāṃ tau hṛdaye kumārau niveśya vāṇīmṛṣibhāṣitāṃ tadā"],["samutsukau tau samamūṣaturniśāṃ yathā 'śvinau bhārgavanītisaṃhitām"]],"meter":null}
 {"uid":"VU-7-094-001","k":7,"s":94,"v":1,"lines":[["tau rajanyāṃ prabhātāyāṃ snātau hutahutāśanau"],["yathoktamṛṣiṇā pūrvaṃ sarvaṃ tatropagāyatām"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-094-002","k":7,"s":94,"v":2,"lines":[["tāṃ sa śuśrāva kākutsthaḥ pūrvācāryavijirmitām"],["apūrvāṃ pāṭhyajātiṃ ca geyena samalaṅkṛtām"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-094-002","k":7,"s":94,"v":2,"lines":[["tāṃ sa śuśrāva kākutsthaḥ pūrvācāryavinirmitām"],["apūrvāṃ pāṭhyajātiṃ ca geyena samalaṅkṛtām"]],"meter":"Anuṣṭubh","corrected":[["pūrvācāryavijirmitām","pūrvācāryavinirmitām"]]}
 {"uid":"VU-7-094-003","k":7,"s":94,"v":3,"lines":[["pramāṇairbahubhirbaddhāṃ tantrīlayasamanvitām"],["bālābhyāṃ rāghavaḥ śrutvā kautūhalaparo 'bhavat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-004","k":7,"s":94,"v":4,"lines":[["atha karmāntare rājā samāhūya mahāmunīn"],["pārthivāṃśca naravyāghraḥ paṇḍitānnaigamāṃstathā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-005","k":7,"s":94,"v":5,"lines":[["paurāṇikāñchabdavido ye ca vṛddhā dvijātayaḥ"],["svarāṇāṃ lakṣaṇajñāṃśca utsukāndvijasattamān"]],"meter":"Anuṣṭubh"}
@@ -22984,7 +22984,7 @@
 {"uid":"VU-7-094-011","k":7,"s":94,"v":11,"lines":[["dṛṣṭvā munigaṇāḥ sarve pārthivāśca mahaujasaḥ"],["pibanta iva cakṣurbhyāṃ rājānaṃ gāyakau ca tau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-012","k":7,"s":94,"v":12,"lines":[["ūcuḥ parasparaṃ cedaṃ sarva eva samantataḥ"],["ubhau rāmasya sadṛśau bimbādbimbamivotthitau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-013","k":7,"s":94,"v":13,"lines":[["jaṭilau yadi na syātāṃ na valkaladharau yadi"],["viśeṣaṃ nādhigacchāmo gāyato rāghavasya ca"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-094-014","k":7,"s":94,"v":14,"lines":[["teṣāṃ saṃvadatāmevaṃ śrota'ṇāṃ harṣavardhanam"],["geyaṃ pracakratustatra tāvubhau munidārakau"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-094-014","k":7,"s":94,"v":14,"lines":[["teṣāṃ saṃvadatāmevaṃ śrotṝṇāṃ harṣavardhanam"],["geyaṃ pracakratustatra tāvubhau munidārakau"]],"meter":"Anuṣṭubh","corrected":[["śrota'ṇāṃ","śrotṝṇāṃ"]]}
 {"uid":"VU-7-094-015","k":7,"s":94,"v":15,"lines":[["tataḥ pravṛttaṃ madhuraṃ gāndharvamatimānuṣam"],["na ca tṛptiṃ yayuḥ sarve śrotāro gānasampadā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-016","k":7,"s":94,"v":16,"lines":[["pravṛttamāditaḥ pūrvasargaṃ nāradadarśitam"],["tataḥ prabhṛti sargāṃśca yāvadviṃśatyagāyatām"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-017","k":7,"s":94,"v":17,"lines":[["tato 'parāhṇasamaye rāghavaḥ samabhāṣata"],["śrutvā viṃśatisargāṃstānbhrātaraṃ bhrātṛvatsalaḥ"]],"meter":"Anuṣṭubh"}
@@ -22995,21 +22995,21 @@
 {"uid":"VU-7-094-022","k":7,"s":94,"v":22,"lines":[["tasya caivāgamaṃ rāmaḥ kāvyasya śrotumutsukaḥ"],["papraccha tau mahātejāstāvubhau munidārakau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-023","k":7,"s":94,"v":23,"lines":[["kimpramāṇamidaṃ kāvyaṃ kā pratiṣṭhā mahātmanaḥ"],["kartā kāvyasya mahataḥ kva cāsau munipuṅgavaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-024","k":7,"s":94,"v":24,"lines":[["pṛcchantaṃ rāghavaṃ vākyamūcaturmunidārakau"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-094-025","k":7,"s":94,"v":25,"lines":[["vālmīkirbhagavānkartā samprāpto yajñasaṃvidham"],["yenedaṃ caritaṃ tubhyamaśeṣaṃ sampradarśitam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-094-026","k":7,"s":94,"v":26,"lines":[["sannibaddhaṃ hi ślokānāṃ caturviśatsahasrakam"],["upākhyānaśataṃ caiva bhārgaveṇa tapasvinā"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-094-025","k":7,"s":94,"v":25,"lines":[["vālmīkirbhagavānkartā samprāpto yajñasaṃnidhim"],["yenedaṃ caritaṃ tubhyamaśeṣaṃ sampradarśitam"]],"meter":"Anuṣṭubh","corrected":[["yajñasaṃvidham","yajñasaṃnidhim"]]}
+{"uid":"VU-7-094-026","k":7,"s":94,"v":26,"lines":[["sannibaddhaṃ hi ślokānāṃ caturviṃśatsahasrakam"],["upākhyānaśataṃ caiva bhārgaveṇa tapasvinā"]],"meter":"Anuṣṭubh","corrected":[["caturviśatsahasrakam","caturviṃśatsahasrakam"]]}
 {"uid":"VU-7-094-027","k":7,"s":94,"v":27,"lines":[["ādiprabhṛti vai rājanpañcasargaśatāni ca"],["kāṇḍāni ṣaṭ kṛtānīha sottarāṇi mahātmanā"],["kṛtāni guruṇāsmākamṛṣiṇā caritaṃ tava"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-094-028","k":7,"s":94,"v":28,"lines":[["pratiṣṭhā ' 'jīvitaṃ yāvattāvatsarvasya vartate"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-094-029","k":7,"s":94,"v":29,"lines":[["sottarāṇi mahātmanā"],["yadi buddhiḥ kṛtā rājañchravaṇāya mahāratha"],["karmāntare kṣaṇībhūtastacchṛṇuṣva sahānujaḥ"]],"meter":null}
+{"uid":"VU-7-094-028","k":7,"s":94,"v":28,"lines":[["pratiṣṭhājīvitaṃ yāvattāvatsarvasya vartate"]],"meter":"Anuṣṭubh","corrected":[["pratiṣṭhā ' 'jīvitaṃ","pratiṣṭhājīvitaṃ"]]}
+{"uid":"VU-7-094-029","k":7,"s":94,"v":29,"lines":[[""],["yadi buddhiḥ kṛtā rājañchravaṇāya mahāratha"],["karmāntare kṣaṇībhūtastacchṛṇuṣva sahānujaḥ"]],"meter":null,"corrected":[["sottarāṇi mahātmanā",""]]}
 {"uid":"VU-7-094-030","k":7,"s":94,"v":30,"lines":[["bāḍhamityabravīdrāmastau cānujñāpya rāghavam"],["prahṛṣṭau jagmatuḥ sthānaṃ yatrāste munipuṅgavaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-031","k":7,"s":94,"v":31,"lines":[["rāmo 'pi munibhiḥ sārdhaṃ pārthivaiśca mahātmabhiḥ"],["śrutvā tadgītimādhuryaṃ karmaśālāmupāgamat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-094-032","k":7,"s":94,"v":32,"lines":[["śuśrāva tattālalayopapannaṃ sargānvitaṃ sa svaraśabdayuktam"],["tantrīlayavyañjanayogayuktaṃ kuśīlavābhyāṃ parigīyamānam"]],"meter":"Upajāti"}
 {"uid":"VU-7-095-001","k":7,"s":95,"v":1,"lines":[["rāmo bahūnyahānyevaṃ tadgītaṃ paramaṃ śubham"],["śuśrāva munibhiḥ sārdhaṃ pārthivaiḥ saha vānaraiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-095-002","k":7,"s":95,"v":2,"lines":[["tasmingīte tu vijñāya sītāputrau kuśīlavau"],["tasyāḥ pariṣado madhye rāmo vacanamabravīt"],["dūtāñchuddhasamācārānāhūyātmamanīṣayā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-095-003","k":7,"s":95,"v":3,"lines":[["madvaco brūta gacchadhvamito bhagavato 'ntikam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-095-004","k":7,"s":95,"v":4,"lines":[["pariṣado madhye rāmo vacanamabravīt"],["yadi śuddhasamācārā yadi vā vītakalmaṣā"],["karotvihātmanaḥ śuddhimanumānya mahāmunim"]],"meter":null}
+{"uid":"VU-7-095-004","k":7,"s":95,"v":4,"lines":[[""],["yadi śuddhasamācārā yadi vā vītakalmaṣā"],["karotvihātmanaḥ śuddhimanumānya mahāmunim"]],"meter":null,"corrected":[["pariṣado madhye rāmo vacanamabravīt",""]]}
 {"uid":"VU-7-095-005","k":7,"s":95,"v":5,"lines":[["chandaṃ muneśca vijñāya sītāyāśca manogatam"],["pratyayaṃ dātukāmāyāstataḥ śaṃsata me laghu"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-095-006","k":7,"s":95,"v":6,"lines":[["śvaḥ prabhāte tu śapathaṃ maithilī janakātmajā"],["karotu pariṣanmadhye śodhanārthaṃ mamaiva ca"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-095-007","k":7,"s":95,"v":7,"lines":[["śrutvā tu rāgavasyaitadvacaḥ paramamadbhutam"],["dūtāḥ samprayayurbāṭaṃ yatrāste munipuṅgavaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-095-007","k":7,"s":95,"v":7,"lines":[["śrutvā tu rāghavasyaitadvacaḥ paramamadbhutam"],["dūtāḥ samprayayurvāṭaṃ yatrāste munipuṅgavaḥ"]],"meter":"Anuṣṭubh","corrected":[["rāgavasyaitadvacaḥ","rāghavasyaitadvacaḥ"],["samprayayurbāṭaṃ","samprayayurvāṭaṃ"]]}
 {"uid":"VU-7-095-008","k":7,"s":95,"v":8,"lines":[["te praṇamya mahātmānaṃ jvalantamamitaprabham"],["ūcuste rāmavākyāni mṛdūni madhurāṇi ca"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-095-009","k":7,"s":95,"v":9,"lines":[["teṣāṃ tadvyāhṛtaṃ śrutvā rāmasya ca manogatam"],["vijñāya sumahātejā munirvākyamathābravīt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-095-010","k":7,"s":95,"v":10,"lines":[["evaṃ bhavatu bhadraṃ vo yathā vadati rāghavaḥ"],["tathā kariṣyate sītā daivataṃ hi patiḥ striyāḥ"]],"meter":"Anuṣṭubh"}
@@ -23047,7 +23047,7 @@
 {"uid":"VU-7-097-001","k":7,"s":97,"v":1,"lines":[["vālmīkinaivamuktastu rāghavaḥ pratyabhāṣata"],["prāñjalirjagato madhye dṛṣṭvā tāṃ varavarṇinīm"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-097-002","k":7,"s":97,"v":2,"lines":[["evametanmahābhāga yathā vadasi dharmavit"],["pratyayastu mama brahmaṃstava vākyairakalmaṣaiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-097-003","k":7,"s":97,"v":3,"lines":[["pratyayastu purā vṛtto vaidehyāḥ surasannidhau"],["śapathastu kṛtastatra tena veśma praveśitā"],["lokāpavādo balavānyena tyaktā hi maithilī"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-097-004","k":7,"s":97,"v":4,"lines":[["seyaṃ lokabhayādbrahmannapāpetyabhijānatā"],["parityaktā mayā sītā tadbhāvankṣantumarhati"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-097-004","k":7,"s":97,"v":4,"lines":[["seyaṃ lokabhayādbrahmannapāpetyabhijānatā"],["parityaktā mayā sītā tadbhavānkṣantumarhati"]],"meter":"Anuṣṭubh","corrected":[["tadbhāvankṣantumarhati","tadbhavānkṣantumarhati"]]}
 {"uid":"VU-7-097-005","k":7,"s":97,"v":5,"lines":[["jānāmi cemau putrau me yamajātau kuśīlavau"],["śuddhāyāṃ jagato madhye maithilyāṃ prītirastu me"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-097-006","k":7,"s":97,"v":6,"lines":[["abhiprāyaṃ tu vijñāya rāmasya surasattamāḥ"],["sītāyāḥ śapathe tasmin mahendrādyā mahaujasaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-097-007","k":7,"s":97,"v":7,"lines":[["pitāmahaṃ puraskṛtya sarva eva samāgatāḥ"]],"meter":"Anuṣṭubh"}
@@ -23058,7 +23058,7 @@
 {"uid":"VU-7-097-012","k":7,"s":97,"v":12,"lines":[["tato vāyuḥ śubhaḥ puṇyo divyagandho manoramaḥ"],["tajjanaughaṃ suraśreṣṭho hlādayāmāsa sarvataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-097-013","k":7,"s":97,"v":13,"lines":[["tadadbhutamivācintyaṃ niraikṣanta samāgatāḥ"],["mānavāḥ sarvarāṣṭrebhyaḥ pūrvaṃ kṛtayuge yathā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-097-014","k":7,"s":97,"v":14,"lines":[["sarvānsamāgatāndṛṣṭvā sītā kāṣāyavāsinī"],["abravītprāñjalirvākyamadhodṛṣṭiravāṅmukhī"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-097-015","k":7,"s":97,"v":15,"lines":[["yathā 'haṃ rāghavādanyaṃ manasāpi na cintaye"],["tathā me mādhavī devī vivaraṃ dātumarhati"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-097-015","k":7,"s":97,"v":15,"lines":[["yathāhaṃ rāghavādanyaṃ manasāpi na cintaye"],["tathā me mādhavī devī vivaraṃ dātumarhati"]],"meter":"Anuṣṭubh","corrected":[["yathā 'haṃ","yathāhaṃ"]]}
 {"uid":"VU-7-097-016","k":7,"s":97,"v":16,"lines":[["manasā karmaṇā vācā yathā rāmaṃ samarcaye"],["tathā me mādhavī devī vivaraṃ dātumarhati"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-097-017","k":7,"s":97,"v":17,"lines":[["yathaitatsatyamuktaṃ me vedmi rāmātparaṃ na ca"],["tathā me mādhavī devī vivaraṃ dātumarhati"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-097-018","k":7,"s":97,"v":18,"lines":[["tathā śapantyāṃ vaidehyāṃ prādurāsīttadadbhutam"],["bhūtalādutthitaṃ divyaṃ siṃhāsanamanuttamam"]],"meter":"Anuṣṭubh"}
@@ -23106,7 +23106,7 @@
 {"uid":"VU-7-099-006","k":7,"s":99,"v":6,"lines":[["evaṃ samāpya yajñaṃ tu vidhivatsa tu rāghavaḥ"],["tato visṛjya tānsarvānrāmo rājīvalocanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-099-007","k":7,"s":99,"v":7,"lines":[["hṛdi kṛtvā tadā sītāmayodhyāṃ praviveśa ha"],["iṣṭayajño narapatiḥ putradvayasamanvitaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-099-008","k":7,"s":99,"v":8,"lines":[["na sītāyāḥ parāṃ bhāryāṃ vavre sa raghunandanaḥ"],["yajñe yajñe ca patnyarthaṃ jānakī kāñcanī bhavat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-099-009","k":7,"s":99,"v":9,"lines":[["daśavarṣasahasrāṇi vājimeghānathākarot"],["vājapeyāndaśaguṇāṃstathā bahusuvarṇakān"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-099-009","k":7,"s":99,"v":9,"lines":[["daśavarṣasahasrāṇi vājimedhānathākarot"],["vājapeyāndaśaguṇāṃstathā bahusuvarṇakān"]],"meter":"Anuṣṭubh","corrected":[["vājimeghān","vājimedhān"]]}
 {"uid":"VU-7-099-010","k":7,"s":99,"v":10,"lines":[["agniṣṭomātirātrābhyāṃ gosavaiśca mahādhanaiḥ"],["īje kratubhiranyaiśca sa śrīmānāptadakṣiṇaiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-099-011","k":7,"s":99,"v":11,"lines":[["evaṃ sa kālaḥ sumahānrājyasthasya mahātmanaḥ"],["dharme prayatamānasya vyatīyādrāghavasya tu"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-099-012","k":7,"s":99,"v":12,"lines":[["anurañjanti rājānamahanyahani rāghavam"],["ṛkṣavānararakṣāṃsi sthitā rāmasya śāsane"]],"meter":"Anuṣṭubh"}
@@ -23115,8 +23115,8 @@
 {"uid":"VU-7-099-015","k":7,"s":99,"v":15,"lines":[["atha dīrghasya kālasya rāmamātā yaśasvinī"],["putrapautraiḥ parivṛtā kāladharmamupāgamat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-099-016","k":7,"s":99,"v":16,"lines":[["anviyāya sumitrā ca kaikeyī ca yaśasvinī"],["dharmaṃ kṛtvā bahuvidhaṃ tridive paryavasthitā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-099-017","k":7,"s":99,"v":17,"lines":[["sarvāḥ pramuditāḥ svarge rājñā daśarathena ca"],["samāgatā mahābhāgāḥ sarvadharmaṃ ca lebhire"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-099-018","k":7,"s":99,"v":18,"lines":[["tāsāṃ rāmo mahādānaṃ kāle kāle prayacchati"],["māta'ṇāmaviśeṣeṇa brāhmaṇeṣu tapasviṣu"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-099-019","k":7,"s":99,"v":19,"lines":[["pitryāṇi brahmaratnāni yajñānparamadustarān"],["cakāra rāmo dharmātmā pita'ndevānvivardhayan"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-099-018","k":7,"s":99,"v":18,"lines":[["tāsāṃ rāmo mahādānaṃ kāle kāle prayacchati"],["mātṝṇāmaviśeṣeṇa brāhmaṇeṣu tapasviṣu"]],"meter":"Anuṣṭubh","corrected":[["māta'ṇām","mātṝṇām"]]}
+{"uid":"VU-7-099-019","k":7,"s":99,"v":19,"lines":[["pitryāṇi brahmaratnāni yajñānparamadustarān"],["cakāra rāmo dharmātmā pitṝndevānvivardhayan"]],"meter":"Anuṣṭubh","corrected":[["pita'n","pitṝn"]]}
 {"uid":"VU-7-099-020","k":7,"s":99,"v":20,"lines":[["evaṃ varṣasahasrāṇi bahūnyatha yayuḥ sukham"],["yajñairbahuvidhaṃ dharmaṃ vardhayānasya sarvadā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-100-001","k":7,"s":100,"v":1,"lines":[["kasyacittvatha kālasya yudhājitkekayo nṛpaḥ"],["svaguruṃ preṣayāmāsa rāghavāya mahātmane"],["gārgyamaṅgirasaḥ putraṃ brahmarṣimamitaprabham"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-100-002","k":7,"s":100,"v":2,"lines":[["daśa cāśvasahasrāṇi prītidānamanuttamam"]],"meter":"Anuṣṭubh"}
@@ -23129,7 +23129,7 @@
 {"uid":"VU-7-100-009","k":7,"s":100,"v":9,"lines":[["mātulaste mahābāho vākyamāha nararṣabhaḥ"],["yudhājitprītisaṃyuktaṃ śrūyatāṃ yadi rocate"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-100-010","k":7,"s":100,"v":10,"lines":[["ayaṃ gandharvaviṣayaḥ phalamūlopaśobhitaḥ"],["sindhorubhayataḥ pārśve deśaḥ paramaśobhanaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-100-011","k":7,"s":100,"v":11,"lines":[["taṃ ca rakṣanti gandharvāḥ sāyudhā yuddhakovidāḥ"],["śailūṣasya sutā vīra trikoṭyo vai mahābalāḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-100-012","k":7,"s":100,"v":12,"lines":[["tānvinirjitya kākutstha gandharvanagaraṃ śubham"],["niveśaya mahāboho sve pure susamāhite"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-100-012","k":7,"s":100,"v":12,"lines":[["tānvinirjitya kākutstha gandharvanagaraṃ śubham"],["niveśaya mahābāho sve pure susamāhite"]],"meter":"Anuṣṭubh","corrected":[["mahāboho","mahābāho"]]}
 {"uid":"VU-7-100-013","k":7,"s":100,"v":13,"lines":[["anyasya na gatistatra deśaḥ paramaśobhanaḥ"],["rocatāṃ te mahābāho nāhaṃ tvāmahitaṃ vade"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-100-014","k":7,"s":100,"v":14,"lines":[["tacchrutvā rāghavaḥ prīto maharṣermātulasya ca"],["uvāca bāḍhamityeva bharataṃ cānvavaikṣata"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-100-015","k":7,"s":100,"v":15,"lines":[["so 'bravīdrāghavaḥ prītaḥ sāñjalipragraho dvijam"],["imau kumārau taṃ deśaṃ brahmarṣe vicariṣyataḥ"]],"meter":"Anuṣṭubh"}
@@ -23179,13 +23179,13 @@
 {"uid":"VU-7-102-016","k":7,"s":102,"v":16,"lines":[["evaṃ varṣasahasrāṇi daśa teṣāṃ yayustadā"],["dharme prayatamānānāṃ paurakāryeṣu nityadā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-102-017","k":7,"s":102,"v":17,"lines":[["vihṛtya kālaṃ paripūrṇamānasāḥ śriyā vṛtā dharmapure susaṃsthitāḥ"],["trayaḥ samiddhā iva dīptatejaso mahādhvare sādhu hutāstrayo 'gnayaḥ"]],"meter":"Vaṃśastha"}
 {"uid":"VU-7-103-001","k":7,"s":103,"v":1,"lines":[["kasyacittvatha kālasya rāme dharmapare sthite"],["kālastāpasarūpeṇa rājadvāramupāgamat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-103-002","k":7,"s":103,"v":2,"lines":[["so 'bravīllakṣmaṇaṃ vākyaṃ dhṛtimantaṃ yaśaśvinam"],["māṃ nivedaya rāmāya samprāptaṃ kāryagauravāt"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-103-002","k":7,"s":103,"v":2,"lines":[["so 'bravīllakṣmaṇaṃ vākyaṃ dhṛtimantaṃ yaśasvinam"],["māṃ nivedaya rāmāya samprāptaṃ kāryagauravāt"]],"meter":"Anuṣṭubh","corrected":[["yaśaśvinam","yaśasvinam"]]}
 {"uid":"VU-7-103-003","k":7,"s":103,"v":3,"lines":[["dūto 'smyatibalasyāhaṃ maharṣeramitaujasaḥ"],["rāmaṃ didṛkṣurāyātaḥ kāryeṇa hi mahābala"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-103-004","k":7,"s":103,"v":4,"lines":[["tasya tadvacanaṃ śrutvā saumitristvarayā 'nvitaḥ"],["nyavedayata rāmāya tāpasaṃ taṃ samāgatam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-103-005","k":7,"s":103,"v":5,"lines":[["jayasva rāma dharmeṇa ubhau lokau mahādyute"],["dūtastvāṃ draṣṭumāyātastapasā bhāskaraprabhaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-103-006","k":7,"s":103,"v":6,"lines":[["tadvākyaṃ lakṣmaṇenoktaṃ śrutvā rāma uvāca ha"],["praveśyatāṃ munistāta mahaujāstasya vākyadhṛt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-103-007","k":7,"s":103,"v":7,"lines":[["saumitristu tathetyuktvā prāveśayata taṃ munim"],["jvalantameva tejobhiḥ pradahantamivāṃśubhiḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-103-008","k":7,"s":103,"v":8,"lines":[["so 'bhigamya raghuśreṣṭhaṃ dīpyapānaṃ svatejasā"],["ṛṣirmadhurayā vācā vardhasvetyāha rāghavam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-103-008","k":7,"s":103,"v":8,"lines":[["so 'bhigamya raghuśreṣṭhaṃ dīpyamānaṃ svatejasā"],["ṛṣirmadhurayā vācā vardhasvetyāha rāghavam"]],"meter":"Anuṣṭubh","corrected":[["dīpyapānaṃ","dīpyamānaṃ"]]}
 {"uid":"VU-7-103-009","k":7,"s":103,"v":9,"lines":[["tasmai rāmo mahātejāḥ pūjāmarghyapurogamām"],["dadau kuśalamavyagraṃ praṣṭumevopacakrame"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-103-010","k":7,"s":103,"v":10,"lines":[["pṛṣṭaśca kuśalaṃ tena rāmeṇa vadatāṃ varaḥ"],["āsane kāñcane divye niṣasāda mahāyaśāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-103-011","k":7,"s":103,"v":11,"lines":[["tamuvāca tato rāmaḥ svāgataṃ te mahāmune"],["prāpayāsya ca vākyāni yato dūtastvamāgataḥ"]],"meter":"Anuṣṭubh"}
@@ -23195,7 +23195,7 @@
 {"uid":"VU-7-103-015","k":7,"s":103,"v":15,"lines":[["sa me vadhyaḥ khalu bhavet kathādvandvaṃ samīritam"],["ṛṣermama ca saumitre paśyedvā śṛṇuyācca yaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-103-016","k":7,"s":103,"v":16,"lines":[["tato nikṣipya kākutstho lakṣmaṇaṃ dvāri saṅgraham"],["tamuvāca mune vākyaṃ kathayasveti rāghavaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-103-017","k":7,"s":103,"v":17,"lines":[["yatte manīṣitaṃ vākyaṃ yena vā 'si samāhitaḥ"],["kathayasvāviśaṅkastvaṃ mamāpi hṛdi vartate"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-104-001","k":7,"s":104,"v":1,"lines":[["śṛṇu rājanmahāsatva yadarthamahamāgataḥ"],["pitāmahena devena preṣito 'smi mahābala"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-104-001","k":7,"s":104,"v":1,"lines":[["śṛṇu rājanmahāsattva yadarthamahamāgataḥ"],["pitāmahena devena preṣito 'smi mahābala"]],"meter":"Anuṣṭubh","corrected":[["mahāsatva","mahāsattva"]]}
 {"uid":"VU-7-104-002","k":7,"s":104,"v":2,"lines":[["tavāhaṃ pūrvasadbhāve putraḥ parapurañjaya"],["māyāsambhāvito vīra kālaḥ sarvasamāharaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-104-003","k":7,"s":104,"v":3,"lines":[["pitāmahaśca bhagavānāha lokapatiḥ prabhuḥ"],["samayaste kṛtaḥ saumya lokānsamparirakṣitum"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-104-004","k":7,"s":104,"v":4,"lines":[["saṅkṣipya hi purā lokānmāyayā svayameva hi"],["mahārṇave śayāno 'psu māṃ tvaṃ pūrvamajījanaḥ"]],"meter":"Anuṣṭubh"}
@@ -23204,7 +23204,7 @@
 {"uid":"VU-7-104-007","k":7,"s":104,"v":7,"lines":[["padme divye 'rkasaṅkāśe nābhyāmutpādya māmapi"],["prājāpatyaṃ tvayā karma mayi sarvaṃ niveśitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-104-008","k":7,"s":104,"v":8,"lines":[["so 'haṃ sannyastabhāro hi tvāmupāse jagatpatim"],["rakṣāṃ vidhatsva bhūteṣu mama tejaskaro bhavān"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-104-009","k":7,"s":104,"v":9,"lines":[["tatastvamapi durdharṣāttasmādbhāvātsanātanāt"],["rakṣārthaṃ sarvabhūtānāṃ viṣṇutvamupajagmivān"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-104-010","k":7,"s":104,"v":10,"lines":[["adityāṃ vīryavānputro bhrāta'ṇāṃ vīryavardhanaḥ"],["samutpanneṣu kṛtyeṣu teṣāṃ sāhyāya kalpase"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-104-010","k":7,"s":104,"v":10,"lines":[["adityāṃ vīryavānputro bhrātṝṇāṃ vīryavardhanaḥ"],["samutpanneṣu kṛtyeṣu teṣāṃ sāhyāya kalpase"]],"meter":"Anuṣṭubh","corrected":[["bhrāta'ṇāṃ","bhrātṝṇāṃ"]]}
 {"uid":"VU-7-104-011","k":7,"s":104,"v":11,"lines":[["sa tvaṃ vitrāsyamānāsu prajāsu jagatāṃ vara"],["rāvaṇasya vadhākāṅkṣī mānuṣeṣu mano 'dadhāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-104-012","k":7,"s":104,"v":12,"lines":[["daśa varṣasahasrāṇi daśa varṣaśatāni ca"],["kṛtvā vāsasya niyatiṃ svayamevātmanā purā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-104-013","k":7,"s":104,"v":13,"lines":[["sa tvaṃ manomayaḥ putraḥ pūrṇāyurmānuṣeṣviha"],["kālo 'yaṃ te naraśreṣṭha samīpamupavartitum"]],"meter":"Anuṣṭubh"}
@@ -23213,7 +23213,7 @@
 {"uid":"VU-7-104-016","k":7,"s":104,"v":16,"lines":[["śrutvā pitāmahenoktaṃ vākyaṃ kālasamīritam"],["rāghavaḥ prahasanvākyaṃ sarvasaṃhāramabravīt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-104-017","k":7,"s":104,"v":17,"lines":[["śrutvā me devadevasya vākyaṃ paramamadbhutam"],["prītirhi mahatī jātā tavāgamanasambhavā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-104-018","k":7,"s":104,"v":18,"lines":[["trayāṇāmapi lokānāṃ kāryārthaṃ mama sambhavaḥ"],["bhadraṃ te 'stu gamiṣyāmi yata evāhamāgataḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-104-019","k":7,"s":104,"v":19,"lines":[["hadgato hyasi samprāpto na me tatra vicāraṇā"],["mayā hi sarvakṛtyeṣu devānāṃ vaśavartinām"],["sthātavyaṃ sarvasaṃhāra yathā hyāha pitāmahaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-104-019","k":7,"s":104,"v":19,"lines":[["hṛdgato hyasi samprāpto na me tatra vicāraṇā"],["mayā hi sarvakṛtyeṣu devānāṃ vaśavartinām"],["sthātavyaṃ sarvasaṃhāra yathā hyāha pitāmahaḥ"]],"meter":"Anuṣṭubh","corrected":[["hadgato","hṛdgato"]]}
 {"uid":"VU-7-105-001","k":7,"s":105,"v":1,"lines":[["tathā tayoḥ saṃvadatordurvāsā bhagavānṛṣiḥ"],["rāmasya darśanākāṅkṣī rājadvāramupāgamat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-105-002","k":7,"s":105,"v":2,"lines":[["so 'bhigamya tu saumitrimuvāca ṛṣisattamaḥ"],["rāmaṃ darśaya me śīghraṃ purā me 'rtho 'tivartate"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-105-003","k":7,"s":105,"v":3,"lines":[["munestu bhāṣitaṃ śrutvā lakṣmaṇaḥ paravīrahā"],["abhivādya mahātmānaṃ vākyametaduvāca ha"]],"meter":"Anuṣṭubh"}
@@ -23237,10 +23237,10 @@
 {"uid":"VU-7-106-003","k":7,"s":106,"v":3,"lines":[["jahi māṃ saumya visrabdhaṃ pratijñāṃ paripālaya"],["hīnapratijñāḥ kākutstha prayānti narakaṃ narāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-106-004","k":7,"s":106,"v":4,"lines":[["yadi prītirmahārāja yadyanugrāhyatā mayi"],["jahi māṃ nirviśaṅkastvaṃ dharmaṃ vardhaya rāghava"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-106-005","k":7,"s":106,"v":5,"lines":[["lakṣmaṇena tathoktastu rāmaḥ pracalitendriyaḥ"],["mantriṇaḥ samupānīya tathaiva ca purodhasam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-106-006","k":7,"s":106,"v":6,"lines":[["abravīcca tadā vṛttaṃ teṣāṃ madhye sa rāghavaḥ"],["durvāsobhigamaṃ caiva pratijñāṃ tāpasasya ca"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-106-006","k":7,"s":106,"v":6,"lines":[["abravīcca tadā vṛttaṃ teṣāṃ madhye sa rāghavaḥ"],["durvāso 'bhigamaṃ caiva pratijñāṃ tāpasasya ca"]],"meter":"Anuṣṭubh","corrected":[["durvāsobhigamaṃ","durvāso 'bhigamaṃ"]]}
 {"uid":"VU-7-106-007","k":7,"s":106,"v":7,"lines":[["tacchrutvā mantriṇaḥ sarve sopādhyāyāḥ samāsata"],["vasiṣṭhastu mahātejā vākyametaduvāca ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-106-008","k":7,"s":106,"v":8,"lines":[["dṛṣṭametanmahābāho kṣayaṃ te romaharṣaṇam"],["lakṣmaṇena viyogaśca tava rāma mahāyaśaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-106-009","k":7,"s":106,"v":9,"lines":[["tyajainaṃ balavānkālo mā pratijñāṃ vṛthā kṛtāḥ"],["vinaṣṭāyāṃ pratijñāyāṃ dharmo 'pi ca layaṃ vrajet"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-106-009","k":7,"s":106,"v":9,"lines":[["tyajainaṃ balavānkālo mā pratijñāṃ vṛthā kṛthāḥ"],["vinaṣṭāyāṃ pratijñāyāṃ dharmo 'pi ca layaṃ vrajet"]],"meter":"Anuṣṭubh","corrected":[["kṛtāḥ","kṛthāḥ"]]}
 {"uid":"VU-7-106-010","k":7,"s":106,"v":10,"lines":[["tato dharme vinaṣṭe tu trailokyaṃ sacarācaram"],["sadevarṣigaṇaṃ sarvaṃ vinaśyettu na saṃśayaḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-106-011","k":7,"s":106,"v":11,"lines":[["sa tvaṃ puruṣaśārdūla trailokyasyābhipālanāt"],["lakṣmaṇena vinā cādya jagatsvasthaṃ kuruṣva ha"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-106-012","k":7,"s":106,"v":12,"lines":[["teṣāṃ tatsamavetānāṃ vākyaṃ dharmārthasaṃhitam"],["śrutvā pariṣado madhye rāmo lakṣmaṇamabravīt"]],"meter":"Anuṣṭubh"}
@@ -23257,7 +23257,7 @@
 {"uid":"VU-7-107-005","k":7,"s":107,"v":5,"lines":[["bharataśca visañjño 'bhūcchrutvā rāmasya bhāṣitam"],["rājyaṃ vigarhayāmāsa rāghavaṃ cedamabravīt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-107-006","k":7,"s":107,"v":6,"lines":[["satyenāhaṃ śape rājansvargaloke na caiva hi"],["na kāmaye yathā rājyaṃ tvāṃ vinā raghunandana"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-107-007","k":7,"s":107,"v":7,"lines":[["imau kuśalavau rājannabhiṣiñca narādhipa"],["kosaleṣu kuśaṃ vīramuttareṣu tathā lavam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-107-008","k":7,"s":107,"v":8,"lines":[["śatrughnasya tu gacchantu dūtāstvaritavikramāḥ"],["idaṃ gamanamasmākaṃ svargāyākhyātu mā ciram"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-107-008","k":7,"s":107,"v":8,"lines":[["śatrughnasya tu gacchantu dūtāstvaritavikramāḥ"],["idaṃ gamanamasmākaṃ svargāyākhyāntu mā ciram"]],"meter":"Anuṣṭubh","corrected":[["svargāyākhyātu","svargāyākhyāntu"]]}
 {"uid":"VU-7-107-009","k":7,"s":107,"v":9,"lines":[["tacchrutvā bharatenoktaṃ dṛṣṭvā cāpi hyadhomukhān"],["paurānduḥkhena santaptānvasiṣṭho vākyamabravīt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-107-010","k":7,"s":107,"v":10,"lines":[["vatsa rāma imāḥ paśya dharaṇīṃ prakṛtīrgatāḥ"],["jñātvaiṣāmīpsitaṃ kāryaṃ mā caiṣāṃ vipriyaṃ kṛthāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-107-011","k":7,"s":107,"v":11,"lines":[["vasiṣṭhasya tu vākyena utthāpya prakṛtījanam"],["kiṃ karomīti kākutsthaḥ sarvā vacanamabravīt"]],"meter":"Anuṣṭubh"}
@@ -23278,10 +23278,10 @@
 {"uid":"VU-7-108-005","k":7,"s":108,"v":5,"lines":[["ayodhyāṃ vijanāṃ kṛtvā rāghavo bharatastathā"],["svargasya gamanodyogaṃ kṛtavantau mahārathau"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-006","k":7,"s":108,"v":6,"lines":[["evaṃ sarvaṃ nivedyāśu śatrughnāya mahātmane"],["viremuste tato dūtāstvara rājeti cābruvan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-007","k":7,"s":108,"v":7,"lines":[["tacchrutvā ghorasaṅkāśaṃ kulakṣayamupasthitam"],["prakṛtīstu samānīya kāñcanaṃ ca purodhasam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-108-008","k":7,"s":108,"v":8,"lines":[["teṣāṃ sarvaṃ yathāvṛttamabravīdraghanandanaḥ"],["ātmanaśca viparyāsaṃ bhaviṣyaṃ bhrātṛbhiḥ saha"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-108-008","k":7,"s":108,"v":8,"lines":[["teṣāṃ sarvaṃ yathāvṛttamabravīdraghunandanaḥ"],["ātmanaśca viparyāsaṃ bhaviṣyaṃ bhrātṛbhiḥ saha"]],"meter":"Anuṣṭubh","corrected":[["abravīdraghanandanaḥ","abravīdraghunandanaḥ"]]}
 {"uid":"VU-7-108-009","k":7,"s":108,"v":9,"lines":[["tataḥ putradvayaṃ vīraḥ so 'bhyaṣiñcannarādhipaḥ"],["subāhurmadhurāṃ lebhe śatrughātī ca vaidiśam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-010","k":7,"s":108,"v":10,"lines":[["dvidhā kṛtvā tu tāṃ senāṃ mādhurīṃ putrayordvayoḥ"],["dhanaṃ ca yuktaṃ kṛtvā vai sthāpayāmāsa pārthivaḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-108-011","k":7,"s":108,"v":11,"lines":[["subāhuṃ madhurāyāṃ ca vaideśe śatrughātinam"],["yayau sthāpya tadā 'yodhyāṃ rathenaikena rāghavaḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-108-011","k":7,"s":108,"v":11,"lines":[["subāhuṃ madhurāyāṃ ca vaidiśe śatrughātinam"],["yayau sthāpya tadā 'yodhyāṃ rathenaikena rāghavaḥ"]],"meter":"Anuṣṭubh","corrected":[["vaideśe","vaidiśe"]]}
 {"uid":"VU-7-108-012","k":7,"s":108,"v":12,"lines":[["sa dadarśa mahātmānaṃ jvalantamiva pāvakam"],["sūkṣmakṣaumāmbaradharaṃ munibhiḥ sārdhamakṣayaiḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-013","k":7,"s":108,"v":13,"lines":[["so 'bhivādya tato rāmaṃ prāñjaliḥ prayatendriyaḥ"],["uvāca vākyaṃ dharmajñaṃ dharmamevānucintayan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-014","k":7,"s":108,"v":14,"lines":[["kṛtvābhiṣekaṃ sutayordvayo rāghavanandana"],["tavānugamane rājanviddhi māṃ kṛtaniścayam"]],"meter":"Anuṣṭubh"}
@@ -23295,7 +23295,7 @@
 {"uid":"VU-7-108-022","k":7,"s":108,"v":22,"lines":[["tairevamuktaḥ kākutstho bāḍhamityabravīt smayan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-023","k":7,"s":108,"v":23,"lines":[["etasminnantare rāmaṃ sugrīvo 'pi mahābalaḥ"],["praṇamya vidhivadvīraṃ vijñāpayitumudyataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-024","k":7,"s":108,"v":24,"lines":[["abhiṣicyāṅgadaṃ vīramāgato 'smi nareśvara"],["tavānugamane rājanviddhi māṃ kṛtaniścayam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-108-025","k":7,"s":108,"v":25,"lines":[["tasya tadvacanaṃ śrutvā rāmo ramayatāṃ varaḥ"],["vānarendramathovācaṃ maitraṃ tasyānucintayan"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-108-025","k":7,"s":108,"v":25,"lines":[["tasya tadvacanaṃ śrutvā rāmo ramayatāṃ varaḥ"],["vānarendramathovāca maitraṃ tasyānucintayan"]],"meter":"Anuṣṭubh","corrected":[["vānarendramathovācaṃ","vānarendramathovāca"]]}
 {"uid":"VU-7-108-026","k":7,"s":108,"v":26,"lines":[["sakhe śṛṇuṣva sugrīva na tvayā 'haṃ vinākṛtaḥ"],["gaccheyaṃ devalokaṃ vā paramaṃ vā padaṃ mahat"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-027","k":7,"s":108,"v":27,"lines":[["bibhīṣaṇamathovāca rākṣasendraṃ mahāyaśāḥ"],["yāvatprajā dhariṣyanti tāvattvaṃ vai bibhīṣaṇa"],["rākṣasendra mahāvīrya laṅkāsthastvaṃ dhariṣyasi"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-108-028","k":7,"s":108,"v":28,"lines":[["yāvaccandraśca sūryaśca yāvattiṣṭhati medinī"],["yāvacca matkathā loke tāvadrājyaṃ tavāstviha"]],"meter":"Anuṣṭubh"}
@@ -23311,21 +23311,21 @@
 {"uid":"VU-7-108-038","k":7,"s":108,"v":38,"lines":[["tānevamuktvā kākutsthaḥ sarvāṃstānṛkṣavānarān"],["uvāca bāḍhaṃ gacchadhvaṃ mayā sārdhaṃ yathepsitam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-001","k":7,"s":109,"v":1,"lines":[["prabhātāyāṃ tu śarvaryāṃ pṛthuvakṣā mahāyaśāḥ"],["rāmaḥ kamalapatrākṣaḥ purodhasamathābravīt"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-002","k":7,"s":109,"v":2,"lines":[["agnihotraṃ vrajatvagre dīpyamānaṃ saha dvijaiḥ"],["vājapeyātapatraṃ ca śobhamānaṃ mahāpathe"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-109-003","k":7,"s":109,"v":3,"lines":[["tato vasiṣṭhastejasvī sarvaṃ niravaśeṣataḥ"],["cakāra vidhivaddharmaṃ mahāprāsthānikaṃ vidhim"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-109-004","k":7,"s":109,"v":4,"lines":[["tataḥ sūkṣmāmbaradharo brahmamāvartayanparam"],["kuśāngṛhītvā pāṇibhyāṃ prasajya prayayāvatha"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-109-003","k":7,"s":109,"v":3,"lines":[["tato vasiṣṭhastejasvī sarvaṃ niravaśeṣataḥ"],["cakāra vidhivaddharmyaṃ mahāprāsthānikaṃ vidhim"]],"meter":"Anuṣṭubh","corrected":[["vidhivaddharmaṃ","vidhivaddharmyaṃ"]]}
+{"uid":"VU-7-109-004","k":7,"s":109,"v":4,"lines":[["tataḥ sūkṣmāmbaradharo brahma cāvartayanparam"],["kuśāngṛhītvā pāṇibhyāṃ prasajya prayayāvatha"]],"meter":"Anuṣṭubh","corrected":[["brahmamāvartayanparam","brahma cāvartayanparam"]]}
 {"uid":"VU-7-109-005","k":7,"s":109,"v":5,"lines":[["avyāharankvacitkiñcinniśceṣṭo niḥsukhaḥ pathi"],["nirjagāma gṛhāttasmāddīpyamāna ivāṃśumān"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-006","k":7,"s":109,"v":6,"lines":[["rāmasya dakṣiṇe pārśve sapadmā śrīrapāśritā"],["savye tu hrīrmahādevī vyavasāyastathāgrataḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-109-007","k":7,"s":109,"v":7,"lines":[["śarā nānāvidhāścāpi dhanurāyatamuttamam"],["tathā ' 'yudhāni te sarve yayuḥ puruṣavigrahāḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-109-007","k":7,"s":109,"v":7,"lines":[["śarā nānāvidhāścāpi dhanurāyatamuttamam"],["tathāyudhāni te sarve yayuḥ puruṣavigrahāḥ"]],"meter":"Anuṣṭubh","corrected":[["tathā ' 'yudhāni","tathāyudhāni"]]}
 {"uid":"VU-7-109-008","k":7,"s":109,"v":8,"lines":[["vedā brāhmaṇarūpeṇa gāyatrī sarvarakṣiṇī"],["oṅkāro 'tha vaṣaṭkāraḥ sarve rāmamanuvratāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-009","k":7,"s":109,"v":9,"lines":[["ṛṣayaśca mahātmānaḥ sarva eva mahīsurāḥ"],["anvagacchanmahātmānaṃ svargadvāramapāvṛtam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-010","k":7,"s":109,"v":10,"lines":[["taṃ yāntamanugacchanti hyantaḥpuracarāḥ striyaḥ"],["savṛddhabāladāsīkāḥ savarṣavarakiṅkarāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-011","k":7,"s":109,"v":11,"lines":[["sāntaḥpuraśca bharataḥ śatrughnasahito yayau"],["rāmaṃ gatimupāgamya sāgnihotramanuvrataḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-012","k":7,"s":109,"v":12,"lines":[["te ca sarve mahātmānaḥ sāgnihotrāḥ samāgatāḥ"],["saputradārāḥ kākutsthamanujagmurmahāmatim"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-013","k":7,"s":109,"v":13,"lines":[["mantriṇo bhṛtyavargāśca saputrapaśubāndhavāḥ"],["sarve sahānugā rāmamanvagacchanprahṛṣṭavat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-109-014","k":7,"s":109,"v":14,"lines":[["tataḥ sarvāḥ prakṛtayo hṛṣṭapuṣṭajanāvṛtāḥ"],["gacchantamanvagachaṃstaṃ rāghavaṃ guṇarañjitāḥ"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-109-014","k":7,"s":109,"v":14,"lines":[["tataḥ sarvāḥ prakṛtayo hṛṣṭapuṣṭajanāvṛtāḥ"],["gacchantamanvagacchaṃstaṃ rāghavaṃ guṇarañjitāḥ"]],"meter":"Anuṣṭubh","corrected":[["anvagachaṃstaṃ","anvagacchaṃstaṃ"]]}
 {"uid":"VU-7-109-015","k":7,"s":109,"v":15,"lines":[["tataḥ sastrīpumāṃsaste sapakṣipaśuvāhanāḥ"],["rāghavasyānugāḥ sarve hṛṣṭā vigatakalmaṣāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-016","k":7,"s":109,"v":16,"lines":[["snātāḥ pramuditāḥ sarve hṛṣṭāḥ puṣṭāśca vānarāḥ"],["dṛḍhaṃ kilakilāśabdaiḥ sarvaṃ rāmamanuvratam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-109-017","k":7,"s":109,"v":17,"lines":[["na tatra kaściddīno vā vrīḍito vā 'pi duḥkhitaḥ"],["hṛṣṭaṃ samuditaṃ sarvaṃ babhūva paramādbhutam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-109-017","k":7,"s":109,"v":17,"lines":[["na tatra kaściddīno vā vrīḍito vāpi duḥkhitaḥ"],["hṛṣṭaṃ samuditaṃ sarvaṃ babhūva paramādbhutam"]],"meter":"Anuṣṭubh","corrected":[["vā 'pi","vāpi"]]}
 {"uid":"VU-7-109-018","k":7,"s":109,"v":18,"lines":[["draṣṭukāmo 'tha niryāntaṃ rāmaṃ jānapado janaḥ"],["yaḥ prāptaḥ so 'pi dṛṣṭvaiva svargāyānugato mudā"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-019","k":7,"s":109,"v":19,"lines":[["ṛkṣavānararakṣāṃsi janāśca puravāsinaḥ"],["āgacchanparayā bhaktyā pṛṣṭhataḥ susamāhitāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-109-020","k":7,"s":109,"v":20,"lines":[["yāni bhūtāni nagare 'pyantardhānagatāni ca"],["rāghavaṃ tānyanuyayuḥ svargāya samupasthitam"]],"meter":"Anuṣṭubh"}
@@ -23342,7 +23342,7 @@
 {"uid":"VU-7-110-009","k":7,"s":110,"v":9,"lines":[["bhrātṛbhiḥ saha devābhaiḥ praviśasva svikāṃ tanum"],["yāmicchasi mahābāho tāṃ tanuṃ praviśa svikām"],["vaiṣṇavīṃ tāṃ mahātejastadvākāśaṃ sanātanam"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-010","k":7,"s":110,"v":10,"lines":[["tvaṃ hi lokagatirdeva na tvāṃ kecitprajānate"],["ṛte māyāṃ viśālākṣīṃ tava pūrvaparigrahām"],["tvāmacintyaṃ mahadbhūtamakṣayaṃ sarvasaṅgraham"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-011","k":7,"s":110,"v":11,"lines":[["yāmicchasi mahātejastāṃ tanuṃ praviśa svayam"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-110-012","k":7,"s":110,"v":12,"lines":[["āṃ viśālākṣīṃ tava pūrvaparigrahām"],["pitāmahavacaḥ śrutvā viniścitya mahāmatiḥ"],["viveśa vaiṣṇavaṃ tejaḥ saśarīraḥ sahānujaḥ"]],"meter":null}
+{"uid":"VU-7-110-012","k":7,"s":110,"v":12,"lines":[[""],["pitāmahavacaḥ śrutvā viniścitya mahāmatiḥ"],["viveśa vaiṣṇavaṃ tejaḥ saśarīraḥ sahānujaḥ"]],"meter":null,"corrected":[["āṃ viśālākṣīṃ tava pūrvaparigrahām",""]]}
 {"uid":"VU-7-110-013","k":7,"s":110,"v":13,"lines":[["tato viṣṇumayaṃ devaṃ pūjayanti sma devatāḥ"],["sādhyā marudgaṇāścaiva sendrāḥ sāgnipurogamāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-014","k":7,"s":110,"v":14,"lines":[["ye ca divyā ṛṣigaṇā gandharvāpsarasaśca yāḥ"],["suparṇanāgayakṣāśca daityadānavarākṣasāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-015","k":7,"s":110,"v":15,"lines":[["sarvaṃ puṣṭaṃ pramuditaṃ susampūrṇamanoratham"],["sādhu sādhviti tairdevaistridivaṃ gatakalmaṣam"]],"meter":"Anuṣṭubh"}
@@ -23352,14 +23352,14 @@
 {"uid":"VU-7-110-019","k":7,"s":110,"v":19,"lines":[["yacca tiryaggataṃ kiñcittvāmevamanucintayat"],["prāṇāṃstyakṣyati bhaktyā vai tatsantāne nivatsyati"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-020","k":7,"s":110,"v":20,"lines":[["sarvairbrahmaguṇairyukte brahmalokādanantare"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-021","k":7,"s":110,"v":21,"lines":[["vānarāśca svikāṃ yonimṛkṣāścaiva tathā yayuḥ"],["yebhyo vinissṛtāḥ sarve surebhyaḥ surasambhavāḥ"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-110-022","k":7,"s":110,"v":22,"lines":[["teṣu praviviśe caiva sugrīvaḥ sūryamaṇḍalam"],["paśyatāṃ sarvadevānāṃ svānpita'npratipedire"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-110-022","k":7,"s":110,"v":22,"lines":[["teṣu praviviśe caiva sugrīvaḥ sūryamaṇḍalam"],["paśyatāṃ sarvadevānāṃ svānpitṝnpratipedire"]],"meter":"Anuṣṭubh","corrected":[["pita'n","pitṝn"]]}
 {"uid":"VU-7-110-023","k":7,"s":110,"v":23,"lines":[["tathoktavati deveśe gopratāramupāgatāḥ"],["bhejire sarayūṃ sarve harṣapūrṇāśruviklavāḥ"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-024","k":7,"s":110,"v":24,"lines":[["avagāhya jalaṃ yo yaḥ prāṇī hyāsīt prahṛṣṭavat"],["mānuṣaṃ dehamutsṛjya vimānaṃ so 'dhyarohata"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-025","k":7,"s":110,"v":25,"lines":[["tiryagyonigatānāṃ ca śatāni sarayūjalam"],["samprāpya tridivaṃ jagmuḥ prabhāsuravapūṃṣi ca"],["divyā divyena vapuṣā devā dīptā ivābhavan"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-026","k":7,"s":110,"v":26,"lines":[["gatvā tu sarayūtoyaṃ sthāvarāṇi carāṇi ca"],["prāpya tattoyavikledaṃ devalokamupāgaman"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-027","k":7,"s":110,"v":27,"lines":[["tasminnapi samāpannā ṛkṣavānararākṣasāḥ"],["te 'pi svargaṃ praviviśurdehānnikṣipya cāmbhasi"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-110-028","k":7,"s":110,"v":28,"lines":[["tataḥ samāgatānsarvānsthāpya lokagururdivi"],["jagāma tridaśaiḥ sārdhaṃ sadā hṛṣṭairdivaṃ mahat"]],"meter":"Anuṣṭubh"}
-{"uid":"VU-7-111-001","k":7,"s":111,"v":1,"lines":[["etāvadetadākhyānaṃ sottaraṃ brahmapūjitam"],["rāmāyaṇamiti khyātaṃ mukhyaṃ vālmīkīnā kṛtam"]],"meter":"Anuṣṭubh"}
+{"uid":"VU-7-111-001","k":7,"s":111,"v":1,"lines":[["etāvadetadākhyānaṃ sottaraṃ brahmapūjitam"],["rāmāyaṇamiti khyātaṃ mukhyaṃ vālmīkinā kṛtam"]],"meter":"Anuṣṭubh","corrected":[["vālmīkīnā","vālmīkinā"]]}
 {"uid":"VU-7-111-002","k":7,"s":111,"v":2,"lines":[["tataḥ pratiṣṭhito viṣṇuḥ svargaloke yathā puram"],["yena vyāptamidaṃ sarvaṃ trailokyaṃ sacarācaram"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-111-003","k":7,"s":111,"v":3,"lines":[["tato devāḥ sagandharvāḥ siddhāśca paramarṣayaḥ"],["nityaṃ śṛṇvanti santuṣṭāḥ divyaṃ rāmāyaṇaṃ divi"]],"meter":"Anuṣṭubh"}
 {"uid":"VU-7-111-004","k":7,"s":111,"v":4,"lines":[["idamākhyānamāyuṣyaṃ saubhāgyaṃ pāpanāśanam"],["rāmāyaṇaṃ vedasamaṃ śrāddheṣu śrāvayedbudhaḥ"]],"meter":"Anuṣṭubh"}
