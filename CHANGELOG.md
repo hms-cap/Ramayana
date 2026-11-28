@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.26.0 — 2026-11-28
+- **Vālmīki Rāmāyaṇa Anvaya & Tātparya**: Added Sanskrit prose order (`anvaya_iast`, rendered in Kannada, Devanāgarī, or IAST) and Kannada & English meanings (`tatparya_kn`, `tatparya_en`) for all **23,630 verses** across all **648 sargas** of the Traditional Vulgate (`data/ram/anvaya/vu/`), plus all **471 CE-only** verses (`data/ram/anvaya/ce/`) and crosswalk resolution for the Baroda Critical Edition.
+- **Restored Yuddha Kāṇḍa ending (Sargas 129–131)**: Restored the missing final 3 sargas (244 ślokas, including Bharata's reunion and Śrī Rāma's Paṭṭābhiṣeka & Phalaśruti) from Sanskrit Wikisource (`etl/restore_yuddha_end.py`) and updated the edition crosswalk.
+- **Transliteration & Sandhi Errata**: Applied **19,393** verified corrections (`data/ram/errata_vu.json`, `etl/apply_ram_errata.py`) to `data/normalized/vu.jsonl` across 10,748 verses, reducing unidentified metres from 7,697 to 976 and clearing 78 of 88 `source_noise` flags.
+- **Reader UI**: Tapping any Rāmāyaṇa verse or study icon now opens Anvaya, Kannada Tātparya, and English Meaning above the DCS word-by-word analysis (`site/build.py`, `site/templates/sarga.html`, `site/static/app.js`, `site/static/style.css`).
+
 ## 0.25.0 — 2026-11-18
 - Upākhyānas: 54 more Mahābhārata tales (119 in all; 93 from the Mahābhārata): Pauṣya, Pauloma, Ruru, Kaca and Devayānī, Aṇī-Māṇḍavya, Jarāsandha's and Śiśupāla's births, Mārkaṇḍeya's tales (the frog princess, Vāmadeva's horses, Skanda's birth), the Yakṣa's questions, Dambhodbhava, the man in the well, Balarāma's pilgrimage tales, the pigeon and the fowler, Śuka, Upamanyu, Nṛga, Naciketas, Saṃvarta and Marutta, and more.
 - Filter the tales by who tells them (Lomaśa, Mārkaṇḍeya, Bhīṣma on the bed of arrows, Balarāma's pilgrimage…).
