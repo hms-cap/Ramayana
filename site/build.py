@@ -327,11 +327,13 @@ def _load_anvaya_file(f: Path) -> dict[int, dict]:
 
 
 def load_anvaya() -> None:
-    """Load Rāmāyaṇa (data/ram/anvaya/{vu,ce}/k*/s*.json) and Gītā (data/gita/anvaya/{vu,ce}/s*.json) Anvaya & Tātparya."""
-    ram_base = ROOT / "data" / "ram" / "anvaya"
-    if ram_base.exists():
+    """Load Rāmāyaṇa, Mahābhārata (data/{ram,mbh}/anvaya/{vu,ce}/k*/s*.json) and Gītā (data/gita/anvaya/{vu,ce}/s*.json) Anvaya & Tātparya."""
+    for wid in ("ram", "mbh"):
+        base = ROOT / "data" / wid / "anvaya"
+        if not base.exists():
+            continue
         for ed in ("vu", "ce"):
-            ed_dir = ram_base / ed
+            ed_dir = base / ed
             if not ed_dir.exists():
                 continue
             for f in sorted(ed_dir.glob("k*/s*.json")):
@@ -339,7 +341,7 @@ def load_anvaya() -> None:
                 s = int(f.stem[1:])
                 verses = _load_anvaya_file(f)
                 if verses:
-                    ANVAYA[("ram", ed, k, s)] = verses
+                    ANVAYA[(wid, ed, k, s)] = verses
     gita_base = ROOT / "data" / "gita" / "anvaya"
     if gita_base.exists():
         for ed in ("vu", "ce"):
@@ -354,9 +356,9 @@ def load_anvaya() -> None:
 
 
 def _anvaya_for_verse(W: dict, ed_id: str, k: int, s: int, v: dict) -> dict | None:
-    """Return {url, vn, note} for a Rāmāyaṇa or Gītā verse's Anvaya/Tātparya, or None."""
+    """Return {url, vn, note} for a Rāmāyaṇa, Mahābhārata, or Gītā verse's Anvaya/Tātparya, or None."""
     wid = W["id"]
-    if wid not in ("ram", "gita"):
+    if wid not in ("ram", "gita", "mbh"):
         return None
     local = ANVAYA.get((wid, ed_id, k, s))
     if local and v["v"] in local:
@@ -583,6 +585,9 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
                     wnote = no_words_note(*map(int, alt["ref"].split(".")))
                 if ed["id"] == "ce" and (k, s) in MBH_WORDS:
                     (page.parent / "words.json").write_text(MBH_WORDS[(k, s)], encoding="utf-8")
+                anvaya_local = ANVAYA.get((W["id"], ed["id"], k, s))
+                for v in verses:
+                    v["asrc"] = _anvaya_for_verse(W, ed["id"], k, s, v)
                 gch = mbh_gita_chapter(ed["id"], k, s)
                 page.write_text(env.get_template("sarga.html").render(**ctx(
                     3, ed=summary, kanda=kandas[k - 1], s=s, title=None, verses=verses, prev=prev_key, next=next_key,
@@ -590,8 +595,13 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
                     gita_link={"href": f'{up}../../../gita/{ed["id"]}/1/{gch}/', "ch": gch} if gch else None,
                     total_in_kanda=kandas[k - 1]["sargas"], page="sarga", alt_href=alt,
                     shared=sum(1 for v in verses if v["crosswalk"] and v["crosswalk"]["status"] != "absent"),
-                    has_cw=any(v["crosswalk"] for v in verses), wnote=wnote,
+                    has_cw=any(v["crosswalk"] for v in verses), has_anvaya=any(v["asrc"] for v in verses), wnote=wnote,
                     other_label=edition_label(W, other_id), other_id=other_id, iitk=False)), encoding="utf-8")
+                if anvaya_local:
+                    (page.parent / "anvaya.json").write_text(
+                        json.dumps({"verses": anvaya_local}, ensure_ascii=False, separators=(",", ":")),
+                        encoding="utf-8",
+                    )
                 for v in verses:
                     index_rows.append([k, s, v["v"], v["slp1"]])
                 continue

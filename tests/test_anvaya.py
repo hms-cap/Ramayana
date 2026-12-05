@@ -62,6 +62,22 @@ class TestRamayanaAnvayaAndErrata(unittest.TestCase):
             errs = validate_gita_at.validate_chapter(ch, by[ch])
             self.assertEqual(errs, [], f"Validation errors in gita ch {ch}: {errs[:5]}")
 
+    def test_all_present_mbh_anvaya_files_valid(self):
+        anv_dir = ROOT / "data" / "mbh" / "anvaya"
+        if not anv_dir.exists():
+            return
+        import validate_mbh_at
+        for ed in ("vu", "ce"):
+            ed_dir = anv_dir / ed
+            if not ed_dir.exists():
+                continue
+            by = validate_mbh_at.load_adhyaya_verses(ed)
+            for f in sorted(ed_dir.glob("k*/s*.json")):
+                k = int(f.parent.name[1:])
+                s = int(f.stem[1:])
+                errs = validate_mbh_at.validate_adhyaya(ed, k, s, by[(k, s)])
+                self.assertEqual(errs, [], f"Validation errors in {f}: {errs[:5]}")
+
 
 if __name__ == "__main__":
     unittest.main()

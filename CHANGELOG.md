@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.28.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 1**: Built staged Mahābhārata Anvaya support on lean pages (`site/build.py`, `site/templates/sarga.html`, `site/static/lean.js`, `etl/validate_mbh_at.py`) with `Anvaya`, `Tātparya`, and `Pada-artha` study pills on adhyāyas with Anvaya and automatic Pune Critical Edition crosswalk resolution.
+- **Stage 1 coverage (1,449 VU verses across 36 adhyāyas; 1,267/1,273 CE verses via crosswalk)**: Complete **Mausala Parva** (Parva 16, 301v), **Mahāprasthānika Parva** (Parva 17, 111v), **Svargārohaṇa Parva** (Parva 18, 337v), and **Bhīṣma Parva 6.25–42** (Bhagavadgītā section, 700v).
+
 ## 0.27.0 — 2026-12-05
 - **Bhagavadgītā Anvaya & Tātparya**: Added Sanskrit prose word order (`anvaya_iast`, rendered in Kannada, Devanāgarī, or IAST via `renderProse()`), Kannada Tātparya (`tatparya_kn`), and optional English Meaning (`tatparya_en`) for all **701 verses** across all 18 adhyāyas plus the **9 Dhyāna ślokas** (`data/gita/anvaya/vu/s000.json`–`s018.json`), with 100% crosswalk resolution for all 700 Pune Critical Edition verses + 9 Dhyāna ślokas.
 - **Reader UI**: Enabled script-aware `Anvaya` and `Tātparya` pill toggles on Bhagavadgītā pages (`site/templates/sarga.html`, `site/static/app.js`, `site/build.py`) and updated the About page (`#anvaya`).

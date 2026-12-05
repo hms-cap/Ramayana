@@ -63,7 +63,8 @@
     if (li.dataset.meter) { var mt = el("span", "vmeter"); mt.textContent = li.dataset.meter; vh.appendChild(mt); }
     var wi = el("button", "wbw-ic", { type: "button", "aria-expanded": "false" });
     wi.innerHTML = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 5h14M3 10h8M3 15h14"/><path d="M14 8.5l2 2 2-2" stroke-width="1.4"/></svg>';
-    if (li.dataset.w) { wi.title = "Word-by-word meaning"; wi.setAttribute("aria-label", "Word-by-word meaning"); }
+    if (li.dataset.a) { wi.title = "Anvaya, meaning & word-by-word"; wi.setAttribute("aria-label", "Anvaya, meaning and word-by-word"); }
+    else if (li.dataset.w) { wi.title = "Word-by-word meaning"; wi.setAttribute("aria-label", "Word-by-word meaning"); }
     else { wi.setAttribute("aria-disabled", "true"); wi.title = "No word-by-word meaning for this verse"; wi.setAttribute("aria-label", "No word-by-word meaning for this verse"); }
     vh.appendChild(wi);
     var body = li.querySelector(".body"); body.insertBefore(vh, body.firstChild);
