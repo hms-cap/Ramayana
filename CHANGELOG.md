@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.29.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 2 (+2,724 VU verses across 86 adhyāyas; 4,173 total)**: Added complete **Sauptika Parva** (Parva 10, 18 adhyāyas, 815v), **Strī Parva** (Parva 11, 27 adhyāyas, 811v), and **Āśramavāsika Parva** (Parva 15, 41 adhyāyas, 1,098v), with automatic Pune Critical Edition crosswalk resolution.
+
 ## 0.28.0 — 2026-12-05
 - **Mahābhārata Anvaya & Tātparya — Stage 1**: Built staged Mahābhārata Anvaya support on lean pages (`site/build.py`, `site/templates/sarga.html`, `site/static/lean.js`, `etl/validate_mbh_at.py`) with `Anvaya`, `Tātparya`, and `Pada-artha` study pills on adhyāyas with Anvaya and automatic Pune Critical Edition crosswalk resolution.
 - **Stage 1 coverage (1,449 VU verses across 36 adhyāyas; 1,267/1,273 CE verses via crosswalk)**: Complete **Mausala Parva** (Parva 16, 301v), **Mahāprasthānika Parva** (Parva 17, 111v), **Svargārohaṇa Parva** (Parva 18, 337v), and **Bhīṣma Parva 6.25–42** (Bhagavadgītā section, 700v).
