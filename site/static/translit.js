@@ -127,6 +127,15 @@
     if (savarna) s = paraSavarna(s);
     return slp1ToBrahmic(s, script);
   }
+  function renderProse(slp1, script, savarna) {
+    var s = slp1.replace(/(^|[\s(:;,—])'([^']+)'(?=$|[\s.,;:!?)—])/g, "$1\u2018$2\u2019");
+    if (script === "iast") return slp1ToIast(s);
+    savarna = savarna && script === "knda";
+    if (script === "knda" && !savarna) s = anusvaraBeforeStops(s);
+    if (savarna) s = paraSavarna(s);
+    s = s.replace(/\.{2,}|\./g, function (m) { return m.length === 1 ? "।" : m; });
+    return slp1ToBrahmic(s, script);
+  }
   function digits(n, script) {
     if (script === "iast") return String(n);
     var d = SCRIPTS[script].digits;
@@ -170,7 +179,7 @@
   global.Translit = {
     iastToSlp1: iastToSlp1, slp1ToIast: slp1ToIast, slp1ToBrahmic: slp1ToBrahmic,
     brahmicToSlp1: brahmicToSlp1, joinForDisplay: joinForDisplay, paraSavarna: paraSavarna, anusvaraBeforeStops: anusvaraBeforeStops,
-    render: render, digits: digits, looseKey: looseKey, looseForIndex: looseForIndex,
+    render: render, renderProse: renderProse, digits: digits, looseKey: looseKey, looseForIndex: looseForIndex,
     asciiQueryToLoose: asciiQueryToLoose, queryToLoose: queryToLoose
   };
 })(typeof window !== "undefined" ? window : globalThis);

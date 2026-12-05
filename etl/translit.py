@@ -225,6 +225,26 @@ def render(slp1: str, script: str, *, savarna: bool = False) -> str:
     return slp1_to_brahmic(s, script)
 
 
+_PROSE_QUOTE_RE = re.compile(r"(^|[\s(:;,—])'([^']+)'(?=$|[\s.,;:!?)—])")
+
+
+def render_prose(slp1: str, script: str, *, savarna: bool = False) -> str:
+    """Render SLP1 prose (e.g. Anvaya) for display in 'deva', 'knda' or 'iast'.
+    Unlike render(), keeps word spaces after consonant-final words, turns paired straight single quotes
+    into curly quotes while preserving word-internal avagrahas, and renders standalone '.' as danda in
+    Brahmic scripts (keeping '...' ellipses intact)."""
+    s = _PROSE_QUOTE_RE.sub("\\1\u2018\\2\u2019", slp1)
+    if script == "iast":
+        return slp1_to_iast(s)
+    savarna = savarna and script == "knda"
+    if script == "knda" and not savarna:
+        s = anusvara_before_stops(s)
+    if savarna:
+        s = para_savarna(s)
+    s = re.sub(r"\.{2,}|\.", lambda m: DANDA if len(m.group(0)) == 1 else m.group(0), s)
+    return slp1_to_brahmic(s, script)
+
+
 # --------------------------------------------------------------------------
 # Search normalisation ("loose" key) — mirrored in translit.js
 # --------------------------------------------------------------------------

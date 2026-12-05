@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "etl"))
 import meter  # noqa: E402
 from translit import (anusvara_before_stops, ascii_query_to_loose, brahmic_to_slp1, iast_to_slp1, join_for_display,  # noqa: E402
-                      loose_for_index, render, slp1_to_iast)
+                      loose_for_index, render, render_prose, slp1_to_iast)
 
 CE = ROOT / "data" / "normalized" / "ce.jsonl"
 
@@ -131,6 +131,33 @@ class Metre(unittest.TestCase):
         self.assertIn(r["name"], ("Upajāti", "Indravajrā", "Upendravajrā"))
 
 
+class ProseRender(unittest.TestCase):
+    """render_prose() for Anvaya prose: word spaces kept, paired quotes vs avagraha, '.' -> danda."""
+
+    def test_spaces_kept_after_consonants(self):
+        s = iast_to_slp1("buddhimān nītimān vāgmī")
+        self.assertEqual(render_prose(s, "knda"), "ಬುದ್ಧಿಮಾನ್ ನೀತಿಮಾನ್ ವಾಗ್ಮೀ")
+        self.assertEqual(render_prose(s, "deva"), "बुद्धिमान् नीतिमान् वाग्मी")
+        self.assertEqual(render_prose(s, "iast"), "buddhimān nītimān vāgmī")
+
+    def test_paired_quotes_vs_avagraha(self):
+        q = iast_to_slp1("'sādhu sādhu' iti")
+        self.assertEqual(render_prose(q, "knda"), "‘ಸಾಧು ಸಾಧು’ ಇತಿ")
+        self.assertEqual(render_prose(q, "deva"), "‘साधु साधु’ इति")
+        self.assertEqual(render_prose(q, "iast"), "‘sādhu sādhu’ iti")
+        # Word-internal avagrahas remain avagraha
+        self.assertEqual(render_prose(iast_to_slp1("tapo'gnihotraśiṣyeṣu"), "knda"), "ತಪೋಽಗ್ನಿಹೋತ್ರಶಿಷ್ಯೇಷು")
+        self.assertEqual(render_prose(iast_to_slp1("tapo'gnihotraśiṣyeṣu"), "deva"), "तपोऽग्निहोत्रशिष्येषु")
+        self.assertEqual(render_prose(iast_to_slp1("tapo-'paharaṇe"), "knda"), "ತಪೋ-ಽಪಹರಣೇ")
+        self.assertEqual(render_prose(iast_to_slp1("tapo-'paharaṇe"), "deva"), "तपो-ऽपहरणे")
+
+    def test_period_to_danda_preserves_ellipsis(self):
+        s = iast_to_slp1("rāmaḥ gacchati. saḥ... vadati.")
+        self.assertEqual(render_prose(s, "knda"), "ರಾಮಃ ಗಚ್ಛತಿ। ಸಃ... ವದತಿ।")
+        self.assertEqual(render_prose(s, "deva"), "रामः गच्छति। सः... वदति।")
+        self.assertEqual(render_prose(s, "iast"), "rāmaḥ gacchati. saḥ... vadati.")
+
+
 class JsParity(unittest.TestCase):
     """site/static/translit.js must produce exactly what etl/translit.py does."""
 
@@ -158,6 +185,32 @@ process.stdout.write(JSON.stringify({out,q}));
                     loose_for_index(brahmic_to_slp1("ಮಾರೀಚ")), loose_for_index(brahmic_to_slp1("मारीच")),
                     loose_for_index(iast_to_slp1("mārīca")), ascii_query_to_loose("hanuman")]
         self.assertEqual(got["q"], expect_q)
+
+    def test_prose_parity(self):
+        samples = [
+            "buddhimān nītimān vāgmī.",
+            "'sādhu sādhu' iti rāmaḥ uvāca.",
+            "tapo'gnihotraśiṣyeṣu tapo-'paharaṇe ca.",
+            "munipuṃgavam saṅgo'stvakarmaṇi; (saḥ) 'aho!' iti... avadat.",
+            "nāradaṃ paripapraccha vālmīkir munipuṃgavam.",
+        ]
+        py = [[render_prose(iast_to_slp1(l), "knda"),
+               render_prose(iast_to_slp1(l), "deva"),
+               render_prose(iast_to_slp1(l), "knda", savarna=True),
+               render_prose(iast_to_slp1(l), "iast")] for l in samples]
+        js = r"""
+const fs=require('fs'); require(process.argv[1]); const T=globalThis.Translit;
+const lines=JSON.parse(fs.readFileSync(0,'utf8'));
+const out=lines.map(l=>{const s=T.iastToSlp1(l);return [T.renderProse(s,'knda'),T.renderProse(s,'deva'),T.renderProse(s,'knda',true),T.renderProse(s,'iast')];});
+process.stdout.write(JSON.stringify(out));
+"""
+        try:
+            res = subprocess.run(["node", "-e", js, str(ROOT / "site" / "static" / "translit.js")],
+                                 input=json.dumps(samples), capture_output=True, text=True, check=True)
+        except FileNotFoundError:
+            self.skipTest("node not installed")
+        got = json.loads(res.stdout)
+        self.assertEqual(got, py)
 
 
 if __name__ == "__main__":

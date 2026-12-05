@@ -186,15 +186,43 @@
     var any = !!(st.anvaya || st.tatparya || st.pada);
     return { any: any, anvaya: any ? !!st.anvaya : true, tatparya: any ? !!st.tatparya : true, pada: any ? !!st.pada : true };
   }
+  var ANV_LANG = { knda: "sa-Knda", deva: "sa-Deva", iast: "sa-Latn" };
+  function activeAnvayaScripts() {
+    var s = root.dataset.script || "knda";
+    if (s === "knda-deva") return ["knda", "deva"];
+    if (s === "all") return ["knda", "deva", "iast"];
+    return /^(knda|deva|iast)$/.test(s) ? [s] : ["knda"];
+  }
+  function formatAnvaya(slp1, sc, sav) {
+    var txt = window.Translit.renderProse(slp1, sc, sav);
+    function mark(s) {
+      return esc(s).replace(/&(?:amp|lt|gt|quot);|(\([^)]+\))|(।)|([,:;—])/g, function (m, sup, d, p) {
+        if (sup) return '<span class="anv-sup">' + sup + '</span>';
+        if (d) return '<span class="anv-d">' + d + '</span>';
+        if (p) return '<span class="anv-punc">' + p + '</span>';
+        return m;
+      });
+    }
+    var cls = txt.split(/;\s+(?![^()]*\))/);
+    if (cls.length <= 1) return mark(txt);
+    return cls.map(function (c, i) {
+      return '<span class="anv-cl">' + mark(c) + (i < cls.length - 1 ? '<span class="anv-punc">;</span>' : "") + '</span>';
+    }).join("");
+  }
   function renderAnvayaHTML(at, note, mask) {
     if (!at || (!mask.anvaya && !mask.tatparya)) return "";
     var T = window.Translit, sc = scriptNow(), sav = !!prefs.savarna;
-    var anv = mask.anvaya && at.a && T ? T.render(at.a, sc, sav) : "";
     var lblA = sc === "knda" ? "ಅನ್ವಯ" : sc === "deva" ? "अन्वयः" : "Anvaya";
     var h = '<div class="at-box">';
-    if (anv) h += '<div class="at-row"><span class="at-lbl">' + lblA + '</span><p class="at-anv">' + esc(anv) + '</p></div>';
-    if (mask.tatparya && at.kn) h += '<div class="at-row"><span class="at-lbl" lang="kn">ತಾತ್ಪರ್ಯ</span><p class="at-kn" lang="kn">' + esc(at.kn) + '</p></div>';
-    if (mask.tatparya && at.en && prefs.enTatparya) h += '<div class="at-row"><span class="at-lbl">Meaning</span><p class="at-en" lang="en">' + esc(at.en) + '</p></div>';
+    if (mask.anvaya && at.a && T) {
+      var scs = activeAnvayaScripts();
+      h += '<div class="at-row at-row-anv"><span class="at-lbl">' + lblA + '</span>' +
+        scs.map(function (s) {
+          return '<p class="at-anv at-anv-' + s + '" lang="' + ANV_LANG[s] + '">' + formatAnvaya(at.a, s, sav) + '</p>';
+        }).join("") + '</div>';
+    }
+    if (mask.tatparya && at.kn) h += '<div class="at-row at-row-tat"><span class="at-lbl" lang="kn">ತಾತ್ಪರ್ಯ</span><p class="at-kn" lang="kn">' + esc(at.kn) + '</p></div>';
+    if (mask.tatparya && at.en && prefs.enTatparya) h += '<div class="at-row at-row-en"><span class="at-lbl">Meaning</span><p class="at-en" lang="en">' + esc(at.en) + '</p></div>';
     if (note && ANOTES[note]) h += '<p class="wbw-note wbw-warn">' + esc(ANOTES[note]) + '</p>';
     h += '</div>';
     return h;
