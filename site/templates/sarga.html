@@ -22,17 +22,19 @@
       <button type="button" class="pdf-btn act" data-nopdf>PDF</button>
       <button type="button" class="save-btn act" aria-pressed="false" data-save="{{ W.prefix }}{{ ed.id }}/{{ kanda.n }}/{{ s }}/">☆ <span>Bookmark</span></button>
     </div>
-    {% if W.id == 'ram' %}
-    <div class="study-toggles" role="group" aria-label="Show Anvaya, Tātparya, and Pada-artha">
+    {% if W.id in ('ram', 'gita') %}
+    <div class="study-toggles" role="group" aria-label="{% if W.id == 'ram' %}Show Anvaya, Tātparya, and Pada-artha{% else %}Show Anvaya and Tātparya{% endif %}">
       <button type="button" class="st-pill st-pill-anv" data-study="anvaya" aria-pressed="false" title="Toggle Anvaya (prose word order) for all verses">
         <span class="st-dot" aria-hidden="true"></span>{{ sx("ಅನ್ವಯ", "अन्वयः", "Anvaya") }}
       </button>
       <button type="button" class="st-pill st-pill-tat" data-study="tatparya" aria-pressed="false" title="Toggle Tātparya (meaning) for all verses">
         <span class="st-dia" aria-hidden="true">◆</span>{{ sx("ತಾತ್ಪರ್ಯ", "तात्पर्यम्", "Tātparya") }}
       </button>
+      {% if W.id == 'ram' %}
       <button type="button" class="st-pill st-pill-pada" data-study="pada" aria-pressed="false" title="Toggle Pada-artha (word-by-word) for all verses">
         <span class="st-ico" aria-hidden="true">≡</span>{{ sx("ಪದಾರ್ಥ", "पदार्थः", "Pada-artha") }}
       </button>
+      {% endif %}
     </div>
     {% endif %}
     <div class="bmbar" data-bmbar hidden></div>

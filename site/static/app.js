@@ -183,8 +183,9 @@
   }
   function studyMask() {
     var st = prefs.study && typeof prefs.study === "object" ? prefs.study : {};
-    var any = !!(st.anvaya || st.tatparya || st.pada);
-    return { any: any, anvaya: any ? !!st.anvaya : true, tatparya: any ? !!st.tatparya : true, pada: any ? !!st.pada : true };
+    var hasPada = !!document.querySelector(".st-pill-pada");
+    var any = !!(st.anvaya || st.tatparya || (hasPada && st.pada));
+    return { any: any, anvaya: any ? !!st.anvaya : true, tatparya: any ? !!st.tatparya : true, pada: any ? !!(hasPada && st.pada) : true };
   }
   var ANV_LANG = { knda: "sa-Knda", deva: "sa-Deva", iast: "sa-Latn" };
   function activeAnvayaScripts() {

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.27.0 — 2026-12-05
+- **Bhagavadgītā Anvaya & Tātparya**: Added Sanskrit prose word order (`anvaya_iast`, rendered in Kannada, Devanāgarī, or IAST via `renderProse()`), Kannada Tātparya (`tatparya_kn`), and optional English Meaning (`tatparya_en`) for all **701 verses** across all 18 adhyāyas plus the **9 Dhyāna ślokas** (`data/gita/anvaya/vu/s000.json`–`s018.json`), with 100% crosswalk resolution for all 700 Pune Critical Edition verses + 9 Dhyāna ślokas.
+- **Reader UI**: Enabled script-aware `Anvaya` and `Tātparya` pill toggles on Bhagavadgītā pages (`site/templates/sarga.html`, `site/static/app.js`, `site/build.py`) and updated the About page (`#anvaya`).
+
 ## 0.26.4 — 2026-12-05
 - **Anvaya readability & prose transliteration**: Added `render_prose()` / `Translit.renderProse()` to keep word spaces after consonant-final words in Anvaya prose, turn paired single quotes into curly quotes without affecting word-internal avagrahas, and render standalone `.` as `।` in Brahmic scripts (preserving `...`). Updated the Anvaya UI to support multi-script display (`knda-deva` / `all`), script-aware fonts and `--verse` sizing, clause line-breaks, *adhyāhāra* & punctuation styling, and left accent bars.
 

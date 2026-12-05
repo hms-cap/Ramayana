@@ -284,7 +284,7 @@ def cw_target_uid(cw: dict) -> str:
 _CW: dict = {}                       # work id -> {"vu": {...}, "ce": {...}}
 _SARGA_CW: dict = {}
 WORDS: dict[str, list] = {}          # Rāmāyaṇa: CE verse uid -> word units
-ANVAYA: dict[tuple[str, int, int], dict[int, dict]] = {}  # Rāmāyaṇa: (ed, k, s) -> {v: {a, kn, en}}
+ANVAYA: dict[tuple[str, str, int, int], dict[int, dict]] = {}  # (work_id, ed, k, s) -> {v: {a, kn, en}}
 MBH_WORDS: dict[tuple, str] = {}     # Mahābhārata: (parva, adhyāya) -> words.json text (built while reading, to keep memory low)
 MBH_WORD_UIDS: set[str] = set()      # Pune verse uids that have words
 GLOSS: dict[str, str] = {}
@@ -312,44 +312,63 @@ def _words_json(verses: dict, lemmas: set) -> str:
                       ensure_ascii=False, separators=(",", ":"))
 
 
-def load_anvaya() -> None:
-    """Load Rāmāyaṇa Anvaya & Tātparya JSON files (data/ram/anvaya/{vu,ce}/k*/s*.json)."""
-    base = ROOT / "data" / "ram" / "anvaya"
-    if not base.exists():
-        return
-    for ed in ("vu", "ce"):
-        ed_dir = base / ed
-        if not ed_dir.exists():
+def _load_anvaya_file(f: Path) -> dict[int, dict]:
+    raw = json.loads(f.read_text(encoding="utf-8"))
+    verses = {}
+    for vn, entry in raw.items():
+        if not isinstance(entry, dict) or not entry.get("anvaya_iast"):
             continue
-        for f in sorted(ed_dir.glob("k*/s*.json")):
-            k = int(f.parent.name[1:])
-            s = int(f.stem[1:])
-            raw = json.loads(f.read_text(encoding="utf-8"))
-            verses = {}
-            for vn, entry in raw.items():
-                if not isinstance(entry, dict) or not entry.get("anvaya_iast"):
-                    continue
-                verses[int(vn)] = {
-                    "a": iast_to_slp1(entry["anvaya_iast"]),
-                    "kn": entry.get("tatparya_kn", ""),
-                    "en": entry.get("tatparya_en", ""),
-                }
-            if verses:
-                ANVAYA[(ed, k, s)] = verses
+        verses[int(vn)] = {
+            "a": iast_to_slp1(entry["anvaya_iast"]),
+            "kn": entry.get("tatparya_kn", ""),
+            "en": entry.get("tatparya_en", ""),
+        }
+    return verses
+
+
+def load_anvaya() -> None:
+    """Load Rāmāyaṇa (data/ram/anvaya/{vu,ce}/k*/s*.json) and Gītā (data/gita/anvaya/{vu,ce}/s*.json) Anvaya & Tātparya."""
+    ram_base = ROOT / "data" / "ram" / "anvaya"
+    if ram_base.exists():
+        for ed in ("vu", "ce"):
+            ed_dir = ram_base / ed
+            if not ed_dir.exists():
+                continue
+            for f in sorted(ed_dir.glob("k*/s*.json")):
+                k = int(f.parent.name[1:])
+                s = int(f.stem[1:])
+                verses = _load_anvaya_file(f)
+                if verses:
+                    ANVAYA[("ram", ed, k, s)] = verses
+    gita_base = ROOT / "data" / "gita" / "anvaya"
+    if gita_base.exists():
+        for ed in ("vu", "ce"):
+            ed_dir = gita_base / ed
+            if not ed_dir.exists():
+                continue
+            for f in sorted(ed_dir.glob("s*.json")):
+                s = int(f.stem[1:])
+                verses = _load_anvaya_file(f)
+                if verses:
+                    ANVAYA[("gita", ed, 1, s)] = verses
 
 
 def _anvaya_for_verse(W: dict, ed_id: str, k: int, s: int, v: dict) -> dict | None:
-    """Return {url, vn, note} for a Rāmāyaṇa verse's Anvaya/Tātparya, or None."""
-    if W["id"] != "ram":
+    """Return {url, vn, note} for a Rāmāyaṇa or Gītā verse's Anvaya/Tātparya, or None."""
+    wid = W["id"]
+    if wid not in ("ram", "gita"):
         return None
-    local = ANVAYA.get((ed_id, k, s))
+    local = ANVAYA.get((wid, ed_id, k, s))
     if local and v["v"] in local:
         return {"url": "anvaya.json", "vn": v["v"], "note": ""}
+    if wid == "gita" and ed_id == "ce" and s == 0:
+        if v["v"] in ANVAYA.get(("gita", "vu", 1, 0), {}):
+            return {"url": "vu/1/0/anvaya.json", "vn": v["v"], "note": ""}
     if ed_id == "ce":
         cw = v.get("crosswalk")
         if cw and cw.get("links") and cw["status"] in ("match", "variant", "partial", "regrouped"):
             oe, tk, ts, tv = uid_ref(cw_target_uid(cw))
-            if oe == "vu" and tv in ANVAYA.get(("vu", tk, ts), {}):
+            if oe == "vu" and tv in ANVAYA.get((wid, "vu", tk, ts), {}):
                 note = "" if (cw["status"] == "match" and len(cw["links"]) == 1) else cw["status"]
                 return {"url": cw["links"][0]["path"].split("#")[0] + "anvaya.json", "vn": tv,
                         "note": note}
@@ -584,7 +603,7 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
                         words[v["v"]] = WORDS[v["uid"]]
                 for v in verses:
                     v["has_words"] = v["v"] in words
-            anvaya_local = ANVAYA.get((ed["id"], k, s)) if W["id"] == "ram" else None
+            anvaya_local = ANVAYA.get((W["id"], ed["id"], k, s)) if W["id"] in ("ram", "gita") else None
             for v in verses:
                 v["asrc"] = _anvaya_for_verse(W, ed["id"], k, s, v)
             other_id = "ce" if ed["id"] == "vu" else "vu"

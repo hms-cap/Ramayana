@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "etl"))
 
 import apply_ram_errata  # noqa: E402
+import validate_gita_at  # noqa: E402
 import validate_ram_at  # noqa: E402
 
 
@@ -51,6 +52,15 @@ class TestRamayanaAnvayaAndErrata(unittest.TestCase):
                 s = int(f.stem[1:])
                 errs = validate_ram_at.validate_sarga(ed, k, s, by[(k, s)])
                 self.assertEqual(errs, [], f"Validation errors in {f}: {errs[:5]}")
+
+    def test_all_gita_anvaya_files_valid(self):
+        anv_dir = ROOT / "data" / "gita" / "anvaya" / "vu"
+        if not anv_dir.exists():
+            return
+        by = validate_gita_at.load_chapter_verses()
+        for ch in sorted(by):
+            errs = validate_gita_at.validate_chapter(ch, by[ch])
+            self.assertEqual(errs, [], f"Validation errors in gita ch {ch}: {errs[:5]}")
 
 
 if __name__ == "__main__":
