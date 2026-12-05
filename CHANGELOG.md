@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.31.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 4 (+3,594 VU verses across 66 adhyāyas; 11,261 total)**: Added complete **Śalya Parva** (Parva 9, 66 adhyāyas, 3,594 verses), with automatic Pune Critical Edition crosswalk resolution.
+
 ## 0.30.0 — 2026-12-05
 - **Mahābhārata Anvaya & Tātparya — Stage 3 (+3,494 VU verses across 78 adhyāyas; 7,667 total)**: Added complete **Virāṭa Parva** (Parva 4, 78 adhyāyas, 3,494 verses), with automatic Pune Critical Edition crosswalk resolution.
 
