@@ -1,5 +1,12 @@
 [
  [
+  "0.26.4",
+  "2026-12-05",
+  [
+   "Anvaya readability: preserved spaces after consonant-final words, rendered paired quotes properly while keeping avagrahas, added dandas in Brahmic scripts, multi-script Anvaya display, clause formatting, and accent bars."
+  ]
+ ],
+ [
   "0.26.3",
   "2026-11-29",
   [

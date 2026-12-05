@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.26.4 — 2026-12-05
+- **Anvaya readability & prose transliteration**: Added `render_prose()` / `Translit.renderProse()` to keep word spaces after consonant-final words in Anvaya prose, turn paired single quotes into curly quotes without affecting word-internal avagrahas, and render standalone `.` as `।` in Brahmic scripts (preserving `...`). Updated the Anvaya UI to support multi-script display (`knda-deva` / `all`), script-aware fonts and `--verse` sizing, clause line-breaks, *adhyāhāra* & punctuation styling, and left accent bars.
+
 ## 0.26.3 — 2026-11-29
 - **Anvaya & Tātparya polish**: Moved the AI-drafted disclaimer from individual verses to the About page (`#anvaya`), and made English Tātparya opt-in via Settings (`English Tātparya`, off by default).
 
