@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.30.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 3 (+3,494 VU verses across 78 adhyāyas; 7,667 total)**: Added complete **Virāṭa Parva** (Parva 4, 78 adhyāyas, 3,494 verses), with automatic Pune Critical Edition crosswalk resolution.
+
 ## 0.29.0 — 2026-12-05
 - **Mahābhārata Anvaya & Tātparya — Stage 2 (+2,724 VU verses across 86 adhyāyas; 4,173 total)**: Added complete **Sauptika Parva** (Parva 10, 18 adhyāyas, 815v), **Strī Parva** (Parva 11, 27 adhyāyas, 811v), and **Āśramavāsika Parva** (Parva 15, 41 adhyāyas, 1,098v), with automatic Pune Critical Edition crosswalk resolution.
 
