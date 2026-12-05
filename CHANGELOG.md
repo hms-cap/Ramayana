@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.35.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 8 (+5,203 VU verses across 104 adhyāyas; 30,350 total)**: Completed **Bhīṣma Parva** (Parva 6, all 122 adhyāyas, 5,903 verses; 12 of 18 parvas now complete), with automatic Pune Critical Edition crosswalk resolution.
+
 ## 0.34.0 — 2026-12-05
 - **Mahābhārata Anvaya & Tātparya — Stage 7 (+4,982 VU verses across 101 adhyāyas; 25,147 total)**: Added complete **Karṇa Parva** (Parva 8, 101 adhyāyas, 4,982 verses), with automatic Pune Critical Edition crosswalk resolution.
 
