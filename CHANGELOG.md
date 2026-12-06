@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.47.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 14C (+4,815 VU verses across 112 adhyāyas; 96,415 total — 100% COMPLETE)**: Completed **Śānti Parva** (Parva 12, all 375 adhyāyas, 15,145 verses), finishing **all 18 Mahābhārata parvas** (96,415 Traditional/Kumbakonam verses across 2,310 adhyāyas, with 71,944 / 73,821 Pune Critical Edition verses resolved automatically via crosswalk — 100% of crosswalked CE verses).
+
 ## 0.46.0 — 2026-12-05
 - **Mahābhārata Anvaya & Tātparya — Stage 14B (+5,105 VU verses across 126 adhyāyas; 91,600 total)**: Added **Śānti Parva** (Parva 12) Adhyāyas 138–263 (5,105 verses — 95.0% of the Mahābhārata complete across 2,198 adhyāyas), with automatic Pune Critical Edition crosswalk resolution.
 

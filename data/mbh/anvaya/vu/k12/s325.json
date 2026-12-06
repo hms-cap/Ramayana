@@ -1,0 +1,962 @@
+{
+ "1": {
+  "anvaya_iast": "kururājarṣisattama, gārhasthyam aparityajya kaḥ bhūpatiḥ siddhiṃ prāptaḥ; me mokṣatattvaṃ vadasva.",
+  "tatparya_kn": "ಯುಧಿಷ್ಠಿರನು ಹೇಳಿದನು: ಕುರುಕುಲದ ರಾಜರ್ಷಿಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠನಾದ ಪಿತಾಮಹನೇ! ಗೃಹಸ್ಥಾಶ್ರಮವನ್ನು ತ್ಯಜಿಸದೆಯೇ ಯಾವ ರಾಜನು ಮೋಕ್ಷಸಿದ್ಧಿಯನ್ನು ಪಡೆದನು? ನನಗೆ ಮೋಕ್ಷತತ್ತ್ವವನ್ನು ತಿಳಿಸು.",
+  "tatparya_en": "Yudhiṣṭhira said: O foremost of royal sages of the Kurus, what king attained spiritual perfection without abandoning the householder's life? Tell me the true nature of liberation."
+ },
+ "2": {
+  "anvaya_iast": "pitāmaha, ayaṃ ātmā yathā saṃnyasyate, vyaktasya ātmā yathā ca yat, mokṣasya paraṃ yat ca api, tat me brūhi.",
+  "tatparya_kn": "ಪಿತಾಮಹನೇ! ಈ ಆತ್ಮನನ್ನು ಹೇಗೆ ಸಮರ್ಪಿಸಲ್ಪಡುತ್ತದೆ (ಸಂನ್ಯಾಸ ಮಾಡಲಾಗುತ್ತದೆ), ವ್ಯಕ್ತಶರೀರದ ಆತ್ಮನ ಸ್ವರೂಪವೇನು ಮತ್ತು ಮೋಕ್ಷದ ಪರಮತತ್ತ್ವವೇನು ಎಂಬುದನ್ನು ನನಗೆ ಹೇಳು.",
+  "tatparya_en": "O grandsire, tell me how this self is renounced, what and of what sort is the self of the manifest being, and what is the supreme goal of liberation."
+ },
+ "3": {
+  "anvaya_iast": "bhārata, atra api imaṃ purātanam itihāsaṃ janakasya ca sulabhāyāḥ ca saṃvādam udāharanti.",
+  "tatparya_kn": "ಭೀಷ್ಮನು ಹೇಳಿದನು: ಭಾರತನೇ! ಈ ವಿಷಯದಲ್ಲಿಯೂ ಜನಕಮಹಾರಾಜನಿಗೂ ಸುಲಭಾ ಎಂಬ ಭಿಕ್ಷುಕಿಗೂ ನಡೆದ ಈ ಪ್ರಾಚೀನ ಇತಿಹಾಸ-ಸಂವಾದವನ್ನು ಉದಾಹರಿಸುತ್ತಾರೆ.",
+  "tatparya_en": "Bhīṣma said: On this subject too they cite this ancient narrative—the dialogue between King Janaka and Sulabhā, O Bhārata."
+ },
+ "4": {
+  "anvaya_iast": "purā dharmadhvajaḥ iti śrutaḥ maithilaḥ janakaḥ nāma saṃnyāsaphalikaḥ kaścit nṛpatiḥ babhūva.",
+  "tatparya_kn": "ಹಿಂದೆ ಧರ್ಮಧ್ವಜನೆಂದು ಪ್ರಸಿದ್ಧನಾದ, ಮಿಥಿಲೆಯ ಅಧಿಪತಿಯಾದ ಜನಕನೆಂಬ, ಸಂನ್ಯಾಸದ ಫಲವನ್ನು ಗೃಹಸ್ಥನಾಗಿಯೇ ಪಡೆದ ಒಬ್ಬ ರಾಜನಿದ್ದನು.",
+  "tatparya_en": "In days of old there was a king of Mithilā named Janaka, known as Dharmadhvaja, who reaped the fruit of renunciation while ruling."
+ },
+ "5": {
+  "anvaya_iast": "saḥ vede mokṣaśāstre ca sve ca śāstre kṛtaśramaḥ (san) indriyāṇi samādhāya imāṃ vasudhāṃ śaśāsa.",
+  "tatparya_kn": "ಆತನು ವೇದ, ಮೋಕ್ಷಶಾಸ್ತ್ರ ಮತ್ತು ತನ್ನ ರಾಜಧರ್ಮಶಾಸ್ತ್ರಗಳಲ್ಲಿ ಪರಿಶ್ರಮವನ್ನು ಪಡೆದು, ಇಂದ್ರಿಯಗಳನ್ನು ನಿಗ್ರಹಿಸಿ ಈ ಭೂಮಿಯನ್ನು ಆಳುತ್ತಿದ್ದನು.",
+  "tatparya_en": "Well versed in the Veda, the science of liberation, and his own royal treatises, he held his senses in check and ruled this earth."
+ },
+ "6": {
+  "anvaya_iast": "tasya tāṃ sādhuvṛttatāṃ śrutvā vedavidaḥ prājñāḥ anye puruṣāḥ lokeṣu puruṣeśvaram spṛhayanti.",
+  "tatparya_kn": "ಆತನ ಆ ಸದ್ವರ್ತನೆಯನ್ನು ಕೇಳಿ, ವೇದಜ್ಞರೂ ಪ್ರಾಜ್ಞರೂ ಆದ ಇತರ ಜನರು ಲೋಕದಲ್ಲಿ ಆ ನರಶ್ರೇಷ್ಠನಾದ ರಾಜನ ಸ್ಥಿತಿಯನ್ನು ಮೆಚ್ಚಿ ಅಪೇಕ್ಷಿಸುತ್ತಿದ್ದರು.",
+  "tatparya_en": "Hearing of his virtuous conduct, wise men learned in the Vedas and others in the world admired and envied that lord of men."
+ },
+ "7": {
+  "anvaya_iast": "atha tasmin dharmayuge yogadharmam anuṣṭhitā sulabhā nāma ekā bhikṣukī mahīm anucacāra.",
+  "tatparya_kn": "ಆಗ ಆ ಧರ್ಮಯುಗದಲ್ಲಿ ಯೋಗಧರ್ಮವನ್ನು ಆಚರಿಸುತ್ತಿದ್ದ ಸುಲಭಾ ಎಂಬ ಒಬ್ಬ ಸಂನ್ಯಾಸಿನಿಯು (ಭಿಕ್ಷುಕಿ) ಭೂಮಿಯಲ್ಲಿ ಸಂಚರಿಸುತ್ತಿದ್ದಳು.",
+  "tatparya_en": "Then in that age of righteousness, a solitary mendicant woman named Sulabhā, devoted to the discipline of Yoga, wandered over the earth."
+ },
+ "8": {
+  "anvaya_iast": "kṛtsnam idaṃ jagat aṭantyā tayā tatra tatra tridaṇḍibhiḥ mokṣe kathyamānaḥ mithileśvaraḥ śrutaḥ.",
+  "tatparya_kn": "ಸಮಸ್ತ ಜಗತ್ತನ್ನು ಸಂಚರಿಸುತ್ತಿದ್ದ ಅವಳಿಗೆ ಅಲ್ಲಲ್ಲಿ ತ್ರಿದಂಡಿ ಸಂನ್ಯಾಸಿಗಳಿಂದ ಮೋಕ್ಷಜ್ಞಾನಿಯೆಂದು ಕೊಂಡಾಡಲ್ಪಡುತ್ತಿದ್ದ ಮಿಥಿಲೇಶ್ವರ ಜನಕನ ವಿಷಯವು ಕೇಳಿಬಂದಿತು.",
+  "tatparya_en": "As she wandered through all this world, she heard from ascetics carrying the triple staff here and there about the lord of Mithilā in connection with liberation."
+ },
+ "9": {
+  "anvaya_iast": "sā atisūkṣmāṃ kathāṃ śrutvā: tathyaṃ na iti sasaṃśayā (satī) janakasya darśane jātasaṃkalpā babhūva ha.",
+  "tatparya_kn": "ಅವಳು ಆ ಅತಿಸೂಕ್ಷ್ಮವಾದ ವಾರ್ತೆಯನ್ನು ಕೇಳಿ, 'ಇದು ಸತ್ಯವೋ ಅಲ್ಲವೋ' ಎಂಬ ಸಂಶಯವುಳ್ಳವಳಾಗಿ ಜನಕನನ್ನು ಕಾಣಬೇಕೆಂಬ ಸಂಕಲ್ಪವನ್ನು ಮಾಡಿದಳು.",
+  "tatparya_en": "Hearing that very subtle report and doubting whether it was truly so or not, she formed the resolve to visit Janaka."
+ },
+ "10": {
+  "anvaya_iast": "tatra atha anavadyāṅgī sā yogataḥ pūrvarūpaṃ viprahāya anyat anuttamaṃ rūpam abibhrat.",
+  "tatparya_kn": "ಅನಂತರ ನಿರ್ದೋಷವಾದ ಅಂಗಗಳುಳ್ಳ ಅವಳು ತನ್ನ ಯೋಗಬಲದಿಂದ ತನ್ನ ಹಿಂದಿನ ವೃದ್ಧರೂಪವನ್ನು ತ್ಯಜಿಸಿ ಅತ್ಯುತ್ತಮವಾದ ಬೇರೊಂದು ಸುಂದರ ರೂಪವನ್ನು ಧರಿಸಿದಳು.",
+  "tatparya_en": "Then that faultlessly formed ascetic, casting off her former appearance through Yoga, assumed another unsurpassed form."
+ },
+ "11": {
+  "anvaya_iast": "laghvastragatigāminī subhrūḥ kamalekṣaṇā cakṣurnimeṣamātreṇa videhānāṃ purīṃ jagāma.",
+  "tatparya_kn": "ಹಗುರವಾದ ಬಾಣದಂತೆ ವೇಗವಾಗಿ ಚಲಿಸುವವಳೂ ಸುಂದರ ಹುಬ್ಬುಗಳುಳ್ಳವಳೂ ಕಮಲನೇತ್ರೆಯೂ ಆದ ಅವಳು ಕಣ್ಣುರೆಪ್ಪೆ ಬಡಿಯುವಷ್ಟರಲ್ಲಿ ವಿದೇಹರ ನಗರವಾದ ಮಿಥಿಲೆಯನ್ನು ತಲುಪಿದಳು.",
+  "tatparya_en": "Moving swiftly as a light missile, fair-browed and lotus-eyed, she reached the city of the Videhas in the twinkling of an eye."
+ },
+ "12": {
+  "anvaya_iast": "ramyāṃ samṛddhajanasaṃkulāṃ mithilāṃ prāpya sā bhaikṣyacaryāpadeśena mithileśvaraṃ dadarśa.",
+  "tatparya_kn": "ರಮ್ಯವೂ ಸಮೃದ್ಧ ಜನರಿಂದ ತುಂಬಿದ್ದೂ ಆದ ಮಿಥಿಲಾನಗರವನ್ನು ತಲುಪಿ, ಅವಳು ಭಿಕ್ಷಾಟನೆಯ ನೆಪದಿಂದ ಮಿಥಿಲೇಶ್ವರನಾದ ಜನಕನನ್ನು ಕಂಡಳು.",
+  "tatparya_en": "Reaching lovely Mithilā, teeming with prosperous folk, she came to see the lord of Mithilā on the pretext of seeking alms."
+ },
+ "13": {
+  "anvaya_iast": "tadā rājā tasyāḥ paraṃ saukumāryaṃ dṛṣṭvā punaḥ: kā iyam, kasya, kutaḥ vā iti āgatavismayaḥ babhūva.",
+  "tatparya_kn": "ಆಗ ರಾಜನು ಅವಳ ಅಪೂರ್ವವಾದ ಸೌಕುಮಾರ್ಯವನ್ನು ಕಂಡು 'ಇವಳು ಯಾರು, ಯಾರವಳು, ಎಲ್ಲಿಂದ ಬಂದಳು?' ಎಂದು ಆಶ್ಚರ್ಯಚಕಿತನಾದನು.",
+  "tatparya_en": "Beholding her extreme delicacy and grace, the king was filled with wonder, thinking: 'Who is she, to whom does she belong, and whence has she come?'"
+ },
+ "14": {
+  "anvaya_iast": "tataḥ asyāḥ svāgataṃ kṛtvā varāsanaṃ ca vyādiśya pādaśaucena pūjitāṃ varānnena api atarpayat.",
+  "tatparya_kn": "ಅನಂತರ ಅವಳಿಗೆ ಸ್ವಾಗತವನ್ನು ಕೋರಿ, ಶ್ರೇಷ್ಠವಾದ ಆಸನವನ್ನು ನೀಡಿ, ಪಾದಪ್ರಕ್ಷಾಳನದಿಂದ ಪೂಜಿಸಿ, ಉತ್ತಮ ಭೋಜನದಿಂದ ಅವಳನ್ನು ತೃಪ್ತಿಪಡಿಸಿದನು.",
+  "tatparya_en": "Then welcoming her and offering her an honored seat, after washing her feet he satisfied her with choice food."
+ },
+ "15": {
+  "anvaya_iast": "atha mantribhiḥ vṛtaḥ rājā bhuktavatīṃ prītāṃ tāṃ bhikṣukīṃ sarvabhāṣyavidāṃ madhye codayāmāsa.",
+  "tatparya_kn": "ಭೋಜನ ಮಾಡಿ ಸಂತುಷ್ಟಳಾದ ಆ ಭಿಕ್ಷುಕಿಯನ್ನು ಮಂತ್ರಿಗಳಿಂದ ಪರಿವೃತನಾದ ರಾಜನು ಸಕಲ ಶಾಸ್ತ್ರ-ಭಾಷ್ಯಜ್ಞರ ಸಭೆಯ ಮಧ್ಯದಲ್ಲಿ ಪ್ರಶ್ನಿಸಿ ಪ್ರೇರೇಪಿಸಿದನು.",
+  "tatparya_en": "Then, surrounded by his counselors, the king, in the midst of scholars versed in all commentaries, prompted the mendicant woman who had eaten and was pleased."
+ },
+ "16": {
+  "anvaya_iast": "mahīpate, asya dharmeṣu muktaḥ na iti sasaṃśayā yogajñā sulabhā tu sattvena sattvaṃ praviṣṭā abhūt.",
+  "tatparya_kn": "ಮಹೀಪತಿಯೇ! ಇವನು ಧರ್ಮದಲ್ಲಿ ಮುಕ್ತನಾಗಿದ್ದಾನೋ ಇಲ್ಲವೋ ಎಂಬ ಸಂದೇಹವುಳ್ಳ ಯೋಗಜ್ಞೆಯಾದ ಸುಲಭೆಯು ತನ್ನ ಮನಃಸತ್ತ್ವದಿಂದ ರಾಜನ ಮನಃಸತ್ತ್ವದೊಳಗೆ ಯೋಗಬಲದಿಂದ ಪ್ರವೇಶಿಸಿದಳು.",
+  "tatparya_en": "O king, Sulabhā, adept in Yoga and still doubting whether he was truly liberated in his duties, entered his mind-stuff with her own mind-stuff."
+ },
+ "17": {
+  "anvaya_iast": "sā taṃ codayiṣyantī asya netrayoḥ netrābhyāṃ raśmibhiḥ raśmīn saṃyojya yogabandhaiḥ babandha ha.",
+  "tatparya_kn": "ಅವನನ್ನು ಪರೀಕ್ಷಿಸಲು ಇಚ್ಛಿಸಿದ ಅವಳು ತನ್ನ ಕಣ್ಣುಗಳ ಕಿರಣಗಳನ್ನು ಅವನ ಕಣ್ಣುಗಳ ಕಿರಣಗಳೊಡನೆ ಸೇರಿಸಿ ಯೋಗಬಂಧಗಳಿಂದ ಅವನನ್ನು ಬಂಧಿಸಿದಳು.",
+  "tatparya_en": "Desiring to test him, she joined the rays of her own eyes with the rays of his eyes and bound him with the bonds of Yoga."
+ },
+ "18": {
+  "anvaya_iast": "nṛpottama, janakaḥ rājā api utsmayan asyāḥ bhāvaṃ viśeṣayan bhāvena asyāḥ bhāvaṃ pratijagrāha.",
+  "tatparya_kn": "ನೃಪೋತ್ತಮನೇ! ಜನಕರಾಜನೂ ಸಹ ಮುಗುಳ್ನಗುತ್ತಾ ಅವಳ ಭಾವವನ್ನು ಗುರುತಿಸಿ, ತನ್ನ ಯೋಗಭಾವದಿಂದಲೇ ಅವಳ ಭಾವವನ್ನು ಪ್ರತಿಗ್ರಹಿಸಿದನು.",
+  "tatparya_en": "O best of kings, King Janaka too, smiling slightly and discerning her intent, met and received her psychic presence with his own."
+ },
+ "19": {
+  "anvaya_iast": "tat ekasmin adhiṣṭhāne chatrādiṣu vimuktasya tridaṇḍakaiḥ muktāyāḥ ca ayaṃ saṃvādaḥ śrūyatām.",
+  "tatparya_kn": "ಹೀಗೆ ಒಂದೇ ದೇಹವೆಂಬ ಅಧಿಷ್ಠಾನದಲ್ಲಿ ನೆಲೆಸಿದ, ರಾಜಛತ್ರಾದಿಗಳಿಂದಲೂ ವಿಮುಕ್ತನಾದ ಜನಕನಿಗೂ ತ್ರಿದಂಡಿ ವೇಷದಲ್ಲೂ ಮುಕ್ತಳಾದ ಸುಲಭೆಗೂ ನಡೆದ ಈ ಸಂವಾದವನ್ನು ಕೇಳು:",
+  "tatparya_en": "Listen now to this dialogue within a single bodily abode between him who was freed amidst royal umbrella and insignia, and her who was freed with the triple staff:"
+ },
+ "20": {
+  "anvaya_iast": "mahīpatiḥ enāṃ papraccha: bhagavatyāḥ iyaṃ caryā kva kṛtā; kva ca gamiṣyasi; tvaṃ kasya ca, kutaḥ vā (āgatā asi).",
+  "tatparya_kn": "ಜನಕನು ಹೇಳಿದನು: ಮಹೀಪತಿಯಾದ ಜನಕನು ಅವಳನ್ನು ಕೇಳಿದನು—'ಭಗವತಿಯಾದ ತಾವು ಈ ಆಶ್ರಮಚರ್ಯೆಯನ್ನು ಎಲ್ಲಿ ಕೈಗೊಂಡಿರಿ? ಇನ್ನು ಎಲ್ಲಿಗೆ ಹೋಗುವಿರಿ? ನೀವು ಯಾರವರು ಮತ್ತು ಎಲ್ಲಿಂದ ಬಂದಿರಿ?",
+  "tatparya_en": "Janaka said: The king asked her: 'Where has your holiness practiced this discipline, and whither will you go? Whose are you, and whence have you come?"
+ },
+ "21": {
+  "anvaya_iast": "śrute vayasi jātau ca sadbhāvaḥ na adhigamyate; tasmāt matsamāgame eṣu artheṣu uttaraṃ pravedyam.",
+  "tatparya_kn": "ನಿಮ್ಮ ವಿದ್ಯೆ, ವಯಸ್ಸು ಮತ್ತು ಜಾತಿಯ ಕುರಿತು ನನಗೆ ನಿಜಸ್ಥಿತಿ ತಿಳಿಯದಾಗಿದೆ; ಆದ್ದರಿಂದ ನನ್ನ ಸಮಾಗಮದಲ್ಲಿ ಈ ವಿಷಯಗಳಿಗೆ ಉತ್ತರವನ್ನು ತಿಳಿಸಬೇಕು.",
+  "tatparya_en": "Your learning, age, and lineage are not clearly known to me; therefore, in meeting with me, an answer should be given on these matters."
+ },
+ "22": {
+  "anvaya_iast": "chatrādiṣu viśeṣeṣu māṃ tattvataḥ muktaṃ viddhi; saḥ tvāṃ saṃvettum icchāmi; me hi mānārhā matā asi.",
+  "tatparya_kn": "ರಾಜಛತ್ರ ಮೊದಲಾದ ವಿಶೇಷ ಭೋಗಗಳ ನಡುವೆಯೂ ನಾನು ತತ್ತ್ವತಃ ಮುಕ್ತನಾಗಿದ್ದೇನೆಂದು ತಿಳಿ; ಅಂಥ ನಾನು ನಿನ್ನನ್ನು ತಿಳಿಯಲು ಬಯಸುತ್ತೇನೆ, ಏಕೆಂದರೆ ನೀನು ನನಗೆ ಮಾನ್ಯಳಾಗಿ ತೋರುತ್ತಿರುವೆ.",
+  "tatparya_en": "Know me to be truly liberated even amidst royal umbrella and distinctions; being such, I wish to know you, for I deem you worthy of honor."
+ },
+ "23": {
+  "anvaya_iast": "yasmāt ca purā mayā etat vaiśeṣikaṃ jñānaṃ prāptam, mokṣe yasya anyaḥ pravaktā na asti, tam api me śṛṇu.",
+  "tatparya_kn": "ಹಿಂದೆ ನಾನು ಯಾರಿಂದ ಈ ವಿಶೇಷವಾದ ಮೋಕ್ಷಜ್ಞಾನವನ್ನು ಪಡೆದೆನೋ ಮತ್ತು ಮೋಕ್ಷವಿಷಯದಲ್ಲಿ ಯಾರಿಗೆ ಸಮಾನರಾದ ಮತ್ತೊಬ್ಬ ಉಪದೇಶಕರಿಲ್ಲವೋ, ಆ ಗುರುಗಳ ವಿಷಯವನ್ನೂ ನನ್ನಿಂದ ಕೇಳು.",
+  "tatparya_en": "Hear also from me of him from whom I formerly received this preeminent wisdom—one who has no equal expounder in the doctrine of liberation."
+ },
+ "24": {
+  "anvaya_iast": "ahaṃ parāśarasagotrasya vṛddhasya sumahātmanaḥ pañcaśikhasya bhikṣoḥ paramasaṃmataḥ śiṣyaḥ (asmi).",
+  "tatparya_kn": "ಪರಾಶರ ಗೋತ್ರದವರೂ, ವೃದ್ಧರೂ, ಸುಮಹಾತ್ಮರೂ ಆದ ಪಂಚಶಿಖ ಭಿಕ್ಷುಗಳ ಪರಮ ಪ್ರಿಯನಾದ ಶಿಷ್ಯನು ನಾನು.",
+  "tatparya_en": "I am the highly esteemed disciple of the mendicant Pañcaśikha, of the lineage of Parāśara, aged and great-souled."
+ },
+ "25": {
+  "anvaya_iast": "sāṅkhyajñāne ca yoge ca tathā mahīpālavidhau asmin trividhe mokṣadharme gatādhvā chinnasaṃśayaḥ (asmi).",
+  "tatparya_kn": "ಸಾಂಖ್ಯಜ್ಞಾನದಲ್ಲಿಯೂ, ಯೋಗದಲ್ಲಿಯೂ ಹಾಗೂ ರಾಜಧರ್ಮವಿಧಾನದಲ್ಲಿಯೂ—ಈ ತ್ರಿವಿಧ ಮೋಕ್ಷಧರ್ಮದಲ್ಲಿ ಗುರಿ ತಲುಪಿದವನೂ ಸಂಶಯರಹಿತನೂ ಆಗಿದ್ದೇನೆ.",
+  "tatparya_en": "In Sāṅkhya knowledge, in Yoga, and in the rule of kingship—in this threefold dharma of liberation I have reached the goal and severed all doubt."
+ },
+ "26": {
+  "anvaya_iast": "saḥ śāstradṛṣṭena mārgeṇa iha paribhraman yathā purā vārṣikān caturaḥ māsān mayi sukhoṣitaḥ.",
+  "tatparya_kn": "ಆ ಪಂಚಶಿಖಾಚಾರ್ಯರು ಶಾಸ್ತ್ರೋಕ್ತವಾದ ಮಾರ್ಗದಿಂದ ಭೂಮಿಯಲ್ಲಿ ಸಂಚರಿಸುತ್ತಾ ಹಿಂದೆ ಮಳೆಗಾಲದ ನಾಲ್ಕು ತಿಂಗಳು (ಚಾತುರ್ಮಾಸ್ಯವನ್ನು) ನನ್ನ ಬಳಿ ಸುಖವಾಗಿ ವಾಸಿಸಿದ್ದರು.",
+  "tatparya_en": "Wandering here along the path laid down in scripture, he formerly dwelt happily with me for the four rainy months."
+ },
+ "27": {
+  "anvaya_iast": "sudṛṣṭārthena tena sāṅkhyamukhyena ahaṃ tattvataḥ trividhaṃ mokṣaṃ śrāvitaḥ; rājyāt hi na ca cālitaḥ.",
+  "tatparya_kn": "ಸಕಲ ತತ್ತ್ವಗಳನ್ನೂ ಚೆನ್ನಾಗಿ ಕಂಡಿದ್ದ ಆ ಸಾಂಖ್ಯಶ್ರೇಷ್ಠರಿಂದ ನಾನು ಯಥಾರ್ಥವಾಗಿ ತ್ರಿವಿಧ ಮೋಕ್ಷವನ್ನು ಕೇಳಿ ತಿಳಿದೆನು; ಆದರೂ ನನ್ನನ್ನು ರಾಜ್ಯಪಾಲನೆಯಿಂದ ಅವರು ವಿಚಲಿತಗೊಳಿಸಲಿಲ್ಲ.",
+  "tatparya_en": "By that foremost of Sāṅkhya masters, who saw the truth clearly, I was taught the threefold liberation in reality, yet I was not dislodged from my kingdom."
+ },
+ "28": {
+  "anvaya_iast": "saḥ ahaṃ mokṣasaṃhitāṃ tām akhilāṃ trividhāṃ vṛttiṃ muktarāgaḥ ekaḥ paramake pade sthitaḥ carāmi.",
+  "tatparya_kn": "ಅಂಥ ನಾನು ಮೋಕ್ಷಕ್ಕೆ ಪೂರಕವಾದ ಆ ಸಮಗ್ರ ತ್ರಿವಿಧ ವೃತ್ತಿಯನ್ನು ಅನುಸರಿಸುತ್ತಾ, ರಾಗ-ಆಸಕ್ತಿಗಳಿಂದ ಮುಕ್ತನಾಗಿ ಒಬ್ಬನೇ ಪರಮ ಪದದಲ್ಲಿ ನೆಲೆಸಿ ಸಂಚರಿಸುತ್ತಿದ್ದೇನೆ.",
+  "tatparya_en": "Such as I am, following that entire threefold course bound up with liberation, free from attachment and solitary at heart, I move steadfast in the supreme state."
+ },
+ "29": {
+  "anvaya_iast": "punaḥ etasya mokṣasya paramaḥ vidhiḥ vairāgyam; jñānāt eva ca vairāgyaṃ jāyate, yena mucyate.",
+  "tatparya_kn": "ಈ ಮೋಕ್ಷದ ಪರಮ ಸಾಧನವು ವೈರಾಗ್ಯವಾಗಿದೆ; ಜ್ಞಾನದಿಂದಲೇ ವೈರಾಗ್ಯವು ಹುಟ್ಟುತ್ತದೆ ಮತ್ತು ಆ ವೈರಾಗ್ಯದಿಂದಲೇ ಮನುಷ್ಯನು ಮುಕ್ತನಾಗುತ್ತಾನೆ.",
+  "tatparya_en": "Moreover, the supreme rule of this liberation is dispassion; from knowledge alone arises dispassion, whereby one is freed."
+ },
+ "30": {
+  "anvaya_iast": "jñānena yatnaṃ kurute; yatnena mahat prāpyate; mahaddvandvapramokṣāya yā vayotigā, sā siddhiḥ.",
+  "tatparya_kn": "ಜ್ಞಾನದಿಂದ ಪ್ರಯತ್ನವನ್ನು ಮಾಡಲಾಗುತ್ತದೆ; ಪ್ರಯತ್ನದಿಂದ ಮಹತ್ತಾದ ಪದವಿ ಲಭಿಸುತ್ತದೆ; ಸುಖ-ದುಃಖಾದಿ ಮಹಾದ್ವಂದ್ವಗಳಿಂದ ಬಿಡುಗಡೆಯಾಗುವುದೇ ವಯಸ್ಸು-ಕಾಲಗಳನ್ನು ಮೀರಿದ ನಿಜವಾದ ಸಿದ್ಧಿಯಾಗಿದೆ.",
+  "tatparya_en": "Through knowledge one makes effort; through effort the great goal is attained; and that which frees one from the great pairs of opposites and transcends age is true perfection."
+ },
+ "31": {
+  "anvaya_iast": "gatamohena muktasaṅginā iha eva caratā mayā seyaṃ paramikā siddhiḥ nirdvandvatā prāptā.",
+  "tatparya_kn": "ಮೋಹರಹಿತನಾಗಿ, ಸಂಗಮುಕ್ತನಾಗಿ ಇಲ್ಲಿಯೇ (ಗೃಹಸ್ಥಾಶ್ರಮದಲ್ಲಿಯೇ) ಸಂಚರಿಸುತ್ತಿರುವ ನನ್ನಿಂದ ಈ ಪರಮ ಸಿದ್ಧಿಯಾದ ನಿರ್ದ್ವಂದ್ವತೆಯು ಪಡೆಯಲ್ಪಟ್ಟಿದೆ.",
+  "tatparya_en": "Moving right here free from delusion and free from attachment, I have attained this supreme perfection, freedom from all dualities."
+ },
+ "32": {
+  "anvaya_iast": "yathā adbhirāplāvitaṃ mṛdubhūtaṃ kṣetraṃ aṅkuraṃ janayati, tadvat karma nṛṇāṃ punarbhavaṃ (janayati).",
+  "tatparya_kn": "ನೀರಿನಿಂದ ತೋಯ್ದು ಮೃದುವಾದ ಭೂಮಿಯು ಹೇಗೆ ಬೀಜದಿಂದ ಮೊಳಕೆಯನ್ನು ಹುಟ್ಟಿಸುತ್ತದೆಯೋ, ಹಾಗೆಯೇ ರಾಗ-ದ್ವೇಷಗಳಿಂದ ಕೂಡಿದ ಕರ್ಮವು ಮನುಷ್ಯರಿಗೆ ಪುನರ್ಜನ್ಮವನ್ನು ಹುಟ್ಟಿಸುತ್ತದೆ.",
+  "tatparya_en": "Just as a softened field flooded with water brings forth a sprout, so does action generate rebirth for mortals."
+ },
+ "33": {
+  "anvaya_iast": "yathā ca kapāle yatra tatra vā uttāpitaṃ bījam aṅkurahetutvaṃ prāpya api abījatvāt na jāyate.",
+  "tatparya_kn": "ಮತ್ತು ಹಂಚಿನಲ್ಲಿ ಅಥವಾ ಬೆಂಕಿಯಲ್ಲಿ ಹುರಿದ ಬೀಜವು ಮೊಳಕೆಯೊಡೆಯುವ ಸ್ವಭಾವವನ್ನು ಹೊಂದಿದ್ದರೂ ಬೀಜಶಕ್ತಿಯನ್ನು ಕಳೆದುಕೊಂಡಿರುವುದರಿಂದ ಹೇಗೆ ಹುಟ್ಟುವುದಿಲ್ಲವೋ,",
+  "tatparya_en": "And just as a seed parched on a potsherd or elsewhere, though possessing the nature of a sprout's cause, does not germinate because it is deprived of seed-power,"
+ },
+ "34": {
+  "anvaya_iast": "tadvat bhagavatā anena pañcaśikhāproktena bhikṣuṇā me jñānam abījaṃ kṛtaṃ viṣayeṣu na jāyate.",
+  "tatparya_kn": "ಹಾಗೆಯೇ ಭಗವಾನರಾದ ಪಂಚಶಿಖ ಭಿಕ್ಷುಗಳಿಂದ ಉಪದೇಶಿಸಲ್ಪಟ್ಟ ನನ್ನ ಜ್ಞಾನಾಗ್ನಿಯಿಂದ ಕರ್ಮಬೀಜವು ಸುಟ್ಟುಹೋಗಿರುವುದರಿಂದ ಇನ್ನು ವಿಷಯಗಳಲ್ಲಿ ಪುನರ್ಜನ್ಮದ ಮೊಳಕೆ ಹುಟ್ಟುವುದಿಲ್ಲ.",
+  "tatparya_en": "so too, through that blessed mendicant Pañcaśikha, my seed of action has been rendered sterile by knowledge, and no longer sprouts amidst sense-objects."
+ },
+ "35": {
+  "anvaya_iast": "kasmiṃścit anarthe na virajyati, parigrahe na (virajyati), eteṣu na abhirajyati ca, rāgaroṣayoḥ vyarthatvāt.",
+  "tatparya_kn": "ರಾಗ ಮತ್ತು ದ್ವೇಷಗಳೆರಡೂ ವ್ಯರ್ಥವಾಗಿರುವುದರಿಂದ ನನ್ನ ಮನಸ್ಸು ಯಾವುದೇ ಅನರ್ಥದಲ್ಲಿ ದ್ವೇಷಿಸುವುದಿಲ್ಲ, ಯಾವುದೇ ಭೋಗದಲ್ಲಿ ವಿರಕ್ತವಾಗುವುದೂ ಇಲ್ಲ, ಅವುಗಳಲ್ಲಿ ಆಸಕ್ತವಾಗುವುದೂ ಇಲ್ಲ.",
+  "tatparya_en": "One feels neither aversion in any misfortune nor craving for possessions, nor attachment to them, since passion and anger have lost all meaning."
+ },
+ "36": {
+  "anvaya_iast": "yaḥ ca me dakṣiṇaṃ bāhuṃ candanena samukṣayet, yaḥ ca api asya savyaṃ takṣet, etau ubhau mama samau (staḥ).",
+  "tatparya_kn": "ಯಾರು ನನ್ನ ಬಲತೋಳಿಗೆ ಶ್ರೀಗಂಧವನ್ನು ಲೇಪಿಸುವರೋ ಮತ್ತು ಯಾರು ನನ್ನ ಎಡತೋಳನ್ನು ಕತ್ತರಿಸುವರೋ, ಅವರಿಬ್ಬರೂ ನನಗೆ ಸಮಾನರೇ ಆಗಿದ್ದಾರೆ.",
+  "tatparya_en": "Both he who anoints my right arm with sandalwood paste and he who hacks away my left arm are alike to me."
+ },
+ "37": {
+  "anvaya_iast": "avāptārthaḥ samaloṣṭāśmakāñcanaḥ muktasaṅgaḥ sukhī saḥ ahaṃ rājye sthitaḥ anyaiḥ tridaṇḍibhiḥ viśiṣṭaḥ (asmi).",
+  "tatparya_kn": "ಪಡೆಯಬೇಕಾದ್ದನ್ನು ಪಡೆದವನೂ, ಮಣ್ಣಿನ ಹೆಂಟೆ-ಕಲ್ಲು-ಚಿನ್ನಗಳನ್ನು ಸಮಾನವಾಗಿ ಕಾಣುವವನೂ, ಸಂಗಮುಕ್ತನೂ, ಸುಖಿಯೂ ಆದ ನಾನು ರಾಜ್ಯದಲ್ಲಿದ್ದರೂ ಇತರ ತ್ರಿದಂಡಿ ಸಂನ್ಯಾಸಿಗಳಿಗಿಂತ ಶ್ರೇಷ್ಠನಾಗಿದ್ದೇನೆ.",
+  "tatparya_en": "Having attained the supreme end, regarding clod, stone, and gold alike, free from attachment and serene, I abide in my kingdom surpassing other triple-staff ascetics."
+ },
+ "38": {
+  "anvaya_iast": "anyaiḥ mokṣavittamaiḥ mokṣe hi trividhā niṣṭhā dṛṣṭā: yat ca lokottaraṃ jñānam, karmaṇāṃ sarvatyāgaḥ ca.",
+  "tatparya_kn": "ಮೋಕ್ಷಜ್ಞಾನಿಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠರಾದ ಇತರರು ಮೋಕ್ಷದಲ್ಲಿ ಮೂರು ಬಗೆಯ ನಿಷ್ಠೆಗಳನ್ನು ಕಂಡಿದ್ದಾರೆ—ಲೋಕೋತ್ತರವಾದ ಜ್ಞಾನನಿಷ್ಠೆ, ಸರ್ವಕರ್ಮತ್ಯಾಗರೂಪವಾದ ಕರ್ಮನಿಷ್ಠೆ,",
+  "tatparya_en": "For by other foremost knowers of liberation a threefold stand in liberation has been perceived: transcendent knowledge, complete renunciation of actions,"
+ },
+ "39": {
+  "anvaya_iast": "eke mokṣaśāstravidaḥ janāḥ jñānaniṣṭhāṃ vadanti; tathā eva anye sūkṣmadarśinaḥ yatayaḥ karmaniṣṭhāṃ (vadanti).",
+  "tatparya_kn": "ಮೋಕ್ಷಶಾಸ್ತ್ರವನ್ನು ಬಲ್ಲ ಕೆಲವರು ಜ್ಞಾನನಿಷ್ಠೆಯೇ ಮೋಕ್ಷವೆಂದು ಹೇಳುತ್ತಾರೆ; ಹಾಗೆಯೇ ಸೂಕ್ಷ್ಮದರ್ಶಿಗಳಾದ ಇತರ ಯತಿಗಳು ಕರ್ಮನಿಷ್ಠೆಯೇ (ಕರ್ಮತ್ಯಾಗವೇ) ಮೋಕ್ಷವೆಂದು ಹೇಳುತ್ತಾರೆ.",
+  "tatparya_en": "Some versed in the scriptures of liberation teach the path of knowledge alone; likewise other subtle-sighted ascetics teach the path of action (or its renunciation)."
+ },
+ "40": {
+  "anvaya_iast": "kevalaṃ jñānaṃ karma ca ubhayam api eva prahāya tena mahātmanā iyaṃ tṛtīyā niṣṭhā samākhyātā.",
+  "tatparya_kn": "ಕೇವಲ ಜ್ಞಾನ ಮತ್ತು ಕೇವಲ ಕರ್ಮ—ಈ ಎರಡೂ ಏಕಾಂತ ಮಾರ್ಗಗಳನ್ನು ಬಿಟ್ಟು, ಎರಡರ ಸಮನ್ವಯವಾದ ಈ ಮೂರನೆಯ ನಿಷ್ಠೆಯನ್ನು ಮಹಾತ್ಮರಾದ ಪಂಚಶಿಖರು ಉಪದೇಶಿಸಿದ್ದಾರೆ.",
+  "tatparya_en": "Setting aside either mere knowledge or mere action in isolation, a third stand was declared by that great soul (combining knowledge with detached action)."
+ },
+ "41": {
+  "anvaya_iast": "yame ca niyame ca eva kāme dveṣe parigrahe māne dambhe tathā snehe te kuṭumbibhiḥ sadṛśāḥ (bhavanti).",
+  "tatparya_kn": "ಯಮ-ನಿಯಮ, ಕಾಮ, ದ್ವೇಷ, ಪರಿಗ್ರಹ, ಅಭಿಮಾನ, ಡಂಭ ಮತ್ತು ಸ್ನೇಹ—ಈ ವಿಷಯಗಳಲ್ಲಿ ಜ್ಞಾನಹೀನರಾದ ಸಂನ್ಯಾಸಿಗಳು ಗೃಹಸ್ಥರಿಗೇ ಸಮಾನರಾಗಿರುತ್ತಾರೆ.",
+  "tatparya_en": "In restraints and observances, in desire, aversion, possession, pride, hypocrisy, and affection, mere ascetics are no different from householders."
+ },
+ "42": {
+  "anvaya_iast": "yadi kenacit jñānena tridaṇḍādiṣu mokṣaḥ asti, tulyahetau parigrahe chatrādiṣu kathaṃ na syāt.",
+  "tatparya_kn": "ಯಾವುದೋ ಒಂದು ಜ್ಞಾನದಿಂದ ತ್ರಿದಂಡಿ ಮೊದಲಾದ ವೇಷಗಳಲ್ಲಿರುವವರಿಗೆ ಮೋಕ್ಷವು ಸಿಗುವುದಾದರೆ, ಸಮಾನ ಕಾರಣವಾದಾಗ ರಾಜಛತ್ರಾದಿ ಪರಿಗ್ರಹಗಳಲ್ಲಿರುವ ನನಗೆ ಮೋಕ್ಷವು ಏಕೆ ಸಿಗಬಾರದು?",
+  "tatparya_en": "If liberation belongs to those carrying triple staves and the like by virtue of some knowledge, why should it not belong equally amidst royal umbrella and insignia when the cause is the same?"
+ },
+ "43": {
+  "anvaya_iast": "iha karmaṇi yena yena hi kāraṇena yasya arthaḥ, svārthaparigrahe sarvadravye tat tat ālambate.",
+  "tatparya_kn": "ಇಲ್ಲಿ ಲೋಕವ್ಯವಹಾರದಲ್ಲಿ ಯಾವ ಯಾವ ಕಾರಣದಿಂದ ಯಾರಿಗೆ ಯಾವುದರಿಂದ ಪ್ರಯೋಜನವಿದೆಯೋ, ಸ್ವಾರ್ಥಪರಿಗ್ರಹವಿರುವವನು ಎಲ್ಲ ವಸ್ತುಗಳಲ್ಲಿಯೂ ಆಯಾ ವಸ್ತುಗಳನ್ನೇ ಆಶ್ರಯಿಸುತ್ತಾನೆ.",
+  "tatparya_en": "For in action here, for whatever reason one has need of anything, one lays hold of that very object in all one's personal possessions."
+ },
+ "44": {
+  "anvaya_iast": "yaḥ tu gārhasthye doṣadarśī āśramāntare vrajati, utsṛjan parigṛhṇan ca saḥ api saṅgāt na mucyate.",
+  "tatparya_kn": "ಗೃಹಸ್ಥಾಶ್ರಮದಲ್ಲಿ ದೋಷವನ್ನು ಕಂಡು ಮತ್ತೊಂದು ಆಶ್ರಮಕ್ಕೆ ಹೋಗುವವನು, ಗೃಹಸ್ಥವಸ್ತುಗಳನ್ನು ತ್ಯಜಿಸಿ ಭಿಕ್ಷಾಪಾತ್ರೆ-ದಂಡಗಳನ್ನು ಸ್ವೀಕರಿಸುವುದರಿಂದಲೂ ಆಸಕ್ತಿಯಿಂದ ಮುಕ್ತನಾಗುವುದಿಲ್ಲ.",
+  "tatparya_en": "He who, seeing fault in the householder's stage, passes into another stage of life, casting off one thing and taking up another, is still not freed from attachment."
+ },
+ "45": {
+  "anvaya_iast": "tathā nigrahānugrahātmake ādhipatye tulye rājabhiḥ tulyāḥ bhikṣukāḥ kena hetunā mucyante.",
+  "tatparya_kn": "ಹಾಗೆಯೇ ದಂಡನೆ ಮತ್ತು ಅನುಗ್ರಹ ಮಾಡುವ ಅಧಿಪತಿತ್ವದಲ್ಲಿ ರಾಜರಿಗೆ ಸಮಾನರಾದ ಭಿಕ್ಷುಕರು ಯಾವ ಕಾರಣದಿಂದ ಮುಕ್ತರಾಗುತ್ತಾರೆ?",
+  "tatparya_en": "When sovereignty consisting in punishing and favoring is alike in both, by what reason are mendicants liberated rather than kings?"
+ },
+ "46": {
+  "anvaya_iast": "atha ādhipatye sati api iha kevalaṃ jñānena eva mucyante; kiṃ paramake pade sthitāḥ na mucyante.",
+  "tatparya_kn": "ಆದ್ದರಿಂದ ಅಧಿಪತಿತ್ವವಿದ್ದರೂ ಕೇವಲ ಜ್ಞಾನದಿಂದಲೇ ಮನುಷ್ಯರು ಮುಕ್ತರಾಗುತ್ತಾರೆ; ಪರಮ ಪದದಲ್ಲಿ ನೆಲೆಸಿದವರು ಮುಕ್ತರಾಗುವುದಿಲ್ಲವೇ?",
+  "tatparya_en": "Rather, even when holding sovereignty, people are liberated here by knowledge alone; why should those established in the supreme state not be liberated?"
+ },
+ "47": {
+  "anvaya_iast": "kāṣāyadhāraṇaṃ mauṇḍyaṃ triviṣṭabdhaṃ kamaṇḍaluṃ utpathabhūtāni liṅgāni na mokṣāya iti me matiḥ.",
+  "tatparya_kn": "ಕಾವಿ ವಸ್ತ್ರ ಧಾರಣೆ, ತಲೆ ಬೋಳಿಸಿಕೊಳ್ಳುವುದು, ತ್ರಿದಂಡ ಮತ್ತು ಕಮಂಡಲ—ಇವು ಕೇವಲ ಬಾಹ್ಯ ವೇಷಗಳೇ ಹೊರತು ಮೋಕ್ಷಕ್ಕೆ ಸಾಧನಗಳಲ್ಲ ಎಂಬುದು ನನ್ನ ಅಭಿಪ್ರಾಯ.",
+  "tatparya_en": "Wearing ochre robes, shaving the head, the triple staff, and the water-pot—these outward marks lead astray and are not the means to liberation; such is my conviction."
+ },
+ "48": {
+  "anvaya_iast": "yadi asmin liṅge sati api atra jñānam eva kāraṇam, iha duḥkhasya nirmokṣāya liṅgamātraṃ nirarthakam.",
+  "tatparya_kn": "ಈ ಬಾಹ್ಯ ವೇಷವಿದ್ದರೂ ಜ್ಞಾನವೊಂದೇ ಮೋಕ್ಷಕ್ಕೆ ಕಾರಣವಾಗುವುದಾದರೆ, ದುಃಖದಿಂದ ಬಿಡುಗಡೆ ಪಡೆಯಲು ಕೇವಲ ವೇಷಧಾರಣೆಯು ವ್ಯರ್ಥವಾಗಿದೆ.",
+  "tatparya_en": "If even when these outward signs are present, knowledge alone is the cause here, then for release from sorrow the mere outward sign is futile."
+ },
+ "49": {
+  "anvaya_iast": "athavā duḥkhaśaithilyaṃ vīkṣya liṅge matiḥ kṛtā, kiṃ tat eva arthasāmānyaṃ chatrādiṣu na lakṣyate.",
+  "tatparya_kn": "ಅಥವಾ ದುಃಖವು ಕಡಿಮೆಯಾಗುತ್ತದೆಂದು ಭಾವಿಸಿ ಸಂನ್ಯಾಸಿ ವೇಷದ ಮೇಲೆ ಬುದ್ಧಿಯಿಟ್ಟರೆ, ಅದೇ ಸಮಾನತತ್ವವು ರಾಜಛತ್ರಾದಿಗಳ ವಿಷಯದಲ್ಲೂ ಏಕೆ ಕಾಣಬಾರದು?",
+  "tatparya_en": "Or if one fixes one's mind on the ascetic badge seeing in it an easing of sorrow, why is that same common principle not observed in royal insignia?"
+ },
+ "50": {
+  "anvaya_iast": "ākiñcanye mokṣaḥ na asti, kaiñcanye bandhanaṃ na asti; kaiñcanye ca itare ca eva jantuḥ jñānena mucyate.",
+  "tatparya_kn": "ಏನೂ ಇಲ್ಲದ ಬಡತನದಲ್ಲಿಯೇ ಮೋಕ್ಷವಿರುವುದಿಲ್ಲ, ಸಂಪತ್ತಿರುವುದರಲ್ಲಿಯೇ ಬಂಧನವಿರುವುದಿಲ್ಲ; ಸಂಪತ್ತಿದ್ದಾಗಲೂ ಇಲ್ಲದಾಗಲೂ ಜೀವಿಯು ಜ್ಞಾನದಿಂದಲೇ ಮುಕ್ತನಾಗುತ್ತದೆ.",
+  "tatparya_en": "In poverty there is no liberation, nor in possession is there bondage; whether possessing something or nothing, a creature is freed by knowledge alone."
+ },
+ "51": {
+  "anvaya_iast": "tasmāt dharmārthakāmeṣu tathā rājyaparigrahe eṣu bandhanāyataneṣu abandhe pade sthitaṃ viddhi.",
+  "tatparya_kn": "ಆದ್ದರಿಂದ ಧರ್ಮ, ಅರ್ಥ, ಕಾಮಗಳಲ್ಲಿಯೂ ರಾಜ್ಯಪರಿಗ್ರಹದಲ್ಲಿಯೂ ಬಂಧನಕ್ಕೆ ಕಾರಣವಾಗುವ ಈ ಸ್ಥಾನಗಳ ನಡುವೆಯೂ ನಾನು ಬಂಧನರಹಿತವಾದ ಪದದಲ್ಲಿ ನೆಲೆಸಿದ್ದೇನೆಂದು ತಿಳಿ.",
+  "tatparya_en": "Therefore, even amidst dharma, wealth, and pleasure and the holding of a kingdom—these very seats of bondage—know me to stand in an unbound state."
+ },
+ "52": {
+  "anvaya_iast": "rājyaiśvaryamayaḥ snehāyatanabandhanaḥ pāśaḥ iha mayā mokṣāśmaniśitena tyāgāsinā chinnaḥ.",
+  "tatparya_kn": "ರಾಜ್ಯೈಶ್ವರ್ಯಮಯವೂ ಸ್ನೇಹ-ಮಮತೆಗಳೆಂಬ ಬಂಧನಗಳಿಂದ ಕೂಡಿದ್ದೂ ಆದ ಪಾಶವನ್ನು ನಾನು ಇಲ್ಲಿಯೇ ಮೋಕ್ಷವೆಂಬ ಸಾಣೆಕಲ್ಲಿನಲ್ಲಿ ಹದಮಾಡಿದ ತ್ಯಾಗವೆಂಬ ಖಡ್ಗದಿಂದ ಕತ್ತರಿಸಿದ್ದೇನೆ.",
+  "tatparya_en": "The noose of royal sovereignty, bound fast by seats of affection, has been severed here by me with the sword of renunciation whetted on the whetstone of liberation."
+ },
+ "53": {
+  "anvaya_iast": "saḥ aham evaṃ gataḥ muktaḥ tvayi jātāsthaḥ (asmi), bhikṣuki; te ayathārthaṃ hi varṇaṃ vakṣyāmi, tat mama śṛṇu.",
+  "tatparya_kn": "ಭಿಕ್ಷುಕಿಯೇ! ಹೀಗೆ ಮುಕ್ತಸ್ಥಿತಿಯನ್ನು ತಲುಪಿದ ನನಗೆ ನಿನ್ನ ಮೇಲೆ ಗೌರವ-ಆಸ್ಥೆ ಹುಟ್ಟಿದೆ; ಆದರೆ ನಿನ್ನ ವೇಷ-ರೂಪಗಳಲ್ಲಿ ಕಾಣುವ ಅನುಚಿತವಾದ ಅಸಂಗತತೆಯನ್ನು ಹೇಳುತ್ತೇನೆ, ಕೇಳು:",
+  "tatparya_en": "Having attained this liberated state, I am well disposed toward you, O mendicant; yet I shall point out what is unfitting in your appearance—hear this from me."
+ },
+ "54": {
+  "anvaya_iast": "saukumāryaṃ tathā rūpam agryaṃ vapuḥ tathā vayaḥ—tava etāni samastāni, niyamaḥ ca iti saṃśayaḥ.",
+  "tatparya_kn": "ಈ ಕೋಮಲತೆ, ಸೌಂದರ್ಯ, ಶ್ರೇಷ್ಠವಾದ ದೇಹಕಾಂತಿ ಮತ್ತು ಯೌವನ—ಇವೆಲ್ಲವೂ ನಿನ್ನಲ್ಲಿವೆ; ಆದ್ದರಿಂದ ನಿನಗೆ ನಿಜವಾದ ಸಂನ್ಯಾಸನಿಯಮವಿದೆಯೇ ಎಂಬ ಸಂಶಯ ಹುಟ್ಟುತ್ತದೆ.",
+  "tatparya_en": "Delicacy, beauty, a superb form, and youth—all these are yours; hence there is doubt whether your ascetic vow is genuine."
+ },
+ "55": {
+  "anvaya_iast": "yat ca api asya liṅgasya ananurūpaṃ te viceṣṭitam, ayaṃ muktaḥ syāt na vā iti matparigrahaḥ dharṣitaḥ syāt.",
+  "tatparya_kn": "ಮತ್ತು ನಿನ್ನ ಈ ಸಂನ್ಯಾಸಿ ವೇಷಕ್ಕೆ ತಕ್ಕುದಲ್ಲದ ನಿನ್ನ ವರ್ತನೆ ಏನಿದೆಯೋ, 'ಇವನು ಮುಕ್ತನೋ ಅಲ್ಲವೋ' ಎಂದು ಪರೀಕ್ಷಿಸುವ ನೆಪದಲ್ಲಿ ನನ್ನ ಹೃದಯವನ್ನು ನೀನು ಆಕ್ರಮಿಸಿರುವುದು ಸರಿಯಲ್ಲ.",
+  "tatparya_en": "And your conduct is ill suited to this ascetic garb: seeking to test whether I am liberated or not, you have intruded upon my inner being."
+ },
+ "56": {
+  "anvaya_iast": "kāmasamāyukte yukte api tridaṇḍake na asti; tvayā ca idaṃ na rakṣyate; muktasya gopanā na asti.",
+  "tatparya_kn": "ಕಾಮಯುಕ್ತಳಾಗಿರುವ ನಿನಗೆ ಯೋಗ್ಯವಾದ ತ್ರಿದಂಡಿವ್ರತದ ಪಾಲನೆಯಿಲ್ಲ; ನಿನ್ನಿಂದ ಈ ವ್ರತವು ರಕ್ಷಿಸಲ್ಪಡುತ್ತಿಲ್ಲ. ನಿಜವಾಗಿ ಮುಕ್ತನಾದವನಿಗೆ ರಹಸ್ಯ ಮುಚ್ಚುಮರೆಯಿರುವುದಿಲ್ಲ.",
+  "tatparya_en": "For one harboring desire, the triple staff—even if assumed—has no true worth; you are not guarding it properly, whereas the liberated have nothing to conceal."
+ },
+ "57": {
+  "anvaya_iast": "matpakṣasaṃśrayāt ca svabhāvena mama pūrvaparigraham āśrayantyāḥ te yaḥ ayaṃ vyatikramaḥ, (taṃ) śṛṇu.",
+  "tatparya_kn": "ನನ್ನ ಹೃದಯದಲ್ಲಿ ಪ್ರವೇಶಿಸಿ ನನ್ನ ಸ್ವಭಾವದ ಮೇಲೆ ಅವಲಂಬಿತಳಾದ ನಿನಗೆ ಇದರಿಂದಾದ ನಾಲ್ಕು ಬಗೆಯ ಧರ್ಮವ್ಯತಿಕ್ರಮಗಳು ಯಾವುವೆಂಬುದನ್ನು ಕೇಳು:",
+  "tatparya_en": "Hear now of the transgression incurred by you who, taking hold of my person, have entered my very being, which is already my own domain:"
+ },
+ "58": {
+  "anvaya_iast": "mama rāṣṭre pure api vā te praveśaḥ kena kṛtaḥ; kasya vā sannikarṣāt tvaṃ mama hṛdayaṃ praviṣṭā.",
+  "tatparya_kn": "ನನ್ನ ರಾಷ್ಟ್ರದಲ್ಲಾಗಲಿ ನಗರದಲ್ಲಾಗಲಿ ನಿನ್ನ ಪ್ರವೇಶವನ್ನು ಯಾರು ಮಾಡಿಸಿದರು? ಯಾರ ಸಂಬಂಧದಿಂದ ನೀನು ನನ್ನ ಹೃದಯದೊಳಗೆ ಪ್ರವೇಶಿಸಿದೆ?",
+  "tatparya_en": "By whose leave did you enter my kingdom or city? And by what right of intimacy have you entered into my heart?"
+ },
+ "59": {
+  "anvaya_iast": "varṇapravaramukhyā brāhmaṇī asi, aham tu kṣatriyaḥ; āvayoḥ ekayogaḥ na asti; varṇasaṃkaraṃ mā kṛthāḥ.",
+  "tatparya_kn": "ನೀನು ವರ್ಣಗಳಲ್ಲಿ ಶ್ರೇಷ್ಠಳಾದ ಬ್ರಾಹ್ಮಣಳು, ನಾನಾದರೋ ಕ್ಷತ್ರಿಯನು; ನಮ್ಮಿಬ್ಬರ ಸಂಯೋಗವು ಯುಕ್ತವಲ್ಲ; ವರ್ಣಸಂಕರವನ್ನು ಮಾಡಬೇಡ.",
+  "tatparya_en": "You are a Brāhmaṇī, foremost among the orders, whereas I am a Kṣatriya; there can be no union between us—do not cause a mingling of orders."
+ },
+ "60": {
+  "anvaya_iast": "tvaṃ mokṣadharmeṇa vartase, ahaṃ gārhasthye āśrame (varte); ayaṃ ca api te sukaṣṭaḥ dvitīyaḥ āśramasaṃkaraḥ.",
+  "tatparya_kn": "ನೀನು ಮೋಕ್ಷಧರ್ಮದಲ್ಲಿದ್ದೀಯೆ, ನಾನು ಗೃಹಸ್ಥಾಶ್ರಮದಲ್ಲಿದ್ದೇನೆ; ಇದು ನಿನಗೆ ಅತ್ಯಂತ ಕಷ್ಟಕರವಾದ ಎರಡನೆಯ ಆಶ್ರಮಸಂಕರವಾಗಿದೆ.",
+  "tatparya_en": "You live by the rule of renunciation, while I am in the householder stage; this, moreover, is a grievous second transgression—a mingling of stages of life."
+ },
+ "61": {
+  "anvaya_iast": "tvāṃ sagotrāṃ vā asagotrāṃ vā na veda; māṃ na vettha; sagotram āviśantyāḥ te tṛtīyaḥ gotrasaṃkaraḥ.",
+  "tatparya_kn": "ನೀನು ನನ್ನ ಸಗೋತ್ರಳೋ ಅಸಗೋತ್ರಳೋ ನನಗೆ ತಿಳಿಯದು, ನೀನೂ ನನ್ನನ್ನು ಅರಿಯೆ; ಒಂದೇ ಗೋತ್ರದೊಳಗೆ ಪ್ರವೇಶಿಸಿದ್ದರೆ ನಿನಗೆ ಇದು ಮೂರನೆಯ ಗೋತ್ರಸಂಕರವಾಗುತ್ತದೆ.",
+  "tatparya_en": "I know not whether you are of my gotra or another, nor do you know me; should you be entering one of the same lineage, that is a third confusion—of gotra."
+ },
+ "62": {
+  "anvaya_iast": "atha te bhartā jīvati, kvacit proṣitaḥ api athavā; parabhāryā agamyā iti caturthaḥ dharmasaṃkaraḥ.",
+  "tatparya_kn": "ಇನ್ನು ನಿನ್ನ ಪತಿಯು ಬದುಕಿದ್ದರೆ ಅಥವಾ ಎಲ್ಲಿಯಾದರೂ ಪರದೇಶಕ್ಕೆ ಹೋಗಿದ್ದರೆ, ಪರಪತ್ನಿಯು ಅಗಮ್ಯಳೆಂಬ ಕಾರಣದಿಂದ ಇದು ನಾಲ್ಕನೆಯ ಧರ್ಮಸಂಕರವಾಗಿದೆ.",
+  "tatparya_en": "Again, if your husband is alive or away on a journey somewhere, another man's wife is unapproachable—that is a fourth confusion of dharma."
+ },
+ "63": {
+  "anvaya_iast": "sā tvaṃ kāryāpekṣā avijñānena vā mithyājñānena vā punaḥ yuktā etāni akāryāṇi vyavasyasi.",
+  "tatparya_kn": "ಅಂಥ ನೀನು ಯಾವುದೋ ಕಾರ್ಯವನ್ನು ನಿರೀಕ್ಷಿಸಿ ಅಜ್ಞಾನದಿಂದಲೋ ಮಿಥ್ಯಾಜ್ಞಾನದಿಂದಲೋ ಇಂತಹ ಅಕಾರ್ಯಗಳನ್ನು ಮಾಡಲು ತೊಡಗಿದ್ದೀಯೆ.",
+  "tatparya_en": "Bent on your own purpose, you are undertaking these improper acts either out of ignorance or through false knowledge."
+ },
+ "64": {
+  "anvaya_iast": "athavā api iha kenacit svadoṣeṇa svatantrā asi; yadi te kiṃcit śrutam asti, sarvaṃ kṛtam anarthakam.",
+  "tatparya_kn": "ಅಥವಾ ಯಾವುದೋ ನಿನ್ನದೇ ದೋಷದಿಂದ ನೀನು ಸ್ವೇಚ್ಛಾಚಾರಿಣಿಯಾಗಿದ್ದರೆ, ನಿನಗೆ ಏನಾದರೂ ಶಾಸ್ತ್ರಜ್ಞಾನವಿದ್ದರೆ ಅದೆಲ್ಲವನ್ನೂ ವ್ಯರ್ಥಗೊಳಿಸಿಕೊಂಡಿದ್ದೀಯೆ.",
+  "tatparya_en": "Or if through some fault of your own you act without restraint, then whatever scriptural learning you possess, you have rendered it all fruitless."
+ },
+ "65": {
+  "anvaya_iast": "vivṛṇvatyā duṣṭāyāḥ prakāśitam idaṃ anyat tṛtīyaṃ liṅgaṃ lakṣyate, ye bhāvasparśavighātakam.",
+  "tatparya_kn": "ನಿನ್ನ ಭಾವನೆಯನ್ನು ಬಹಿರಂಗಪಡಿಸುತ್ತಿರುವ ದುಷ್ಟತನದಿಂದ ಕೂಡಿದ ನಿನಗೆ, ಅಂತರಂಗದ ಶುದ್ಧಭಾವವನ್ನೂ ಸ್ಪರ್ಶಜ್ಞಾನವನ್ನೂ ಕೆಡಿಸುವ ಈ ಮತ್ತೊಂದು ಲಕ್ಷಣವೂ ಕಂಡುಬರುತ್ತಿದೆ.",
+  "tatparya_en": "And this further sign is revealed in you as you expose yourself—a tainted mark that violates proper contact of minds."
+ },
+ "66": {
+  "anvaya_iast": "jayaiṣiṇyāḥ te jaye abhisandhiḥ mayi eva na kṛtaḥ; yā iyaṃ kṛtsnā matpariṣat, tām api jetum icchasi.",
+  "tatparya_kn": "ಜಯವನ್ನು ಬಯಸುವ ನಿನ್ನ ಅಭಿಸಂಧಿಯು ಕೇವಲ ನನ್ನೊಬ್ಬನನ್ನು ಗೆಲ್ಲುವುದಷ್ಟೇ ಅಲ್ಲ, ಇಲ್ಲಿ ನೆರೆದಿರುವ ನನ್ನ ಸಮಸ್ತ ಪರಿಷತ್ತನ್ನೂ ಗೆಲ್ಲಬೇಕೆಂದು ನೀನು ಬಯಸುತ್ತಿರುವೆ.",
+  "tatparya_en": "Eager for victory, your aim to conquer is not directed at me alone; you seek to triumph over this entire assembly of mine as well."
+ },
+ "67": {
+  "anvaya_iast": "tathā arhataḥ tataḥ ca matpakṣapratighātāya svapakṣodbhavanāya ca tvaṃ svāṃ dṛṣṭiṃ pratimuñcasi.",
+  "tatparya_kn": "ಹಾಗೆಯೇ ನನ್ನ ಪಕ್ಷವನ್ನು ಖಂಡಿಸಲು ಮತ್ತು ನಿನ್ನ ಪಕ್ಷವನ್ನು ಎತ್ತಿಹಿಡಿಯಲು ನೀನು ನಿನ್ನ ಯೋಗದೃಷ್ಟಿಯನ್ನು ನನ್ನ ಮೇಲೆ ಪ್ರಯೋಗಿಸುತ್ತಿರುವೆ.",
+  "tatparya_en": "And thus, to overthrow my side and exalt your own, you project your gaze upon me."
+ },
+ "68": {
+  "anvaya_iast": "svena amarṣajena ṛddhimohena mohitā sā tvaṃ viṣāmṛtam iva ekatāṃ bhūyaḥ yogān sṛjasi.",
+  "tatparya_kn": "ನಿನ್ನ ಅಸಹನೆಯಿಂದ ಹುಟ್ಟಿದ ಸಿದ್ಧಿಗಳ ಮೋಹದಿಂದ ಮೋಹಿತಳಾದ ನೀನು ವಿಷವನ್ನೂ ಅಮೃತವನ್ನೂ ಒಂದೇ ಪಾತ್ರೆಯಲ್ಲಿ ಬೆರೆಸುವಂತೆ ಯೋಗಸಂಯೋಗವನ್ನು ಉಂಟುಮಾಡುತ್ತಿರುವೆ.",
+  "tatparya_en": "Deluded by pride in your yogic powers born of impatience, you weave these unions as though blending poison and nectar into one."
+ },
+ "69": {
+  "anvaya_iast": "atra icchatoḥ strīpuṃsoḥ yaḥ lābhaḥ amṛtopamaḥ, raktasya alābhaḥ ca api saḥ api viṣopamaḥ doṣaḥ.",
+  "tatparya_kn": "ಇಲ್ಲಿ ಪರಸ್ಪರ ಇಚ್ಛಿಸುವ ಸ್ತ್ರೀ-ಪುರುಷರ ಸಮಾಗಮವು ಅಮೃತಸಮಾನವಾಗಿದ್ದರೂ, ಅನುರಕ್ತನಾದವನಿಗೆ ಅದು ದೊರೆಯದಿರುವುದೂ ವಿಷಸಮಾನವಾದ ದೋಷವೇ ಆಗಿದೆ.",
+  "tatparya_en": "While the union of a mutually willing woman and man is like nectar here, for one impassioned to be denied is itself a poison-like fault."
+ },
+ "70": {
+  "anvaya_iast": "mā tyākṣīḥ; sādhu jānīṣva; svaśāstram anupālaya; tvayā hi mama: muktaḥ na iti iyaṃ vijijñāsā kṛtā.",
+  "tatparya_kn": "ನಿನ್ನ ಸ್ವಧರ್ಮವನ್ನು ಬಿಡಬೇಡ; ಸರಿಯಾಗಿ ತಿಳಿದುಕೋ; ನಿನ್ನ ಶಾಸ್ತ್ರವನ್ನು ಪಾಲಿಸು. 'ಇವನು ಮುಕ್ತನೋ ಅಲ್ಲವೋ' ಎಂದು ತಿಳಿಯಲು ನೀನು ಈ ಪರೀಕ್ಷೆಯನ್ನು ಮಾಡಿದ್ದೀಯಷ್ಟೆ.",
+  "tatparya_en": "Do not abandon your path; understand rightly and guard your own scripture. For you made this test to find out whether I am truly liberated or not."
+ },
+ "71": {
+  "anvaya_iast": "mahīpateḥ svakāryeṇa yadi vā anyasya yadi sā tvaṃ praticchannā (asi), tat sarvaṃ tattvaṃ mayi gūhitam na arhasi.",
+  "tatparya_kn": "ನೀನು ನಿನ್ನ ಸ್ವಂತ ಕಾರ್ಯದಿಂದ ಬಂದಿರುವೆಯೋ ಅಥವಾ ಬೇರೊಬ್ಬ ರಾಜನ ಕಾರ್ಯಕ್ಕಾಗಿ ಮಾರುವೇಷದಲ್ಲಿ ಬಂದಿರುವೆಯೋ—ಆ ಎಲ್ಲ ರಹಸ್ಯವನ್ನೂ ನನ್ನಲ್ಲಿ ಮುಚ್ಚಿಡಬೇಡ.",
+  "tatparya_en": "Whether you have come on your own errand or concealed on behalf of some other king, you ought not to hide the truth of all this from me."
+ },
+ "72": {
+  "anvaya_iast": "rājānaṃ mṛṣā na gacchet, dvijātiṃ kathaṃcana na, strīguṇopetāṃ striyaṃ na; mṛṣāgatāḥ ete hi hanyuḥ.",
+  "tatparya_kn": "ರಾಜನ ಬಳಿಗಾಗಲಿ, ಬ್ರಾಹ್ಮಣನ ಬಳಿಗಾಗಲಿ, ಸದ್ಗುಣಸಂಪನ್ನಳಾದ ಸ್ತ್ರೀಯ ಬಳಿಗಾಗಲಿ ಸುಳ್ಳಿನಿಂದ ಹೋಗಬಾರದು; ಏಕೆಂದರೆ ಸುಳ್ಳಿನಿಂದ ಬಂದವರನ್ನು ಇವರು ನಾಶಮಾಡುತ್ತಾರೆ.",
+  "tatparya_en": "One should never approach a king, a twice-born sage, or a virtuous woman with deceit; for if approached falsely, these would destroy the deceiver."
+ },
+ "73": {
+  "anvaya_iast": "rājñāṃ hi balam aiśvaryam, brahmavidāṃ balaṃ brahma, strīṇāṃ rūpayauvanasaubhāgyam anuttamaṃ balam.",
+  "tatparya_kn": "ರಾಜರಿಗೆ ಐಶ್ವರ್ಯವೇ ಬಲ, ಬ್ರಹ್ಮಜ್ಞಾನಿಗಳಿಗೆ ಬ್ರಹ್ಮತೇಜಸ್ಸೇ ಬಲ ಮತ್ತು ಸ್ತ್ರೀಯರಿಗೆ ರೂಪ-ಯೌವನ-ಸೌಭಾಗ್ಯಗಳೇ ಅತ್ಯುತ್ತಮ ಬಲವಾಗಿರುತ್ತವೆ.",
+  "tatparya_en": "Sovereignty is the strength of kings; spiritual power (brahman) is the strength of knowers of Brahman; and beauty, youth, and grace are the supreme strength of women."
+ },
+ "74": {
+  "anvaya_iast": "ataḥ svārtham icchatā etaiḥ balaiḥ eva balinaḥ ārjavena abhigantavyāḥ; anārjavaṃ hi vināśāya (bhavati).",
+  "tatparya_kn": "ಆದ್ದರಿಂದ ತಮ್ಮ ಹಿತವನ್ನು ಬಯಸುವವರು ಈ ಬಲಗಳಿಂದ ಬಲಶಾಲಿಗಳಾದವರನ್ನು ಸರಳತೆಯಿಂದಲೇ (ಆರ್ಜವದಿಂದ) ಸಮೀಪಿಸಬೇಕು; ಕುಟಿಲತೆಯು ವಿನಾಶಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ.",
+  "tatparya_en": "Hence one desiring one's own good should approach those strong in these strengths with straightforwardness; for crookedness leads to ruin."
+ },
+ "75": {
+  "anvaya_iast": "sā tvaṃ ātmanaḥ jātiṃ śrutaṃ vṛttaṃ bhāvaṃ prakṛtim āgamane kṛtyaṃ ca eva tattvataḥ vaktum arhasi.",
+  "tatparya_kn": "ಆದುದರಿಂದ ನೀನು ನಿನ್ನ ಜಾತಿ, ವಿದ್ವತ್ತು, ವೃತ್ತಾಂತ, ಅಭಿಪ್ರಾಯ, ಸ್ವಭಾವ ಮತ್ತು ಇಲ್ಲಿಗೆ ಬಂದ ಕಾರಣವನ್ನೂ ಯಥಾರ್ಥವಾಗಿ ಹೇಳಬೇಕು.'",
+  "tatparya_en": "Therefore you ought to state truthfully your birth, learning, conduct, intention, nature, and purpose in coming here.'"
+ },
+ "76": {
+  "anvaya_iast": "narendreṇa etaiḥ asukhaiḥ ayuktaiḥ asamañjasaiḥ vākyaiḥ iti pratyādiṣṭā sulabhā na vyakampata.",
+  "tatparya_kn": "ಭೀಷ್ಮನು ಹೇಳಿದನು: ನರೇಂದ್ರನಾದ ಜನಕನಿಂದ ಈ ರೀತಿ ಕಠೋರವಾದ, ಅಯುಕ್ತವಾದ ಮತ್ತು ಅಸಮಂಜಸವಾದ ಮಾತುಗಳಿಂದ ನಿಂದಿಸಲ್ಪಟ್ಟರೂ ಸುಲಭೆಯು ಸ್ವಲ್ಪವೂ ವಿಚಲಿತಳಾಗಲಿಲ್ಲ.",
+  "tatparya_en": "Bhīṣma said: Rebuffed by the king with these harsh, improper, and unseemly words, Sulabhā did not waver."
+ },
+ "77": {
+  "anvaya_iast": "nṛpatau uktavākye tu cārudarśanā sulabhā tataḥ cārutaraṃ vākyaṃ bhāṣitum atha pracakrāma.",
+  "tatparya_kn": "ರಾಜನು ಮಾತನ್ನು ಮುಗಿಸಿದ ಬಳಿಕ ಸುಂದರದರ್ಶನೆಯಾದ ಸುಲಭೆಯು ಅವನ ಮಾತಿಗಿಂತಲೂ ಸುಂದರವೂ ಅರ್ಥಗರ್ಭಿತವೂ ಆದ ಮಾತನ್ನು ಹೇಳತೊಡಗಿದಳು:",
+  "tatparya_en": "When the king had finished speaking, fair-looking Sulabhā then began to utter words far fairer than his:"
+ },
+ "78": {
+  "anvaya_iast": "navabhiḥ navabhiḥ ca eva vāgbuddhidūṣaṇaiḥ doṣaiḥ apetam upapannārtham aṣṭādaśaguṇānvitam.",
+  "tatparya_kn": "ಸುಲಭೆಯು ಹೇಳಿದಳು: ವಾಕ್ ಮತ್ತು ಬುದ್ಧಿಯನ್ನು ಕೆಡಿಸುವ ಒಂಬತ್ತು-ಒಂಬತ್ತು ದೋಷಗಳಿಂದ ದೂರವಾದುದೂ, ಯುಕ್ತಾರ್ಥವುಳ್ಳದ್ದೂ, ಹದಿನೆಂಟು ಸದ್ಗುಣಗಳಿಂದ ಕೂಡಿದ್ದೂ ಆದ ವಾಕ್ಯವನ್ನು ಹೇಳುತ್ತೇನೆ.",
+  "tatparya_en": "Sulabhā said: Free from the nine defects of speech and the nine defects of intellect, well-founded in sense, and endowed with eighteen excellences—"
+ },
+ "79": {
+  "anvaya_iast": "nṛpa, saukṣmyaṃ sāṅkhyakramau ca ubhau nirṇayaḥ saprayojanaḥ—etāni pañca arthajātāni vākyam iti ucyate.",
+  "tatparya_kn": "ರಾಜನೇ! ಸೂಕ್ಷ್ಮತೆ, ಸಂಖ್ಯೆ, ಕ್ರಮ, ನಿರ್ಣಯ ಮತ್ತು ಸಪ್ರಯೋಜನತೆ—ಈ ಐದು ಅರ್ಥಸಮೂಹಗಳಿಂದ ಕೂಡಿದುದನ್ನೇ ಉತ್ತಮ ವಾಕ್ಯವೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+  "tatparya_en": "Subtlety, enumeration, order, decisive conclusion, and clear purpose—these five elements of meaning, O king, are what is called speech."
+ },
+ "80": {
+  "anvaya_iast": "padārthapadavākyataḥ saṃsāryamāṇānām eṣāṃ saukṣmyādīnām arthānām ekaikaśaḥ svalakṣaṇaṃ śṛṇu.",
+  "tatparya_kn": "ಪದಾರ್ಥ, ಪದ ಮತ್ತು ವಾಕ್ಯಗಳ ಮೂಲಕ ಪ್ರವರ್ತಿಸುವ ಈ ಸೂಕ್ಷ್ಮತಾದಿ ಐದು ಅರ್ಥಗುಣಗಳ ಪ್ರತ್ಯೇಕ ಲಕ್ಷಣಗಳನ್ನು ನನ್ನಿಂದ ಕೇಳು:",
+  "tatparya_en": "Hear one by one the distinct definitions of these qualities—subtlety and the rest—as they operate through word-meaning, words, and sentences:"
+ },
+ "81": {
+  "anvaya_iast": "bhinneṣu jñeyeṣu yadā jñānaṃ bhedena vartate, tatra atiśayinī buddhiḥ tat saukṣmyam iti vartate.",
+  "tatparya_kn": "ಭಿನ್ನಭಿನ್ನವಾದ ಜ್ಞೇಯವಸ್ತುಗಳಲ್ಲಿ ಜ್ಞಾನವು ಸೂಕ್ಷ್ಮಭೇದಗಳೊಡನೆ ಪ್ರವರ್ತಿಸಿದಾಗ ಅಲ್ಲಿ ತೋರುವ ಅತಿಶಯವಾದ ಬುದ್ಧಿವಂತಿಕೆಯೇ 'ಸೌಕ್ಷ್ಮ್ಯ' ಎನಿಸುತ್ತದೆ.",
+  "tatparya_en": "When knowledge distinguishes between different objects of knowledge, the surpassing discernment therein is what constitutes subtlety (saukṣmya)."
+ },
+ "82": {
+  "anvaya_iast": "kaṃcit artham abhipretya pravibhāgataḥ doṣāṇāṃ ca guṇānāṃ ca pramāṇaṃ sā saṅkhyā iti upadhāryatām.",
+  "tatparya_kn": "ಯಾವುದಾದರೊಂದು ವಿಷಯವನ್ನು ಉದ್ದೇಶಿಸಿ ದೋಷಗಳನ್ನೂ ಗುಣಗಳನ್ನೂ ವಿಭಾಗಿಸಿ ಅಳೆದು ತೋರಿಸುವ ಪ್ರಮಾಣವೇ 'ಸಂಖ್ಯೆ' ಎಂದು ತಿಳಿದುಕೋ.",
+  "tatparya_en": "Measuring out flaws and merits by proper division with a specific topic in view—understand that to be enumeration (saṅkhyā)."
+ },
+ "83": {
+  "anvaya_iast": "yat vivakṣitam: idaṃ pūrvam, idaṃ paścāt vaktavyam (iti), vākyavidaḥ janāḥ tam api kramayogaṃ vākyam āhuḥ.",
+  "tatparya_kn": "ಹೇಳಬೇಕಾದ ವಿಷಯದಲ್ಲಿ 'ಇದನ್ನು ಮೊದಲು ಹೇಳಬೇಕು, ಇದನ್ನು ಆಮೇಲೆ ಹೇಳಬೇಕು' ಎಂಬ ಕ್ರಮಬದ್ಧ ಜೋಡಣೆಯನ್ನೇ ವಾಕ್ಯಜ್ಞರು 'ಕ್ರಮಯೋಗ'ವೆಂದು ಹೇಳುತ್ತಾರೆ.",
+  "tatparya_en": "Deciding of what is to be spoken 'this should be said first and this afterward'—that orderly arrangement (krama) too experts in speech call true discourse."
+ },
+ "84": {
+  "anvaya_iast": "dharmakāmārthamokṣeṣu viśeṣataḥ pratijñāya vākyānte idaṃ tat iti procyate, saḥ vinirṇayaḥ.",
+  "tatparya_kn": "ಧರ್ಮ, ಅರ್ಥ, ಕಾಮ, ಮೋಕ್ಷಗಳಲ್ಲಿ ವಿಶೇಷವಾಗಿ ಪ್ರತಿಜ್ಞೆ ಮಾಡಿ, ವಾಕ್ಯದ ಕೊನೆಯಲ್ಲಿ 'ಇದು ಆ ತತ್ತ್ವ' ಎಂದು ನಿಶ್ಚಯಿಸಿ ಹೇಳುವುದೇ 'ವಿನಿರ್ಣಯ'.",
+  "tatparya_en": "Having stated a proposition specifically regarding dharma, wealth, pleasure, or liberation, declaring at the end 'this is that'—that is decisive conclusion (vinirṇaya)."
+ },
+ "85": {
+  "anvaya_iast": "icchādveṣabhavaiḥ duḥkhaiḥ yatra prakarṣaḥ jāyate, nṛpate, tatra yā vṛttiḥ tat prayojanam iṣyate.",
+  "tatparya_kn": "ಇಚ್ಛೆ ಮತ್ತು ದ್ವೇಷಗಳಿಂದ ಹುಟ್ಟುವ ದುಃಖಗಳನ್ನು ದಾಟಿ ಎಲ್ಲಿ ಉತ್ಕರ್ಷವುಂಟಾಗುತ್ತದೆಯೋ, ರಾಜನೇ, ಆ ಬಗೆಯ ಪ್ರವೃತ್ತಿಯೇ ವಾಕ್ಯದ 'ಪ್ರಯೋಜನ'ವೆಂದು ಹೇಳಲ್ಪಡುತ್ತದೆ.",
+  "tatparya_en": "Where mastery is gained over sorrows born of desire and aversion, O king, the course of conduct aimed at that is regarded as purpose (prayojana)."
+ },
+ "86": {
+  "anvaya_iast": "janādhipa, ekārthasamavetāni yathoktāni tāni etāni saukṣmyādīni mama vākyaṃ niśāmaya.",
+  "tatparya_kn": "ಜನಾಧಿಪನೇ! ಒಂದೇ ಪರಮಾರ್ಥದಲ್ಲಿ ಸಮಾವೇಶಗೊಂಡಿರುವ, ಮೇಲೆ ಹೇಳಿದ ಈ ಸೌಕ್ಷ್ಮ್ಯಾದಿ ಗುಣಗಳಿಂದ ಕೂಡಿದ ನನ್ನ ಮಾತನ್ನು ಈಗ ಆಲಿಸು.",
+  "tatparya_en": "Hear now, O ruler of men, my speech, wherein these qualities of subtlety and the rest are harmoniously combined toward a single aim."
+ },
+ "87": {
+  "anvaya_iast": "upetārtham abhinnārthaṃ nyāyavṛttaṃ na ca adhikaṃ na aślakṣṇaṃ na ca saṃdigdhaṃ tataḥ paramaṃ vakṣyāmi.",
+  "tatparya_kn": "ಅರ್ಥಪೂರ್ಣವಾದುದೂ, ಏಕಾರ್ಥವುಳ್ಳದ್ದೂ, ನ್ಯಾಯಬದ್ಧವಾದುದೂ, ಅಧಿಕವಲ್ಲದ್ದೂ, ಒರಟಾಗಿಲ್ಲದ್ದೂ, ಸಂದಿಗ್ಧವಲ್ಲದ್ದೂ ಆದ ಪರಮ ವಾಕ್ಯವನ್ನು ನಾನು ಹೇಳುತ್ತೇನೆ.",
+  "tatparya_en": "I shall speak highest words endowed with meaning, free from incoherence, conforming to logic, neither redundant nor harsh nor ambiguous,"
+ },
+ "88": {
+  "anvaya_iast": "na gurvakṣarasaṃyuktaṃ na ca parāṅmukhapadaṃ na anṛtaṃ na trivargeṇa viruddhaṃ na api asaṃskṛtam.",
+  "tatparya_kn": "ಉಚ್ಚರಿಸಲು ಕಠಿಣವಾದ ಗುರ್ವಕ್ಷರಗಳಿಂದ ಕೂಡಿಲ್ಲದ್ದೂ, ವಿಷಯವಿಮುಖವಾದ ಪದಗಳಿಲ್ಲದ್ದೂ, ಅಸತ್ಯವಲ್ಲದ್ದೂ, ಧರ್ಮಾರ್ಥಕಾಮಗಳೆಂಬ ತ್ರಿವರ್ಗಕ್ಕೆ ವಿರುದ್ಧವಲ್ಲದ್ದೂ, ಅಸಂಸ್ಕೃತವಲ್ಲದ್ದೂ,",
+  "tatparya_en": "neither laden with clumsy heavy syllables nor using awkward, off-point words, neither false nor opposed to the three aims of life, nor ungrammatical,"
+ },
+ "89": {
+  "anvaya_iast": "na nyūnaṃ vā naṣṭaśabdaṃ na ca vyutkramābhihitaṃ na abhikalpena sadoṣaṃ na niṣkāraṇam ahetukam.",
+  "tatparya_kn": "ನ್ಯೂನವಲ್ಲದ್ದೂ, ನಷ್ಟಶಬ್ದವಲ್ಲದ್ದೂ, ಕ್ರಮತಪ್ಪಿ ಹೇಳಲ್ಪಟ್ಟದ್ದಲ್ಲದ್ದೂ, ಕಲ್ಪಿತದೋಷವಿಲ್ಲದ್ದೂ, ನಿಷ್ಕಾರಣವೂ ಹೇತುರಹಿತವೂ ಅಲ್ಲದ ಮಾತನ್ನು ಹೇಳುತ್ತೇನೆ.",
+  "tatparya_en": "nor deficient, nor marred by corrupted words, nor disordered in sequence, nor flawed by distortion, nor pointless and groundless."
+ },
+ "90": {
+  "anvaya_iast": "kāmāt krodhāt bhayāt lobhāt dainyāt ca tathā anārthakāt hrītaḥ anukrośataḥ mānāt kathaṃcana na vakṣyāmi.",
+  "tatparya_kn": "ಕಾಮದಿಂದಾಗಲಿ, ಕ್ರೋಧ, ಭಯ, ಲೋಭ, ದೈನ್ಯ, ವ್ಯರ್ಥಭಾವನೆ, ಲಜ್ಜೆ, ಅತಿಯಾದ ಕರುಣೆ ಅಥವಾ ಅಭಿಮಾನದಿಂದಾಗಲಿ ನಾನು ಎಂದಿಗೂ ಮಾತನಾಡುವುದಿಲ್ಲ.",
+  "tatparya_en": "Never shall I speak out of desire, anger, fear, greed, abjectness, futility, bashfulness, weak pity, or pride."
+ },
+ "91": {
+  "anvaya_iast": "nṛpa, yadā tu vaktā śrotā ca vākyaṃ ca avikalam, saḥ mama iti vivakṣāyāṃ tadā saḥ arthaḥ prakāśate.",
+  "tatparya_kn": "ರಾಜನೇ! ಯಾವಾಗ ವಕ್ತಾರ, ಶ್ರೋತಾರ ಮತ್ತು ವಾಕ್ಯ—ಈ ಮೂರೂ ನ್ಯೂನತೆಯಿಲ್ಲದೆ ಇರುತ್ತವೆಯೋ, ಆಗ 'ಅವನು ನನ್ನವನು' ಎಂಬ ಸಮನ್ವಯಭಾವದಲ್ಲಿ ಆ ಅರ್ಥವು ಸಂಪೂರ್ಣವಾಗಿ ಪ್ರಕಾಶಿಸುತ್ತದೆ.",
+  "tatparya_en": "O king, when speaker, hearer, and speech are all unimpaired and attuned in mutual intent, then alone does the true meaning shine forth."
+ },
+ "92": {
+  "anvaya_iast": "yadā tu vaktavye vaktā śrotāram avamanyate, tat svārtham āha parārthaṃ (na), tadā vākyaṃ na rohati.",
+  "tatparya_kn": "ಹೇಳಬೇಕಾದ ಸಂದರ್ಭದಲ್ಲಿ ವಕ್ತಾರನು ಕೇಳುವವನನ್ನು ಅವಮಾನಿಸಿ, ಕೇವಲ ತನ್ನ ಸ್ವಾರ್ಥಕ್ಕಾಗಿ ಹೇಳುತ್ತಾನೆಯೇ ಹೊರತು ಪರಹಿತಕ್ಕಾಗಿ ಅಲ್ಲವಾದರೆ, ಆ ಮಾತು ಶ್ರೋತೃವಿನ ಮನಸ್ಸಿನಲ್ಲಿ ಬೇರೂರುವುದಿಲ್ಲ.",
+  "tatparya_en": "When in speaking, however, the speaker scorns the listener and speaks for self-interest rather than the other's good, then his words take no root."
+ },
+ "93": {
+  "anvaya_iast": "atha yaḥ mānavaḥ svārtham utsṛjya parārthaṃ prāha, tasmin viśaṅkā jāyate; tat api vākyaṃ doṣavat (bhavati).",
+  "tatparya_kn": "ಮತ್ತೆ ಯಾವ ಮನುಷ್ಯನು ತನ್ನ ಹಿತವನ್ನೂ ಬಿಟ್ಟು ಕೇವಲ ಇತರರನ್ನು ಮೆಚ್ಚಿಸಲು ಮಾತ್ರ ಮಾತನಾಡುತ್ತಾನೋ, ಅವನಲ್ಲೂ ಸಂಶಯ ಹುಟ್ಟುತ್ತದೆ; ಆ ಮಾತೂ ದೋಷಯುಕ್ತವಾಗುತ್ತದೆ.",
+  "tatparya_en": "And of the person who abandons his own truth to speak merely to please another, suspicion arises; that speech too is flawed."
+ },
+ "94": {
+  "anvaya_iast": "nṛpa, yaḥ tu vaktā śrotuḥ ca eva ātmanaḥ ca eva dvayoḥ aviruddham arthaṃ prabhāṣate, saḥ vaktā, na itaraḥ.",
+  "tatparya_kn": "ರಾಜನೇ! ಯಾವ ವಕ್ತಾರನು ಕೇಳುವವನಿಗೂ ತನಗೂ ಇಬ್ಬರಿಗೂ ಅವಿರುದ್ಧವಾದ ಹಿತಕರ ಅರ್ಥವನ್ನು ಹೇಳುತ್ತಾನೋ, ಅವನೇ ನಿಜವಾದ ವಕ್ತಾರನು; ಉಳಿದವನಲ್ಲ.",
+  "tatparya_en": "O king, he who speaks what is mutually consistent and beneficial for both hearer and himself is a true speaker, and none other."
+ },
+ "95": {
+  "anvaya_iast": "rājan, tat arthavat vākyasaṃpadā upetam idaṃ vākyaṃ avikṣiptamanāḥ ekāgraḥ śrotum arhasi.",
+  "tatparya_kn": "ರಾಜನೇ! ಆದ್ದರಿಂದ ವಾಕ್ಸಂಪತ್ತಿನಿಂದ ಕೂಡಿದ ಅರ್ಥಪೂರ್ಣವಾದ ನನ್ನ ಈ ಮಾತನ್ನು ವಿಕ್ಷಿಪ್ತನಾಗದೆ ಏಕಾಗ್ರಚಿತ್ತನಾಗಿ ಕೇಳಬೇಕು.",
+  "tatparya_en": "Therefore, O king, you ought to listen with an undistracted, one-pointed mind to this meaningful speech of mine endowed with full excellence of expression."
+ },
+ "96": {
+  "anvaya_iast": "rājan, kā asi, kasya, kutaḥ vā iti tvayā aham iti coditā; tatra uttaram idaṃ vākyaṃ ekamanāḥ śṛṇu.",
+  "tatparya_kn": "ರಾಜನೇ! 'ನೀನು ಯಾರು, ಯಾರವಳು, ಎಲ್ಲಿಂದ ಬಂದೆ?' ಎಂದು ನಿನ್ನಿಂದ ನಾನು ಪ್ರಶ್ನಿಸಲ್ಪಟ್ಟೆನಷ್ಟೆ; ಅದಕ್ಕೆ ಉತ್ತರವಾದ ಈ ಮಾತನ್ನು ಏಕಾಗ್ರಮನಸ್ಸಿನಿಂದ ಕೇಳು:",
+  "tatparya_en": "O king, I was questioned by you: 'Who are you, whose are you, and whence have you come?' Listen with undivided mind to this speech in reply:"
+ },
+ "97": {
+  "anvaya_iast": "rājan, yathā jatu ca kāṣṭhaṃ ca pāṃsavaḥ ca udabindavaḥ suśliṣṭāni (bhavanti), tathā iha prāṇināṃ saṃbhavaḥ (bhavati).",
+  "tatparya_kn": "ರಾಜನೇ! ಅರಗು, ಕಟ್ಟಿಗೆ, ಧೂಳು ಮತ್ತು ನೀರಿನ ಹನಿಗಳು ಹೇಗೆ ಚೆನ್ನಾಗಿ ಸೇರಿಕೊಂಡು ಒಂದಾಗುತ್ತವೆಯೋ, ಹಾಗೆಯೇ ಇಲ್ಲಿ ಪ್ರಾಣಿಗಳ ಶರೀರೋತ್ಪತ್ತಿಯು ತತ್ತ್ವಗಳ ಸಂಯೋಗದಿಂದ ಆಗುತ್ತದೆ.",
+  "tatparya_en": "O king, just as lac, wood, dust particles, and drops of water fuse closely together, so here does the origination of living creatures come about."
+ },
+ "98": {
+  "anvaya_iast": "śabdaḥ sparśaḥ rasaḥ rūpaṃ gandhaḥ pañca indriyāṇi ca pṛthagātmā daśātmānaṃ jatukāṣṭhavat saṃśliṣṭāḥ; eṣāṃ kācit codanā na asti ca iti eṣa viniścayaḥ.",
+  "tatparya_kn": "ಶಬ್ದ, ಸ್ಪರ್ಶ, ರಸ, ರೂಪ, ಗಂಧ ಮತ್ತು ಐದು ಇಂದ್ರಿಯಗಳು—ಹೀಗೆ ಬೇರೆ ಬೇರೆಯಾದ ಹತ್ತು ತತ್ತ್ವಗಳು ಅರಗು ಮತ್ತು ಕಟ್ಟಿಗೆಯಂತೆ ಅಂಟಿಕೊಂಡಿವೆ; ಇವುಗಳಿಗೆ ಪ್ರತ್ಯೇಕವಾದ ಚೇತನಪ್ರೇರಣೆಯಿಲ್ಲವೆಂಬುದೇ ನಿಶ್ಚಯ.",
+  "tatparya_en": "Sound, touch, taste, form, odor, and the five sense-organs, each distinct in nature, making ten, adhere together like lac and wood; and there is no independent volition in them—this is the settled truth."
+ },
+ "99": {
+  "anvaya_iast": "iha ekaikasya ātmani tathā pare vijñānaṃ na asti; cakṣuḥ cakṣuṣṭvaṃ na veda; śrotram ātmani na vartate.",
+  "tatparya_kn": "ಇವುಗಳಲ್ಲಿ ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನಲ್ಲಾಗಲಿ ಇನ್ನೊಂದರಲ್ಲಾಗಲಿ ಪ್ರಜ್ಞೆಯಿಲ್ಲ; ಕಣ್ಣು ತನ್ನ ಕಣ್ಣುತನವನ್ನು ಅರಿಯದು, ಕಿವಿಯೂ ತನ್ನನ್ನೇ ಅರಿಯದು.",
+  "tatparya_en": "In each of these individually there is no self-awareness, nor awareness of another; the eye knows not its own eye-ness, nor does the ear abide in self-knowledge."
+ },
+ "100": {
+  "anvaya_iast": "tathā eva vyabhicāreṇa parasparaṃ na vartante; yathā āpaḥ pāṃsavaḥ iva praśliṣṭaṃ ca na jānanti.",
+  "tatparya_kn": "ಹಾಗೆಯೇ ಅವು ಬೇರೆ ಬೇರೆಯಾಗಿ ಪರಸ್ಪರ ತಿಳಿದುಕೊಂಡು ವರ್ತಿಸುವುದಿಲ್ಲ; ನೀರು ಮತ್ತು ಮಣ್ಣಿನ ಕಣಗಳು ತಾವು ಬೆರೆತಿರುವುದನ್ನು ಹೇಗೆ ಅರಿಯವೋ ಹಾಗೆ ಇವೂ ತಮ್ಮ ಸಂಯೋಗವನ್ನು ಅರಿಯವು.",
+  "tatparya_en": "In the same way, separate from one another they have no mutual awareness; just as water and dust do not know that they are mixed together."
+ },
+ "101": {
+  "anvaya_iast": "bāhyān anyān apekṣante; tān guṇān api me śṛṇu: rūpaṃ cakṣuḥ prakāśaḥ ca darśane trayaḥ hetavaḥ (santi).",
+  "tatparya_kn": "ಈ ಇಂದ್ರಿಯಗಳು ಹೊರಗಿನ ಇತರ ಸಹಾಯಕರನ್ನು ಅಪೇಕ್ಷಿಸುತ್ತವೆ; ಆ ಗುಣಗಳನ್ನೂ ನನ್ನಿಂದ ಕೇಳು: ರೂಪ, ಕಣ್ಣು ಮತ್ತು ಬೆಳಕು—ಇವು ಮೂರು ನೋಡುವುದಕ್ಕೆ ಕಾರಣಗಳಾಗಿವೆ.",
+  "tatparya_en": "They depend on other external factors; hear from me of those attributes too: form, the eye, and light are the three causes in seeing."
+ },
+ "102": {
+  "anvaya_iast": "yathā eva atra, tathā anyeṣu jñānajñeyeṣu hetavaḥ (bhavanti); etasmin jñānajñeyāntare manaḥ nāma aparaḥ guṇaḥ (asti).",
+  "tatparya_kn": "ಕಣ್ಣಿನಲ್ಲಿ ಹೇಗೋ ಹಾಗೆಯೇ ಉಳಿದ ಜ್ಞಾನ-ಜ್ಞೇಯ ವಿಷಯಗಳಲ್ಲಿಯೂ ಕಾರಣಗಳಿವೆ; ಜ್ಞಾನ ಮತ್ತು ಜ್ಞೇಯಗಳ ನಡುವೆ 'ಮನಸ್ಸು' ಎಂಬ ಹನ್ನೊಂದನೆಯ ಗುಣವಿದೆ.",
+  "tatparya_en": "Just as here, so in other cases of knowing and the known there are causes; and between knowledge and its object there is another constituent called mind (manas)."
+ },
+ "103": {
+  "anvaya_iast": "yena ayaṃ niścaye sādhvasādhunī vicārayati, tatra aparaḥ dvādaśaḥ guṇaḥ buddhiḥ nāma smṛtaḥ, yena saṃśayapūrveṣu boddhavyeṣu vyavasyati.",
+  "tatparya_kn": "ಯಾವುದರ ಮೂಲಕ ಇವುಗಳ ನಿಶ್ಚಯದಲ್ಲಿ ಸಾಧು-ಅಸಾಧುಗಳನ್ನು ವಿಚಾರಿಸಲಾಗುತ್ತದೆಯೋ ಅಂಥ ಮನಸ್ಸಿನ ನಂತರ, ಸಂಶಯಯುಕ್ತವಾದ ತಿಳಿಯತಕ್ಕ ವಿಷಯಗಳಲ್ಲಿ ಯಾವುದರಿಂದ ನಿಶ್ಚಯ ಮಾಡುತ್ತದೆಯೋ ಆ 'ಬುದ್ಧಿ' ಎಂಬ ಹನ್ನೆರಡನೆಯ ಗುಣವಿದೆ.",
+  "tatparya_en": "That by which one deliberates on right and wrong toward decision is mind, and beyond it the twelfth constituent is known as intellect (buddhi), by which one resolves matters that begin in doubt."
+ },
+ "104": {
+  "anvaya_iast": "atha tasmin dvādaśake sattvaṃ nāma aparaḥ guṇaḥ (asti), yena jantuḥ mahāsattvaḥ alpasattvaḥ vā anumīyate.",
+  "tatparya_kn": "ಆ ಹನ್ನೆರಡು ತತ್ತ್ವಗಳ ಬಳಿಕ 'ಸತ್ತ್ವ' ಎಂಬ ಮತ್ತೊಂದು (ಹದಿಮೂರನೆಯ) ಗುಣವಿದೆ; ಅದರಿಂದ ಜೀವಿಯು ಮಹಾಸತ್ತ್ವವುಳ್ಳವನೋ ಅಲ್ಪಸತ್ತ್ವವುಳ್ಳವನೋ ಎಂದು ಊಹಿಸಲ್ಪಡುತ್ತದೆ.",
+  "tatparya_en": "Then beyond that twelvefold group is another constituent called sattva (character/vital essence), by which a creature is inferred to be of great or slight caliber."
+ },
+ "105": {
+  "anvaya_iast": "tataḥ caturdaśaḥ anyaḥ guṇaḥ kṣetrajñaḥ iti ca api (asti), yena ayaṃ: mama ayam iti, na mama iti ca manyate.",
+  "tatparya_kn": "ಅನಂತರ ಹದಿನಾಲ್ಕನೆಯ ಗುಣವು 'ಕ್ಷೇತ್ರಜ್ಞ' (ಅಹಂಕಾರ-ಅಭಿಮಾನಿ ಜೀವ) ಎಂದು ಕರೆಯಲ್ಪಡುತ್ತದೆ; ಇದರಿಂದಲೇ ಇವನು 'ಇದು ನನ್ನದು' ಮತ್ತು 'ಇದು ನನ್ನದಲ್ಲ' ಎಂದು ಭಾವಿಸುತ್ತಾನೆ.",
+  "tatparya_en": "Next, the fourteenth constituent is called kṣetrajña (the field-knower / ego-principle), through which one thinks 'this is mine' and 'this is not mine.'"
+ },
+ "106": {
+  "anvaya_iast": "rājan, atha tatra aparaḥ pañcadaśaḥ guṇaḥ smṛtaḥ; pṛthakkālasamūhasya sāmagryaṃ tat iha ucyate.",
+  "tatparya_kn": "ರಾಜನೇ! ಅಲ್ಲಿ ಹದಿನೈದನೆಯ ಮತ್ತೊಂದು ಗುಣವು ಹೇಳಲ್ಪಟ್ಟಿದೆ; ಪ್ರತ್ಯೇಕ ಭಾಗಗಳ ಸಮೂಹದ ಪರಿಪೂರ್ಣತೆಯೇ (ಸಾಮಗ್ರ್ಯವೇ) ಇಲ್ಲಿ ಹದಿನೈದನೆಯ ಗುಣವೆನಿಸಿದೆ.",
+  "tatparya_en": "Then, O king, a fifteenth constituent is reckoned there; the complete assemblage (sāmagrya) of the separate parts in their season is what is so called here."
+ },
+ "107": {
+  "anvaya_iast": "tatra aparaḥ ṣoḍaśaḥ ekaḥ guṇaḥ saṃghātaḥ iti (asti), yasmin ākṛtiḥ vyaktiḥ iti etau guṇau samāśritau (staḥ).",
+  "tatparya_kn": "ಅಲ್ಲಿ ಹದಿನಾರನೆಯ ಗುಣವು 'ಸಂಘಾತ' (ಸಮುಚ್ಚಯ) ಎಂಬುದಾಗಿದೆ; ಇದರಲ್ಲಿಯೇ 'ಆಕೃತಿ' ಮತ್ತು 'ವ್ಯಕ್ತಿ' ಎಂಬ ಎರಡು ಗುಣಗಳು ಆಶ್ರಯಿಸಿವೆ.",
+  "tatparya_en": "Another single constituent, the sixteenth, is aggregation (saṅghāta), on which rest the two attributes called form (ākṛti) and manifestation (vyakti)."
+ },
+ "108": {
+  "anvaya_iast": "sukhāsukhe janmamṛtyū lābhālābhau priyāpriye iti ca ayaṃ ekonaviṃśaḥ dvandvayogaḥ iti smṛtaḥ.",
+  "tatparya_kn": "ಸುಖ-ದುಃಖ, ಜನನ-ಮರಣ, ಲಾಭ-ನಷ್ಟ ಮತ್ತು ಪ್ರಿಯ-ಅಪ್ರಿಯ—ಇವುಗಳ ಸಂಯೋಗವೇ ಹತ್ತೊಂಬತ್ತನೆಯದಾದ 'ದ್ವಂದ್ವಯೋಗ'ವೆಂದು ಹೇಳಲ್ಪಟ್ಟಿದೆ.",
+  "tatparya_en": "Pleasure and pain, birth and death, gain and loss, pleasant and unpleasant—this pairing is known as the nineteenth, the conjunction of opposites (dvandvayoga)."
+ },
+ "109": {
+  "anvaya_iast": "ekonaviṃśatyāḥ ūrdhvaṃ kālaḥ nāma aparaḥ guṇaḥ (asti); iti viṃśatyā imaṃ bhūtānāṃ prabhavāpyayaṃ viddhi.",
+  "tatparya_kn": "ಹತ್ತೊಂಬತ್ತರ ನಂತರ ಇಪ್ಪತ್ತನೆಯದಾಗಿ 'ಕಾಲ' ಎಂಬ ಮತ್ತೊಂದು ಗುಣವಿದೆ; ಈ ಇಪ್ಪತ್ತು ತತ್ತ್ವಗಳಿಂದಲೇ ಭೂತಗಳ ಹುಟ್ಟು ಮತ್ತು ಲಯಗಳು ಉಂಟಾಗುತ್ತವೆ ಎಂದು ತಿಳಿ.",
+  "tatparya_en": "Beyond the nineteen is another constituent called time (kāla); thus with these twenty know this origination and dissolution of beings."
+ },
+ "110": {
+  "anvaya_iast": "viṃśakaḥ ca eva saṃghātaḥ, pañca mahābhūtāni ca, sadasadbhāvayogau tu anyau prakāśakau guṇau (staḥ).",
+  "tatparya_kn": "ಇಪ್ಪತ್ತರ ಸಮೂಹವೂ, ಪಂಚಮಹಾಭೂತಗಳೂ (೨೫), ಮತ್ತು ಸದ್ಭಾವ-ಅಸದ್ಭಾವ (ಭಾವಾಭಾವ/ವಿಧಿ-ನಿಷೇಧ) ಎಂಬ ಪ್ರಕಾಶಕವಾದ ಮತ್ತೆರಡು ಗುಣಗಳೂ (೨೭) ಸೇರಿವೆ.",
+  "tatparya_en": "Along with the group of twenty and the five great elements, existence and non-existence are two further illuminating constituents,"
+ },
+ "111": {
+  "anvaya_iast": "iti evaṃ viṃśatiḥ ca eva ye sapta ca guṇāḥ smṛtāḥ; vidhiḥ śukraṃ balaṃ ca iti ete trayaḥ pare guṇāḥ (santi).",
+  "tatparya_kn": "ಹೀಗೆ ಈ ಇಪ್ಪತ್ತೇಳು ಗುಣಗಳ ಜೊತೆಗೆ ವಿಧಿ (ಕರ್ಮ/ಪ್ರಯತ್ನ), ಶುಕ್ರ ಮತ್ತು ಬಲ ಎಂಬ ಇನ್ನಿತರ ಮೂರು ಗುಣಗಳೂ ಸೇರಿವೆ.",
+  "tatparya_en": "making thus the twenty and seven constituents declared; and destiny (vidhi), seed (śukra), and strength (bala) are three further constituents."
+ },
+ "112": {
+  "anvaya_iast": "evaṃ saṃkhyānataḥ viṃśat ca daśa ca kalāḥ smṛtāḥ; samagrāḥ yatra vartante, tat śarīram iti smṛtam.",
+  "tatparya_kn": "ಹೀಗೆ ಎಣಿಕೆಯಿಂದ ಮೂವತ್ತು ಕಲೆಗಳು (ತತ್ತ್ವಗಳು) ಹೇಳಲ್ಪಟ್ಟಿವೆ; ಇವೆಲ್ಲವೂ ಒಟ್ಟಾಗಿ ಎಲ್ಲಿ ನೆಲೆಸಿರುವುವೋ ಅದೇ 'ಶರೀರ'ವೆಂದು ಕರೆಯಲ್ಪಡುತ್ತದೆ.",
+  "tatparya_en": "Thus by count thirty constituents (kalās) are enumerated; that wherein all of them subsist together is called the body."
+ },
+ "113": {
+  "anvaya_iast": "tu āsāṃ kalānām avyaktaṃ prakṛtiṃ kaścit icchati; tathā eva anyaḥ sthūladarśī āsāṃ vyaktaṃ (prakṛtiṃ) prapaśyati.",
+  "tatparya_kn": "ಈ ಮೂವತ್ತು ಕಲೆಗಳ ಮೂಲಪ್ರಕೃತಿಯು ಅವ್ಯಕ್ತವೆಂದು ಕೆಲವರು ಹೇಳುತ್ತಾರೆ; ಹಾಗೆಯೇ ಸ್ಥೂಲದೃಷ್ಟಿಯುಳ್ಳ ಮತ್ತೊಬ್ಬನು ವ್ಯಕ್ತವೇ ಇವುಗಳ ಪ್ರಕೃತಿಯೆಂದು ಕಾಣುತ್ತಾನೆ.",
+  "tatparya_en": "Some hold the unmanifest to be the source (prakṛti) of these thirty constituents, while another, looking to the gross, sees the manifest as their source."
+ },
+ "114": {
+  "anvaya_iast": "adhyātmacintakāḥ avyaktaṃ yadi vā vyaktaṃ dvayaṃ vā atha catuṣṭayaṃ sarvabhūtānāṃ prakṛtiṃ paśyanti.",
+  "tatparya_kn": "ಅಧ್ಯಾತ್ಮಚಿಂತಕರು ಅವ್ಯಕ್ತವನ್ನೋ, ಅಥವಾ ವ್ಯಕ್ತವನ್ನೋ, ಎರಡನ್ನೋ ಅಥವಾ ನಾಲ್ಕು ಭೂತಗಳನ್ನೋ ಸಕಲ ಭೂತಗಳ ಪ್ರಕೃತಿಯೆಂದು ದರ್ಶಿಸುತ್ತಾರೆ.",
+  "tatparya_en": "Thinkers on the Self see either the unmanifest, or the manifest, or the pair, or the fourfold group as the source of all beings."
+ },
+ "115": {
+  "anvaya_iast": "rājan, kalābhiḥ vyaktatāṃ gatā sā iyaṃ avyaktā prakṛtiḥ; tataḥ ahaṃ tvaṃ ca ye ca api anye śarīriṇaḥ (bhavanti).",
+  "tatparya_kn": "ರಾಜನೇ! ಆ ಈ ಅವ್ಯಕ್ತಪ್ರಕೃತಿಯೇ ಈ ಕಲೆಗಳ ಮೂಲಕ ವ್ಯಕ್ತರೂಪವನ್ನು ಹೊಂದಿದೆ; ಅದರಿಂದಲೇ ನಾನು, ನೀನು ಮತ್ತು ಉಳಿದ ಸಕಲ ಶರೀರಧಾರಿಗಳೂ ಆಗಿದ್ದೇವೆ.",
+  "tatparya_en": "O king, this same unmanifest Prakṛti becomes manifest through these constituents; from it come I, you, and whatever other embodied beings exist."
+ },
+ "116": {
+  "anvaya_iast": "śukraśoṇitasaṃbhavāḥ bindunyāsādayaḥ avasthāḥ (santi), yāsām eva nipātena kalalaṃ nāma jāyate.",
+  "tatparya_kn": "ಶುಕ್ರ-ಶೋಣಿತಗಳಿಂದ ಹುಟ್ಟುವ ಬಿಂದುನ್ಯಾಸ ಮೊದಲಾದ ಅವಸ್ಥೆಗಳಿವೆ; ಅವುಗಳ ಸಂಯೋಗದಿಂದಲೇ 'ಕಲಲ'ವೆಂಬ ಭ್ರೂಣಾವಸ್ಥೆಯು ಉಂಟಾಗುತ್ತದೆ.",
+  "tatparya_en": "There are stages beginning with the deposit of the drop born of seed and blood, by whose coming together the embryo-gel (kalala) is formed."
+ },
+ "117": {
+  "anvaya_iast": "kalalāt budbudotpattiḥ, budbudāt peśī vā smṛtā; peśyāḥ tu aṅgābhinirvṛttiḥ, aṅgataḥ nakharomāṇi ca (jāyante).",
+  "tatparya_kn": "ಕಲಲದಿಂದ ಬುದ್ಬುದವೂ (ಗುಳ್ಳೆ), ಬುದ್ಬುದದಿಂದ ಪೇಶಿಯೂ (ಮಾಂಸಪಿಂಡ), ಪೇಶಿಯಿಂದ ಅಂಗಾಂಗಗಳ ರಚನೆಯೂ, ಅಂಗಗಳಿಂದ ಉಗುರು-ರೋಮಗಳೂ ಹುಟ್ಟುತ್ತವೆ.",
+  "tatparya_en": "From the kalala arises the bubble (budbuda), from the bubble the lump of flesh (peśī), from the flesh the formation of limbs, and from the limbs nails and hair."
+ },
+ "118": {
+  "anvaya_iast": "maithila, navame māsi saṃpūrṇe jātasya jantoḥ liṅgataḥ strī pumān vā iti nāmarūpatvaṃ jāyate.",
+  "tatparya_kn": "ಮಿಥಿಲೇಶ್ವರನೇ! ಒಂಬತ್ತನೆಯ ತಿಂಗಳು ತುಂಬಿ ಹುಟ್ಟಿದ ಜೀವಿಗೆ ಲಿಂಗಚಿಹ್ನೆಯಿಂದ 'ಹೆಣ್ಣು' ಅಥವಾ 'ಗಂಡು' ಎಂಬ ನಾಮ-ರೂಪತ್ವವು ಉಂಟಾಗುತ್ತದೆ.",
+  "tatparya_en": "O lord of Mithilā, when the ninth month is completed, for the newborn creature there arises name and form as female or male from its bodily mark."
+ },
+ "119": {
+  "anvaya_iast": "jātamātraṃ tu tāmranakhāṅguli tat rūpaṃ dṛṣṭvā kaumāraṃ rūpam āpannaṃ rūpavān upalabhyate.",
+  "tatparya_kn": "ಹುಟ್ಟಿದ ಕೂಡಲೇ ತಾಮ್ರವರ್ಣದ ಉಗುರು-ಬೆರಳುಗಳುಳ್ಳ ಆ ರೂಪವನ್ನು ಕಂಡು, ಅನಂತರ ಕೌಮಾರಾವಸ್ಥೆಯನ್ನು ಹೊಂದಿದ ಬಾಲರೂಪಿಯು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತಾನೆ.",
+  "tatparya_en": "Seen at birth with copper-hued nails and fingers, that form passes into boyhood and is perceived as a youth."
+ },
+ "120": {
+  "anvaya_iast": "kaumārāt yauvanaṃ ca api, yauvanāt sthāviryaṃ ca api; anena kramayogena pūrvaṃ pūrvaṃ na labhyate.",
+  "tatparya_kn": "ಕೌಮಾರದಿಂದ ಯೌವನವೂ, ಯೌವನದಿಂದ ವೃದ್ಧಾಪ್ಯವೂ ಬರುತ್ತವೆ; ಈ ಕ್ರಮಪರಿವರ್ತನೆಯಿಂದ ಹಿಂದಿನ ಹಿಂದಿನ ಅವಸ್ಥೆಗಳು ಮತ್ತೆ ಸಿಗುವುದಿಲ್ಲ.",
+  "tatparya_en": "From childhood comes youth, and from youth old age; through this unbroken succession, each earlier stage is never found again."
+ },
+ "121": {
+  "anvaya_iast": "sarvabhūteṣu kṣaṇe kṣaṇe pṛthagarthānāṃ kalānāṃ pratibhedaḥ vartate; saukṣmyāt tu na vibhāvyate.",
+  "tatparya_kn": "ಸಕಲ ಭೂತಗಳಲ್ಲಿಯೂ ಕ್ಷಣಕ್ಷಣಕ್ಕೂ ಬೇರೆ ಬೇರೆ ಕಲೆಗಳ ಪರಿವರ್ತನೆ ನಡೆಯುತ್ತಲೇ ಇರುತ್ತದೆ; ಆದರೆ ಅತಿಸೂಕ್ಷ್ಮವಾಗಿರುವುದರಿಂದ ಅದು ಗೋಚರಿಸುವುದಿಲ್ಲ.",
+  "tatparya_en": "In all beings, moment by moment, a differentiation of these distinct constituents goes on; yet because of its subtlety it is not perceived."
+ },
+ "122": {
+  "anvaya_iast": "rājan, avasthāyām avasthāyāṃ dīpasya arciṣaḥ gatiḥ iva eṣāṃ prabhavaḥ na ca lakṣyate, apyayaḥ na ca (lakṣyate).",
+  "tatparya_kn": "ರಾಜನೇ! ದೀಪದ ಜ್ವಾಲೆಯು ಪ್ರತಿಕ್ಷಣವೂ ಹೊಸದಾಗಿ ಹುಟ್ಟುತ್ತಾ ನಶಿಸುತ್ತಾ ಹೋಗುವಂತೆ, ಆಯಾ ಅವಸ್ಥೆಗಳಲ್ಲಿ ಈ ಕಲೆಗಳ ಹುಟ್ಟಾಗಲಿ ಲಯವಾಗಲಿ ಕಣ್ಣಿಗೆ ಕಾಣಿಸುವುದಿಲ್ಲ.",
+  "tatparya_en": "O king, just like the motion of a lamp's flame from state to state, neither the arising nor the passing away of these constituents is noticed."
+ },
+ "123": {
+  "anvaya_iast": "sadaśvasya iva ajasraṃ dhāvataḥ evaṃprakārasya tasya sarvalokasya kaḥ, kutaḥ vā, kutaḥ vā na.",
+  "tatparya_kn": "ಒಳ್ಳೆಯ ಕುದುರೆಯಂತೆ ನಿರಂತರವಾಗಿ ಓಡುತ್ತಿರುವ ಇಂತಹ ಸಮಸ್ತ ಜೀವಲೋಕದಲ್ಲಿ ಯಾರು ಯಾರವರು, ಎಲ್ಲಿಂದ ಬಂದವರು, ಅಥವಾ ಎಲ್ಲಿಂದ ಬಂದವರಲ್ಲ?",
+  "tatparya_en": "In this whole world running ceaselessly like a noble steed, who is anyone, whence is he, or whence is he not?"
+ },
+ "124": {
+  "anvaya_iast": "kasya idam, kasya vā na idam, kutaḥ vā idam, kutaḥ vā na; iha bhūtānāṃ svaiḥ avayavaiḥ api kaḥ saṃbandhaḥ asti.",
+  "tatparya_kn": "ಇದು ಯಾರದು, ಅಥವಾ ಇದು ಯಾರದಲ್ಲ, ಇದು ಎಲ್ಲಿಂದ ಬಂತು, ಅಥವಾ ಎಲ್ಲಿಂದ ಬರಲಿಲ್ಲ? ಇಲ್ಲಿ ಜೀವಿಗಳಿಗೆ ತಮ್ಮ ಸ್ವಂತ ದೇಹದ ಅವಯವಗಳೊಡನೆಯೇ ಯಾವ ನಿತ್ಯಸಂಬಂಧವಿದೆ?",
+  "tatparya_en": "Whose is this, or whose is it not? Whence is this, or whence is it not? What lasting bond do beings have here even with their own limbs?"
+ },
+ "125": {
+  "anvaya_iast": "yathā ādityāt maṇeḥ ca api vīrudbhyaḥ ca eva pāvakaḥ (jāyate), evaṃ iha kalānāṃ samudayāt jantavaḥ jāyante.",
+  "tatparya_kn": "ಸೂರ್ಯಕಿರಣಗಳು, ಸೂರ್ಯಕಾಂತ ಮಣಿ ಮತ್ತು ಅರಣಿಕಟ್ಟಿಗೆಗಳಿಂದ ಅಗ್ನಿಯು ಹೇಗೆ ಹುಟ್ಟುತ್ತದೆಯೋ, ಹಾಗೆಯೇ ಇಲ್ಲಿ ಮೂವತ್ತು ಕಲೆಗಳ ಸಂಯೋಗದಿಂದ ಪ್ರಾಣಿಗಳು ಹುಟ್ಟುತ್ತವೆ.",
+  "tatparya_en": "Just as fire springs from the sun, a crystal lens, and dry plants together, so here creatures arise from the combination of these constituents."
+ },
+ "126": {
+  "anvaya_iast": "yathā tvaṃ ātmani eva ātmanā ātmānam anupaśyasi, evam eva anyasmin ātmanā ātmānaṃ kiṃ na paśyasi.",
+  "tatparya_kn": "ನಿನ್ನ ದೇಹದಲ್ಲಿಯೇ ನಿನ್ನ ಬುದ್ಧಿಯಿಂದ ಆತ್ಮನನ್ನು ಹೇಗೆ ಕಾಣುತ್ತಿರುವೆಯೋ, ಹಾಗೆಯೇ ಇನ್ನೊಬ್ಬರ ದೇಹದಲ್ಲಿಯೂ ಆತ್ಮನನ್ನು ಏಕೆ ಕಾಣುವುದಿಲ್ಲ?",
+  "tatparya_en": "Just as in yourself you behold the Self by the self, why do you not likewise behold the Self by the self in another?"
+ },
+ "127": {
+  "anvaya_iast": "yadi ātmani parasmin ca samatām adhyavasyasi, atha māṃ: kā asi, kasya (asi) iti kimartham anupṛcchasi.",
+  "tatparya_kn": "ನಿನಗೆ ನಿನ್ನಲ್ಲೂ ಪರರಲ್ಲೂ ಸಮದೃಷ್ಟಿಯು ನಿಶ್ಚಿತವಾಗಿದ್ದರೆ, ಮತ್ತೆ ನನ್ನನ್ನು 'ನೀನು ಯಾರು, ಯಾರವಳು?' ಎಂದು ಏಕೆ ಕೇಳುತ್ತಿರುವೆ?",
+  "tatparya_en": "If you truly recognize sameness in yourself and in another, then why do you ask me 'Who are you? Whose are you?'"
+ },
+ "128": {
+  "anvaya_iast": "maithila, idaṃ me syāt, idaṃ na iti dvandvaiḥ muktasya: kā asi, kasya, kutaḥ vā iti vacanaiḥ kiṃ prayojanam.",
+  "tatparya_kn": "ಮಿಥಿಲೇಶ್ವರನೇ! 'ಇದು ನನ್ನದಾಗಲಿ, ಇದು ಬೇಡ' ಎಂಬ ದ್ವಂದ್ವಗಳಿಂದ ಮುಕ್ತನಾದವನಿಗೆ 'ನೀನು ಯಾರು, ಯಾರವಳು, ಎಲ್ಲಿಂದ ಬಂದೆ?' ಎಂಬ ಮಾತುಗಳಿಂದ ಏನು ಪ್ರಯೋಜನ?",
+  "tatparya_en": "O lord of Mithilā, for one freed from dualities like 'may this be mine, not this,' what use are questions such as 'Who are you, whose, and from where?'"
+ },
+ "129": {
+  "anvaya_iast": "yaḥ mahīpālaḥ ripau mitre atha madhyasthe vijaye sandhivigrahe kṛtavān (asti), tasmin kiṃ muktalakṣaṇam.",
+  "tatparya_kn": "ಯಾವ ರಾಜನು ಶತ್ರು, ಮಿತ್ರ, ಉದಾಸೀನ, ವಿಜಯ ಹಾಗೂ ಸಂಧಿ-ವಿಗ್ರಹಗಳೆಂಬ ರಾಜನೀತಿಯ ವ್ಯವಹಾರಗಳಲ್ಲಿ ತೊಡಗಿದ್ದಾನೋ, ಅವನಲ್ಲಿ ಮುಕ್ತನ ಲಕ್ಷಣವೇನುಂಟು?",
+  "tatparya_en": "What mark of the liberated is there in a king who acts with regard to foe, friend, and neutral, in conquest, alliance, and war?"
+ },
+ "130": {
+  "anvaya_iast": "iha karmasu saptadhā nyastaṃ trivargaṃ yaḥ na veda, trivarge ca saṅgavān, tasmin kiṃ muktalakṣaṇam.",
+  "tatparya_kn": "ಕರ್ಮಗಳಲ್ಲಿ ಏಳು ವಿಧವಾಗಿ ವಿಭಜಿಸಲಾದ ಧರ್ಮ-ಅರ್ಥ-ಕಾಮಗಳೆಂಬ ತ್ರಿವರ್ಗದ ಮಿತಿಯನ್ನು ಅರಿಯದೆ ಆ ತ್ರಿವರ್ಗದಲ್ಲಿ ಆಸಕ್ತನಾಗಿರುವವನಲ್ಲಿ ಮುಕ್ತನ ಲಕ್ಷಣವೇನುಂಟು?",
+  "tatparya_en": "What mark of the liberated is there in one who does not discern the threefold aim applied sevenfold in action, and remains attached to those three aims?"
+ },
+ "131": {
+  "anvaya_iast": "priye vā api apriye vā api durbale balavati api yasya samaṃ cakṣuḥ na asti, tasmin kiṃ muktalakṣaṇam.",
+  "tatparya_kn": "ಪ್ರಿಯನಲ್ಲಾಗಲಿ, ಅಪ್ರಿಯನಲ್ಲಾಗಲಿ, ದುರ್ಬಲನಲ್ಲಾಗಲಿ ಅಥವಾ ಬಲಶಾಲಿಯಲ್ಲಾಗಲಿ ಯಾರಿಗೆ ಸಮದೃಷ್ಟಿಯಿಲ್ಲವೋ, ಅಂಥವನಲ್ಲಿ ಮುಕ್ತನ ಲಕ್ಷಣವೇನುಂಟು?",
+  "tatparya_en": "What mark of the liberated is there in one whose eye is not equal toward pleasant and unpleasant, weak and strong alike?"
+ },
+ "132": {
+  "anvaya_iast": "nṛpa, tat ayuktasya te mokṣe yaḥ abhimānaḥ bhavet, saḥ aviraktasya bheṣajam iva suhṛdbhiḥ sannivāryaḥ.",
+  "tatparya_kn": "ರಾಜನೇ! ಆದ್ದರಿಂದ ಮೋಕ್ಷಯೋಗ್ಯತೆಯಿಲ್ಲದ ನಿನಗೆ 'ನಾನು ಮುಕ್ತನು' ಎಂಬ ಅಭಿಮಾನವಿದ್ದರೆ, ಅಪಥ್ಯದಿಂದ ವಿರಕ್ತನಾಗದ ರೋಗಿಗೆ ಔಷಧವನ್ನು ನಿವಾರಿಸುವಂತೆ ಮಿತ್ರರು ಆ ಅಭಿಮಾನವನ್ನು ತಡೆಯಬೇಕು.",
+  "tatparya_en": "Therefore, O king, this conceit of liberation in you who are not truly yoked to it ought to be restrained by your friends, like medicine for one who will not abstain."
+ },
+ "133": {
+  "anvaya_iast": "ariṃdama, tāni tāni saṅgasthānāni anusaṃdṛśya ātmanā ātmani saṃpaśya; anyat muktalakṣaṇaṃ kim.",
+  "tatparya_kn": "ಅರಿಂದಮನೇ! ಆ ಆ ಆಸಕ್ತಿಯ ಸ್ಥಾನಗಳನ್ನು ಚೆನ್ನಾಗಿ ಪರಿಶೀಲಿಸಿ, ನಿನ್ನ ಆತ್ಮದಿಂದ ನಿನ್ನಲ್ಲೇ ನೋಡಿಕೋ; ಅದಕ್ಕಿಂತ ಬೇರೆಯಾದ ಮುಕ್ತಲಕ್ಷಣವೇನಿದೆ?",
+  "tatparya_en": "O subduer of foes, examine each of those seats of attachment and look within yourself by your own self; what else is the sign of one liberated?"
+ },
+ "134": {
+  "anvaya_iast": "mokṣam āśritya kenacit caturaṅgapravṛttāni imāni anyāni sūkṣmāṇi saṅgasthānāni me śṛṇu.",
+  "tatparya_kn": "ಮೋಕ್ಷವನ್ನು ಆಶ್ರಯಿಸಿದ್ದೇನೆಂದು ಹೇಳುವವನಿಗೆ ಚತುರಂಗ ಸೇನೆಯೊಡನೆ ನಡೆಯುವ ರಾಜ್ಯವ್ಯವಹಾರದಲ್ಲಿರುವ ಇನ್ನಿತರ ಸೂಕ್ಷ್ಮ ಆಸಕ್ತಿಯ ಸ್ಥಾನಗಳನ್ನು ನನ್ನಿಂದ ಕೇಳು:",
+  "tatparya_en": "Hear from me these other subtle seats of attachment active in the fourfold royal polity of one who claims liberation:"
+ },
+ "135": {
+  "anvaya_iast": "yaḥ imāṃ kṛtsnāṃ pṛthivīm ekacchatrāṃ praśāsti ha, saḥ vai rājā ekam eva puram adhyāvasati uta.",
+  "tatparya_kn": "ಯಾರು ಈ ಸಮಸ್ತ ಭೂಮಿಯನ್ನು ಏಕಛತ್ರಾಧಿಪತ್ಯದಿಂದ ಆಳುತ್ತಾನೋ, ಆ ರಾಜನು ವಾಸ್ತವದಲ್ಲಿ ಒಂದೇ ನಗರದಲ್ಲಿ ವಾಸಿಸುತ್ತಾನಷ್ಟೆ.",
+  "tatparya_en": "He who rules this entire earth under a single royal umbrella actually dwells in but a single city."
+ },
+ "136": {
+  "anvaya_iast": "tatpure ca asya ekam eva gṛham, yat adhitiṣṭhati; gṛhe api niśāyāṃ yatra līyate, tat śayanam ekam.",
+  "tatparya_kn": "ಆ ನಗರದಲ್ಲೂ ಅವನು ವಾಸಿಸುವುದು ಒಂದೇ ಅರಮನೆಯಲ್ಲಿ; ಆ ಅರಮನೆಯಲ್ಲೂ ರಾತ್ರಿ ಮಲಗುವುದು ಒಂದೇ ಹಾಸಿಗೆಯಲ್ಲಿ.",
+  "tatparya_en": "In that city he occupies only a single palace; and in that palace there is only one bed where he lies down at night."
+ },
+ "137": {
+  "anvaya_iast": "tasya ca api atra śayyārdhaṃ strī pūrvam adhitiṣṭhati; tat anena prasaṅgena alpena phalena yujyate.",
+  "tatparya_kn": "ಅಲ್ಲಿಯೂ ಅವನ ಹಾಸಿಗೆಯ ಅರ್ಧಭಾಗವನ್ನು ಪತ್ನಿಯು ಮೊದಲೇ ಆಕ್ರಮಿಸಿರುತ್ತಾಳೆ; ಹೀಗೆ ಸಮಸ್ತ ಭೂಮಿಯ ಒಡೆಯನಾದರೂ ಅವನಿಗೆ ಸಿಗುವ ಭೋಗಫಲ ಅಲ್ಪವೇ ಆಗಿದೆ.",
+  "tatparya_en": "And even there a woman already occupies half of his bed; thus, with all this vast domain, he enjoys but a tiny share."
+ },
+ "138": {
+  "anvaya_iast": "evam eva upabhogeṣu bhojanācchādaneṣu ca aparimeyeṣu guṇeṣu nigrahānugrahaṃ prati.",
+  "tatparya_kn": "ಹಾಗೆಯೇ ಭೋಗವಸ್ತುಗಳಲ್ಲಿ, ಅನ್ನ-ವಸ್ತ್ರಗಳಲ್ಲಿ, ಅಪರಿಮಿತವಾದ ಇತರ ವಿಷಯಗಳಲ್ಲಿ ಹಾಗೂ ದಂಡನೆ-ಅನುಗ್ರಹಗಳ ವಿಚಾರದಲ್ಲಿಯೂ,",
+  "tatparya_en": "Just so in enjoyments, in food and clothing, in countless desirable things, and in matters of punishment and favor,"
+ },
+ "139": {
+  "anvaya_iast": "rājā sadā paratantraḥ; saḥ api svalpe prasajjate; sandhivigrahayoge ca rājñaḥ svatantratā kutaḥ.",
+  "tatparya_kn": "ರಾಜನು ಸದಾ ಪರತಂತ್ರನಾಗಿರುತ್ತಾನೆ; ಅವನೂ ಅಲ್ಪವಸ್ತುಗಳಲ್ಲಿ ಸಿಲುಕಿಕೊಳ್ಳುತ್ತಾನೆ; ಸಂಧಿ-ವಿಗ್ರಹಗಳಂಥ ಕಾರ್ಯಗಳಲ್ಲಿ ರಾಜನಿಗೆ ಸ್ವಾತಂತ್ರ್ಯವೆಲ್ಲಿಂದ?",
+  "tatparya_en": "a king is always dependent on others, and he too is tied down to a meager portion; in affairs of treaty and war, where is a king's independence?"
+ },
+ "140": {
+  "anvaya_iast": "strīṣu krīḍāvihāreṣu asya nityam asvatantratā; amātyasahite mantre ca tasya svatantratā kutaḥ.",
+  "tatparya_kn": "ಸ್ತ್ರೀಯರೊಂದಿಗಿನ ಕ್ರೀಡೆ-ವಿಹಾರಗಳಲ್ಲಿಯೂ ಅವನಿಗೆ ಸದಾ ಪರತಂತ್ರತೆ; ಮಂತ್ರಿಗಳೊಡನೆ ನಡೆಸುವ ಆಲೋಚನೆಯಲ್ಲಿಯೂ ಅವನಿಗೆ ಸ್ವಾತಂತ್ರ್ಯವೆಲ್ಲಿದೆ?",
+  "tatparya_en": "In sports and pastimes with women he is ever unfree; and in state counsel shared with ministers, where is his independence?"
+ },
+ "141": {
+  "anvaya_iast": "yadā hi anyān ājñāpayati, tatra asya svatantratā uktā; tatra tasmin tasmin guṇe sthitaḥ avaśaḥ kāryate.",
+  "tatparya_kn": "ಯಾವಾಗ ಅವನು ಇತರರಿಗೆ ಆಜ್ಞೆ ಮಾಡುತ್ತಾನೋ ಆಗ ಮಾತ್ರ ಅವನ ಸ್ವಾತಂತ್ರ್ಯವೆಂದು ಹೇಳಲಾಗುತ್ತದೆ; ಆದರೆ ಆ ಆ ವಿಷಯಗಳಲ್ಲಿ ಸಿಲುಕಿದ ಅವನು ಅಸ್ವತಂತ್ರನಾಗಿಯೇ ಕಾರ್ಯ ಮಾಡಿಸಲ್ಪಡುತ್ತಾನೆ.",
+  "tatparya_en": "Only when he issues commands to others is he spoken of as independent; yet bound in this or that affair, he is helplessly made to act."
+ },
+ "142": {
+  "anvaya_iast": "svapnakāmaḥ kāryārthibhiḥ janaiḥ svaptuṃ na labhate; śayane anujñātaḥ ca api suptaḥ avaśaḥ utthāpyate.",
+  "tatparya_kn": "ನಿದ್ರೆ ಮಾಡಬೇಕೆಂದರೂ ಕಾರ್ಯಾರ್ಥಿಗಳಾದ ಜನರಿಂದಾಗಿ ನಿದ್ರಿಸಲು ಅವಕಾಶ ಸಿಗುವುದಿಲ್ಲ; ಹಾಸಿಗೆಯಲ್ಲಿ ಮಲಗಲು ಅನುಮತಿ ಸಿಕ್ಕಿ ನಿದ್ರಿಸಿದರೂ ಅಸಹಾಯಕನಾಗಿ ಎಬ್ಬಿಸಲ್ಪಡುತ್ತಾನೆ.",
+  "tatparya_en": "Wishing to sleep, he cannot sleep because of people seeking business; and even when allowed onto his bed and asleep, he is woken up against his will."
+ },
+ "143": {
+  "anvaya_iast": "snāhi, ālabha, piba, prāśa, juhudhi, agnīn yaja iti api, vadasva, śṛṇu ca api iti paraiḥ vivaśaḥ kāryate.",
+  "tatparya_kn": "'ಸ್ನಾನ ಮಾಡು, ಅನುಲೇಪನ ಹಚ್ಚು, ಕುಡಿ, ಊಟ ಮಾಡು, ಹೋಮ ಮಾಡು, ಅಗ್ನಿಯನ್ನು ಪೂಜಿಸು, ಮಾತನಾಡು, ಕೇಳು' ಎಂದು ಸೇವಕರಿಂದ ಅಸ್ವತಂತ್ರನಾಗಿ ಪ್ರೇರೇಪಿಸಲ್ಪಡುತ್ತಾನೆ.",
+  "tatparya_en": "'Bathe, anoint yourself, drink, eat, offer oblations, worship the sacred fires, speak, listen'—thus helplessly he is directed by others."
+ },
+ "144": {
+  "anvaya_iast": "evaṃ narāḥ abhigamya abhigamya satataṃ yācante; vittarakṣī mahājanān dātuṃ na ca api utsahate.",
+  "tatparya_kn": "ಹೀಗೆ ಜನರು ಪದೇ ಪದೇ ಬಂದು ಸದಾ ಬೇಡುತ್ತಿರುತ್ತಾರೆ; ಬೊಕ್ಕಸವನ್ನು ಕಾಯುವ ರಾಜನಿಗೆ ಅಷ್ಟೊಂದು ಜನರಿಗೆ ಕೊಡಲು ಉತ್ಸಾಹವೂ ಸಾಲುವುದಿಲ್ಲ.",
+  "tatparya_en": "Thus people approach him again and again and beg continually; guarding his treasury, he cannot bring himself to give to all the multitude."
+ },
+ "145": {
+  "anvaya_iast": "dāne asya kośakṣayaḥ, aprayacchataḥ ca asya vairam; kṣaṇena asya vairāgyakārakāḥ doṣāḥ upavartante.",
+  "tatparya_kn": "ಕೊಟ್ಟರೆ ಬೊಕ್ಕಸವು ಕರಗುತ್ತದೆ, ಕೊಡದಿದ್ದರೆ ವೈರವುಂಟಾಗುತ್ತದೆ; ಕ್ಷಣಾರ್ಧದಲ್ಲಿ ಅವನಿಗೆ ವೈರಾಗ್ಯ ಹುಟ್ಟಿಸುವಂಥ ಇಂಥ ದೋಷಗಳು ಸುತ್ತುವರಿಯುತ್ತವೆ.",
+  "tatparya_en": "If he gives, his treasury dwindles; if he withholds, enmity arises; in an instant faults that breed disgust surround him."
+ },
+ "146": {
+  "anvaya_iast": "prājñān śūrān tathā vaidyān ekasthān api śaṅkate; yaiḥ ca nityam upāsyate, (tebhyaḥ) rājñaḥ anaye bhayam api (bhavati).",
+  "tatparya_kn": "ತನ್ನ ಆಪ್ತರಿರುವ ಪಂಡಿತರು, ಶೂರರು ಹಾಗೂ ವೈದ್ಯರ ಮೇಲೂ ರಾಜನು ಶಂಕಿಸುತ್ತಾನೆ; ನಿತ್ಯವೂ ಯಾರು ತನ್ನ ಸೇವೆಯಲ್ಲಿರುತ್ತಾರೋ ಅವರಿಂದಲೂ ಆಪತ್ತಿನ ಕಾಲದಲ್ಲಿ ರಾಜನಿಗೆ ಭಯವಿರುತ್ತದೆ.",
+  "tatparya_en": "He suspects even wise men, heroes, and physicians who dwell beside him; and in times of peril the king fears even those who constantly wait upon him."
+ },
+ "147": {
+  "anvaya_iast": "tathā ca mayā rājan ye kīrtitāḥ ete praduṣyanti, tathā eva tebhyaḥ asya bhayaṃ jāyate, yādṛśaṃ paśya.",
+  "tatparya_kn": "ರಾಜನೇ! ನಾನು ಹೇಳಿದ ಈ ಪರಿವಾರದವರೆಲ್ಲರೂ ಹೇಗೆ ದುಷ್ಟರಾಗುತ್ತಾರೋ ಹಾಗೆಯೇ ಅವರಿಂದ ರಾಜನಿಗೆ ಎಂಥ ಭಯ ಹುಟ್ಟುತ್ತದೆಂಬುದನ್ನು ನೋಡು!",
+  "tatparya_en": "Look how those very people I have named, O king, become disaffected, and what fear of them arises in him!"
+ },
+ "148": {
+  "anvaya_iast": "janaka, sarvaḥ sve sve gṛhe rājā, sarvaḥ sve sve gṛhe gṛhī; nigrahānugrahau kurvan rājabhiḥ tulyaḥ (bhavati).",
+  "tatparya_kn": "ಜನಕನೇ! ಪ್ರತಿಯೊಬ್ಬನೂ ತನ್ನ ತನ್ನ ಮನೆಯಲ್ಲಿ ರಾಜನೇ, ಪ್ರತಿಯೊಬ್ಬನೂ ತನ್ನ ತನ್ನ ಮನೆಯಲ್ಲಿ ಗೃಹಸ್ಥನೇ; ತನ್ನ ಪರಿವಾರದ ಮೇಲೆ ದಂಡನೆ-ಅನುಗ್ರಹಗಳನ್ನು ಮಾಡುವ ಪ್ರತಿಯೊಬ್ಬನೂ ರಾಜರಿಗೆ ಸಮಾನನೇ.",
+  "tatparya_en": "Everyone is a king in his own house, O Janaka, everyone a householder in his own home; meting out punishment and favor there, any man is equal to kings."
+ },
+ "149": {
+  "anvaya_iast": "putrāḥ dārāḥ tathā eva ātmā kośaḥ mitrāṇi saṃcayāḥ—ete hi paraiḥ sādhāraṇāḥ; taiḥ taiḥ eva asya hetubhiḥ (duḥkham).",
+  "tatparya_kn": "ಪುತ್ರರು, ಪತ್ನಿ, ಶರೀರ, ಬೊಕ್ಕಸ, ಮಿತ್ರರು ಮತ್ತು ಸಂಗ್ರಹಿಸಿದ ಸಂಪತ್ತು—ಇವೆಲ್ಲವೂ ಇತರರಿಗೆ ಸಾಮಾನ್ಯವಾದವುಗಳು; ಅವುಗಳ ಮೂಲಕವೇ ಅವನಿಗೆ ಬಂಧನವೂ ದುಃಖವೂ ಉಂಟಾಗುತ್ತದೆ.",
+  "tatparya_en": "Sons, wife, body, treasury, friends, and hoards—all these are shared in common with others, and through those very things trouble comes to him."
+ },
+ "150": {
+  "anvaya_iast": "deśaḥ hataḥ, puraṃ dagdham, pradhānaḥ kuñjaraḥ mṛtaḥ—iti eṣu lokasādhāraṇeṣu mithyājñānena tapyate.",
+  "tatparya_kn": "'ದೇಶವು ನಾಶವಾಯಿತು, ಪಟ್ಟಣವು ಸುಟ್ಟುಹೋಯಿತು, ಪಟ್ಟದ ಆನೆ ಸತ್ತುಹೋಯಿತು' ಎಂದು ಲೋಕಸಾಧಾರಣವಾದ ಈ ಸಂಗತಿಗಳಲ್ಲಿ ಮಿಥ್ಯಾಜ್ಞಾನದಿಂದ ರಾಜನು ಸಂಕಟಪಡುತ್ತಾನೆ.",
+  "tatparya_en": "'The land is ravaged, the city is burned, the chief elephant is dead'—over such worldly events shared by all, he torments himself through false knowledge."
+ },
+ "151": {
+  "anvaya_iast": "icchādveṣapriyodbhavaiḥ mānasaiḥ duḥkhaiḥ tathā eva vinipātibhiḥ śirorogādibhiḥ rogaiḥ amuktaḥ (asti).",
+  "tatparya_kn": "ಇಚ್ಛೆ-ದ್ವೇಷ-ಪ್ರಿಯಗಳಿಂದ ಹುಟ್ಟುವ ಮಾನಸಿಕ ದುಃಖಗಳಿಂದಲೂ, ಶರೀರವನ್ನು ಕೆಡವಿಹಾಕುವ ತಲೆನೋವು ಮೊದಲಾದ ರೋಗಗಳಿಂದಲೂ ರಾಜನು ಮುಕ್ತನಾಗಿಲ್ಲ.",
+  "tatparya_en": "He is unfreed from mental sorrows born of desire, aversion, and fondness, as well as from wasting maladies like headache and the rest."
+ },
+ "152": {
+  "anvaya_iast": "taiḥ taiḥ dvandvaiḥ upahataḥ sarvataḥ pariśaṅkitaḥ niśāḥ gaṇayan bahubhiḥ prārthitaṃ rājyam upāste.",
+  "tatparya_kn": "ಆ ಆ ದ್ವಂದ್ವಗಳಿಂದ ಪೀಡಿತನಾಗಿ, ಎಲ್ಲ ಕಡೆಯಿಂದಲೂ ಶಂಕೆಗೊಳಗಾಗಿ, ರಾತ್ರಿಗಳನ್ನು ಎಣಿಸುತ್ತಾ ನಿದ್ದೆಯಿಲ್ಲದೆ ಅನೇಕರು ಬಯಸುವ ಈ ರಾಜ್ಯವನ್ನು ಅವನು ಕಾಯುತ್ತಾನೆ.",
+  "tatparya_en": "Smitten by those dualities and suspicious on every side, counting the sleepless nights, he tends a kingdom coveted by many."
+ },
+ "153": {
+  "anvaya_iast": "tat alpasukham atyarthaṃ bahuduḥkham asāravat tṛṇāgnijvalanaprakhyam phenabudbudasaṃnibham (rājyam).",
+  "tatparya_kn": "ಆ ರಾಜ್ಯವು ಅತ್ಯಲ್ಪ ಸುಖವುಳ್ಳದ್ದೂ, ಬಹಳ ದುಃಖವುಳ್ಳದ್ದೂ, ನಿಸ್ಸಾರವೂ, ಹುಲ್ಲಿನ ಬೆಂಕಿಯ ಜ್ವಾಲೆಯಂತೆ ಕ್ಷಣಿಕವೂ, ನೀರಿನ ನೊರೆ ಮತ್ತು ಗುಳ್ಳೆಗಳಂತೆ ನಶ್ವರವೂ ಆಗಿದೆ.",
+  "tatparya_en": "That kingship yields scant pleasure and abundant sorrow; it is devoid of substance, brief as a blaze of dry grass, and fleeting as foam and bubbles."
+ },
+ "154": {
+  "anvaya_iast": "kaḥ rājyam abhipadyeta; prāpya ca upaśamaṃ labhet; yat ca idaṃ puraṃ rāṣṭraṃ ca: mama idam iti manyase.",
+  "tatparya_kn": "ಇಂಥ ರಾಜ್ಯವನ್ನು ಯಾರು ತಾನೇ ಬಯಸುತ್ತಾರೆ? ಅದನ್ನು ಪಡೆದು ಯಾರು ತಾನೇ ಶಾಂತಿಯನ್ನು ಪಡೆಯುತ್ತಾರೆ? ಈ ಪಟ್ಟಣವನ್ನೂ ರಾಷ್ಟ್ರವನ್ನೂ 'ಇದು ನನ್ನದು' ಎಂದು ನೀನು ಭಾವಿಸುತ್ತಿರುವೆ—",
+  "tatparya_en": "Who would desire a kingdom, or having gained it find true peace? And as for this city and realm which you deem 'mine'—"
+ },
+ "155": {
+  "anvaya_iast": "nṛpa, balaṃ kośam amātyān ca etāni kasya vā na; mitram amātyaḥ puraṃ rāṣṭraṃ daṇḍaḥ kośaḥ mahīpatiḥ.",
+  "tatparya_kn": "ರಾಜನೇ! ಸೈನ್ಯ, ಬೊಕ್ಕಸ, ಮಂತ್ರಿಗಳು—ಇವೆಲ್ಲವೂ ಕೇವಲ ನಿನ್ನದಲ್ಲ, ಎಲ್ಲರದ್ದೂ ಆಗಿವೆ. ಮಿತ್ರ, ಮಂತ್ರಿ, ಪುರ, ರಾಷ್ಟ್ರ, ಸೈನ್ಯ, ಬೊಕ್ಕಸ ಮತ್ತು ರಾಜ—",
+  "tatparya_en": "O king, whose are army, treasury, and ministers, or whose are they not? Ally, minister, capital, territory, force, treasury, and monarch—"
+ },
+ "156": {
+  "anvaya_iast": "nṛpa, eṣaḥ saptāṅgaḥ saṅghātaḥ rājyam iti ucyate; tridaṇḍasya iva tiṣṭhataḥ anyonyaguṇayuktasya asya saptāṅgasya rājyasya kaḥ kena guṇataḥ adhikaḥ.",
+  "tatparya_kn": "ರಾಜನೇ! ಈ ಏಳು ಅಂಗಗಳ ಸಮೂಹವನ್ನೇ 'ರಾಜ್ಯ'ವೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ. ತ್ರಿದಂಡದಂತೆ ಪರಸ್ಪರ ಆಶ್ರಿತವಾಗಿ ನಿಂತಿರುವ ಈ ಸಪ್ತಾಂಗ ರಾಜ್ಯದಲ್ಲಿ ಯಾವ ಅಂಗವು ಯಾವ ಅಂಗಕ್ಕಿಂತ ಗುಣದಲ್ಲಿ ದೊಡ್ಡದು?",
+  "tatparya_en": "This seven-limbed aggregate, O king, is called a kingdom; standing together like a tripod of three staves, each supporting the other, which limb of this sevenfold state is superior in worth to another?"
+ },
+ "157": {
+  "anvaya_iast": "teṣu teṣu hi kāleṣu tat tat aṅgaṃ viśiṣyate; yena yat kāryaṃ sidhyate, tat prādhānyāya kalpate.",
+  "tatparya_kn": "ಆಯಾ ಕಾಲದಲ್ಲಿ ಆಯಾ ಅಂಗವು ಶ್ರೇಷ್ಠವಾಗುತ್ತದೆ; ಯಾವ ಅಂಗದಿಂದ ಯಾವ ಕಾರ್ಯವು ಸಿದ್ಧಿಸುತ್ತದೆಯೋ ಅದೇ ಆ ಸಮಯದಲ್ಲಿ ಪ್ರಧಾನವಾಗುತ್ತದೆ.",
+  "tatparya_en": "At particular times one or another limb excels; whichever accomplishes the task in hand becomes the foremost then."
+ },
+ "158": {
+  "anvaya_iast": "nṛpottama, saptāṅgaḥ ca eva saṃghātaḥ, anye trayaḥ ca; ayaṃ daśavargaḥ saṃbhūya rājavat rājyaṃ bhuṅkte hi.",
+  "tatparya_kn": "ನೃಪೋತ್ತಮನೇ! ಈ ಸಪ್ತಾಂಗ ಸಮೂಹವೂ ಇತರ ಮೂರು (ಧರ್ಮ, ಅರ್ಥ, ಕಾಮ ಅಥವಾ ಪ್ರಜಾ-ಶ್ರೇಣಿಗಳು) ಸೇರಿ, ಈ ಹತ್ತು ವರ್ಗಗಳೂ ಒಟ್ಟಾಗಿ ರಾಜನಂತೆಯೇ ರಾಜ್ಯವನ್ನು ಅನುಭವಿಸುತ್ತವೆ.",
+  "tatparya_en": "O best of kings, the seven-limbed aggregate together with three others—this tenfold body combined enjoys the kingdom just like the king."
+ },
+ "159": {
+  "anvaya_iast": "yaḥ ca rājā mahotsāhaḥ kṣatradharme rataḥ bhavet, saḥ daśabhāgena tuṣyet; tataḥ tu anyaḥ daśāvaraiḥ.",
+  "tatparya_kn": "ಕ್ಷಾತ್ರಧರ್ಮದಲ್ಲಿ ನಿರತನಾದ ಮಹೋತ್ಸಾಹಿ ರಾಜನು ರಾಜ್ಯದ ಹತ್ತನೆಯ ಒಂದು ಭಾಗದಿಂದ ತೃಪ್ತನಾಗಬೇಕು; ಅದಕ್ಕಿಂತ ಕೆಳಗಿನವನು ಅದಕ್ಕೂ ಕಡಿಮೆ ಅಂಶದಿಂದ ತೃಪ್ತನಾಗಬೇಕು.",
+  "tatparya_en": "Even a king of great energy devoted to Kṣatriya dharma should be content with a tenth share; and another below him with less than a tenth."
+ },
+ "160": {
+  "anvaya_iast": "asādhāraṇaḥ rājā na asti; arājakaṃ rājyaṃ na asti; rājye asati dharmaḥ kutaḥ, dharme asati paraṃ kutaḥ.",
+  "tatparya_kn": "ಪ್ರಜೆಗಳೊಡನೆ ಹಂಚಿಕೊಳ್ಳದ ಏಕಾಂಗಿ ರಾಜನಿಲ್ಲ; ರಾಜನಿಲ್ಲದ ರಾಜ್ಯವಿಲ್ಲ. ರಾಜ್ಯವಿಲ್ಲದಿದ್ದರೆ ಧರ್ಮವೆಲ್ಲಿ, ಧರ್ಮವಿಲ್ಲದಿದ್ದರೆ ಪರಮಶ್ರೇಯಸ್ಸೆಲ್ಲಿ?",
+  "tatparya_en": "There is no king independent of his realm, nor any kingdom without a king; where there is no kingdom, whence comes dharma, and without dharma whence the highest good?"
+ },
+ "161": {
+  "anvaya_iast": "yaḥ api atra rājarājyayoḥ pavitraṃ paramaḥ dharmaḥ, yasya pṛthivī dakṣiṇā, saḥ aśvamedhaḥ na vidyate.",
+  "tatparya_kn": "ರಾಜನಿಗೂ ರಾಜ್ಯಕ್ಕೂ ಪವಿತ್ರವಾದ ಪರಮಧರ್ಮವುಂಟಾದರೂ, ಸಮಸ್ತ ಭೂಮಿಯೇ ದಕ್ಷಿಣೆಯಾಗಿ ಕೊಡಲ್ಪಡುವ ಆ ಅಶ್ವಮೇಧ ಯಾಗವೂ ಇಂದು ಪೂರ್ಣವಾಗಿ ನಡೆಯುವುದಿಲ್ಲ (ಅಥವಾ ಅದಕ್ಕೂ ಸ್ವಾರ್ಥಮಿತಿ ಇದೆ).",
+  "tatparya_en": "Even that supreme, purifying rite of king and kingdom—the Aśvamedha whose sacrificial fee is the whole earth—cannot truly be claimed as sole possession."
+ },
+ "162": {
+  "anvaya_iast": "maithila, sā aham etāni karmāṇi rājaduḥkhāni śataśaḥ athavā api sahasraśaḥ vaktuṃ samarthā (asmi).",
+  "tatparya_kn": "ಮಿಥಿಲೇಶ್ವರನೇ! ಇಂತಹ ರಾಜಕರ್ಮಗಳನ್ನೂ ರಾಜದುಃಖಗಳನ್ನೂ ನೂರಾರು, ಸಾವಿರಾರು ಬಗೆಯಲ್ಲಿ ವಿವರಿಸಿ ಹೇಳಲು ನಾನು ಸಮರ್ಥಳಾಗಿದ್ದೇನೆ.",
+  "tatparya_en": "O lord of Mithilā, I am able to recount these royal affairs and royal woes by the hundreds and even by the thousands."
+ },
+ "163": {
+  "anvaya_iast": "me svadehe abhiṣaṅgaḥ na (asti), paraparigrahe kutaḥ; yuktām evaṃvidhāṃ mām īdṛśaṃ vaktuṃ na arhasi.",
+  "tatparya_kn": "ನನಗೆ ನನ್ನ ಸ್ವಂತ ದೇಹದ ಮೇಲೆಯೇ ಆಸಕ್ತಿಯಿಲ್ಲ, ಇನ್ನು ಪರರ ವಸ್ತುಗಳ ಮೇಲಾಗಲಿ ನಿನ್ನ ಶರೀರದ ಮೇಲಾಗಲಿ ಆಸಕ್ತಿಯೆಲ್ಲಿಂದ? ಯೋಗಯುಕ್ತಳಾದ ನನಗೆ ನೀನು ಇಂತಹ ಮಾತುಗಳನ್ನಾಡಬಾರದು.",
+  "tatparya_en": "I have no attachment even to my own body, how then to another's person? You ought not to speak in such a way to one disciplined in Yoga like me."
+ },
+ "164": {
+  "anvaya_iast": "nanu nāma tvayā pañcaśikhāt sopāyaḥ sopaniṣadaḥ sopasaṅgaḥ saniścayaḥ kṛtsnaḥ mokṣaḥ śrutaḥ.",
+  "tatparya_kn": "ನೀನು ಪಂಚಶಿಖರಿಂದ ಉಪಾಯ, ರಹಸ್ಯತತ್ತ್ವ (ಉಪನಿಷತ್), ಉಪಾಂಗ ಮತ್ತು ದೃಢನಿಶ್ಚಯ ಸಹಿತವಾದ ಸಮಗ್ರ ಮೋಕ್ಷಧರ್ಮವನ್ನು ಕೇಳಿದ್ದೀಯಲ್ಲವೇ?",
+  "tatparya_en": "Did you not indeed hear from Pañcaśikha the complete teaching of liberation, with its means, secret doctrine, limbs, and settled certitude?"
+ },
+ "165": {
+  "anvaya_iast": "nṛpa, pāśān ākramya tiṣṭhataḥ muktasaṅgasya tasya te chatrādiṣu viśeṣeṣu punaḥ saṅgaḥ katham.",
+  "tatparya_kn": "ರಾಜನೇ! ಪಾಶಗಳನ್ನು ಮೆಟ್ಟಿ ನಿಂತಿರುವ, ಸಂಗಮುಕ್ತನೆಂದು ಹೇಳಿಕೊಳ್ಳುವ ನಿನಗೆ ರಾಜಛತ್ರಾದಿ ವಿಶೇಷ ಭೋಗಗಳಲ್ಲಿ ಇನ್ನೂ ಆಸಕ್ತಿ ಹೇಗೆ ಉಳಿದಿದೆ?",
+  "tatparya_en": "How is it, O king, that you, who claim to be free of attachment and to stand trampling upon all bonds, still cling to distinctions like royal umbrellas?"
+ },
+ "166": {
+  "anvaya_iast": "te śrutaṃ na śrutaṃ manye, vā api śrutaṃ mṛṣā śrutam, athavā tvayā śrutasaṃkāśam anyat śrutaṃ śrutam.",
+  "tatparya_kn": "ನೀನು ಕೇಳಿರುವ ಶಾಸ್ತ್ರವು ನಿಜವಾಗಿ ಕೇಳಿದ್ದಲ್ಲವೆಂದೇ ನಾನು ಭಾವಿಸುತ್ತೇನೆ, ಅಥವಾ ಕೇಳಿದ್ದರೂ ವ್ಯರ್ಥವಾಗಿ ಕೇಳಿರುವೆ, ಅಥವಾ ಶಾಸ್ತ್ರದಂತೆ ಕಾಣುವ ಬೇರೇನನ್ನೋ ನೀನು ಕೇಳಿರುವೆ!",
+  "tatparya_en": "I deem your learning no true learning, or else learning heard in vain—or perhaps what you heard was something else that merely resembled true wisdom."
+ },
+ "167": {
+  "anvaya_iast": "athāpi imāsu laukikīṣu saṃjñāsu pratiṣṭhase; prākṛtaḥ yathā abhiṣaṅgāvarodhābhyāṃ baddhaḥ tvaṃ (asi).",
+  "tatparya_kn": "ಹಾಗೆಯೇ ನೀನು ಈ ಲೌಕಿಕ ನಾಮ-ಭೇದಗಳಲ್ಲಿಯೇ ನೆಲೆನಿಂತಿದ್ದೀಯೆ; ಸಾಮಾನ್ಯ ಪಾಮರನಂತೆ ಅಭಿಮಾನ ಮತ್ತು ಭಯ-ಸಂಕೋಚಗಳಿಂದ ಕಟ್ಟಿಹಾಕಲ್ಪಟ್ಟಿದ್ದೀಯೆ.",
+  "tatparya_en": "Even now you take your stand on these worldly conventions; like an ordinary man you are bound by attachment and inhibition."
+ },
+ "168": {
+  "anvaya_iast": "yaḥ ayaṃ tvayi mayā sattvena anupraveśaḥ kṛtaḥ, yadi sarvaśaḥ muktaḥ asi, tatra tava kim apakṛtam.",
+  "tatparya_kn": "ನಾನು ನಿನ್ನೊಳಗೆ ಸತ್ತ್ವದ ಮೂಲಕ ಮಾಡಿದ ಈ ಯೋಗಪ್ರವೇಶದಿಂದ, ನೀನು ನಿಜಕ್ಕೂ ಸರ್ವತೋಮುಖವಾಗಿ ಮುಕ್ತನಾಗಿದ್ದರೆ, ನಿನಗಾದ ಅಪಕಾರವಾದರೂ ಏನು?",
+  "tatparya_en": "If you are truly liberated in every way, what harm has been done to you by this entry of my mind-essence into yours?"
+ },
+ "169": {
+  "anvaya_iast": "eṣu dharmeṣu yatīnāṃ śūnyavāsitā niyamaḥ hi; śūnyam āvāsayantyā ca mayā kasya kiṃ dūṣitam.",
+  "tatparya_kn": "ಈ ಮೋಕ್ಷಧರ್ಮಗಳಲ್ಲಿ ಯತಿಗಳಿಗೆ ಶೂನ್ಯಾಗಾರವಾಸವು (ಏಕಾಂತವಾಸವು) ನಿಯಮವೇ ಆಗಿದೆ; ಶೂನ್ಯವಾದ ನಿನ್ನ ದೇಹಗೃಹದಲ್ಲಿ ತಂಗಿದ ನನ್ನಿಂದ ಯಾರಿಗೆ ಏನು ದೋಷವಾಯಿತು?",
+  "tatparya_en": "In these rules, dwelling in an empty house is the vow of ascetics; and by taking lodging in an empty dwelling, what of anyone's have I defiled?"
+ },
+ "170": {
+  "anvaya_iast": "anagha narādhipa, tvāṃ na pāṇibhyām, na bāhubhyām, na pādorumabhyām, na anyaiḥ gātrāvayavaiḥ spṛśāmi.",
+  "tatparya_kn": "ಅನಘನಾದ ನರಾಧಿಪನೇ! ನಾನು ನಿನ್ನನ್ನು ಕೈಗಳಿಂದಾಗಲಿ, ತೋಳುಗಳಿಂದಾಗಲಿ, ಪಾದ-ತೊಡೆಗಳಿಂದಾಗಲಿ ಅಥವಾ ದೇಹದ ಬೇರೆ ಯಾವ ಅವಯವಗಳಿಂದಾಗಲಿ ಮುಟ್ಟುತ್ತಿಲ್ಲ.",
+  "tatparya_en": "O sinless ruler of men, I do not touch you with hands or arms, nor with feet or thighs, nor with any other limbs of the body."
+ },
+ "171": {
+  "anvaya_iast": "mahati kule jātena hrīmatā dīrghadarśinā mithaḥ kṛtaṃ sat vā asat vā etat sadasi na vaktavyam.",
+  "tatparya_kn": "ದೊಡ್ಡ ಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದವನೂ, ಲಜ್ಜಾಶೀಲನೂ, ದೂರದರ್ಶಿಯೂ ಆದವನು ಒಳಗೊಳಗೇ ನಡೆದ ಯೋಗಸಂಯೋಗವು ಸರಿ ಇರಲಿ ತಪ್ಪಿರಲಿ ಅದನ್ನು ಸಭೆಯ ಮಧ್ಯದಲ್ಲಿ ಬಹಿರಂಗವಾಗಿ ಹೇಳಬಾರದು.",
+  "tatparya_en": "One born in a noble family, modest and far-sighted, ought not to proclaim in open assembly what passed privately between two, whether right or wrong."
+ },
+ "172": {
+  "anvaya_iast": "ime brāhmaṇāḥ guravaḥ ca, tathā mānyāḥ gurūttamāḥ ca (santi); tvaṃ ca atha eṣāṃ guruḥ api (asi); evam anyonyagauravam (syāt).",
+  "tatparya_kn": "ಈ ಸಭೆಯಲ್ಲಿರುವ ಬ್ರಾಹ್ಮಣರು ಗುರುಗಳೂ ಪರಮ ಪೂಜ್ಯರಾದ ಗುರೂತ್ತಮರೂ ಆಗಿದ್ದಾರೆ; ನೀನು ಇವರಿಗೆ ರಾಜಗುರುವೂ ಆಗಿರುವೆ. ಹೀಗೆ ಪರಸ್ಪರ ಗೌರವವನ್ನು ಕಾಪಾಡಬೇಕಾಗಿತ್ತು.",
+  "tatparya_en": "These Brāhmaṇas are preceptors and revered elders, and you too are their honored guardian; thus mutual respect ought to be observed."
+ },
+ "173": {
+  "anvaya_iast": "tat evaṃ vācyāvācyaṃ parīkṣatā anusaṃdṛśya ayaṃ strīpuṃsoḥ samavāyaḥ tvayā saṃsadi na vācyaḥ.",
+  "tatparya_kn": "ಆದ್ದರಿಂದ ಹೇಳತಕ್ಕದ್ದು-ಹೇಳಬಾರದ್ದನ್ನು ಪರೀಕ್ಷಿಸಿ ವಿವೇಚಿಸುವವನಾದ ನೀನು ಸ್ತ್ರೀ-ಪುರುಷರ ಈ ಸಮಾಗಮವನ್ನು ಸಭೆಯಲ್ಲಿ ಹೇಳಬಾರದಾಗಿತ್ತು.",
+  "tatparya_en": "Therefore, carefully weighing what should and should not be spoken, you ought not to have declared this union of woman and man before the assembly."
+ },
+ "174": {
+  "anvaya_iast": "maithila, yathā puṣkaraparṇasthaṃ jalaṃ tatparṇasaṃsthitam aspṛśat tiṣṭhati, tadvat tvayi api vatsyāmi.",
+  "tatparya_kn": "ಮಿಥಿಲೇಶ್ವರನೇ! ತಾವರೆಯ ಎಲೆಯ ಮೇಲಿರುವ ನೀರಿನ ಹನಿಯು ಆ ಎಲೆಯ ಮೇಲೆಯೇ ಇದ್ದರೂ ಅದಕ್ಕೆ ಅಂಟಿಕೊಳ್ಳದೆ ಹೇಗೆ ನಿಲ್ಲುತ್ತದೆಯೋ, ಹಾಗೆಯೇ ನಾನೂ ನಿನ್ನಲ್ಲಿ ಅಂಟಿಕೊಳ್ಳದೆ ವಾಸಿಸುತ್ತೇನೆ.",
+  "tatparya_en": "O lord of Mithilā, just as water resting upon a lotus leaf stays upon that leaf without clinging to it, so too shall I dwell in you untouched."
+ },
+ "175": {
+  "anvaya_iast": "yadi ca adya spṛśantyāḥ me kaṃcana sparśaṃ jānāsi, tena bhikṣuṇā iha te jñānaṃ katham abījaṃ kṛtam.",
+  "tatparya_kn": "ಈಗ ನಾನು ಯೋಗದಿಂದ ನಿನ್ನಲ್ಲಿದ್ದಾಗ ನನ್ನ ಸ್ಪರ್ಶದಿಂದ ನಿನ್ನಲ್ಲಿ ಯಾವುದಾದರೂ ವಿಕಾರದ ಸ್ಪರ್ಶಾನುಭವವಾದರೆ, ಆ ಪಂಚಶಿಖ ಭಿಕ್ಷುಗಳಿಂದ ನಿನ್ನ ಜ್ಞಾನವು ನಿರ್ಬೀಜವಾಗಿಸಲ್ಪಟ್ಟಿದ್ದಾದರೂ ಹೇಗೆ?",
+  "tatparya_en": "And if today, as I touch your mind, you feel any sensual contact, how then was your knowledge rendered seedless by that mendicant?"
+ },
+ "176": {
+  "anvaya_iast": "saḥ tvaṃ gārhasthyāt cyutaḥ ca, durvidaṃ mokṣam anāpya ca, mokṣavādikaḥ ubhayoḥ antarāle vai vartase.",
+  "tatparya_kn": "ಅಂಥ ನೀನು ಗೃಹಸ್ಥಧರ್ಮದಿಂದಲೂ ಜಾರಿದವನಾಗಿ, ದುರ್ಗಮವಾದ ಮೋಕ್ಷವನ್ನೂ ಪಡೆಯದವನಾಗಿ, ಕೇವಲ ಮೋಕ್ಷದ ಮಾತುಗಳನ್ನಾಡುವವನಾಗಿ ಇವೆರಡರ ನಡುವೆ ತೂಗಾಡುತ್ತಿದ್ದೀಯೆ.",
+  "tatparya_en": "Fallen from the true householder's ideal and yet not having reached hard-won liberation, you linger in between the two as a mere talker of liberation."
+ },
+ "177": {
+  "anvaya_iast": "muktasya muktena jñasya ekatvapṛthaktvayoḥ bhāvābhāvasamāyoge varṇasaṃkaraḥ na hi jāyate.",
+  "tatparya_kn": "ಮುಕ್ತನಾದ ಜ್ಞಾನಿಯೊಡನೆ ಮುಕ್ತಳಾದವಳ ಏಕತ್ವ ಅಥವಾ ಪೃಥಕ್ತ್ವಗಳ ಭಾವಾಭಾವ ಸಂಯೋಗದಲ್ಲಿ ವರ್ಣಸಂಕರವೆಂಬುದು ಎಂದಿಗೂ ಉಂಟಾಗುವುದಿಲ್ಲ.",
+  "tatparya_en": "When a liberated knower meets another who is liberated, in the union or distinction of their being and non-being no confusion of caste ever arises."
+ },
+ "178": {
+  "anvaya_iast": "dṛṣṭārthasya apṛthaktvataḥ varṇāśramāḥ pṛthaktvena anyat anyat na iti jñātvā anyat anyatra na vartate.",
+  "tatparya_kn": "ಪರಮಾರ್ಥವನ್ನು ಕಂಡವನ ದೃಷ್ಟಿಯಲ್ಲಿ ವರ್ಣಾಶ್ರಮಗಳೆಲ್ಲವೂ ಭೇದರಹಿತವಾಗಿವೆ; ಬೇರೆಯದು ಬೇರೊಂದರಲ್ಲಿ ಭಿನ್ನವಾಗಿಲ್ಲವೆಂದು ತಿಳಿದಾಗ ಒಂದರಲ್ಲಿ ಇನ್ನೊಂದು ಬೆರೆತು ಕೆಡುವುದಿಲ್ಲ.",
+  "tatparya_en": "Since for one who has seen the truth there is no real separateness, even though orders and stages exist distinctly, knowing that one is not truly other than another, nothing trespasses upon another."
+ },
+ "179": {
+  "anvaya_iast": "pāṇau kuṇḍam, tathā kuṇḍe payaḥ, payasi makṣikā—āśritāśrayayogena pṛthaktvena āśritāḥ punaḥ.",
+  "tatparya_kn": "ಕೈಯಲ್ಲಿ ಪಾತ್ರೆ, ಪಾತ್ರೆಯಲ್ಲಿ ಹಾಲು, ಹಾಲಿನಲ್ಲಿ ನೊಣ—ಇವು ಆಶ್ರಯ-ಆಶ್ರಿತ ಸಂಬಂಧದಿಂದ ಒಟ್ಟಿಗಿದ್ದರೂ ತಮ್ಮ ತಮ್ಮ ಸ್ವರೂಪದಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಗಿಯೇ ಇರುತ್ತವೆ.",
+  "tatparya_en": "A bowl in the hand, milk in the bowl, and a fly in the milk—though standing in the relation of container and contained, they yet remain distinct."
+ },
+ "180": {
+  "anvaya_iast": "kuṇḍe payobhāvaḥ na tu, payaḥ ca api makṣikā na; ete bhāvāḥ svayam eva āśrayanti, parāśrayaṃ tu na.",
+  "tatparya_kn": "ಪಾತ್ರೆಯು ಹಾಲಾಗುವುದಿಲ್ಲ, ಹಾಲೂ ಸಹ ನೊಣವಾಗುವುದಿಲ್ಲ; ಈ ಪದಾರ್ಥಗಳು ತಮ್ಮ ಸ್ವಭಾವದಿಂದಲೇ ಆಶ್ರಯಿಸುತ್ತವೆಯೇ ಹೊರತು ಪರಸ್ಪರ ಸ್ವರೂಪವನ್ನು ಕೆಡಿಸುವುದಿಲ್ಲ.",
+  "tatparya_en": "The bowl does not become milk, nor does the milk become the fly; these things rest in themselves and do not lose their own nature in another."
+ },
+ "181": {
+  "anvaya_iast": "āśramāṇāṃ pṛthaktvāt ca tathā eva varṇānyatve ca parasparapṛthaktvāt ca te varṇasaṃkaraḥ katham.",
+  "tatparya_kn": "ಆಶ್ರಮಗಳ ಪ್ರತ್ಯೇಕತೆಯಿಂದಲೂ, ವರ್ಣಗಳ ಭೇದದಿಂದಲೂ, ಆತ್ಮ-ದೇಹಗಳ ಪರಸ್ಪರ ಭಿನ್ನತೆಯಿಂದಲೂ ನಿನಗೆ ವರ್ಣಸಂಕರವು ಹೇಗೆ ತಾನೇ ಉಂಟಾದೀತು?",
+  "tatparya_en": "Given the distinctness of stages of life, the difference of orders, and our mutual separateness, how could any confusion of orders arise for you?"
+ },
+ "182": {
+  "anvaya_iast": "jātyā varṇottamā na asmi, vaiśyā na, tathā avarā na; rājan, tava savarṇā śuddhayoniḥ aviplutā asmi.",
+  "tatparya_kn": "ರಾಜನೇ! ನಾನು ಹುಟ್ಟಿನಿಂದ ಬ್ರಾಹ್ಮಣಳಲ್ಲ, ವೈಶ್ಯಳೂ ಅಲ್ಲ, ಶೂದ್ರಳೂ ಅಲ್ಲ; ನಿನ್ನಂತೆಯೇ ಕ್ಷತ್ರಿಯ ವರ್ಣದವಳೂ ಶುದ್ಧವಂಶದವಳೂ ಅಕಳಂಕಿತಳೂ ಆಗಿದ್ದೇನೆ.",
+  "tatparya_en": "By birth I am not of the highest order (Brāhmaṇa), nor a Vaiśyā, nor of the lowest; O king, I am of the same order as you, of pure lineage and unblemished."
+ },
+ "183": {
+  "anvaya_iast": "pradhānaḥ nāma rājarṣiḥ vyaktaṃ te śrotram āgataḥ; tasya kule samutpannāṃ māṃ sulabhāṃ nāma viddhi.",
+  "tatparya_kn": "ಪ್ರಧಾನನೆಂಬ ರಾಜರ್ಷಿಯ ಹೆಸರನ್ನು ನೀನು ಖಂಡಿತವಾಗಿಯೂ ಕೇಳಿರಬಹುದು; ಅವರ ಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದ ನನ್ನನ್ನು 'ಸುಲಭಾ' ಎಂದು ತಿಳಿ.",
+  "tatparya_en": "Surely the royal sage named Pradhāna has come to your ears; know me as Sulabhā, born in his lineage."
+ },
+ "184": {
+  "anvaya_iast": "mama pūrveṣāṃ sattreṣu maghavatā saha droṇaḥ ca śataśṛṅgaḥ ca vakraddhāraḥ ca parvataḥ citāḥ.",
+  "tatparya_kn": "ನನ್ನ ಪೂರ್ವಜರ ಯಜ್ಞಗಳಲ್ಲಿ ದೇವೇಂದ್ರನ ಜೊತೆಯಲ್ಲಿ ದ್ರೋಣ, ಶತಶೃಂಗ ಮತ್ತು ವಕ್ರದ್ಧಾರ ಎಂಬ ಪರ್ವತಗಳಂತಹ ಮಹಾಯಾಗವೇದಿಕೆಗಳು ರಚಿಸಲ್ಪಟ್ಟಿದ್ದವು.",
+  "tatparya_en": "At the great sacrifices of my ancestors, attended by Indra himself, altars vast as the mountains Droṇa, Śataśṛṅga, and Vakraddhāra were piled up."
+ },
+ "185": {
+  "anvaya_iast": "tasmin kule jātā madvidhe bhartari asati sā ahaṃ mokṣadharmeṣu vinītā ekā munivratam carāmi.",
+  "tatparya_kn": "ಅಂಥ ಕುಲದಲ್ಲಿ ಹುಟ್ಟಿದ ನನಗೆ ನನಗೆ ತಕ್ಕುದಾದ ಪತಿ ದೊರೆಯದ ಕಾರಣ, ಮೋಕ್ಷಧರ್ಮಗಳಲ್ಲಿ ಶಿಕ್ಷಿತಳಾಗಿ ಒಬ್ಬಂಟಿಯಾಗಿ ಮುನಿವ್ರತವನ್ನು ಆಚರಿಸುತ್ತಾ ಸಂಚರಿಸುತ್ತಿದ್ದೇನೆ.",
+  "tatparya_en": "Born in such a house, since no husband worthy of me was to be found, trained in the teachings of liberation I wander alone observing the vow of a sage."
+ },
+ "186": {
+  "anvaya_iast": "satrapraticchannā na asmi, parasvābhimāninī na, dharmasaṃkarakarī na; svadharme dṛḍhavratā asmi.",
+  "tatparya_kn": "ನಾನು ಕಪಟವೇಷವನ್ನು ತೊಟ್ಟವಳಲ್ಲ, ಪರರ ಸೊತ್ತನ್ನು ಬಯಸುವವಳಲ್ಲ, ಧರ್ಮಸಂಕರವನ್ನು ಮಾಡುವವಳೂ ಅಲ್ಲ; ನನ್ನ ಸ್ವಧರ್ಮದಲ್ಲಿ ದೃಢವ್ರತಳಾಗಿದ್ದೇನೆ.",
+  "tatparya_en": "I am not disguised under any false pretext, nor covetous of another's wealth, nor a cause of confusion in dharma; I am steadfast in my own dharma."
+ },
+ "187": {
+  "anvaya_iast": "svapratijñāyāṃ asthirā na, asamīkṣya pravādinī na; janādhipa, iha tvatsakāśam asamīkṣya āgatā na ca.",
+  "tatparya_kn": "ಜನಾಧಿಪನೇ! ನಾನು ನನ್ನ ಪ್ರತಿಜ್ಞೆಯಲ್ಲಿ ಅಸ್ಥಿರಳಲ್ಲ, ವಿಚಾರ ಮಾಡದೆ ಮಾತನಾಡುವವಳೂ ಅಲ್ಲ, ವಿವೇಚನೆಯಿಲ್ಲದೆ ನಿನ್ನ ಬಳಿಗೆ ಬಂದವಳೂ ಅಲ್ಲ.",
+  "tatparya_en": "I am not unsteady in my vow, nor a speaker without reflection; nor, O ruler of men, have I come into your presence here without due thought."
+ },
+ "188": {
+  "anvaya_iast": "kuśalaiṣiṇī ahaṃ mokṣe te bhāvitāṃ buddhiṃ śrutvā, tava asya mokṣasya ca api jijñāsārtham iha āgatā.",
+  "tatparya_kn": "ಶ್ರೇಯಸ್ಸನ್ನು ಬಯಸುವ ನಾನು ಮೋಕ್ಷದ ಕುರಿತು ನಿನ್ನ ಪರಿಪಕ್ವ ಬುದ್ಧಿಯ ಕೀರ್ತಿಯನ್ನು ಕೇಳಿ, ನಿನ್ನ ಈ ಮೋಕ್ಷಸ್ಥಿತಿಯನ್ನು ಪರೀಕ್ಷಿಸಿ ತಿಳಿಯಲೆಂದು ಇಲ್ಲಿಗೆ ಬಂದೆನು.",
+  "tatparya_en": "Seeking spiritual good, having heard of your cultivated wisdom in liberation, I came here solely to inquire into this liberation of yours."
+ },
+ "189": {
+  "anvaya_iast": "svapakṣaparapakṣayoḥ vargasthā etat na bravīmi; yaḥ ca muktaḥ vimucyate, yaḥ ca śāntau na śāmyati (iti jānāmi).",
+  "tatparya_kn": "ಸ್ವಪಕ್ಷ-ಪರಪಕ್ಷಗಳೆಂಬ ಭೇದಬುದ್ಧಿಯ ಪಕ್ಷಪಾತದಲ್ಲಿ ನಿಂತು ನಾನು ಇದನ್ನು ಹೇಳುತ್ತಿಲ್ಲ; ಯಾರು ಮುಕ್ತನಾಗಿ ಮುಕ್ತಿ ಪಡೆಯುತ್ತಾನೆ, ಯಾರು ಶಾಂತಿಯಲ್ಲಿದ್ದಂತೆ ತೋರಿದರೂ ಶಾಂತನಾಗಿರುವುದಿಲ್ಲ ಎಂಬುದನ್ನು ತೋರಿಸಲು ಹೇಳಿದೆನು.",
+  "tatparya_en": "I do not say this as a partisan of my own side or another's; I speak only regarding who, being freed, truly attains release, and who, claiming peace, has not found peace."
+ },
+ "190": {
+  "anvaya_iast": "yathā purā bhikṣuḥ śūnye āgāre ekāṃ niśāṃ vaset, tathā aham asmin tvaccharīre imāṃ śarvarīṃ vatsyāmi.",
+  "tatparya_kn": "ಹಿಂದೆ ಭಿಕ್ಷುವು ಶೂನ್ಯವಾದ ಮನೆಯಲ್ಲಿ ಒಂದು ರಾತ್ರಿಯನ್ನು ಹೇಗೆ ಕಳೆಯುತ್ತಿದ್ದನೋ, ಹಾಗೆಯೇ ನಾನೂ ನಿನ್ನ ಶರೀರವೆಂಬ ಅತಿಥಿಗೃಹದಲ್ಲಿ ಈ ಒಂದು ರಾತ್ರಿಯನ್ನು ತಂಗುತ್ತೇನೆ.",
+  "tatparya_en": "Just as an ascetic of old would pass a single night in an empty dwelling, so shall I pass this single night in this body of yours."
+ },
+ "191": {
+  "anvaya_iast": "maithila, mānapradānena vāgātithyena ca arcitā suśaraṇaṃ suptā prītā sā ahaṃ śvaḥ gamiṣyāmi.",
+  "tatparya_kn": "ಮಿಥಿಲೇಶ್ವರನೇ! ನಿನ್ನಿಂದ ಗೌರವದಿಂದಲೂ ಮಾತಿನ ಆತಿಥ್ಯದಿಂದಲೂ ಸತ್ಕರಿಸಲ್ಪಟ್ಟು, ಸುರಕ್ಷಿತ ಆಶ್ರಯದಲ್ಲಿ ತಂಗಿ ಸಂತುಷ್ಟಳಾದ ನಾನು ನಾಳೆ ಬೆಳಗ್ಗೆ ಹೊರಟುಹೋಗುತ್ತೇನೆ.'",
+  "tatparya_en": "Honored by your courtesy and hospitality of speech, having rested in a good shelter, I shall gladly depart tomorrow, O lord of Mithilā.'"
+ },
+ "192": {
+  "anvaya_iast": "hetumanti arthavanti ca iti etāni vākyāni śrutvā tu saḥ rājā ataḥ paraṃ kiṃcit anyat na adhijagau.",
+  "tatparya_kn": "ಭೀಷ್ಮನು ಹೇಳಿದನು: ಹೇತುಯುಕ್ತವೂ ಅರ್ಥಪೂರ್ಣವೂ ಆದ ಸುಲಭೆಯ ಈ ಮಾತುಗಳನ್ನು ಕೇಳಿದ ಜನಕರಾಜನು ಅನಂತರ ಮತ್ತೇನನ್ನೂ ಉತ್ತರವಾಗಿ ಹೇಳಲಾರದೆ ಹೋದನು.",
+  "tatparya_en": "Bhīṣma said: Having heard these reasoned and meaningful words, the king found nothing further to say in reply."
+ }
+}
