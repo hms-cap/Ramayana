@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.42.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 12B (+5,697 VU verses across 139 adhyāyas; 69,141 total)**: Completed **Anuśāsana Parva** (Parva 13, all 274 adhyāyas, 11,173 verses; 16 of 18 parvas now complete — 71.7% of the Mahābhārata), with automatic Pune Critical Edition crosswalk resolution.
+
 ## 0.41.0 — 2026-12-05
 - **Mahābhārata Anvaya & Tātparya — Stage 12A (+5,476 VU verses across 135 adhyāyas; 63,444 total)**: Added **Anuśāsana Parva** (Parva 13) Adhyāyas 1–135 (5,476 verses — 65.8% of the Mahābhārata complete), with automatic Pune Critical Edition crosswalk resolution.
 
