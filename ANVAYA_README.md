@@ -91,6 +91,20 @@ Because the three corpora span **121,226 verses**, generation was structured as 
 3. **Mandatory validation gate**: Every worker ran the corresponding validator (`etl/validate_ram_at.py`, `etl/validate_gita_at.py`, or `etl/validate_mbh_at.py`) on its exact chapter range until it exited 0 with zero errors.
 4. **Staged publishing**: Completed parvas (or ~5,000-verse half-parva milestones for the largest parvas: Ādi, Vana, Droṇa, Śānti, Anuśāsana) were audited for missing/extra adhyāyas, tested with `unittest`, version-bumped in `site/static/version.js`, logged in `CHANGELOG.md` and `data/changes.json`, and pushed to `main` across stages `v0.27.0`–`v0.47.0`.
 
+#### Subagent Prompt Template
+
+Each worker subagent (invoked with the `flash` model tier in waves of up to 7 concurrent workers) received the following prompt, with `<K>`, `<Name>`, `<A>`, `<B>`, and `<N>` filled from the normalized source chunker:
+
+```text
+Generate Anvaya and Tātparya JSON files for Mahābhārata Parva <K> (<Name> Parva), Adhyāyas <A>–<B> (<N> verses) in /home/antigravity/hms-cap/Ramayana.
+Source: /home/antigravity/hms-cap/Ramayana/data/normalized/mbh/vu.jsonl (k == <K>, s in <A>..<B>; keyed by string v).
+Output: /home/antigravity/hms-cap/Ramayana/data/mbh/anvaya/vu/k<K>/s{s:03d}.json (indent=1, ensure_ascii=False).
+Schema: {"anvaya_iast": "lowercase IAST prose order ending with '.', '; ' between clauses, '(...)' sparingly, no Devanāgarī/Kannada", "tatparya_kn": "natural Kannada prose, no Devanāgarī", "tatparya_en": "clear English"}. Reflect `spk` context.
+Validate: `python3 etl/validate_mbh_at.py --k <K> --s <A> --s-end <B>` until OK. Report verse count.
+```
+
+Where a chunk spanned known missing adhyāyas in the Kumbakonam SARIT source (e.g. Vana `109–110`, Droṇa `15`, `137–138`), an inline note `(note Adhyāyas 109–110 are absent in vu.jsonl)` was included so the worker matched the exact set of present chapters. The same structure (pointing at `data/normalized/gita/vu.jsonl` + `data/gita/dhyana.json` and `etl/validate_gita_at.py`, or `data/normalized/{vu,ce}.jsonl` and `etl/validate_ram_at.py`) applies to Bhagavadgītā and Rāmāyaṇa chunks.
+
 ### 2.6 Automated Validation & Tests
 
 - **Per-work validators**:
