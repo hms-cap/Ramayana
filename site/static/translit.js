@@ -165,22 +165,47 @@
   function asciiQueryToLoose(q) {
     q = q.toLowerCase().replace(/[^a-z]/g, "");
     q = q.replace(/ee/g, "i").replace(/oo/g, "u").replace(/aa/g, "a").replace(/ou/g, "au").replace(/w/g, "v");
-    q = q.replace(/([bcdgjkptsr])h/g, "$1").replace(/h$/, "");
+    q = q.replace(/([bcdgjkptsr])h+/g, "$1").replace(/h(?=[kps])/g, "").replace(/h$/, "");
     q = q.replace(/ksh/g, "ks").replace(/x/g, "ks");
+    q = q.replace(/m(?=[kgcjtd])/g, "n").replace(/n(?=[pb])/g, "m");
     return collapse(q);
   }
   /* Any query (Kannada, Devanāgarī, IAST, plain English letters) -> loose key */
   function queryToLoose(q) {
     q = q.normalize("NFC").trim();
     if (/[ऀ-ॿಀ-೿]/.test(q)) return looseForIndex(brahmicToSlp1(q));
-    if (/[^\x00-\x7F]/.test(q)) return looseForIndex(iastToSlp1(q));
+    if (/[^\x00-\x7F]/.test(q)) {
+      if (!/[śṣŚṢ]/.test(q)) q = q.replace(/sh/gi, "ś");
+      return looseForIndex(iastToSlp1(q));
+    }
     return asciiQueryToLoose(q);
+  }
+  function queryVariants(q) {
+    var primary = queryToLoose(q);
+    var out = primary ? [primary] : [];
+    var qn = q.normalize("NFC").trim();
+    if (!qn || /[^\x00-\x7F]/.test(qn)) return out;
+    var low = qn.toLowerCase().replace(/[^a-z]/g, "");
+    var alts = [];
+    if (low.indexOf("ru") >= 0) alts.push(asciiQueryToLoose(low.replace(/ru/g, "ri")));
+    if (low.indexOf("ns") >= 0) {
+      alts.push(asciiQueryToLoose(low.replace(/ns/g, "ms")));
+      if (low.indexOf("ru") >= 0) alts.push(asciiQueryToLoose(low.replace(/ns/g, "ms").replace(/ru/g, "ri")));
+    }
+    if (low.indexOf("gn") >= 0) alts.push(asciiQueryToLoose(low.replace(/gn/g, "jn")));
+    if (low.indexOf("gy") >= 0) alts.push(asciiQueryToLoose(low.replace(/gy/g, "jn")));
+    if (low === "aum") alts.push("om");
+    alts.sort();
+    for (var i = 0; i < alts.length; i++) {
+      if (alts[i] && out.indexOf(alts[i]) < 0) out.push(alts[i]);
+    }
+    return out;
   }
 
   global.Translit = {
     iastToSlp1: iastToSlp1, slp1ToIast: slp1ToIast, slp1ToBrahmic: slp1ToBrahmic,
     brahmicToSlp1: brahmicToSlp1, joinForDisplay: joinForDisplay, paraSavarna: paraSavarna, anusvaraBeforeStops: anusvaraBeforeStops,
     render: render, renderProse: renderProse, digits: digits, looseKey: looseKey, looseForIndex: looseForIndex,
-    asciiQueryToLoose: asciiQueryToLoose, queryToLoose: queryToLoose
+    asciiQueryToLoose: asciiQueryToLoose, queryToLoose: queryToLoose, queryVariants: queryVariants
   };
 })(typeof window !== "undefined" ? window : globalThis);

@@ -1,5 +1,13 @@
 [
  [
+  "0.48.0",
+  "2026-12-06",
+  [
+   "Mahābhārata Anvaya alignment: realigned 164 shifted/boundary-split verses across 31 adhyāyas with per-line phonetic recall verification across all 96,415 verses.",
+   "Search upgrades: multi-word AND matching, direct verse reference jump (e.g. 2.47, 1.1.1), 5-tier relevance ranking, match highlighting, Show more pagination, Character cards, and phonetic fixes (krushna, rushi, gnana, duhkha, ahamkara, samsara)."
+  ]
+ ],
+ [
   "0.47.1",
   "2026-12-05",
   [

@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "etl"))
 import meter  # noqa: E402
 from translit import (anusvara_before_stops, ascii_query_to_loose, brahmic_to_slp1, iast_to_slp1, join_for_display,  # noqa: E402
-                      loose_for_index, render, render_prose, slp1_to_iast)
+                      loose_for_index, query_to_loose, query_variants, render, render_prose, slp1_to_iast)
 
 CE = ROOT / "data" / "normalized" / "ce.jsonl"
 
@@ -217,6 +217,42 @@ process.stdout.write(JSON.stringify(out));
             self.skipTest("node not installed")
         got = json.loads(res.stdout)
         self.assertEqual(got, py)
+
+    def test_search_query_parity(self):
+        queries = [
+            "ahamkara", "ahankara", "samkhya", "sankhya", "samsara", "sansara", "sanskruta",
+            "duhkha", "nihspriha", "tapahsvadhyaya", "manahshanti", "chhandas",
+            "bhīshma", "krushna", "rushi", "mrutyu", "hrudaya", "gnana", "gyana", "aum",
+            "ಕೃಷ್ಣ", "संसार", "ahaṃkāra", "jñāna",
+        ]
+        # Verify key phonetic equivalences directly in Python
+        self.assertEqual(query_to_loose("ahamkara"), loose_for_index(iast_to_slp1("ahaṃkāra")))
+        self.assertEqual(query_to_loose("samkhya"), loose_for_index(iast_to_slp1("sāṃkhya")))
+        self.assertEqual(query_to_loose("samsara"), loose_for_index(iast_to_slp1("saṃsāra")))
+        self.assertIn(loose_for_index(iast_to_slp1("saṃsāra")), query_variants("sansara"))
+        self.assertIn(loose_for_index(iast_to_slp1("saṃskṛta")), query_variants("sanskruta"))
+        self.assertEqual(query_to_loose("duhkha"), loose_for_index(iast_to_slp1("duḥkha")))
+        self.assertEqual(query_to_loose("nihspriha"), loose_for_index(iast_to_slp1("niḥspṛha")))
+        self.assertEqual(query_to_loose("chhandas"), loose_for_index(iast_to_slp1("chandas")))
+        self.assertEqual(query_to_loose("bhīshma"), loose_for_index(iast_to_slp1("bhīṣma")))
+        self.assertIn(loose_for_index(iast_to_slp1("kṛṣṇa")), query_variants("krushna"))
+        self.assertIn(loose_for_index(iast_to_slp1("ṛṣi")), query_variants("rushi"))
+        self.assertIn(loose_for_index(iast_to_slp1("jñāna")), query_variants("gnana"))
+        self.assertIn(loose_for_index(iast_to_slp1("jñāna")), query_variants("gyana"))
+        self.assertIn(loose_for_index(iast_to_slp1("oṃ")), query_variants("aum"))
+
+        py = [[query_to_loose(q), query_variants(q)] for q in queries]
+        js = r"""
+const fs=require('fs'); require(process.argv[1]); const T=globalThis.Translit;
+const qs=JSON.parse(fs.readFileSync(0,'utf8'));
+process.stdout.write(JSON.stringify(qs.map(q=>[T.queryToLoose(q),T.queryVariants(q)])));
+"""
+        try:
+            res = subprocess.run(["node", "-e", js, str(ROOT / "site" / "static" / "translit.js")],
+                                 input=json.dumps(queries), capture_output=True, text=True, check=True)
+        except FileNotFoundError:
+            self.skipTest("node not installed")
+        self.assertEqual(json.loads(res.stdout), py)
 
 
 if __name__ == "__main__":

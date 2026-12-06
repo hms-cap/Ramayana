@@ -13,13 +13,21 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from translit import iast_to_slp1, render_prose  # noqa: E402
+from translit import iast_to_slp1, loose_key, render_prose  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ANVAYA_DIR = ROOT / "data" / "mbh" / "anvaya"
 KN_RE = re.compile(r"[\u0C80-\u0CFF]")
 DEVA_RE = re.compile(r"[\u0900-\u097F]")
 BAD_IAST_RE = re.compile(r"[\u0900-\u097F\u0C80-\u0CFF]")
+
+
+def _line_recall(line_txt: str, anv_key: str) -> float:
+    lk = loose_key(iast_to_slp1(line_txt))
+    if len(lk) < 12:
+        return 1.0
+    grams = {lk[i:i + 4] for i in range(len(lk) - 3)}
+    return sum(1 for g in grams if g in anv_key) / len(grams) if grams else 1.0
 
 
 def load_adhyaya_verses(ed: str) -> dict[tuple[int, int], list[dict]]:
@@ -33,7 +41,7 @@ def load_adhyaya_verses(ed: str) -> dict[tuple[int, int], list[dict]]:
     return by
 
 
-def validate_adhyaya(ed: str, k: int, s: int, expected_recs: list[dict]) -> list[str]:
+def validate_adhyaya(ed: str, k: int, s: int, expected_recs: list[dict], *, check_align: bool = False) -> list[str]:
     errs: list[str] = []
     path = ANVAYA_DIR / ed / f"k{k}" / f"s{s:03d}.json"
     if not path.exists():
@@ -43,7 +51,8 @@ def validate_adhyaya(ed: str, k: int, s: int, expected_recs: list[dict]) -> list
     except Exception as ex:
         return [f"{path}: invalid JSON: {ex}"]
 
-    expected_vs = {str(r["v"]) for r in expected_recs}
+    by_v = {str(r["v"]): r for r in expected_recs}
+    expected_vs = set(by_v.keys())
     actual_vs = set(data.keys())
     missing = sorted(expected_vs - actual_vs, key=lambda x: int(x) if x.isdigit() else 999999)
     extra = sorted(actual_vs - expected_vs, key=lambda x: int(x) if x.isdigit() else 999999)
@@ -71,6 +80,15 @@ def validate_adhyaya(ed: str, k: int, s: int, expected_recs: list[dict]) -> list
                 _ = render_prose(slp, "deva")
             except Exception as ex:
                 errs.append(f"mbh {ed} {k}.{s}.{v}: translit failed: {ex}")
+            if check_align and v in by_v:
+                anv_key = loose_key(iast_to_slp1(re.sub(r"\([^)]*\)", "", anv)))
+                for idx, ln in enumerate(by_v[v]["lines"]):
+                    txt = " ".join(ln)
+                    if "*" in txt or "pustake" in txt or "pāṭhe" in txt or "ḷḷḷ" in txt:
+                        continue
+                    sc = _line_recall(txt, anv_key)
+                    if sc < 0.15:
+                        errs.append(f"mbh {ed} {k}.{s}.{v}: low line-{idx} alignment recall ({sc:.2f})")
         if kn and not KN_RE.search(kn):
             errs.append(f"mbh {ed} {k}.{s}.{v}: tatparya_kn has no Kannada characters")
         if kn and DEVA_RE.search(kn):
@@ -86,6 +104,7 @@ def main() -> None:
     ap.add_argument("--s", type=int)
     ap.add_argument("--s-end", type=int)
     ap.add_argument("--all", action="store_true")
+    ap.add_argument("--check-align", action="store_true", help="verify per-line phonetic 4-gram recall >= 0.15")
     args = ap.parse_args()
 
     by = load_adhyaya_verses(args.ed)
@@ -115,7 +134,7 @@ def main() -> None:
     for k, s in targets:
         recs = by[(k, s)]
         total_verses += len(recs)
-        total_errs.extend(validate_adhyaya(args.ed, k, s, recs))
+        total_errs.extend(validate_adhyaya(args.ed, k, s, recs, check_align=args.check_align))
 
     if total_errs:
         for e in total_errs[:30]:

@@ -244,6 +244,9 @@ main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 .results .t { margin-top: 0.15rem; }
 .results .t-knda, .results .t-deva { font-size: 1.2rem; }
 .results .t-iast { font-size: 1.05rem; }
+.results mark.s-hl { background: color-mix(in srgb, var(--accent) 16%, transparent); color: inherit; border-radius: 3px; padding: 0 0.14em; }
+.search-more { margin: 1rem 0 2rem; text-align: center; }
+.search-more[hidden] { display: none; }
 
 /* ---------- prose ---------- */
 .prose { max-width: 40rem; font: 400 1.28rem/1.6 var(--f-text); }

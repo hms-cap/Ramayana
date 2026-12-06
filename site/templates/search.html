@@ -16,11 +16,14 @@
         {% for k in eds[0].kandas %}<option value="{{ k.n }}">{{ k.en }}</option>{% endfor %}{% endif %}
       </select>
     </div>
-    <p class="hint">Spelling is matched loosely: long and short vowels, aspiration and word breaks are ignored, so <em>seetha</em> finds sītā and <em>krishna</em> finds kṛṣṇa.</p>
+    <p class="hint">Spelling is matched loosely: long/short vowels, aspiration and word breaks are ignored (<em>seetha</em> → sītā, <em>krushna</em> → kṛṣṇa, <em>gnana</em> → jñāna). Type multiple words to find verses containing all of them, or a verse reference like <em>{% if W.id == 'gita' %}2.47{% else %}1.1.1{% endif %}</em>.</p>
   </form>
+  <div id="ref-hit" class="st-hits" hidden></div>
+  <div id="ch-hits" class="st-hits" hidden></div>
   <div id="st-hits" class="st-hits" hidden></div>
   <p id="status" class="status" role="status" aria-live="polite"></p>
   <ol id="results" class="results"></ol>
+  <p id="more-wrap" class="search-more" hidden><button type="button" id="more-btn" class="act">Show more</button></p>
 </div>
 {% endblock %}
 {% block scripts %}<script src="{{ root }}static/search.js"></script>{% endblock %}

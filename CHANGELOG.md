@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.48.0 — 2026-12-06
+- **Mahābhārata Anvaya alignment repairs**: Realigned 164 shifted or boundary-split verses across 31 adhyāyas (`1.2`, `1.106`, `1.109`, `1.254`, `6.6`, `6.64`, `6.95`, `6.119`, plus 23 isolated boundary pairs across Parvas 1, 2, 6, 7, 8, 12, 13) strictly to their `vu.jsonl` lines, and added `--check-align` per-line phonetic recall verification to `etl/validate_mbh_at.py` (0 errors across all 96,415 verses).
+- **Search Tier 1 upgrades** (`etl/translit.py`, `site/static/translit.js`, `site/static/search.js`, `site/templates/search.html`, `site/static/style.css`):
+  - Multi-word AND search (matches verses containing all query words even when non-adjacent, while still matching sandhi-joined phrases).
+  - Direct verse/chapter reference jump (e.g., `2.47` on Gītā, `1.1.1` on Rāmāyaṇa/Mahābhārata).
+  - Phonetic normalizer fixes with Python↔JS parity (`test_search_query_parity`): anusvāra `m`/`n` symmetry (`ahamkara`, `samkhya`, `samsara`/`sansara`), medial visarga (`duhkha`, `nihspriha`, `tapahsvadhyaya`), `chh` (`chhandas`), mixed IAST+ASCII (`bhīshma`), and secondary Indian-English variants (`krushna`/`rushi` for `ṛ`, `gnana`/`gyana` for `jñ`, `aum` for `oṃ`).
+  - 5-tier relevance ranking (exact diacritic/script → primary word-start → variant word-start → primary substring → variant substring), word-level `<mark>` match highlighting, "Show more" pagination, active-script-only rendering, cached stotra keys, and Character cards from `names.json`.
+
 ## 0.47.1 — 2026-12-05
 - **Anvaya Grammar & Prose Polish**: Restored 12 Mahābhārata half-verses flagged by length-ratio audit, removed the stray SARIT bracket in MBH `12.7.34`, fixed grammar/punctuation slips (`Ram 3.64.35`, `BG 1.27` + 8 enjambed Gītā commas, `MBH 2.47.9`, `MBH 12.23.49`), added paired double-quote → curly quote (`“…”`) support to `render_prose()` / `Translit.renderProse()` with Python↔JS parity tests, and normalized classical *mo'nusvāraḥ* (`-m` vs `-ṃ`) and residual common external sandhis (`caiva`, `tathaiva`, `yadyapi`, `tathāpi`, `nāsti`, etc.) across 9,890 entries.
 

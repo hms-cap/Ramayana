@@ -283,10 +283,15 @@ def ascii_query_to_loose(q: str) -> str:
     q = re.sub(r"[^a-z]", "", q)
     q = q.replace("ee", "i").replace("oo", "u").replace("aa", "a")
     q = q.replace("ou", "au").replace("w", "v")
-    # drop aspiration / sh / ch digraph 'h' after a consonant
-    q = re.sub(r"([bcdgjkptsr])h", r"\1", q)
-    q = re.sub(r"h$", "", q)  # final visarga typed as h
+    # drop aspiration / sh / ch / chh digraph 'h' after a consonant
+    q = re.sub(r"([bcdgjkptsr])h+", r"\1", q)
+    # medial visarga (duhkha, nihspriha, tapahsvadhyaya) and final visarga
+    q = re.sub(r"h(?=[kps])", "", q)
+    q = re.sub(r"h$", "", q)
     q = q.replace("ksh", "ks").replace("x", "ks")
+    # anusvāra symmetry: ahamkara==ahankara, samkhya==sankhya; labial stays m
+    q = re.sub(r"m(?=[kgcjtd])", "n", q)
+    q = re.sub(r"n(?=[pb])", "m", q)
     q = re.sub(r"(.)\1", r"\1", q)  # collapse doubled letters
     return q
 
@@ -295,3 +300,45 @@ def loose_for_index(slp1: str) -> str:
     """Index key: loose key with doubled letters collapsed (so 'putra' and
     'puttra' style typing both match)."""
     return re.sub(r"(.)\1", r"\1", loose_key(slp1))
+
+
+def query_to_loose(q: str) -> str:
+    """Any query (Kannada, Devanāgarī, IAST, plain English letters) -> loose key."""
+    q = unicodedata.normalize("NFC", q).strip()
+    if re.search(r"[\u0900-\u097F\u0C80-\u0CFF]", q):
+        return loose_for_index(brahmic_to_slp1(q))
+    if re.search(r"[^\x00-\x7F]", q):
+        # Handle mixed casual IAST like 'bhīshma' where sh was typed instead of ś/ṣ
+        if not re.search(r"[śṣŚṢ]", q):
+            q = re.sub(r"sh", "ś", q, flags=re.I)
+        return loose_for_index(iast_to_slp1(q))
+    return ascii_query_to_loose(q)
+
+
+def query_variants(q: str) -> list[str]:
+    """Return [primary_loose_key, ...secondary_variants] for common Indian-English
+    spelling variants (Kannada/Marathi ru for ṛ, gn/gy for jñ, ns for ṃs, aum for oṃ)."""
+    primary = query_to_loose(q)
+    out = [primary] if primary else []
+    q_norm = unicodedata.normalize("NFC", q).strip()
+    if not q_norm or re.search(r"[^\x00-\x7F]", q_norm):
+        return out
+    low = re.sub(r"[^a-z]", "", q_norm.lower())
+    alts = set()
+    if "ru" in low:
+        alts.add(ascii_query_to_loose(low.replace("ru", "ri")))
+    if "ns" in low:
+        alts.add(ascii_query_to_loose(low.replace("ns", "ms")))
+        if "ru" in low:
+            alts.add(ascii_query_to_loose(low.replace("ns", "ms").replace("ru", "ri")))
+    if "gn" in low:
+        alts.add(ascii_query_to_loose(low.replace("gn", "jn")))
+    if "gy" in low:
+        alts.add(ascii_query_to_loose(low.replace("gy", "jn")))
+    if low == "aum":
+        alts.add("om")
+    for a in sorted(alts):
+        if a and a not in out:
+            out.append(a)
+    return out
+
