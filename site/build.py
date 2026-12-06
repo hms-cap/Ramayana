@@ -28,6 +28,7 @@ import characters as chars  # noqa: E402
 import mbh_art  # noqa: E402
 import gita_art  # noqa: E402
 import meter  # noqa: E402
+import search_index  # noqa: E402
 from translit import iast_to_slp1, render, slp1_to_brahmic, to_digits  # noqa: E402
 
 SCRIPTS = ("knda", "deva", "iast")
@@ -287,6 +288,7 @@ WORDS: dict[str, list] = {}          # Rāmāyaṇa: CE verse uid -> word units
 ANVAYA: dict[tuple[str, str, int, int], dict[int, dict]] = {}  # (work_id, ed, k, s) -> {v: {a, kn, en}}
 MBH_WORDS: dict[tuple, str] = {}     # Mahābhārata: (parva, adhyāya) -> words.json text (built while reading, to keep memory low)
 MBH_WORD_UIDS: set[str] = set()      # Pune verse uids that have words
+MBH_LEMMAS: dict[str, tuple[str, ...]] = {}  # Pune verse uid -> unique SLP1 lemmas (for search index)
 GLOSS: dict[str, str] = {}
 GLOSS_KN: dict[str, str] = {}
 LEMCNT: dict[str, dict[str, list]] = {"ram": {}, "mbh": {}}   # work -> lemma -> occurrences per kāṇḍa / parva (Characters mention counts)
@@ -377,6 +379,44 @@ def _anvaya_for_verse(W: dict, ed_id: str, k: int, s: int, v: dict) -> dict | No
     return None
 
 
+def _anvaya_data_for_search(W: dict, ed_id: str, k: int, s: int, v: dict) -> tuple[dict | None, tuple[int, int, int] | None]:
+    """Return (anvaya_entry_dict, ce_vu_ref) for indexing meaning and sandhi-split anvaya."""
+    wid = W["id"]
+    local = ANVAYA.get((wid, ed_id, k, s))
+    if local and v["v"] in local:
+        return local[v["v"]], None
+    if wid == "gita" and ed_id == "ce" and s == 0:
+        entry = ANVAYA.get(("gita", "vu", 1, 0), {}).get(v["v"])
+        if entry:
+            return entry, (1, 0, v["v"])
+    if ed_id == "ce":
+        cw = v.get("crosswalk")
+        if cw and cw.get("links") and cw["status"] in ("match", "variant", "partial", "regrouped"):
+            oe, tk, ts, tv = uid_ref(cw_target_uid(cw))
+            if oe == "vu":
+                entry = ANVAYA.get((wid, "vu", tk, ts), {}).get(tv)
+                if entry:
+                    return entry, (tk, ts, tv)
+    return None, None
+
+
+def _lemmas_for_search(W: dict, ed_id: str, v: dict) -> tuple[str, ...]:
+    """Return unique SLP1 DCS lemmas for a verse (direct on CE, via crosswalk on VU)."""
+    wid = W["id"]
+    uid = v["uid"]
+    if ed_id == "vu":
+        cw = v.get("crosswalk")
+        if not (cw and cw.get("links") and cw["status"] in ("match", "variant", "partial", "regrouped")):
+            return ()
+        uid = cw_target_uid(cw)
+    if wid == "ram":
+        units = WORDS.get(uid)
+        return tuple({l for u in units for l in u["l"]}) if units else ()
+    if wid == "mbh":
+        return MBH_LEMMAS.get(uid, ())
+    return ()
+
+
 def load_words() -> None:
     """Word-by-word analysis (DCS) and lemma glosses, keyed by Critical Edition verse uid."""
     import gzip
@@ -407,9 +447,11 @@ def load_words() -> None:
                 seen.add(key)
             verses[int(v)] = r["units"]
             MBH_WORD_UIDS.add(r["uid"])
+            v_lems = tuple({l for u in r["units"] for l in u["l"]})
+            if v_lems:
+                MBH_LEMMAS[r["uid"]] = v_lems
             _count_lemmas("mbh", int(k), r["units"])
-            for u in r["units"]:
-                lemmas.update(u["l"])
+            lemmas.update(v_lems)
         if cur is not None:
             MBH_WORDS[cur] = _words_json(verses, lemmas)
 
@@ -563,14 +605,15 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
         if ed["id"] == "ce":
             ce_titles = titles
 
-        index_rows = []
+        sidx = search_index.SearchIndexBuilder(W["id"], ed["id"])
         for i, (k, s) in enumerate(sarga_keys):
             prev_key = sarga_keys[i - 1] if i > 0 else None
             next_key = sarga_keys[i + 1] if i + 1 < len(sarga_keys) else None
             page = wdir / ed["id"] / str(k) / str(s) / "index.html"
             page.parent.mkdir(parents=True, exist_ok=True)
             if W["lean"]:
-                verses = [lean_verse(r, ed, W) for r in by_sarga[(k, s)]]
+                raw_recs = by_sarga[(k, s)]
+                verses = [lean_verse(r, ed, W) for r in raw_recs]
                 # verse numbers our copy lacks (empty in the source): a note where the numbering jumps
                 last_v = None
                 for v in verses:
@@ -602,10 +645,14 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
                         json.dumps({"verses": anvaya_local}, ensure_ascii=False, separators=(",", ":")),
                         encoding="utf-8",
                     )
-                for v in verses:
-                    index_rows.append([k, s, v["v"], v["slp1"]])
+                for r, v in zip(raw_recs, verses):
+                    spk = r["spk"][-1]["t"] if r.get("spk") else ""
+                    anv_e, ce_vu = _anvaya_data_for_search(W, ed["id"], k, s, v)
+                    sidx.add_verse(k, s, v["v"], v["slp1"], v.get("meter") or "", spk,
+                                   anv_e, ce_vu, _lemmas_for_search(W, ed["id"], v))
                 continue
-            verses = [render_verse(r, ed, W) for r in by_sarga[(k, s)]]
+            raw_recs = by_sarga[(k, s)]
+            verses = [render_verse(r, ed, W) for r in raw_recs]
             words = {}
             if ed["id"] == "ce":
                 for v in verses:
@@ -641,8 +688,11 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
                     json.dumps({"verses": anvaya_local}, ensure_ascii=False, separators=(",", ":")),
                     encoding="utf-8",
                 )
-            for v in verses:
-                index_rows.append([k, s, v["v"], v["slp1"]])
+            for r, v in zip(raw_recs, verses):
+                spk = r.get("speaker") or ""
+                anv_e, ce_vu = _anvaya_data_for_search(W, ed["id"], k, s, v)
+                sidx.add_verse(k, s, v["v"], v["slp1"], v.get("meter") or "", spk,
+                               anv_e, ce_vu, _lemmas_for_search(W, ed["id"], v))
 
         for k in range(1, nu + 1):
             ks = [s for (kk, s) in sarga_keys if kk == k]
@@ -662,8 +712,7 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
             page.write_text(env.get_template("kanda.html").render(**ctx(
                 2, ed=summary, kanda=kandas[k - 1], items=items, page="kanda")), encoding="utf-8")
 
-        (wdir / "data" / f'search-{ed["id"]}.json').write_text(
-            json.dumps(index_rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        sidx.write(wdir / "data")
 
     if G:
         fallback = build_daily_gita(wdir, W, editions)
@@ -1419,7 +1468,7 @@ def write_pwa(out: Path, done: list) -> None:
                 label = f'{e["short"]}: {kn["en"]}' if not pre else f'{W["short_en"]}, {e["short"]}: {kn["en"]}'
                 packs.append({"id": f'{pre.strip("/")}{"-" if pre else ""}{e["id"]}-{k}', "label": label, "urls": urls, "bytes": size(urls),
                               "w": W["id"], "e": e["id"], "k": k, "u": [kn["kn"], kn["deva"], kn["iast"]]})
-        core = [f"{pre}data/search-{e['id']}.json" for e in d["eds"]] + ([f"data/daily/{f.name}" for f in sorted((out / "data" / "daily").glob("c*.json"))] if not pre else [])
+        core = [u for e in d["eds"] for u in (f"{pre}data/search-{e['id']}.json", f"{pre}data/search-{e['id']}-meta.json")] + ([f"data/daily/{f.name}" for f in sorted((out / "data" / "daily").glob("c*.json"))] if not pre else [])
         packs.append({"id": f'{pre.strip("/") or "ram"}-core', "label": ("Search index and verse-of-the-day cards" if not pre else f'{W["short_en"]}: search index'),
                       "urls": core, "bytes": size(core), "w": W["id"], "e": "", "k": 0})
     (out / "data" / "offline.json").write_text(json.dumps({"version": json.loads((ROOT / "data" / "changes.json").read_text())[0][0], "packs": packs},

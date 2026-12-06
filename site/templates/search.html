@@ -4,21 +4,42 @@
 <div class="search">
   <h1>Search the text</h1>
   <form class="search-form" role="search" onsubmit="return false">
-    <label for="q">Type a word or phrase in Kannada, Devanāgarī, IAST or plain English letters</label>
+    <label for="q">Type Sanskrit (Kannada, Devanāgarī, IAST, English letters), a meaning in English or Kannada, or a verse number</label>
     <div class="search-row">
-      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="{% if W.id == 'gita' %}ಕರ್ಮಣ್ಯೇವ, कर्मण्येव, karmaṇy eva, karmanyeva{% else %}ಮಾರೀಚ, मारीच, mārīca, maricha{% endif %}">
-      <select id="ed" aria-label="Edition">
-        {% for e in eds %}<option value="{{ e.id }}" data-ed="{{ e.id }}">{{ e.short }}</option>{% endfor %}
-      </select>
-      <select id="kf" aria-label="{{ W.Unit }}">
-        <option value="">All {{ W.units_pl }}</option>
-        {% if W.single %}{% for c in gita_chs %}<option value="{{ c.n }}">{{ c.n }}. {{ c.en }}</option>{% endfor %}{% else %}
-        {% for k in eds[0].kandas %}<option value="{{ k.n }}">{{ k.en }}</option>{% endfor %}{% endif %}
-      </select>
+      <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="{% if W.id == 'gita' %}ಕರ್ಮಣ್ಯೇವ, karmaṇy eva, detachment, 2.47{% elif W.id == 'mbh' %}ಧರ್ಮಕ್ಷೇತ್ರೇ, dharmakṣetre, dice, 6.25.1{% else %}ಮಾರೀಚ, mārīca, golden deer, 1.1.1{% endif %}">
     </div>
-    <p class="hint">Spelling is matched loosely: long/short vowels, aspiration and word breaks are ignored (<em>seetha</em> → sītā, <em>krushna</em> → kṛṣṇa, <em>gnana</em> → jñāna). Type multiple words to find verses containing all of them, or a verse reference like <em>{% if W.id == 'gita' %}2.47{% else %}1.1.1{% endif %}</em>.</p>
+    <div class="search-controls">
+      <div class="seg search-mode" id="mode-seg" role="group" aria-label="Search mode">
+        <button type="button" data-mode="sanskrit" aria-pressed="true">Sanskrit</button>
+        <button type="button" data-mode="meaning" aria-pressed="false">Meaning (EN / ಕ)</button>
+      </div>
+      <div class="search-filters">
+        <select id="wf" aria-label="Work">
+          <option value="{{ W.id }}">{{ W.short_en }}</option>
+          <option value="all">All works</option>
+        </select>
+        <select id="ed" aria-label="Edition">
+          {% for e in eds %}<option value="{{ e.id }}" data-ed="{{ e.id }}">{{ e.short }}</option>{% endfor %}
+        </select>
+        <select id="kf" aria-label="{{ W.Unit }}">
+          <option value="">All {{ W.units_pl }}</option>
+          {% if W.single %}{% for c in gita_chs %}<option value="{{ c.n }}">{{ c.n }}. {{ c.en }}</option>{% endfor %}{% else %}
+          {% for k in eds[0].kandas %}<option value="{{ k.n }}">{{ k.en }}</option>{% endfor %}{% endif %}
+        </select>
+        <select id="mf" aria-label="Metre" hidden>
+          <option value="">All metres</option>
+        </select>
+        <select id="spf" aria-label="Speaker" hidden>
+          <option value="">All speakers</option>
+        </select>
+        <button type="button" id="f-reset" class="s-reset" hidden>Reset</button>
+      </div>
+    </div>
+    <p class="hint" id="s-hint">Sanskrit mode matches verse text (ignoring vowel length, aspiration and word breaks) plus sandhi-split Anvaya and grammatical roots. Switch to <b>Meaning</b> to search English and Kannada translations.</p>
   </form>
+  <div id="s-tips" class="s-tips" hidden></div>
   <div id="ref-hit" class="st-hits" hidden></div>
+  <div id="alt-hit" class="s-alt" hidden></div>
   <div id="ch-hits" class="st-hits" hidden></div>
   <div id="st-hits" class="st-hits" hidden></div>
   <p id="status" class="status" role="status" aria-live="polite"></p>
@@ -26,4 +47,4 @@
   <p id="more-wrap" class="search-more" hidden><button type="button" id="more-btn" class="act">Show more</button></p>
 </div>
 {% endblock %}
-{% block scripts %}<script src="{{ root }}static/search.js"></script>{% endblock %}
+{% block scripts %}<script src="{{ root }}static/search-util.js"></script><script src="{{ root }}static/search.js"></script>{% endblock %}

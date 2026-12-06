@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.49.0 — 2026-12-06
+- **Search Tiers 2 & 3 upgrades** (`etl/search_index.py`, `site/build.py`, `site/static/search-util.js`, `site/static/search-worker.js`, `site/static/search.js`, `site/templates/search.html`, `site/static/style.css`):
+  - **English & Kannada Meaning search** (`Meaning (EN / ಕ)` mode): Prefix-sharded delta-encoded inverted indices across all 121k+ translated verses (Traditional and Critical editions) with IAST-aware English stemming (`krishna`/`kṛṣṇa`, `bhishma`/`bhīṣma`, `teachings`/`teach`), Kannada vibhakti/vocative stemming (`ಧರ್ಮವನ್ನು`, `ಅರ್ಜುನನೇ`, `ರಥದಲ್ಲಿ`), on-demand inline Tātparya snippets with `<mark>` match highlighting, and a smart cross-mode suggestion banner when a Sanskrit query returns 0 hits.
+  - **Sandhi-split Anvaya & DCS grammatical root search**: Sanskrit mode automatically queries sharded Anvaya + DCS lemma indices (`sa` shards) to surface verses where a word was fused by sandhi or inflected from a verbal root (`gam` → `jagāma`/`gacchati`), displaying an `Anvaya / root` badge and highlighted inline Anvaya line.
+  - **Cross-work "All works" search**: Search Rāmāyaṇa, Mahābhārata, and Bhagavadgītā together with round-robin result interleaving, work badges, per-work match counts, and cross-epic Character cards.
+  - **Speaker & Metre facet filters**: Compact per-verse metre & propagated speaker tables in `search-*-meta.json` with Sanskrit sandhi-aware speaker normalization (`Draupadī`, `Brahmā`, `Umā`, `Sauti`, `Śrībhagavān`, etc.) and one-click filter reset.
+  - **Off-main-thread Web Worker & UX polish**: Index loading, normalization, scanning, and shard intersection run in `search-worker.js` so 96k-verse Mahābhārata queries never block the UI, plus recent searches and quick-try example chips.
+  - Added `tests/test_search.py` (Python↔JS parity for FNV-1a hashing, stemming, sharding, delta coding, and speaker normalization) and Playwright E2E suite `tests/e2e/search2.py`.
+
 ## 0.48.0 — 2026-12-06
 - **Mahābhārata Anvaya alignment repairs**: Realigned 164 shifted or boundary-split verses across 31 adhyāyas (`1.2`, `1.106`, `1.109`, `1.254`, `6.6`, `6.64`, `6.95`, `6.119`, plus 23 isolated boundary pairs across Parvas 1, 2, 6, 7, 8, 12, 13) strictly to their `vu.jsonl` lines, and added `--check-align` per-line phonetic recall verification to `etl/validate_mbh_at.py` (0 errors across all 96,415 verses).
 - **Search Tier 1 upgrades** (`etl/translit.py`, `site/static/translit.js`, `site/static/search.js`, `site/templates/search.html`, `site/static/style.css`):

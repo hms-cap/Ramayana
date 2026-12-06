@@ -1,5 +1,14 @@
 [
  [
+  "0.49.0",
+  "2026-12-06",
+  [
+   "Meaning search (English & Kannada): search translations (tātparya) across all 121k+ verses via fast sharded inverted indices, with inline highlighted snippets and cross-mode suggestions.",
+   "Sandhi-split Anvaya & DCS root search: Sanskrit search now also surfaces sandhi-fused words and grammatical root matches with an inline highlighted Anvaya line.",
+   "All-works search, Speaker & Metre filters, and Web Worker engine: search across Rāmāyaṇa, Mahābhārata, and Gītā together, filter by speaker or metre, and run 96k-verse queries off the main thread."
+  ]
+ ],
+ [
   "0.48.0",
   "2026-12-06",
   [
