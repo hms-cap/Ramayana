@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1B2358</color>
+    <color name="colorPrimaryDark">#141210</color>
+    <color name="navigationColor">#F7F2E7</color>
+    <color name="navigationColorDark">#141210</color>
+    <color name="navigationDividerColor">#E5DAC4</color>
+    <color name="navigationDividerColorDark">#2B2622</color>
+    <color name="backgroundColor">#F7F2E7</color>
+    <color name="ic_launcher_background">#26214D</color>
+</resources>

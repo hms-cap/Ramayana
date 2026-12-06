@@ -1,0 +1,109 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Keep Android versionName and versionCode automatically in sync with site/static/version.js.
+def versionJs = file("${rootDir}/../site/static/version.js")
+def parsedVersion = "0.50.0"
+if (versionJs.exists()) {
+    def m = (versionJs.text =~ /version:\s*'(\d+\.\d+\.\d+)'/)
+    if (m.find()) {
+        parsedVersion = m.group(1)
+    }
+}
+def vParts = parsedVersion.tokenize('.').collect { it.toInteger() }
+def computedVersionCode = (vParts[0] * 10000) + (vParts[1] * 100) + vParts[2]
+
+// Signing credentials come from environment variables (CI) or android/keystore.properties (local, gitignored).
+def ksProps = new Properties()
+def ksPropsFile = file("${rootDir}/keystore.properties")
+if (ksPropsFile.exists()) {
+    ksPropsFile.withInputStream { ksProps.load(it) }
+}
+def ksPath = System.getenv("TWA_KEYSTORE_PATH") ?: ksProps.getProperty("storeFile")
+def ksPassword = System.getenv("TWA_KEYSTORE_PASSWORD") ?: ksProps.getProperty("storePassword")
+def ksAlias = System.getenv("TWA_KEY_ALIAS") ?: ksProps.getProperty("keyAlias")
+def ksKeyPassword = System.getenv("TWA_KEY_PASSWORD") ?: ksProps.getProperty("keyPassword")
+def hasReleaseSigning = ksPath && ksPassword && ksAlias && ksKeyPassword && file(ksPath).exists()
+
+def twaManifest = [
+    applicationId  : 'io.github.hmscap.itihasa',
+    hostName       : 'ramayana-blond.vercel.app',
+    launchUrl      : 'https://ramayana-blond.vercel.app/',
+    name           : 'ಇತಿಹಾಸ — Itihāsa',
+    launcherName   : 'Itihāsa',
+    webManifestUrl : 'https://ramayana-blond.vercel.app/manifest.webmanifest',
+    fallbackType   : 'customtabs',
+]
+
+android {
+    namespace twaManifest.applicationId
+    compileSdk 36
+
+    defaultConfig {
+        applicationId twaManifest.applicationId
+        minSdk 24
+        targetSdk 35
+        versionCode computedVersionCode
+        versionName parsedVersion
+
+        resValue "string", "appName", twaManifest.name
+        resValue "string", "launcherName", twaManifest.launcherName
+        resValue "string", "hostName", twaManifest.hostName
+        resValue "string", "launchUrl", twaManifest.launchUrl
+        resValue "string", "webManifestUrl", twaManifest.webManifestUrl
+        resValue "string", "providerAuthority", "${twaManifest.applicationId}.fileprovider"
+        resValue "string", "fallbackType", twaManifest.fallbackType
+        resValue "string", "assetStatements", """
+            [{
+                "relation": ["delegate_permission/common.handle_all_urls"],
+                "target": {
+                    "namespace": "web",
+                    "site": "https://${twaManifest.hostName}"
+                }
+            }]
+        """.stripIndent().trim()
+    }
+
+    signingConfigs {
+        if (hasReleaseSigning) {
+            release {
+                storeFile file(ksPath)
+                storePassword ksPassword
+                keyAlias ksAlias
+                keyPassword ksKeyPassword
+                enableV1Signing true
+                enableV2Signing true
+                enableV3Signing true
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (hasReleaseSigning) {
+                signingConfig signingConfigs.release
+            }
+        }
+        debug {
+            resValue "string", "launcherName", "Itihāsa"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+}

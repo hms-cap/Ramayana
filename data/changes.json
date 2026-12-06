@@ -1,5 +1,12 @@
 [
  [
+  "0.50.0",
+  "2026-12-06",
+  [
+   "Android Trusted Web Activity (TWA): added an Android app wrapper (io.github.hmscap.itihasa) with adaptive icons, branded splash screen, App Links, 4 home-screen shortcuts (Gītā, Stotras, Search, Saved), Digital Asset Links (/.well-known/assetlinks.json), Privacy Policy (/privacy/), and CI APK/AAB builds — leaving the web PWA completely intact."
+  ]
+ ],
+ [
   "0.49.1",
   "2026-12-06",
   [

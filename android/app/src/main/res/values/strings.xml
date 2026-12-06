@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_gita_short">Gītā</string>
+    <string name="shortcut_gita_long">Bhagavadgītā</string>
+    <string name="shortcut_stotras_short">Stotras</string>
+    <string name="shortcut_stotras_long">Stotras &amp; Hymns</string>
+    <string name="shortcut_search_short">Search</string>
+    <string name="shortcut_search_long">Search Verses</string>
+    <string name="shortcut_saved_short">Saved</string>
+    <string name="shortcut_saved_long">Saved Bookmarks</string>
+</resources>

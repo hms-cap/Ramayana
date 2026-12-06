@@ -1,0 +1,91 @@
+name: Android TWA build
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_type:
+        description: "Build signed release APK + Play AAB (requires signing secrets) or unsigned/debug test APK"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - release
+          - debug
+  push:
+    tags:
+      - "android-v*"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Check signing secrets
+        id: sign
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ] && [ -n "$KEYSTORE_PASS" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASS" ]; then
+            echo "has_secrets=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_secrets=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Decode release keystore
+        if: ${{ steps.sign.outputs.has_secrets == 'true' && inputs.build_type != 'debug' }}
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+        run: |
+          echo "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/itihasa-release.keystore"
+
+      - name: Build signed Release APK & Play Internal Testing AAB
+        if: ${{ steps.sign.outputs.has_secrets == 'true' && inputs.build_type != 'debug' }}
+        working-directory: android
+        env:
+          TWA_KEYSTORE_PATH: ${{ runner.temp }}/itihasa-release.keystore
+          TWA_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          TWA_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          TWA_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          chmod +x ./gradlew
+          ./gradlew assembleRelease bundleRelease --no-daemon
+
+      - name: Build Debug test APK (no signing secrets configured)
+        if: ${{ steps.sign.outputs.has_secrets != 'true' || inputs.build_type == 'debug' }}
+        working-directory: android
+        run: |
+          if [ "${{ inputs.build_type }}" = "release" ]; then
+            echo "::error::Release build requested, but ANDROID_KEYSTORE_* secrets are not set."
+            exit 1
+          fi
+          chmod +x ./gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Upload Release APK & AAB
+        if: ${{ steps.sign.outputs.has_secrets == 'true' && inputs.build_type != 'debug' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: itihasa-android-release
+          path: |
+            android/app/build/outputs/apk/release/*.apk
+            android/app/build/outputs/bundle/release/*.aab
+
+      - name: Upload Debug test APK
+        if: ${{ steps.sign.outputs.has_secrets != 'true' || inputs.build_type == 'debug' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: itihasa-android-debug
+          path: android/app/build/outputs/apk/debug/*.apk

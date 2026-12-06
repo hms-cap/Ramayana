@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="gita"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_gita"
+        android:shortcutShortLabel="@string/shortcut_gita_short"
+        android:shortcutLongLabel="@string/shortcut_gita_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.hmscap.itihasa"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://ramayana-blond.vercel.app/gita/" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="stotras"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_stotras"
+        android:shortcutShortLabel="@string/shortcut_stotras_short"
+        android:shortcutLongLabel="@string/shortcut_stotras_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.hmscap.itihasa"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://ramayana-blond.vercel.app/appendix/stotras/" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="search"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_search"
+        android:shortcutShortLabel="@string/shortcut_search_short"
+        android:shortcutLongLabel="@string/shortcut_search_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.hmscap.itihasa"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://ramayana-blond.vercel.app/search/" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="saved"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_saved"
+        android:shortcutShortLabel="@string/shortcut_saved_short"
+        android:shortcutLongLabel="@string/shortcut_saved_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="io.github.hmscap.itihasa"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://ramayana-blond.vercel.app/my/" />
+        <categories android:name="android.intent.category.LAUNCHER" />
+    </shortcut>
+</shortcuts>

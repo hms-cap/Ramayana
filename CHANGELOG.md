@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.50.0 — 2026-12-06
+- **Android Trusted Web Activity (TWA) for test audience** (`android/`, `site/.well-known/assetlinks.json`, `site/templates/privacy.html`, `site/manifest.webmanifest`, `site/build.py`, `vercel.json`, `.github/workflows/android-twa.yml`, `tests/test_twa.py`):
+  - Added a standalone Gradle Android TWA project (`io.github.hmscap.itihasa`, `compileSdk` 36, `targetSdk` 35, `minSdk` 24, `androidbrowserhelper:2.8.0`) wrapping the live Vercel PWA (`https://ramayana-blond.vercel.app/`) with zero duplicate UI code and automatic `versionName`/`versionCode` sync from `site/static/version.js`.
+  - Added adaptive & legacy launcher icons and branded splash drawables generated from `site/static/icons/icon-512.png`, deep-link App Links (`autoVerify="true"`), and 4 native Android home-screen long-press shortcuts (Bhagavadgītā, Stotras, Search, Saved).
+  - Added Digital Asset Links (`site/.well-known/assetlinks.json` → `dist/.well-known/assetlinks.json` with explicit `application/json` Vercel header), a `/privacy/` page (`site/templates/privacy.html`) required for Google Play Internal/Closed testing, and `android/scripts/setup-signing.sh` for one-command keystore + SHA-256 fingerprint setup.
+  - Added `.github/workflows/android-twa.yml` to build downloadable `.apk` (direct test-audience install) and `.aab` (Google Play Internal Testing) artifacts, while keeping the existing web app and PWA 100% intact.
+
 ## 0.49.1 — 2026-12-06
 - **Precision Sanskrit search & word-boundary highlighting** (`etl/translit.py`, `etl/search_index.py`, `site/static/translit.js`, `site/static/search-worker.js`, `site/static/search.js`, `site/templates/search.html`, `site/static/style.css`):
   - Eliminated false cross-word gluing for single-word queries (`sita` no longer matches `dadāsi tasmād` or `rākṣasī tarjanam`; spaceless phrase matching is reserved for multi-word queries and long sandhi strings ≥ 8 letters).

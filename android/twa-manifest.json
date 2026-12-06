@@ -1,0 +1,50 @@
+{
+  "packageId": "io.github.hmscap.itihasa",
+  "host": "ramayana-blond.vercel.app",
+  "name": "ಇತಿಹಾಸ — Itihāsa",
+  "launcherName": "Itihāsa",
+  "display": "standalone",
+  "themeColor": "#1B2358",
+  "themeColorDark": "#141210",
+  "navigationColor": "#F7F2E7",
+  "navigationColorDark": "#141210",
+  "navigationDividerColor": "#E5DAC4",
+  "navigationDividerColorDark": "#2B2622",
+  "backgroundColor": "#F7F2E7",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://ramayana-blond.vercel.app/static/icons/icon-512.png",
+  "maskableIconUrl": "https://ramayana-blond.vercel.app/static/icons/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./itihasa-release.keystore",
+    "alias": "itihasa"
+  },
+  "appVersionName": "0.50.0",
+  "appVersionCode": 5000,
+  "shortcuts": [
+    {
+      "name": "Bhagavadgītā",
+      "shortName": "Gītā",
+      "url": "https://ramayana-blond.vercel.app/gita/"
+    },
+    {
+      "name": "Stotras & Hymns",
+      "shortName": "Stotras",
+      "url": "https://ramayana-blond.vercel.app/appendix/stotras/"
+    },
+    {
+      "name": "Search Verses",
+      "shortName": "Search",
+      "url": "https://ramayana-blond.vercel.app/search/"
+    },
+    {
+      "name": "Saved Bookmarks",
+      "shortName": "Saved",
+      "url": "https://ramayana-blond.vercel.app/my/"
+    }
+  ],
+  "fallbackType": "customtabs",
+  "orientation": "default",
+  "webManifestUrl": "https://ramayana-blond.vercel.app/manifest.webmanifest"
+}

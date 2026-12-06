@@ -764,7 +764,7 @@ def build(out: Path, only: str | None = None) -> None:
     shared = dict(**ram["base"], gita_errata=len(_err), gita_errata_verses=len({e["uid"] for e in _err}), mbh_cw=json.loads(mbh_rep.read_text()) if mbh_rep.exists() else None, wroot="../", root="../", changes=changes, sources=sources, eds=ram["eds"], ed=ram["eds"][0],
                   works=[(d["W"], d["eds"]) for d in done],
                   crosswalk=json.loads(cw_report.read_text()) if cw_report.exists() and len(ram["eds"]) > 1 else None)
-    for name in ("about", "my"):
+    for name in ("about", "my", "privacy"):
         p = out / name / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(env.get_template(f"{name}.html").render(page=name, **shared), encoding="utf-8")
@@ -1434,8 +1434,8 @@ def build_characters(out: Path, env: Environment, base: dict) -> None:
 
 
 def write_pwa(out: Path, done: list) -> None:
-    """Service worker (with its shell list), manifest, and the offline download packs."""
-    shell = ["", "about/", "my/", "appendix/", "appendix/chandas/", "appendix/stotras/", "appendix/gitas/", "appendix/upakhyanas/", "data/stotras.json", "data/nav.json"] + CHAR_SHELL
+    """Service worker (with its shell list), manifest, Digital Asset Links, and the offline download packs."""
+    shell = ["", "about/", "my/", "privacy/", "appendix/", "appendix/chandas/", "appendix/stotras/", "appendix/gitas/", "appendix/upakhyanas/", "data/stotras.json", "data/nav.json"] + CHAR_SHELL
     for d in done:
         pre = d["W"]["prefix"]
         nu = len(d["W"]["units"])
@@ -1449,6 +1449,9 @@ def write_pwa(out: Path, done: list) -> None:
     sw = (ROOT / "site" / "sw.js").read_text(encoding="utf-8").replace("/*SHELL_FILES*/[]", json.dumps(shell))
     (out / "sw.js").write_text(sw, encoding="utf-8")
     shutil.copy(ROOT / "site" / "manifest.webmanifest", out / "manifest.webmanifest")
+    wk = ROOT / "site" / ".well-known"
+    if wk.exists():
+        shutil.copytree(wk, out / ".well-known", dirs_exist_ok=True)
     packs = []
 
     def size(paths):
