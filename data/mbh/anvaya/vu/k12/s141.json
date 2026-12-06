@@ -1,0 +1,522 @@
+{
+ "1": {
+  "anvaya_iast": "paramake dharme hīne sarvalokavilaṅghite (sati), adharme dharmatāṃ nīte dharme ca adharmatāṃ gate (sati).",
+  "tatparya_kn": "ಯುಧಿಷ್ಠಿರನು ಹೇಳಿದನು: ಪರಮ ಧರ್ಮವು ಕ್ಷೀಣಿಸಿ ಎಲ್ಲಾ ಲೋಕಗಳಿಂದಲೂ ಉಲ್ಲಂಘಿಸಲ್ಪಟ್ಟಾಗ, ಅಧರ್ಮವು ಧರ್ಮದ ಸ್ಥಾನವನ್ನು ಪಡೆದು ಧರ್ಮವೇ ಅಧರ್ಮವೆಂದು ಪರಿಗಣಿಸಲ್ಪಟ್ಟಾಗ,",
+  "tatparya_en": "Yudhiṣṭhira said: When the supreme Dharma has declined and been transgressed by the entire world, when unrighteousness is treated as righteousness and righteousness has fallen into the state of unrighteousness,"
+ },
+ "2": {
+  "anvaya_iast": "viśāṃpate, maryādāsu prabhinnāsu lokaśucaye kṣubhite (sati), rājabhiḥ vā api coraiḥ loke pīḍite (sati).",
+  "tatparya_kn": "ಪ್ರಜಾಪಾಲಕನೇ! ಮರ್ಯಾದೆಗಳು ಮುರಿದುಹೋಗಿ ಜನಸಮೂಹವು ಕ್ಷೋಭೆಗೊಂಡಾಗ, ರಾಜರಿಂದಲೂ ಕಳ್ಳರಿಂದಲೂ ಲೋಕವು ಪೀಡಿತವಾದಾಗ,",
+  "tatparya_en": "O lord of the people, when all moral boundaries have broken down and the populace is thrown into turmoil, and when the world is oppressed by kings as well as thieves,"
+ },
+ "3": {
+  "anvaya_iast": "bhārata, sarvāśrameṣu mūḍheṣu karmasu upahateṣu ca (satsu), kāmāt lobhāt ca mohāt ca bhayaṃ paśyatsu (satsu).",
+  "tatparya_kn": "ಭರತವಂಶಜನೇ! ಎಲ್ಲಾ ಆಶ್ರಮದವರೂ ಮೂಢರಾಗಿ ವೈದಿಕ-ಲೌಕಿಕ ಕರ್ಮಗಳು ನಷ್ಟವಾದಾಗ ಮತ್ತು ಕಾಮ, ಲೋಭ ಹಾಗೂ ಮೋಹಗಳಿಂದ ಜನರು ಭಯಗ್ರಸ್ತರಾಗಿರುವುದನ್ನು ಕಾಣುತ್ತಿರುವಾಗ,",
+  "tatparya_en": "O Bhārata, when all the orders of life have grown bewildered, sacred duties have been ruined, and people look on in fear because of desire, greed, and delusion,"
+ },
+ "4": {
+  "anvaya_iast": "bhārata, sarveṣu aviśvasteṣu nityaṃ bhīteṣu nityaṃ ca hanyamāneṣu parasparaṃ vañcayatsu (satsu).",
+  "tatparya_kn": "ಭರತಶ್ರೇಷ್ಠನೇ! ಎಲ್ಲರೂ ಅಪನಂಬಿಕೆಯಿಂದಲೂ ನಿತ್ಯ ಭಯದಿಂದಲೂ ಕೂಡಿದ್ದು, ನಿರಂತರವಾಗಿ ಹತರಾಗುತ್ತಾ ಪರಸ್ಪರರನ್ನು ವಂಚಿಸುತ್ತಿರುವಾಗ,",
+  "tatparya_en": "O Bhārata, when everyone is distrustful and constantly terrified, continually being slain and deceiving one another,"
+ },
+ "5": {
+  "anvaya_iast": "deśeṣu ca pradīpteṣu brāhmaṇye ca atipīḍite (sati), parjanye ca avarṣati mithaḥ bhede samutthite (sati).",
+  "tatparya_kn": "ದೇಶಗಳು ಬೆಂಕಿಯಿಂದಲೋ ಕಲಹದಿಂದಲೋ ಉರಿಯುತ್ತಿರುವಾಗ, ಬ್ರಾಹ್ಮಣವರ್ಗವು ಅತಿಯಾಗಿ ಪೀಡಿತವಾದಾಗ, ಮಳೆ ಸುರಿಯದೆ ಪರಸ್ಪರ ಭೇದ-ಕಲಹಗಳು ಉಂಟಾದಾಗ,",
+  "tatparya_en": "when regions are ablaze, the Brāhmaṇa order is grievously oppressed, the rain god withholds rain, and mutual dissension has arisen,"
+ },
+ "6": {
+  "anvaya_iast": "pṛthivyāṃ sarvasmin upajīvane dasyusādbhūte (sati), jaghanye kāle āgate (sati) brāhmaṇaḥ kena svit jīvet.",
+  "tatparya_kn": "ಭೂಮಿಯ ಮೇಲಿನ ಎಲ್ಲಾ ಜೀವನೋಪಾಯಗಳೂ ದಸ್ಯುಗಳ ಪಾಲಾದಾಗ ಮತ್ತು ಅತ್ಯಂತ ಕೆಟ್ಟ ಕಾಲವು ಬಂದೊದಗಿದಾಗ, ಬ್ರಾಹ್ಮಣನು ಯಾವ ಉಪಾಯದಿಂದ ಜೀವಿಸಬೇಕು?",
+  "tatparya_en": "when all means of livelihood on earth have fallen into the hands of brigands and the lowest of times has arrived, by what means should a Brāhmaṇa sustain his life?"
+ },
+ "7": {
+  "anvaya_iast": "narādhipa, pitāmaha, anukrośāt putrapautrān atitikṣuḥ (brāhmaṇaḥ) katamā āpadi varteta; tat me brūhi.",
+  "tatparya_kn": "ನರಾಧಿಪನಾದ ಪಿತಾಮಹನೇ! ಕರುಣೆಯಿಂದ ಮಕ್ಕಳು-ಮೊಮ್ಮಕ್ಕಳನ್ನು ರಕ್ಷಿಸಬಯಸುವವನು ಅಂತಹ ಆಪತ್ಕಾಲದಲ್ಲಿ ಹೇಗೆ ನಡೆದುಕೊಳ್ಳಬೇಕು? ಅದನ್ನು ನನಗೆ ತಿಳಿಸಿರಿ.",
+  "tatparya_en": "O lord of men, O grandfather, out of compassion wishing to preserve his sons and grandsons, how should one act in such an extremity? Tell me that."
+ },
+ "8": {
+  "anvaya_iast": "paraṃtapa, loke kaluṣatāṃ gate (sati) rājā ca kathaṃ varteta; arthāt ca dharmāt ca kathaṃ na hīyeta.",
+  "tatparya_kn": "ಪರಂತಪನೇ! ಲೋಕವು ಕಲುಷಿತವಾದಾಗ ರಾಜನಾದರೂ ಹೇಗೆ ನಡೆದುಕೊಳ್ಳಬೇಕು? ಮತ್ತು ಅವನು ಅರ್ಥದಿಂದಲೂ ಧರ್ಮದಿಂದಲೂ ಹೇಗೆ ಹೀನನಾಗದೆ ಉಳಿಯಬೇಕು?",
+  "tatparya_en": "O scorcher of foes, how too should a king conduct himself when the world has become corrupt, and how may he avoid falling away from both wealth and righteousness?"
+ },
+ "9": {
+  "anvaya_iast": "mahābāho, yogakṣemasuvṛṣṭayaḥ rājamūlāḥ; prajāsu vyādhayaḥ ca eva maraṇaṃ ca bhayāni ca (rājamūlāni).",
+  "tatparya_kn": "ಭೀಷ್ಮರು ಹೇಳಿದರು: ಮಹಾಬಾಹುವೇ! ಯೋಗಕ್ಷೇಮವೂ ಸುವೃಷ್ಟಿಯೂ ರಾಜನನ್ನೇ ಮೂಲವಾಗಿ ಉಳ್ಳವುಗಳಾಗಿವೆ; ಹಾಗೆಯೇ ಪ್ರಜೆಗಳಲ್ಲಿ ಉಂಟಾಗುವ ವ್ಯಾಧಿಗಳು, ಮರಣ ಮತ್ತು ಭಯಗಳೂ ರಾಜನನ್ನೇ ಅವಲಂಬಿಸಿರುತ್ತವೆ.",
+  "tatparya_en": "Bhīṣma said: O mighty-armed one, security, prosperity, and timely rains have the king as their root; likewise, diseases, death, and fears among the subjects stem from the king."
+ },
+ "10": {
+  "anvaya_iast": "bharatarṣabha, kṛtaṃ tretā dvāparaṃ ca kaliḥ ca rājamūlāḥ iti mama matiḥ; atra saṃśayaḥ na asti.",
+  "tatparya_kn": "ಭರತರ್ಷಭನೇ! ಕೃತ, ತ್ರೇತಾ, ದ್ವಾಪರ ಮತ್ತು ಕಲಿಯುಗಗಳು ರಾಜನನ್ನೇ ಮೂಲವಾಗಿ ಹೊಂದಿವೆ ಎಂಬುದು ನನ್ನ ಅಭಿಪ್ರಾಯ; ಇದರಲ್ಲಿ ಸಂಶಯವೇ ಇಲ್ಲ.",
+  "tatparya_en": "O bull of the Bhāratas, it is my conviction that the Kṛta, Tretā, Dvāpara, and Kali ages have the king as their root; of this there is no doubt."
+ },
+ "11": {
+  "anvaya_iast": "prajānāṃ doṣakārake tasmin kāle abhyāgate tu (sati) tadā vijñānabalam āsthāya jīvitavyaṃ bhavet.",
+  "tatparya_kn": "ಪ್ರಜೆಗಳಿಗೆ ದೋಷಕಾರಕವಾದ ಅಂತಹ ದುಷ್ಕಾಲವು ಬಂದೊದಗಿದಾಗ, ಆಗ ವಿವೇಕ-ವಿಜ್ಞಾನದ ಬಲವನ್ನು ಆಶ್ರಯಿಸಿ ಜೀವಿಸಬೇಕಾಗುತ್ತದೆ.",
+  "tatparya_en": "When such a time arrives that corrupts the people, one must then sustain life by relying on the strength of discerning wisdom."
+ },
+ "12": {
+  "anvaya_iast": "atha api imaṃ purātanaṃ itihāsaṃ pakkaṇe viśvāmitrasya caṇḍālasya ca saṃvādaṃ udāharanti.",
+  "tatparya_kn": "ಈ ವಿಷಯದಲ್ಲಿ ಚಂಡಾಲನ ಗುಡಿಸಲಿನಲ್ಲಿ ನಡೆದ ವಿಶ್ವಾಮಿತ್ರ ಮತ್ತು ಚಂಡಾಲನ ನಡುವಿನ ಸಂವಾದರೂಪವಾದ ಈ ಪುರಾತನ ಇತಿಹಾಸವನ್ನೂ ಉದಾಹರಿಸುತ್ತಾರೆ.",
+  "tatparya_en": "In this regard they also cite this ancient history—the dialogue between Viśvāmitra and a Caṇḍāla in an outcaste hamlet."
+ },
+ "13": {
+  "anvaya_iast": "purā tretādvāparayoḥ saṃdhau daivavyatikramāt loke dvādaśavārṣikī ghorā anāvṛṣṭiḥ abhūt.",
+  "tatparya_kn": "ಹಿಂದೆ ತ್ರೇತಾ ಮತ್ತು ದ್ವಾಪರ ಯುಗಗಳ ಸಂಧಿಕಾಲದಲ್ಲಿ ದೈವವೈಪರೀತ್ಯದಿಂದ ಲೋಕದಲ್ಲಿ ಹನ್ನೆರಡು ವರ್ಷಗಳ ಘೋರ ಅನಾವೃಷ್ಟಿಯು ಉಂಟಾಯಿತು.",
+  "tatparya_en": "Long ago, at the juncture between the Tretā and Dvāpara ages, through a turn of fate a terrible twelve-year drought occurred in the world."
+ },
+ "14": {
+  "anvaya_iast": "ativṛddhānāṃ prajānāṃ yugānte samupasthite (sati), tretāyāṃ mokṣasamaye dvāparapratipādane (sati).",
+  "tatparya_kn": "ಅತಿಯಾಗಿ ಬೆಳೆದಿದ್ದ ಪ್ರಜೆಗಳ ಯುಗಾಂತವು ಸಮೀಪಿಸಿದಾಗ, ತ್ರೇತಾಯುಗವು ಮುಗಿದು ದ್ವಾಪರಯುಗವು ಆರಂಭವಾಗುವ ಸಮಯದಲ್ಲಿ,",
+  "tatparya_en": "When the end of the age approached for the vastly multiplied beings, at the departure of Tretā and the advent of Dvāpara,"
+ },
+ "15": {
+  "anvaya_iast": "sahasrākṣaḥ na vavarṣa; guruḥ pratilomaḥ abhavat; vyāvṛttamaṇḍalaḥ somaḥ dakṣiṇaṃ mārgaṃ jagāma.",
+  "tatparya_kn": "ಇಂದ್ರನು ಮಳೆ ಸುರಿಸಲಿಲ್ಲ; ಬೃಹಸ್ಪತಿಯು ಪ್ರತಿಕೂಲ ಗತಿಯನ್ನು ಹಿಡಿದನು; ತಿರುಗಿದ ಮಂಡಲವುಳ್ಳ ಚಂದ್ರನೂ ದಕ್ಷಿಣ ಮಾರ್ಗದಲ್ಲಿ ಸಂಚರಿಸಿದನು.",
+  "tatparya_en": "the thousand-eyed Indra did not rain; Bṛhaspati moved in retrograde; and the moon, with its orb deflected, travelled along the southern course."
+ },
+ "16": {
+  "anvaya_iast": "rātryante avaśyāyaḥ api na (āsīt); abhrarājayaḥ kutaḥ eva; saṃkṣiptatoyaughāḥ nadyaḥ kiṃcit antargatāḥ abhavan.",
+  "tatparya_kn": "ರಾತ್ರಿಯ ಕೊನೆಯಲ್ಲಿ ಮಂಜು ಕೂಡ ಬೀಳುತ್ತಿರಲಿಲ್ಲ, ಇನ್ನು ಮೋಡಗಳ ಸಾಲುಗಳು ಎಲ್ಲಿಂದ ಬರಬೇಕು? ನೀರಿನ ಪ್ರವಾಹವು ಬತ್ತಿಹೋಗಿ ನದಿಗಳು ಸ್ವಲ್ಪಮಟ್ಟಿಗೆ ಅಂತರ್ಗತವಾಗಿ ಹೋದವು.",
+  "tatparya_en": "At night's end there was not even dew, much less banks of clouds; rivers with their rushing waters shrunken almost vanished underground."
+ },
+ "17": {
+  "anvaya_iast": "sarāṃsi saritaḥ ca eva kūpāḥ prasravaṇāni ca hatatviṣaḥ nisargāt pūrvakāritāt na lakṣyante.",
+  "tatparya_kn": "ಸರೋವರಗಳು, ನದಿಗಳು, ಬಾವಿಗಳು ಮತ್ತು ಝರಿಗಳು ತಮ್ಮ ಹಿಂದಿನ ಸ್ವಾಭಾವಿಕ ಕಾಂತಿಯನ್ನು ಕಳೆದುಕೊಂಡು ಗುರುತೇ ಸಿಗದಂತಾದವು.",
+  "tatparya_en": "Lakes, streams, wells, and springs lost their splendor and were scarcely recognizable from their former natural state."
+ },
+ "18": {
+  "anvaya_iast": "bhūmiḥ śuṣkajalasthānā vinivṛttasabhāprapā nivṛttayajñasvādhyāyā nirvaṣaṭkāramaṅgalā (abhavat).",
+  "tatparya_kn": "ಜಲಾಶಯಗಳೆಲ್ಲ ಬತ್ತಿಹೋಗಿ, ಸಭೆ-ಅರವಟ್ಟಿಗೆಗಳು ನಿಂತುಹೋಗಿ, ಯಜ್ಞ-ಸ್ವಾಧ್ಯಾಯಗಳು ತಪ್ಪಿಹೋಗಿ, ವಷಟ್ಕಾರ-ಮಂಗಳಕಾರ್ಯಗಳಿಲ್ಲದೆ ಭೂಮಿಯು ಬರಡಾಯಿತು.",
+  "tatparya_en": "The earth became devoid of waterholes, with assembly halls and water-booths deserted, sacrifices and Vedic study ceased, and vaṣaṭ offerings and auspicious rites ended."
+ },
+ "19": {
+  "anvaya_iast": "(bhūmiḥ) utsannakṛṣigorakṣā nivṛttavipaṇāpaṇā nivṛttapūrvasamayā saṃpranaṣṭamahotsavā (abhavat).",
+  "tatparya_kn": "ಕೃಷಿ ಮತ್ತು ಗೋರಕ್ಷಣೆಗಳು ನಾಶವಾಗಿ, ಪೇಟೆ-ಅಂಗಡಿಗಳು ಮುಚ್ಚಿಹೋಗಿ, ಹಿಂದಿನ ಆಚಾರ-ಪದ್ಧತಿಗಳು ನಿಂತು, ಮಹೋತ್ಸವಗಳೆಲ್ಲ ನಷ್ಟವಾಗಿ ಹೋದವು.",
+  "tatparya_en": "Farming and cattle-tending perished, markets and shops closed down, ancient observances ceased, and great festivals vanished completely."
+ },
+ "20": {
+  "anvaya_iast": "(bhūmiḥ) asthikaṅkālasaṃkīrṇā hāhābhūtanarākulā śūnyabhūyiṣṭhanagarā dagdhagrāmaniveśanā (abhavat).",
+  "tatparya_kn": "ಎಲ್ಲೆಲ್ಲೂ ಎಲುಬು-ಅಸ್ಥಿಪಂಜರಗಳು ತುಂಬಿಕೊಂಡು, ಹಾಹಾಕಾರ ಮಾಡುವ ಜನರಿಂದ ಆಕುಲವಾಗಿ, ಬಹುತೇಕ ನಗರಗಳು ಶೂನ್ಯವಾಗಿ ಗ್ರಾಮ-ನಿವೇಶನಗಳು ಸುಟ್ಟುಹೋಗಿದ್ದವು.",
+  "tatparya_en": "Strewn with bones and skeletons, filled with wailing people, with cities mostly deserted and villages and dwellings burned down,"
+ },
+ "21": {
+  "anvaya_iast": "kvacit coraiḥ kvacit śūraiḥ kvacit āturaiḥ rājabhiḥ parasparabhayāt ca eva śūnyabhūyiṣṭhanirjanā (abhavat).",
+  "tatparya_kn": "ಕೆಲವೆಡೆ ಕಳ್ಳರಿಂದ, ಕೆಲವೆಡೆ ಶೂರರಾದ ಆಕ್ರಮಣಕಾರರಿಂದ, ಕೆಲವೆಡೆ ವ್ಯಾಕುಲಗೊಂಡ ರಾಜರಿಂದ ಮತ್ತು ಪರಸ್ಪರ ಭಯದಿಂದ ಭೂಮಿಯು ಬಹುತೇಕ ಶೂನ್ಯವೂ ನಿರ್ಜನವೂ ಆಯಿತು.",
+  "tatparya_en": "harried in places by thieves, in places by armed men, and in places by desperate kings, and through mutual dread, the earth became largely empty and depopulated."
+ },
+ "22": {
+  "anvaya_iast": "(bhūmiḥ) gatadaivatasaṃsthānā vṛddhabālavinākṛtā gojāvimahiṣīhīnā parasparaparāhatā (abhavat).",
+  "tatparya_kn": "ದೇವಾಲಯಗಳೆಲ್ಲ ಬರಿದಾಗಿ, ವೃದ್ಧರು ಮತ್ತು ಬಾಲಕರು ನಶಿಸಿ, ಹಸು-ಮೇಕೆ-ಕುರಿ-ಎಮ್ಮೆಗಳಿಲ್ಲದೆ ಜನರು ಪರಸ್ಪರ ಹೊಡೆದಾಡುತ್ತಿದ್ದರು.",
+  "tatparya_en": "Abandoned were the sanctuaries of the gods, bereft of old and young, devoid of cows, goats, sheep, and buffaloes, with people striking one another down."
+ },
+ "23": {
+  "anvaya_iast": "hataviprā hatārakṣā pranaṣṭotsavasaṃcayā vasudhā tadā śavabhūtanaraprāyā babhūva.",
+  "tatparya_kn": "ಬ್ರಾಹ್ಮಣರು ಹತರಾಗಿ, ರಕ್ಷಕರೂ ನಾಶವಾಗಿ, ಉತ್ಸವಗಳೆಲ್ಲ ಅಳಿದು, ಆಗ ಭೂಮಿಯು ಬಹುತೇಕ ಶವಪ್ರಾಯರಾದ ಮನುಷ್ಯರಿಂದ ತುಂಬಿಹೋಯಿತು.",
+  "tatparya_en": "With Brāhmaṇas slain, protectors destroyed, and festive gatherings perished, the earth then became full of people who were like living corpses."
+ },
+ "24": {
+  "anvaya_iast": "yudhiṣṭhira, kṣīṇadharme tasmin pratibhaye kāle kṣudhitāḥ martyāḥ parasparaṃ khādamānāḥ babhūvuḥ.",
+  "tatparya_kn": "ಯುಧಿಷ್ಠಿರನೇ! ಧರ್ಮವು ಕ್ಷೀಣಿಸಿದ ಆ ಭಯಂಕರ ಕಾಲದಲ್ಲಿ ಹಸಿದ ಮನುಷ್ಯರು ಪರಸ್ಪರ ಒಬ್ಬರನ್ನೊಬ್ಬರು ತಿನ್ನುವ ಸ್ಥಿತಿಗೆ ಬಂದರು.",
+  "tatparya_en": "O Yudhiṣṭhira, in that terrifying time when righteousness had withered, starving mortals even took to devouring one another."
+ },
+ "25": {
+  "anvaya_iast": "ṛṣayaḥ niyamān tyaktvā parityaktāgnidevatāḥ āśramān saṃparityajya itastataḥ paryadhāvan.",
+  "tatparya_kn": "ಋಷಿಗಳು ತಮ್ಮ ನಿಯಮಗಳನ್ನು ಬಿಟ್ಟು, ಅಗ್ನಿ-ದೇವತಾಕಾರ್ಯಗಳನ್ನು ತ್ಯಜಿಸಿ, ಆಶ್ರಮಗಳನ್ನು ತೊರೆದು ಅತ್ತಿತ್ತ ಓಡಾಡತೊಡಗಿದರು.",
+  "tatparya_en": "Sages abandoned their vows, forsook their sacred fires and deities, left their hermitages behind, and wandered about hither and thither."
+ },
+ "26": {
+  "anvaya_iast": "atha kṣudhā parigataḥ aniketanaḥ dhīmān bhagavān maharṣiḥ viśvāmitraḥ samantāt paryadhāvat.",
+  "tatparya_kn": "ಆಗ ಹಸಿವಿನಿಂದ ಪೀಡಿತರಾದ, ನಿರಾಶ್ರಯರಾದ ಧೀಮಂತ ಭಗವಾನ್ ಮಹರ್ಷಿ ವಿಶ್ವಾಮಿತ್ರರು ಅನ್ನವನ್ನು ಹುಡುಕುತ್ತಾ ಎಲ್ಲೆಡೆ ಸುತ್ತಾಡಿದರು.",
+  "tatparya_en": "Then the wise and illustrious great sage Viśvāmitra, homeless and overcome by hunger, wandered about in every direction."
+ },
+ "27": {
+  "anvaya_iast": "dārān ca putrān ca kasmiṃścit janasaṃsadi tyaktvā, bhakṣyābhakṣyasamaḥ bhūtvā niragniḥ aniketanaḥ (abhavat).",
+  "tatparya_kn": "ಪತ್ನಿ-ಪುತ್ರರನ್ನು ಯಾವುದೋ ಜನಸಮೂಹದಲ್ಲಿ ಬಿಟ್ಟು, ಭಕ್ಷ್ಯ-ಅಭಕ್ಷ್ಯಗಳ ಭೇದವನ್ನು ಮರೆತು, ಅಗ್ನಿಹೋತ್ರವಿಲ್ಲದೆ ನಿರಾಶ್ರಯರಾದರು.",
+  "tatparya_en": "Leaving his wife and sons in some settlement of people, he became indifferent to what was fit or unfit to eat, without sacred fire and without a home."
+ },
+ "28": {
+  "anvaya_iast": "saḥ kadācit paripatan kvacit vane hiṃsrāṇāṃ prāṇighātānāṃ śvapacānāṃ niketanam āsasāda.",
+  "tatparya_kn": "ಹೀಗೆ ಅಲೆಯುತ್ತಿದ್ದ ಅವರು ಒಮ್ಮೆ ಯಾವುದೋ ಅರಣ್ಯದಲ್ಲಿ ಹಿಂಸಾತ್ಮಕ ಪ್ರಾಣಿಘಾತಕರಾದ ಚಂಡಾಲರ ನೆಲೆಯನ್ನು ತಲುಪಿದರು.",
+  "tatparya_en": "Wandering about, he chanced upon a settlement of cruel, life-taking dog-cookers (Caṇḍālas) somewhere in a forest."
+ },
+ "29": {
+  "anvaya_iast": "(niketanaṃ) vibhinnakalaśākīrṇaṃ śvamāṃsena ca bhūṣitaṃ varāhakharabhagnāsthikapālaghaṭasaṃkulam.",
+  "tatparya_kn": "ಒಡೆದ ಮಡಕೆಗಳಿಂದ ತುಂಬಿದ, ನಾಯಿಯ ಮಾಂಸದಿಂದ ಅಲಂಕೃತವಾದ, ಹಂದಿ ಮತ್ತು ಕತ್ತೆಗಳ ಮುರಿದ ಎಲುಬುಗಳು, ತಲೆಬುರುಡೆಗಳು ಹಾಗೂ ಗಡಿಗೆಗಳಿಂದ ಕೂಡಿದ ಆ ನೆಲೆಯು,",
+  "tatparya_en": "It was strewn with broken pots, adorned with dog's flesh, and cluttered with shattered bones of boars and asses, skulls, and jars,"
+ },
+ "30": {
+  "anvaya_iast": "mṛtacelaparistīrṇaṃ nirmālyakṛtabhūṣaṇaṃ sarpanirmokamālābhiḥ kṛtacihnakuṭīmukham.",
+  "tatparya_kn": "ಶವಗಳ ಮೇಲಿನ ಬಟ್ಟೆಗಳಿಂದ ಹರಡಲ್ಪಟ್ಟ, ಶ್ಮಶಾನದ ಹೂಮಾಲೆಗಳಿಂದ ಅಲಂಕರಿಸಲ್ಪಟ್ಟ, ಹಾವಿನ ಪೊರೆಗಳ ಮಾಲೆಗಳಿಂದ ಗುಡಿಸಲುಗಳ ಬಾಗಿಲುಗಳನ್ನು ಗುರುತಿಸಿಕೊಂಡಿದ್ದ,",
+  "tatparya_en": "spread with shrouds of the dead, decked with discarded funeral garlands, with hut doorways marked by strings of cast-off snake skins,"
+ },
+ "31": {
+  "anvaya_iast": "kukkuṭārāvabahulaṃ gardabhadhvanināditam, kharaiḥ vākyaiḥ udghoṣadbhiḥ parasparaṃ kalahadbhiḥ (yuktam).",
+  "tatparya_kn": "ಕೋಳಿಗಳ ಕೂಗುಗಳಿಂದ ತುಂಬಿ, ಕತ್ತೆಗಳ ಧ್ವನಿಯಿಂದ ಮೊಳಗುತ್ತಾ, ಕಠೋರವಾದ ಮಾತುಗಳಿಂದ ಪರಸ್ಪರ ಕೂಗಾಡುತ್ತಾ ಜಗಳವಾಡುವವರಿಂದ ಕೂಡಿದ್ದ,",
+  "tatparya_en": "full of the crowing of cocks, echoing with the braying of donkeys, and noisy with people shouting harsh words and quarreling with one another,"
+ },
+ "32": {
+  "anvaya_iast": "ulūkapakṣidhvanibhiḥ devatāyatanaiḥ vṛtaṃ lohaghaṇṭāpariṣkāraṃ śvayūthaparivāritam.",
+  "tatparya_kn": "ಗೂಬೆಗಳ ಧ್ವನಿಯಿಂದ ಕೂಡಿದ ದೈವಸ್ಥಾನಗಳಿಂದ ಸುತ್ತುವರಿದ, ಕಬ್ಬಿಣದ ಗಂಟೆಗಳಿಂದ ಅಲಂಕೃತವಾದ ಮತ್ತು ನಾಯಿಗಳ ಹಿಂಡಿನಿಂದ ಆವೃತವಾದ ನೆಲೆಯಾಗಿತ್ತು.",
+  "tatparya_en": "ringed by shrines echoing with the cries of owls, hung with iron bells, and surrounded by packs of dogs."
+ },
+ "33": {
+  "anvaya_iast": "kṣudhāviṣṭaḥ gādhiputraḥ mahān ṛṣiḥ tat praviśya āhārānveṣaṇe yuktaḥ paraṃ yatnaṃ samāsthitaḥ.",
+  "tatparya_kn": "ಹಸಿವಿನಿಂದ ಕಂಗೆಟ್ಟ ಗಾಧಿಪುತ್ರರಾದ ಮಹರ್ಷಿ ವಿಶ್ವಾಮಿತ್ರರು ಆ ಚಂಡಾಲರ ಹಳ್ಳಿಯನ್ನು ಪ್ರವೇಶಿಸಿ ಆಹಾರವನ್ನು ಹುಡುಕುವುದರಲ್ಲಿ ತೀವ್ರ ಪ್ರಯತ್ನವನ್ನು ಮಾಡಿದರು.",
+  "tatparya_en": "Entering that hamlet, tormented by hunger, the great sage, son of Gādhi, exerted his utmost effort in searching for food."
+ },
+ "34": {
+  "anvaya_iast": "saḥ kauśikaḥ bhikṣamāṇaḥ api tatra kvacit māṃsaṃ annaṃ phalaṃ mūlaṃ anyat vā kiṃcana na avindat.",
+  "tatparya_kn": "ಆ ಕೌಶಿಕನು ಭಿಕ್ಷೆ ಬೇಡಿದರೂ ಅಲ್ಲಿ ಎಲ್ಲಿಯೂ ಮಾಂಸವನ್ನಾಗಲೀ, ಅನ್ನವನ್ನಾಗಲೀ, ಹಣ್ಣು-ಬೇರನ್ನಾಗಲೀ ಅಥವಾ ಬೇರಾವುದೇ ಆಹಾರವನ್ನಾಗಲೀ ಪಡೆಯಲಿಲ್ಲ.",
+  "tatparya_en": "Though begging there, Kauśika could nowhere find meat, grain, fruit, roots, or anything else at all."
+ },
+ "35": {
+  "anvaya_iast": "aho mayā kṛcchraṃ prāptam iti niścitya kauśikaḥ daurbalyāt tasmin caṇḍālapakkaṇe bhūmau papāta.",
+  "tatparya_kn": "'ಅಯ್ಯೋ, ನನಗೆ ಎಂತಹ ಕಷ್ಟದ ಸ್ಥಿತಿ ಬಂತು!' ಎಂದು ಯೋಚಿಸಿ ಕೌಶಿಕನು ದೌರ್ಬಲ್ಯದಿಂದ ಆ ಚಂಡಾಲರ ಹಳ್ಳಿಯಲ್ಲಿಯೇ ನೆಲದ ಮೇಲೆ ಕುಸಿದು ಬಿದ್ದನು.",
+  "tatparya_en": "'Alas, what extremity I have reached!'—reflecting thus, Kauśika collapsed from weakness onto the ground in that Caṇḍāla hamlet."
+ },
+ "36": {
+  "anvaya_iast": "pārthivasattama, saḥ muniḥ kiṃ nu me sukṛtaṃ bhavet, kathaṃ vṛthā mṛtyuḥ na syāt iti cintayāmāsa.",
+  "tatparya_kn": "ರಾಜಶ್ರೇಷ್ಠನೇ! ಆ ಮುನಿಯು 'ನನಗೆ ಈಗ ಯಾವುದು ಒಳಿತಾಗಬಹುದು? ನನ್ನ ಮರಣವು ವ್ಯರ್ಥವಾಗಿ ಸಂಭವಿಸದಂತೆ ಹೇಗೆ ಮಾಡಲಿ?' ಎಂದು ಚಿಂತಿಸಿದನು.",
+  "tatparya_en": "O best of kings, that sage pondered: 'What deed would be right for me now? How may my death not occur in vain?'"
+ },
+ "37": {
+  "anvaya_iast": "rājan, saḥ muniḥ caṇḍālasya gṛhe sadyaḥ śastrahatasya śvamāṃsasya patitāṃ kutantrīṃ dadarśa vai.",
+  "tatparya_kn": "ರಾಜನೇ! ಆ ಮುನಿಯು ಚಂಡಾಲನ ಮನೆಯಲ್ಲಿ ಆಗ ತಾನೇ ಶಸ್ತ್ರದಿಂದ ಕೊಲ್ಲಲ್ಪಟ್ಟ ನಾಯಿಯ ಮಾಂಸದ ತುಂಡು (ತೊಡೆಯ ಮಾಂಸ) ತೂಗುಹಾಕಿರುವುದನ್ನು ಕಂಡನು.",
+  "tatparya_en": "O king, the sage saw a haunch of dog's flesh, freshly slaughtered with a weapon, hanging in a Caṇḍāla's dwelling."
+ },
+ "38": {
+  "anvaya_iast": "saḥ tadā cintayāmāsa, itaḥ mayā steyaṃ kāryam; idānīṃ me prāṇadhāraṇe upāyaḥ na vidyate.",
+  "tatparya_kn": "ಆಗ ಅವನು 'ಇಲ್ಲಿಂದ ನಾನು ಕಳ್ಳತನವನ್ನೇ ಮಾಡಬೇಕು; ಈಗ ನನಗೆ ಪ್ರಾಣವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಬೇರೆ ಯಾವ ಉಪಾಯವೂ ಕಾಣುತ್ತಿಲ್ಲ' ಎಂದು ಯೋಚಿಸಿದನು.",
+  "tatparya_en": "He thought then: 'I must commit theft from here; at present there is no other means for me to preserve my life."
+ },
+ "39": {
+  "anvaya_iast": "āpatsu viśiṣṭasamahīnataḥ steyaṃ vihitam; paraṃ paraṃ pūrvam āstheyaṃ bhavet; asteyam iti niścayaḥ.",
+  "tatparya_kn": "ಆಪತ್ಕಾಲದಲ್ಲಿ ಶ್ರೇಷ್ಠ, ಸಮಾನ ಮತ್ತು ಹೀನರ ಮನೆಯಿಂದ ತೆಗೆದುಕೊಳ್ಳಲು ವಿಧಿಯಿದೆ; ಮೊದಲು ಕ್ರಮವಾಗಿ ಕೆಳಗಿನವರಿಂದಲೇ ತೆಗೆದುಕೊಳ್ಳಬೇಕು; ಸಾಮಾನ್ಯ ಕಾಲದಲ್ಲಿ ಕದಿಯಬಾರದು ಎಂಬುದು ನಿಶ್ಚಯ.",
+  "tatparya_en": "In times of distress, taking from superior, equal, or inferior persons is sanctioned, starting from the lower first; otherwise, non-stealing is the settled rule."
+ },
+ "40": {
+  "anvaya_iast": "ādau hīnāt ādeyaṃ syāt, tadanantaraṃ samānāt; asaṃbhave tu dhārmikāt viśiṣṭāt api ādadīta.",
+  "tatparya_kn": "ಮೊದಲು ತನಗಿಂತ ಹೀನನಾದವನಿಂದ ತೆಗೆದುಕೊಳ್ಳಬೇಕು, ಅನಂತರ ಸಮಾನನಿಂದ; ಅಲ್ಲಿಯೂ ಸಿಗದಿದ್ದರೆ ಧಾರ್ಮಿಕನಾದ ಶ್ರೇಷ್ಠನಿಂದಲೂ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.",
+  "tatparya_en": "First one should take from an inferior, next from an equal; and if that is impossible, one may take even from a righteous superior."
+ },
+ "41": {
+  "anvaya_iast": "saḥ aham antāvasāyināṃ pratigrahāt enāṃ harāmi; steyadoṣaṃ na paśyāmi; etat āmiṣaṃ hariṣyāmi.",
+  "tatparya_kn": "ಆದ್ದರಿಂದ ನಾನು ಅಂತ್ಯಜರ ಈ ಮನೆಯಿಂದ ಇದನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ; ಇದರಲ್ಲಿ ಕಳ್ಳತನದ ದೋಷವು ನನಗೆ ಕಾಣುತ್ತಿಲ್ಲ; ಈ ಮಾಂಸವನ್ನು ನಾನು ತೆಗೆದುಕೊಳ್ಳುವೆನು.'",
+  "tatparya_en": "Therefore I shall take this from the outcastes' store; I see no sin of theft in it—I will take this meat.'"
+ },
+ "42": {
+  "anvaya_iast": "bhārata, mahāmuniḥ viśvāmitraḥ etāṃ buddhiṃ samāsthāya yatra patitaḥ tasmin deśe susuṣvāpa.",
+  "tatparya_kn": "ಭರತವಂಶಜನೇ! ಮಹಾಮುನಿಯಾದ ವಿಶ್ವಾಮಿತ್ರನು ಈ ನಿರ್ಧಾರವನ್ನು ಮಾಡಿಕೊಂಡು, ತಾನು ಬಿದ್ದಿದ್ದ ಆ ಸ್ಥಳದಲ್ಲಿಯೇ ನಿದ್ರಿಸಿದಂತೆ ಮಲಗಿದನು.",
+  "tatparya_en": "O Bhārata, having settled upon this resolve, the great sage Viśvāmitra lay down in deep rest right where he had fallen."
+ },
+ "43": {
+  "anvaya_iast": "saḥ bhagavān vigāḍhāṃ niśāṃ dṛṣṭvā caṇḍālapakkaṇe supte (sati) śanaiḥ utthāya kuṭīmukhaṃ praviveśa.",
+  "tatparya_kn": "ನಡುರಾತ್ರಿಯಾಗಿ ಚಂಡಾಲರ ಹಳ್ಳಿಯೆಲ್ಲಾ ಮಲಗಿರುವುದನ್ನು ನೋಡಿದ ಆ ಭಗವಂತನು (ವಿಶ್ವಾಮಿತ್ರನು) ಮೆಲ್ಲನೆ ಎದ್ದು ಗುಡಿಸಲಿನ ಬಾಗಿಲನ್ನು ಪ್ರವೇಶಿಸಿದನು.",
+  "tatparya_en": "Seeing that the night had grown deep and the Caṇḍāla hamlet was asleep, the venerable sage quietly rose and entered the threshold of the hut."
+ },
+ "44": {
+  "anvaya_iast": "śleṣmāpihitalocanaḥ paribhinnasvaraḥ rūkṣaḥ apriyadarśanaḥ saḥ caṇḍālaḥ suptaḥ eva provāca.",
+  "tatparya_kn": "ಕಣ್ಣುಗಳಲ್ಲಿ ಕಫ ತುಂಬಿದ್ದ, ಒಡೆದ ಒರಟು ಧ್ವನಿಯುಳ್ಳ, ವಿಕಾರ ರೂಪದ ಆ ಚಂಡಾಲನು ಮಲಗಿದ್ದಂತೆಯೇ ಹೇಳಿದನು:",
+  "tatparya_en": "That Caṇḍāla, his eyes gummy with phlegm, harsh-featured and with a cracked, rough voice, spoke even as he lay sleeping:"
+ },
+ "45": {
+  "anvaya_iast": "supte caṇḍālapakkaṇe kaḥ kutantrīṃ ghaṭṭayati; jāgarmi, na eva suptaḥ asmi; hataḥ asi iti ca dāruṇaḥ (abravīt).",
+  "tatparya_kn": "'ಚಂಡಾಲರ ಹಳ್ಳಿಯೆಲ್ಲ ಮಲಗಿರುವಾಗ ಆ ಮಾಂಸದ ತುಂಡನ್ನು ಮುಟ್ಟುತ್ತಿರುವವರು ಯಾರು? ನಾನು ಎಚ್ಚರವಾಗಿದ್ದೇನೆ, ನಿದ್ರಿಸಿಲ್ಲ; ನೀನು ಸತ್ತೇ ಹೋದೆ!' ಎಂದು ಆ ಕ್ರೂರನು ಕೂಗಿದನು.",
+  "tatparya_en": "'Who is touching the hung meat while the Caṇḍāla hamlet sleeps? I am awake, not asleep at all; you are a dead man!' the fierce man barked."
+ },
+ "46": {
+  "anvaya_iast": "tena karmaṇā sodvegaḥ sahasā abhyāgataḥ (saḥ) viśvāmitraḥ aham iti eva sahasā taṃ bhūyaḥ uvāca ha.",
+  "tatparya_kn": "ತನ್ನ ಆ ಕಾರ್ಯದಿಂದ ಉದ್ವಿಗ್ನನಾಗಿ ಒಮ್ಮೆಲೇ ಸಿಕ್ಕಿಬಿದ್ದ ವಿಶ್ವಾಮಿತ್ರನು 'ನಾನು ವಿಶ್ವಾಮಿತ್ರನು' ಎಂದೇ ತಕ್ಷಣವೇ ಅವನಿಗೆ ಮತ್ತೆ ಹೇಳಿದನು:",
+  "tatparya_en": "Startled and distressed by that encounter, Viśvāmitra spoke back quickly to him, saying, 'I am Viśvāmitra.'"
+ },
+ "47": {
+  "anvaya_iast": "āyuṣman, sadbuddhe, ahaṃ viśvāmitraḥ, bubhukṣitaḥ āgataḥ aham; yadi samyak prapaśyasi, māṃ mā vadhīḥ.",
+  "tatparya_kn": "'ಆಯುಷ್ಮಂತನೇ, ಸದ್ಬುದ್ಧಿಯುಳ್ಳವನೇ! ನಾನು ವಿಶ್ವಾಮಿತ್ರನು; ಹಸಿವಿನಿಂದ ಕಂಗೆಟ್ಟು ಬಂದಿದ್ದೇನೆ. ನನ್ನನ್ನು ಸರಿಯಾಗಿ ಗುರುತಿಸಿದೆಯಾದರೆ ನನ್ನನ್ನು ಕೊಲ್ಲಬೇಡ.'",
+  "tatparya_en": "'O long-lived one, O good-minded man, I am Viśvāmitra; I have come here famished. If you recognize me rightly, do not slay me.'"
+ },
+ "48": {
+  "anvaya_iast": "caṇḍālaḥ bhāvitātmanaḥ maharṣeḥ tat vacaḥ śrutvā śayanāt upasaṃbhrāntaḥ tataḥ taṃ prati udyayau.",
+  "tatparya_kn": "ಆತ್ಮಜ್ಞಾನಿಯಾದ ಮಹರ್ಷಿಯ ಆ ಮಾತನ್ನು ಕೇಳಿದ ಚಂಡಾಲನು ಗಾಬರಿಯಿಂದ ಹಾಸಿಗೆಯಿಂದ ಎದ್ದು ಅವರ ಬಳಿಗೆ ಧಾವಿಸಿ ಬಂದನು.",
+  "tatparya_en": "Hearing those words of the self-realized great sage, the Caṇḍāla sprang up from his bed in agitation and hurried toward him."
+ },
+ "49": {
+  "anvaya_iast": "saḥ netrābhyāṃ aśru visṛjya bahumānāt kṛtāñjaliḥ rātrau kauśikaṃ uvāca, brahman, te kiṃ cikīrṣitam.",
+  "tatparya_kn": "ಅವನು ಕಣ್ಣುಗಳಿಂದ ನೀರು ಸುರಿಸುತ್ತಾ, ಬಹುಮಾನದಿಂದ ಕೈಜೋಡಿಸಿ ನಮಸ್ಕರಿಸಿ, 'ಬ್ರಹ್ಮರ್ಷಿಯೇ, ಈ ರಾತ್ರಿಯಲ್ಲಿ ತಾವು ಏನು ಮಾಡಬಯಸಿದ್ದೀರಿ?' ಎಂದು ಕೌಶಿಕನನ್ನು ಕೇಳಿದನು.",
+  "tatparya_en": "Shedding tears from his eyes and folding his hands in deep reverence, he asked Kauśika, 'O Brāhmaṇa, what is it that you wish to do in the night?'"
+ },
+ "50": {
+  "anvaya_iast": "viśvāmitraḥ tu parisāntvayan mātaṅgaṃ uvāca, kṣudhitaḥ antargataprāṇaḥ śvajāghanīṃ hariṣyāmi.",
+  "tatparya_kn": "ಆಗ ವಿಶ್ವಾಮಿತ್ರನು ಆ ಚಂಡಾಲನನ್ನು ಸಮಾಧಾನಪಡಿಸುತ್ತಾ, 'ನಾನು ಹಸಿವಿನಿಂದ ಪ್ರಾಣ ಕಳೆದುಕೊಳ್ಳುವ ಸ್ಥಿತಿಯಲ್ಲಿದ್ದೇನೆ; ಈ ನಾಯಿಯ ತೊಡೆಯ ಮಾಂಸವನ್ನು ತೆಗೆದುಕೊಂಡು ಹೋಗುತ್ತೇನೆ.",
+  "tatparya_en": "Soothing the outcaste, Viśvāmitra replied, 'Famished and with my life-breaths fading within me, I will take this dog's haunch."
+ },
+ "51": {
+  "anvaya_iast": "kṣudhitaḥ kaluṣaṃ yātaḥ (asmi); aśanārthinaḥ hrīḥ na asti; atra kṣut ca māṃ dūṣayati; śvajāghanīṃ hariṣyāmi.",
+  "tatparya_kn": "ಹಸಿವಿನಿಂದ ನನ್ನ ಬುದ್ಧಿಯು ಕಲುಷಿತವಾಗಿದೆ; ಅನ್ನವನ್ನು ಬಯಸುವವನಿಗೆ ನಾಚಿಕೆಯಿರುವುದಿಲ್ಲ. ಹಸಿವು ನನ್ನ ಧರ್ಮವನ್ನು ದೂಷಿಸುತ್ತಿದೆ; ಆದ್ದರಿಂದ ನಾನು ಈ ನಾಯಿಯ ತೊಡೆಯನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+  "tatparya_en": "Overcome by hunger, I have fallen into distress; one craving food knows no shame. Here hunger corrupts my restraint—I will take the dog's haunch."
+ },
+ "52": {
+  "anvaya_iast": "me prāṇāḥ avasīdanti; kṣudhā me smṛtiḥ naśyati; durbalaḥ naṣṭasaṃjñaḥ ca bhakṣyābhakṣyavivarjitaḥ saḥ adharmaṃ budhyamānaḥ api śvajāghanīṃ hariṣyāmi.",
+  "tatparya_kn": "ನನ್ನ ಪ್ರಾಣಗಳು ಕುಗ್ಗುತ್ತಿವೆ; ಹಸಿವಿನಿಂದ ನನ್ನ ಸ್ಮೃತಿಯೇ ನಶಿಸುತ್ತಿದೆ. ದುರ್ಬಲನೂ ಪ್ರಜ್ಞಾಹೀನನೂ ಆಗಿ ಭಕ್ಷ್ಯಾಭಕ್ಷ್ಯಗಳ ವಿವೇಚನೆಯನ್ನು ಬಿಟ್ಟು, ಇದು ಅಧರ್ಮವೆಂದು ತಿಳಿದಿದ್ದರೂ ನಾಯಿಯ ತೊಡೆಯನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ.",
+  "tatparya_en": "My life-breaths are sinking; through hunger my memory perishes. Weak and senseless, past distinguishing fit food from unfit, even though I know it to be unrighteous, I will take the dog's haunch."
+ },
+ "53": {
+  "anvaya_iast": "yadā ahaṃ yuṣmākam ālaye bhaikṣaṃ na vindāmi, tadā pāpe buddhiḥ kṛtā; śvajāghanīṃ hariṣyāmi.",
+  "tatparya_kn": "ನಿಮ್ಮ ಮನೆಯಲ್ಲಿ ನನಗೆ ಬೇರೆ ಭಿಕ್ಷೆ ಸಿಗದಿದ್ದುದರಿಂದಲೇ ನಾನು ಈ ಪಾಪಕಾರ್ಯಕ್ಕೆ ಮನಸ್ಸು ಮಾಡಿದ್ದೇನೆ; ನಾನು ಈ ನಾಯಿಯ ತೊಡೆಯನ್ನು ತೆಗೆದುಕೊಳ್ಳುವೆನು.",
+  "tatparya_en": "Since I find no other alms in your dwelling, I have set my mind on this wrong deed; I will take the dog's haunch."
+ },
+ "54": {
+  "anvaya_iast": "yathā agniḥ mukhaṃ purodhāḥ ca śuciṣām, yathā ca vibhuḥ brahmā sarvabhuk, tathā māṃ dharmataḥ viddhi.",
+  "tatparya_kn": "ಹೇಗೆ ಪವಿತ್ರವಾದ ಅಗ್ನಿಯು ದೇವತೆಗಳಿಗೆ ಮುಖವೂ ಪುರೋಹಿತನೂ ಆಗಿದ್ದು ಎಲ್ಲವನ್ನೂ ಸ್ವೀಕರಿಸುತ್ತಾನೋ, ಮತ್ತು ಸರ್ವವ್ಯಾಪಿಯಾದ ಬ್ರಹ್ಮನು ಸರ್ವಭುಕ್ಕಾಗಿದ್ದಾನೋ, ಹಾಗೆಯೇ ಧರ್ಮದ ದೃಷ್ಟಿಯಿಂದ ನನ್ನನ್ನೂ ತಿಳಿ' ಎಂದನು.",
+  "tatparya_en": "Just as Agni is the mouth and priest of the pure gods, and just as all-pervading Brahmā consumes all things, so know me to be in accordance with dharma.'"
+ },
+ "55": {
+  "anvaya_iast": "saḥ caṇḍālaḥ taṃ uvāca, maharṣe, me vacaḥ śṛṇu; śrutvā tathā taṃ ātiṣṭha yathā dharmaḥ na hīyate.",
+  "tatparya_kn": "ಆ ಚಂಡಾಲನು ವಿಶ್ವಾಮಿತ್ರನಿಗೆ ಹೇಳಿದನು: 'ಮಹರ್ಷಿಗಳೇ, ನನ್ನ ಮಾತನ್ನು ಕೇಳಿರಿ; ಕೇಳಿ ಧರ್ಮಕ್ಕೆ ಹಾನಿಯಾಗದಂತೆ ನಡೆದುಕೊಳ್ಳಿರಿ.",
+  "tatparya_en": "The Caṇḍāla said to him: 'O great sage, hear my words; having heard them, act in such a way that righteousness does not suffer."
+ },
+ "56": {
+  "anvaya_iast": "viprarṣe, tava api dharmaṃ yat te bravīmi, tat ahaṃ (bravīmi), śṛṇu.",
+  "tatparya_kn": "ವಿಪ್ರರ್ಷಿಗಳೇ! ನಿಮಗೂ ಅನ್ವಯಿಸುವ ಧರ್ಮವನ್ನು ಕುರಿತು ನಾನು ಹೇಳುವುದನ್ನು ಕೇಳಿರಿ:",
+  "tatparya_en": "O Brāhmaṇa sage, listen also to the dharma regarding yourself that I declare to you."
+ },
+ "57": {
+  "anvaya_iast": "manīṣiṇaḥ mṛgāṇām adhamaṃ śvānaṃ pravadanti; tasya śarīrasya api adhamaḥ uddeśaḥ jāghanī tu.",
+  "tatparya_kn": "ತಿಳಿದವರು ಪಶುಗಳಲ್ಲಿ ನಾಯಿಯು ಅತ್ಯಂತ ಅಧಮವಾದುದೆಂದು ಹೇಳುತ್ತಾರೆ; ಆ ನಾಯಿಯ ಶರೀರದಲ್ಲೂ ತೊಡೆಯ ಭಾಗವು ಅತ್ಯಂತ ಅಧಮವಾದುದಾಗಿದೆ.",
+  "tatparya_en": "The wise declare the dog to be the lowest of beasts; and of its body too, the haunch is the lowest part."
+ },
+ "58": {
+  "anvaya_iast": "maharṣe, idaṃ garhitaṃ karma samyak na vyavasitam; viśeṣataḥ abhakṣyasya caṇḍālasvasya haraṇam.",
+  "tatparya_kn": "ಮಹರ್ಷಿಗಳೇ! ಈ ನಿಂದಿತವಾದ ಕಾರ್ಯವನ್ನು ತಾವು ಸರಿಯಾಗಿ ಯೋಚಿಸಿ ನಿರ್ಧರಿಸಿಲ್ಲ; ವಿಶೇಷವಾಗಿ ತಿನ್ನಬಾರದ ಹಾಗೂ ಚಂಡಾಲನ ಸ್ವತ್ತಾದುದನ್ನು ಅಪಹರಿಸುವುದು ತರವಲ್ಲ.",
+  "tatparya_en": "O great sage, this censurable act has not been rightly decided—especially taking what belongs to a Caṇḍāla and is unfit to eat."
+ },
+ "59": {
+  "anvaya_iast": "mahāmune, tvaṃ prāṇadhāraṇe sādhu anyam upāyaṃ anupaśya; śvamāṃsalobhāt te tapasaḥ nāśaḥ syāt.",
+  "tatparya_kn": "ಮಹಾಮುನಿಯೇ! ತಾವು ಪ್ರಾಣಧಾರಣೆಗಾಗಿ ಬೇರೆ ಯೋಗ್ಯವಾದ ಉಪಾಯವನ್ನು ಹುಡುಕಿಕೊಳ್ಳಿರಿ; ನಾಯಿಯ ಮಾಂಸದ ಆಸೆಯಿಂದ ತಮ್ಮ ತಪಸ್ಸಿಗೆ ನಾಶವುಂಟಾಗಬಹುದು.",
+  "tatparya_en": "O great ascetic, seek out some other worthy means to sustain your life; through craving dog's flesh, your austerity may be destroyed."
+ },
+ "60": {
+  "anvaya_iast": "jānatā (tvayā) vihitaḥ mārgaḥ (anuṣṭheyaḥ), dharmasaṃkaraḥ na kāryaḥ; dharmaṃ mā sma parityākṣīḥ; tvaṃ hi dharmaviduttamaḥ.",
+  "tatparya_kn": "ತಿಳಿದವರಾದ ತಾವು ವಿಹಿತವಾದ ಮಾರ್ಗವನ್ನೇ ಅನುಸರಿಸಬೇಕು, ಧರ್ಮಸಂಕರವನ್ನು ಮಾಡಬಾರದು; ಧರ್ಮವನ್ನು ಬಿಡಬೇಡಿರಿ, ಏಕೆಂದರೆ ತಾವು ಧರ್ಮಜ್ಞರಲ್ಲಿ ಶ್ರೇಷ್ಠರು.'",
+  "tatparya_en": "Knowing the truth, you should follow the prescribed path and not create a confusion of dharmas; do not abandon righteousness, for you are the foremost knower of dharma.'"
+ },
+ "61": {
+  "anvaya_iast": "rājan, bharatarṣabha, iti uktaḥ saḥ kṣudhārtaḥ mahāmuniḥ viśvāmitraḥ tataḥ punaḥ eva idaṃ pratyuvāca.",
+  "tatparya_kn": "ರಾಜನೇ, ಭರತರ್ಷಭನೇ! ಹೀಗೆ ಹೇಳಲ್ಪಟ್ಟಾಗ ಹಸಿವಿನಿಂದ ಪೀಡಿತನಾಗಿದ್ದ ಆ ಮಹಾಮುನಿ ವಿಶ್ವಾಮಿತ್ರನು ಮತ್ತೆ ಹೀಗೆ ಉತ್ತರಿಸಿದನು:",
+  "tatparya_en": "O king, O bull of the Bhāratas, spoken to thus, the hungry great sage Viśvāmitra replied once more:"
+ },
+ "62": {
+  "anvaya_iast": "nirāhārasya mama sumahān kālaḥ abhidhāvati; me prāṇadhāraṇe kaścit abhyupāyaḥ ca na vidyate.",
+  "tatparya_kn": "'ನಿರಾಹಾರನಾಗಿ ನನಗೆ ಬಹಳ ಕಾಲವು ಕಳೆದುಹೋಗಿದೆ; ನನ್ನ ಪ್ರಾಣವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಬೇರೆ ಯಾವ ಉಪಾಯವೂ ಕಾಣುತ್ತಿಲ್ಲ.",
+  "tatparya_en": "'A very long time has slipped away while I have been without food, and I have no other means whatsoever to sustain my life."
+ },
+ "63": {
+  "anvaya_iast": "sīdamānaḥ (ahaṃ) yena kena viśeṣeṇa yena kenacit karmaṇā ujjihīrṣe; samarthaḥ dharmam ācaret.",
+  "tatparya_kn": "ಕುಸಿದುಹೋಗುತ್ತಿರುವ ನಾನು ಹೇಗಾದರೂ, ಯಾವುದಾದರೊಂದು ಉಪಾಯದಿಂದ ನನ್ನನ್ನು ಉದ್ಧರಿಸಿಕೊಳ್ಳಬಯಸುತ್ತೇನೆ; ಶಕ್ತನಾಗಿ ಬದುಕಿದ್ದರೆ ಧರ್ಮವನ್ನು ಆಚರಿಸಬಹುದು.",
+  "tatparya_en": "Sinking as I am, I wish to rescue myself by whatever means and whatever deed I can; only one who is strong and alive can practice dharma."
+ },
+ "64": {
+  "anvaya_iast": "kṣatriyāṇāṃ aindraḥ dharmaḥ, atha brāhmaṇānāṃ āgnikaḥ; mama balaṃ brahmavahniḥ; kṣudhāṃ śamayan bhokṣyāmi.",
+  "tatparya_kn": "ಕ್ಷತ್ರಿಯರಿಗೆ ಇಂದ್ರನಂತೆ ಪರಾಕ್ರಮವೇ ಧರ್ಮ, ಬ್ರಾಹ್ಮಣರಿಗೆ ಅಗ್ನಿಯಂತೆ ತೇಜಸ್ಸೇ ಧರ್ಮ; ಬ್ರಹ್ಮತೇಜಸ್ಸೇ ನನ್ನ ಬಲವಾಗಿದೆ. ಹಸಿವನ್ನು ಶಮನಗೊಳಿಸಿಕೊಳ್ಳಲು ನಾನು ಇದನ್ನು ತಿನ್ನುತ್ತೇನೆ.",
+  "tatparya_en": "For Kṣatriyas the rule is that of Indra, and for Brāhmaṇas that of Agni; the fire of sacred power is my strength—I will eat to appease my hunger."
+ },
+ "65": {
+  "anvaya_iast": "yathā yathā eva jīvet hi, tat ahelayā kartavyam; maraṇāt jīvitaṃ śreyaḥ; jīvan dharmam avāpnuyāt.",
+  "tatparya_kn": "ಹೇಗೆ ಬದುಕಲು ಸಾಧ್ಯವೋ ಅದನ್ನು ನಿರ್ಲಕ್ಷ್ಯ ಮಾಡದೆ ಮಾಡಬೇಕು; ಸಾವಿಗಿಂತ ಬದುಕಿರುವುದೇ ಶ್ರೇಷ್ಠ; ಬದುಕಿದ್ದರೆ ಧರ್ಮವನ್ನು ಪಡೆಯಬಹುದು.",
+  "tatparya_en": "Whatever enables one to stay alive must be done without hesitation; life is better than death, for while living one can attain righteousness."
+ },
+ "66": {
+  "anvaya_iast": "saḥ ahaṃ jīvitam ākāṅkṣan buddhipūrvaṃ vai abhakṣyasya api bhakṣaṇaṃ vyavasye; tat bhavān anumanyatām.",
+  "tatparya_kn": "ಆದ್ದರಿಂದ ಜೀವವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಬಯಸುತ್ತಿರುವ ನಾನು ಬುದ್ಧಿಪೂರ್ವಕವಾಗಿಯೇ ಅಭಕ್ಷ್ಯವಾದುದನ್ನೂ ತಿನ್ನಲು ನಿಶ್ಚಯಿಸಿದ್ದೇನೆ; ಅದಕ್ಕೆ ತಾವು ಅನುಮತಿ ನೀಡಿರಿ.",
+  "tatparya_en": "Desiring to live, I knowingly resolve to eat even what is forbidden; let your good self consent to this."
+ },
+ "67": {
+  "anvaya_iast": "jīvan dharmaṃ cariṣyāmi, mahattamaḥ jyotīṃṣi iva tapobhiḥ vidyayā ca eva aśubhāni tu praṇotsyāmi.",
+  "tatparya_kn": "ಬದುಕಿ ಉಳಿದು ಮುಂದೆ ಧರ್ಮವನ್ನು ಆಚರಿಸುತ್ತೇನೆ; ಮಹತ್ತರವಾದ ತೇಜಸ್ಸು ಕತ್ತಲನ್ನು ಕಳೆಯುವಂತೆ ತಪಸ್ಸು ಮತ್ತು ವಿದ್ಯೆಯಿಂದ ಈ ಅಶುಭ ದೋಷವನ್ನು ನಿವಾರಿಸಿಕೊಳ್ಳುತ್ತೇನೆ.'",
+  "tatparya_en": "Living on, I shall practice righteousness, and like a mighty light dispelling darkness, I will drive away all impurities through austerities and wisdom.'"
+ },
+ "68": {
+  "anvaya_iast": "adya etat khādan prāṇān na prāpsyase, na dīrghaṃ āyuḥ, na amṛtasya iva tṛptim; anyāṃ bhikṣāṃ bhikṣa, te manaḥ śvabhakṣaṇe mā astu; śvā hi dvijānāṃ abhakṣyaḥ.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ಇಂದು ಇದನ್ನು ತಿಂದು ತಾವು ಪ್ರಾಣವನ್ನಾಗಲೀ ದೀರ್ಘಾಯುಷ್ಯವನ್ನಾಗಲೀ ಅಮೃತಸಮಾನವಾದ ತೃಪ್ತಿಯನ್ನಾಗಲೀ ಪಡೆಯುವುದಿಲ್ಲ. ಬೇರೆ ಭಿಕ್ಷೆಯನ್ನು ಬೇಡಿರಿ, ನಾಯಿಯ ಮಾಂಸವನ್ನು ತಿನ್ನುವುದರಲ್ಲಿ ಮನಸ್ಸು ಮಾಡಬೇಡಿರಿ; ಏಕೆಂದರೆ ದ್ವಿಜರಿಗೆ ನಾಯಿಯು ಅಭಕ್ಷ್ಯವಾಗಿದೆ.'",
+  "tatparya_en": "The dog-cooker said: 'Eating this today, you will gain neither true life, nor long life, nor satisfaction as of nectar. Beg for some other alms, and do not set your heart on eating dog, for dog is forbidden to the twice-born.'"
+ },
+ "69": {
+  "anvaya_iast": "śvapāka, durbhikṣe anyat māṃsaṃ na sulabham, anyat (annaṃ) na (sulabham), me vittaṃ ca na asti; kṣudhārtaḥ agatiḥ nirāśaḥ ca ahaṃ śvajāghanīṃ ṣaḍrasāt sādhu manye.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಎಲೈ ಶ್ವಪಾಕನೇ! ಈ ದುರ್ಭಿಕ್ಷದಲ್ಲಿ ಬೇರೆ ಮಾಂಸವೂ ಸುಲಭವಾಗಿ ಸಿಗದು, ಬೇರೆ ಅನ್ನವೂ ಇಲ್ಲ, ನನ್ನ ಬಳಿ ಹಣವೂ ಇಲ್ಲ; ಹಸಿವಿನಿಂದ ಕಂಗೆಟ್ಟ, ಗತಿಯಿಲ್ಲದ, ನಿರಾಶನಾದ ನನಗೆ ಈ ನಾಯಿಯ ತೊಡೆಯೇ ಷಡ್ರಸಭೋಜನಕ್ಕಿಂತ ಶ್ರೇಷ್ಠವೆನಿಸುತ್ತಿದೆ.'",
+  "tatparya_en": "Viśvāmitra said: 'O dog-cooker, in a famine no other meat is easy to find, nor any other food, and I have no wealth; tormented by hunger, helpless and hopeless, I deem this dog's haunch better than the six-flavored delicacies.'"
+ },
+ "70": {
+  "anvaya_iast": "brahmakṣatrasya viśaḥ vai pañca pañcanakhāḥ bhakṣyāḥ; śalyakaḥ śvāvidhaḥ godhā śaśaḥ pañcamaḥ kūrmaḥ ca; yadi śāstraṃ te pramāṇam, abhakṣye manaḥ mā kṛthāḥ vai.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ಬ್ರಾಹ್ಮಣ, ಕ್ಷತ್ರಿಯ ಮತ್ತು ವೈಶ್ಯರಿಗೆ ಐದು ಉಗುರುಗಳುಳ್ಳ ಪ್ರಾಣಿಗಳಲ್ಲಿ ಐದು ಮಾತ್ರ ಭಕ್ಷ್ಯವೆಂದು ಶಾಸ್ತ್ರ ಹೇಳಿದೆ — ಮುಳ್ಳುಹಂದಿ, ಶ್ವಾವಿಧ (ದೊಡ್ಡ ಮುಳ್ಳುಹಂದಿ), ಉಡ, ಮೊಲ ಮತ್ತು ಐದನೆಯದು ಆಮೆ. ನಿಮಗೆ ಶಾಸ್ತ್ರವು ಪ್ರಮಾಣವಾಗಿದ್ದರೆ ಅಭಕ್ಷ್ಯದಲ್ಲಿ ಮನಸ್ಸು ಮಾಡಬೇಡಿರಿ.'",
+  "tatparya_en": "The dog-cooker said: 'For Brāhmaṇas, Kṣatriyas, and Vaiśyas, five five-clawed creatures are permitted as food: the porcupine, the hedgehog, the monitor lizard, the hare, and fifth the tortoise. If scripture is your authority, do not set your mind on what is forbidden.'"
+ },
+ "71": {
+  "anvaya_iast": "kṣudhitena agastyena vātāpiḥ asuraḥ jagdhaḥ vai; āpadgataḥ kṣubdhaḥ ahaṃ śvajāghanīṃ bhakṣayiṣye.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಹಿಂದೆ ಹಸಿದ ಅಗಸ್ತ್ಯ ಮುನಿಗಳು ವಾತಾಪಿ ಎಂಬ ಅಸುರನನ್ನೇ ತಿಂದಿದ್ದರು; ಆಪತ್ತಿಗೆ ಸಿಲುಕಿ ವ್ಯಾಕುಲನಾದ ನಾನು ಈ ನಾಯಿಯ ತೊಡೆಯನ್ನು ತಿನ್ನುತ್ತೇನೆ.'",
+  "tatparya_en": "Viśvāmitra said: 'The demon Vātāpi was devoured by a hungry Agastya; fallen into calamity and distressed, I shall eat this dog's haunch.'"
+ },
+ "72": {
+  "anvaya_iast": "anyāṃ bhikṣām āhara iti, iha (tat) na ca kartum arhasi; etat vai nūnaṃ na kāryam; kāmaṃ śvajāghanīṃ hara.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ಬೇರೆ ಭಿಕ್ಷೆಯನ್ನು ತರುವಂತೆ ಹೇಳುವುದು ಸರಿಯೇ ಹೊರತು, ಇಲ್ಲಿ ತಾವು ಹೀಗೆ ಮಾಡುವುದು ಯೋಗ್ಯವಲ್ಲ; ನಿಶ್ಚಯವಾಗಿಯೂ ಇದನ್ನು ಮಾಡಬಾರದು. ಆದರೂ ಇಷ್ಟವಿದ್ದರೆ ನಾಯಿಯ ತೊಡೆಯನ್ನು ತೆಗೆದುಕೊಂಡು ಹೋಗಿ.'",
+  "tatparya_en": "The dog-cooker said: 'That I tell you to seek other alms is right, for you ought not to do this here; surely this ought not to be done—yet if you insist, take the dog's haunch.'"
+ },
+ "73": {
+  "anvaya_iast": "śiṣṭāḥ vai dharme kāraṇam; tat vṛttaṃ anuvartaye; parāṃ medhyāśanāt enāṃ śvajāghanīṃ bhakṣyāṃ manye.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಧರ್ಮದ ವಿಷಯದಲ್ಲಿ ಶಿಷ್ಟರ ಆಚರಣೆಯೇ ಪ್ರಮಾಣ; ನಾನು ಅವರ ನಡತೆಯನ್ನೇ ಅನುಸರಿಸುತ್ತಿದ್ದೇನೆ. ಶುದ್ಧ ಆಹಾರದ ವಿಚಾರದಲ್ಲಿಯೂ ಈ ನಾಯಿಯ ತೊಡೆಯನ್ನು ತಿನ್ನಲು ಯೋಗ್ಯವೆಂದೇ ಭಾವಿಸುತ್ತೇನೆ.'",
+  "tatparya_en": "Viśvāmitra said: 'The wise and disciplined are indeed the standard in dharma; I follow their precedent. Considering it pure nourishment under these straits, I deem this dog's haunch fit to eat.'"
+ },
+ "74": {
+  "anvaya_iast": "yaḥ asadbhiḥ samācīrṇaḥ, saḥ sanātanaḥ dharmaḥ na; iha akāryaṃ vā kāryaṃ (matvā) chalena aśubhaṃ mā kṛthāḥ.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ದುಷ್ಟರಿಂದ ಆಚರಿಸಲ್ಪಟ್ಟದ್ದು ಸನಾತನ ಧರ್ಮವಾಗುವುದಿಲ್ಲ; ಅಕಾರ್ಯವನ್ನೇ ಕಾರ್ಯವೆಂದು ಭಾವಿಸಿ ನೆಪವೊಡ್ಡಿ ಅಶುಭವಾದ ಪಾಪಕಾರ್ಯವನ್ನು ಮಾಡಬೇಡಿರಿ.'",
+  "tatparya_en": "The dog-cooker said: 'What is practiced by the unrighteous is not eternal dharma; do not commit an evil act under a pretext, mistaking what should not be done for what should be done.'"
+ },
+ "75": {
+  "anvaya_iast": "ṛṣiḥ san pātakaṃ na avamataṃ na kartum arhati; śvamṛgau ca samau manye; tasmāt śvajāghanīṃ bhokṣye.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಋಷಿಯಾದವನು ಮಹಾಪಾಪವನ್ನಾಗಲೀ ನಿಂದ್ಯ ಕಾರ್ಯವನ್ನಾಗಲೀ ಮಾಡಬಾರದು ನಿಜ; ಆದರೆ ಆಪತ್ತಿನಲ್ಲಿ ನಾಯಿಯನ್ನೂ ಜಿಂಕೆಯನ್ನೂ ಸಮಾನವೆಂದು ಭಾವಿಸುತ್ತೇನೆ, ಆದ್ದರಿಂದ ನಾಯಿಯ ತೊಡೆಯನ್ನು ತಿನ್ನುತ್ತೇನೆ.'",
+  "tatparya_en": "Viśvāmitra said: 'Being a sage, one should not commit a mortal sin or anything despicable; yet I hold dog and deer alike in this plight, and therefore I shall eat the dog's haunch.'"
+ },
+ "76": {
+  "anvaya_iast": "arthinena tena ṛṣiṇā brāhmaṇārthe yat kṛtam, tat abhakṣyaṃ kāmāt na; saḥ vai dharmaḥ yatra pāpaṃ na asti; sarvaiḥ upāyaiḥ guravaḥ hi rakṣyāḥ.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ಹಿಂದೆ ಬೇಡಿಕೊಂಡ ಆ ಋಷಿಯು (ಅಗಸ್ತ್ಯನು) ಬ್ರಾಹ್ಮಣರ ಹಿತಕ್ಕಾಗಿ ಅದನ್ನು ಮಾಡಿದನೇ ಹೊರತು ಕಾಮದಿಂದ ಅಭಕ್ಷ್ಯವನ್ನು ತಿನ್ನಲಿಲ್ಲ; ಯಾವುದರಲ್ಲಿ ಪಾಪವಿಲ್ಲವೋ ಅದೇ ಧರ್ಮ. ಎಲ್ಲಾ ಉಪಾಯಗಳಿಂದಲೂ ಗುರು-ಬ್ರಾಹ್ಮಣರನ್ನು ರಕ್ಷಿಸಬೇಕು ಎಂಬುದೂ ನಿಜವೇ.'",
+  "tatparya_en": "The dog-cooker said: 'What that needy sage did was for the sake of Brāhmaṇas, not from desire for forbidden food; that alone is dharma wherein there is no sin—though indeed elders must be saved by every means.'"
+ },
+ "77": {
+  "anvaya_iast": "brāhmaṇasya ayaṃ ātmā me mitraṃ ca loke priyaḥ ca pūjyatamaḥ ca; tat bhoktukāmaḥ ahaṃ imāṃ jihīrṣe; īdṛśānāṃ nṛśaṃsānāṃ na bibhye.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಬ್ರಾಹ್ಮಣನಾದ ನನ್ನ ಈ ದೇಹ-ಆತ್ಮವು ನನಗೆ ಮಿತ್ರನೂ, ಪ್ರಿಯನೂ, ಲೋಕದಲ್ಲಿ ಅತ್ಯಂತ ಪೂಜನೀಯನೂ ಆಗಿದೆ; ಆದ್ದರಿಂದ ತಿನ್ನಬಯಸಿ ನಾನು ಇದನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ, ಇಂತಹ ಕ್ರೂರ ಕರ್ಮಗಳಿಗೆ ನಾನು ಹೆದರುವುದಿಲ್ಲ.'",
+  "tatparya_en": "Viśvāmitra said: 'This self of a Brāhmaṇa is my friend, dear to me, and most worthy of honor in the world; desiring to eat to save it, I mean to take this, and I have no fear of such harsh measures.'"
+ },
+ "78": {
+  "anvaya_iast": "narāḥ kāmaṃ jīvitaṃ saṃtyajanti, abhakṣye ca kvacit buddhiṃ na kurvanti; yaḥ kṣudhāṃ sahate vai, saḥ svarge nivāsāt sarvān kāmān prāpnuvanti iti viddhi.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ಸಜ್ಜನರು ಬೇಕಾದರೆ ಪ್ರಾಣವನ್ನೇ ಬಿಡುತ್ತಾರೆ ಹೊರತು ಅಭಕ್ಷ್ಯವನ್ನು ತಿನ್ನುವುದಕ್ಕೆ ಎಂದಿಗೂ ಮನಸ್ಸು ಮಾಡುವುದಿಲ್ಲ; ಹಸಿವನ್ನು ಸಹಿಸಿಕೊಳ್ಳುವವನು ಸ್ವರ್ಗವಾಸದಿಂದ ಎಲ್ಲಾ ಕಾಮನೆಗಳನ್ನೂ ಪಡೆಯುತ್ತಾನೆ ಎಂದು ತಿಳಿಯಿರಿ.'",
+  "tatparya_en": "The dog-cooker said: 'Men willingly give up life itself rather than ever set their minds on forbidden food; know that whoever endures hunger wins all desires through dwelling in heaven.'"
+ },
+ "79": {
+  "anvaya_iast": "sthāne saḥ yaśaḥ bhavet, pretyabhāve niḥsaṃśayaḥ karmaṇāṃ vai vināśaḥ; ahaṃ punaḥ vratanityaḥ śamātmā; mūlaṃ rakṣyam; abhakṣyaṃ bhakṣayiṣyāmi.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಅದರಿಂದ ಯಶಸ್ಸು ದೊರೆಯುವುದು ಸರಿಯೇ, ಆದರೆ ಸತ್ತ ಮೇಲೆ ಕರ್ಮಗಳನ್ನು ಮಾಡುವ ಶಕ್ತಿಯೇ ನಾಶವಾಗುವುದರಲ್ಲಿ ಸಂಶಯವಿಲ್ಲ; ನಾನಾದರೋ ನಿತ್ಯವ್ರತನಿಷ್ಠನೂ ಶಾಂತಾತ್ಮನೂ ಆಗಿದ್ದೇನೆ. ಎಲ್ಲದಕ್ಕೂ ಮೂಲವಾದ ಪ್ರಾಣವನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳಬೇಕು; ಆದ್ದರಿಂದ ಅಭಕ್ಷ್ಯವನ್ನೇ ತಿನ್ನುವೆನು.'",
+  "tatparya_en": "Viśvāmitra said: 'Such renown may well be fitting, yet after death the power to perform sacred acts is surely lost; I, however, am steadfast in vows and tranquil in spirit—the root must be preserved, so I will eat what is forbidden.'"
+ },
+ "80": {
+  "anvaya_iast": "yathā tvaṃ mokṣātmake śiṣṭacakṣuḥ, buddhyātmake vyaktam asti iti sṛṣṭaḥ; yadyapi etat saṃśayāt ca trapāmi, ahaṃ na bhaviṣyāmi yathā māyā na.",
+  "tatparya_kn": "ಮೋಕ್ಷಸಾಧನದಲ್ಲಿ ಶ್ರೇಷ್ಠ ದೃಷ್ಟಿಯುಳ್ಳವನಾದ ನೀನು ಬುದ್ಧಿಪ್ರಧಾನವಾದ ಧರ್ಮವಿದೆಯೆಂದು ಹೇಳುತ್ತಿರುವೆ; ಇದರ ಬಗೆಗಿನ ಸಂದೇಹದಿಂದ ನಾನು ನಾಚಿಕೆಪಟ್ಟರೂ, ಪ್ರಾಣವೇ ಇಲ್ಲದಿದ್ದರೆ ಭ್ರಮೆಯಲ್ಲದ ನಿಜಧರ್ಮವನ್ನಾದರೂ ಹೇಗೆ ಸಾಧಿಸಬಲ್ಲೆ?",
+  "tatparya_en": "Just as you have the eye of the disciplined toward liberation and speak of what is clear to the intellect, even though I feel shame over this doubt, if I cease to exist, no real pursuit remains for me."
+ },
+ "81": {
+  "anvaya_iast": "idaṃ duḥkhaṃ gopanīyam iti me niścitā matiḥ; duṣkṛtaṃ santaṃ brāhmaṇaṃ tvāṃ yaḥ aham upālabhe.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ಈ ದುಃಖದ ಪ್ರಸಂಗವನ್ನು ಮುಚ್ಚಿಡಬೇಕು ಎಂಬುದು ನನ್ನ ದೃಢವಾದ ಅಭಿಪ್ರಾಯ; ಏಕೆಂದರೆ ಸಜ್ಜನರಾದ ಬ್ರಾಹ್ಮಣರಾದ ತಾವು ದುಷ್ಕೃತ್ಯಕ್ಕೆ ಮುಂದಾದಾಗ ನಾನು ತಮ್ಮನ್ನು ಆಕ್ಷೇಪಿಸಬೇಕಾಗಿದೆ.'",
+  "tatparya_en": "The dog-cooker said: 'It is my firm belief that such distress ought to be kept hidden, since I have to reproach you—a virtuous Brāhmaṇa—for doing what is wrong.'"
+ },
+ "82": {
+  "anvaya_iast": "maṇḍūkeṣu ruvatsu api gāvaḥ udakaṃ pibanti eva; te dharme adhikāraḥ na asti; ātmapraśaṃsakaḥ mā bhūḥ.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಕಪ್ಪೆಗಳು ಎಷ್ಟೇ ಕೂಗಾಡುತ್ತಿದ್ದರೂ ಹಸುಗಳು ನೀರನ್ನು ಕುಡಿಯದೆ ಬಿಡುವುದಿಲ್ಲ; ನಿನಗೆ ಧರ್ಮೋಪದೇಶದಲ್ಲಿ ಅಧಿಕಾರವಿಲ್ಲ, ಆತ್ಮಪ್ರಶಂಸೆ ಮಾಡಿಕೊಳ್ಳುವವನಾಗಬೇಡ.'",
+  "tatparya_en": "Viśvāmitra said: 'Even while frogs croak, cows still drink the water; you have no authority in dharma—do not be one who praises himself.'"
+ },
+ "83": {
+  "anvaya_iast": "dvija, suhṛt bhūtvā tvām anuśoce; tvayi hi me kṛpā; tat idaṃ śreyaḥ ādhatsva; lobhe cetaḥ mā ādadhāḥ.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ದ್ವಿಜರೇ! ನಾನು ನಿಮ್ಮ ಮಿತ್ರನಂತೆ ನಿಮಗಾಗಿ ಮರುಗುತ್ತಿದ್ದೇನೆ; ನಿಮ್ಮ ಮೇಲೆ ನನಗೆ ಕರುಣೆಯಿದೆ. ಆದ್ದರಿಂದ ಈ ಶ್ರೇಯಸ್ಸನ್ನೇ ಸ್ವೀಕರಿಸಿರಿ, ಲೋಭದಲ್ಲಿ ಮನಸ್ಸಿಡಬೇಡಿರಿ.'",
+  "tatparya_en": "The dog-cooker said: 'O twice-born one, I grieve for you as a friend, for I feel compassion toward you; therefore embrace this higher good and do not fix your mind on greed.'"
+ },
+ "84": {
+  "anvaya_iast": "tvaṃ me suhṛt sukhepsuḥ cet, āpadaḥ māṃ samuddhara; ahaṃ dharmataḥ ātmānaṃ jāne; imāṃ śvajāghanīṃ utsṛja.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ನೀನು ನನ್ನ ಹಿತವನ್ನು ಬಯಸುವ ಮಿತ್ರನೇ ಆಗಿದ್ದರೆ, ಈ ಆಪತ್ತಿನಿಂದ ನನ್ನನ್ನು ಉದ್ಧರಿಸು; ಧರ್ಮದ ದೃಷ್ಟಿಯಿಂದ ನನ್ನ ಸ್ಥಿತಿಯನ್ನು ನಾನು ಬಲ್ಲೆ, ಈ ನಾಯಿಯ ತೊಡೆಯನ್ನು ಬಿಟ್ಟುಕೊಡು.'",
+  "tatparya_en": "Viśvāmitra said: 'If you are my friend and wish my happiness, rescue me from this calamity; I know myself in relation to dharma—let go of this dog's haunch.'"
+ },
+ "85": {
+  "anvaya_iast": "bhavataḥ etāṃ dātuṃ na eva utsahe, svaṃ annaṃ hriyamāṇaṃ na upekṣitum (utsahe); ubhau śvamalenānuliptau syāvaḥ, ahaṃ ca dātā, tvaṃ brāhmaṇaḥ pratīcchan.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ನಿಮಗೆ ಇದನ್ನು ಕೊಡಲು ನನಗೆ ಧೈರ್ಯ ಸಾಲದು, ಹಾಗೆಯೇ ನನ್ನ ಆಹಾರವನ್ನು ತೆಗೆದುಕೊಂಡು ಹೋಗುತ್ತಿರುವುದನ್ನು ಸುಮ್ಮನೆ ನೋಡಲೂ ಮನಸ್ಸಾಗುತ್ತಿಲ್ಲ; ಕೊಡುವ ನಾನೂ ಸ್ವೀಕರಿಸುವ ಬ್ರಾಹ್ಮಣರಾದ ತಾವೂ ಇಬ್ಬರೂ ನಾಯಿಯ ಮಾಂಸದ ಮಲಿನದಿಂದ ಕಳಂಕಿತರಾಗುತ್ತೇವೆ.'",
+  "tatparya_en": "The dog-cooker said: 'I dare not give this to you, nor can I passively watch my food be carried away; both of us would be stained by the impurity of dog's flesh—I as the giver, and you as the Brāhmaṇa receiver.'"
+ },
+ "86": {
+  "anvaya_iast": "adya ahaṃ etat vṛjinaṃ karma kṛtvā jīvan mahāpavitraṃ cariṣyāmi; saṃpūtātmā dharmam eva abhipatsye; etayoḥ yat guru, tat vai bravīhi.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಇಂದು ನಾನು ಈ ದೋಷಯುಕ್ತ ಕರ್ಮವನ್ನು ಮಾಡಿಯಾದರೂ ಬದುಕಿ, ಮಹಾಪವಿತ್ರವಾದ ತಪಸ್ಸನ್ನು ಆಚರಿಸುತ್ತೇನೆ; ಪರಿಶುದ್ಧಾತ್ಮನಾಗಿ ಧರ್ಮವನ್ನೇ ಹೊಂದುತ್ತೇನೆ. ಪ್ರಾಣತ್ಯಾಗ ಮತ್ತು ಅಭಕ್ಷ್ಯಭಕ್ಷಣ — ಇವೆರಡರಲ್ಲಿ ಯಾವುದು ದೊಡ್ಡ ದೋಷವೋ ಅದನ್ನು ಹೇಳು.'",
+  "tatparya_en": "Viśvāmitra said: 'Even by doing this blameworthy deed today, by surviving I shall practice great purifying austerities; purified in spirit, I shall attain dharma itself. Tell me which of the two is the weightier sin.'"
+ },
+ "87": {
+  "anvaya_iast": "dharmakṛtye ātmā eva sākṣī kila; yat atra duṣkṛtaṃ, tat tvam eva jānāsi; yaḥ hi śvamāṃsaṃ bhakṣyam iti ādriyāt, tasya vivarjanīyaṃ na asti manye.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ಧರ್ಮಕಾರ್ಯದಲ್ಲಿ ಆತ್ಮವೇ ಸಾಕ್ಷಿಯಷ್ಟೆ; ಇದರಲ್ಲಿ ಯಾವುದು ದುಷ್ಕೃತ್ಯವೋ ಅದನ್ನು ತಾವೇ ಬಲ್ಲಿರಿ. ಯಾರು ನಾಯಿಯ ಮಾಂಸವನ್ನೂ ಭಕ್ಷ್ಯವೆಂದು ಸ್ವೀಕರಿಸುತ್ತಾರೋ, ಅವರಿಗೆ ತ್ಯಾಜ್ಯವಾದುದು ಇನ್ನೇನೂ ಉಳಿದಿಲ್ಲವೆಂದು ನಾನು ಭಾವಿಸುತ್ತೇನೆ.'",
+  "tatparya_en": "The dog-cooker said: 'In matters of dharma one's own self is indeed the witness; you yourself know what wrong lies here. For whoever treats dog's flesh as edible, I think nothing remains forbidden.'"
+ },
+ "88": {
+  "anvaya_iast": "mitra, upadhānaiḥ kārye siddhe doṣaḥ na api; atra apavādaḥ na; asmin ahiṃsā, anṛte vākyaleśaḥ na; yatra bhakṣyakriyā, tat na garīyaḥ.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಮಿತ್ರನೇ! ಪ್ರಾಣರಕ್ಷಣೆಯಂತಹ ಕಾರ್ಯವು ಸಿದ್ಧವಾದಾಗ ಇಂತಹ ಉಪಾಯಗಳಿಂದ ದೋಷವಾಗುವುದಿಲ್ಲ, ಇದಕ್ಕೆ ನಿಂದೆಯೂ ಇಲ್ಲ; ಇದರಲ್ಲಿ ಪ್ರಾಣಿಹಿಂಸೆಯೂ ಇಲ್ಲ, ಸುಳ್ಳು ಮಾತಿನ ಲವಲೇಶವೂ ಇಲ್ಲ; ಪ್ರಾಣಧಾರಣೆಗಾಗಿ ತಿನ್ನುವುದು ದೊಡ್ಡ ದೋಷವಲ್ಲ.'",
+  "tatparya_en": "Viśvāmitra said: 'Friend, when the vital purpose is accomplished through such expedients there is no fault and no reproach; here there is neither violence nor the slightest falsehood of speech—where it is merely an act of eating to live, that is not grave.'"
+ },
+ "89": {
+  "anvaya_iast": "dvijendra, yadi eṣaḥ tava khādane hetuḥ syāt, te vedaḥ kāraṇaṃ na, āryadharmaḥ na; tasmāt atra yathā idaṃ tathā bhakṣye bhakṣaṇe vā doṣaṃ na paśyāmi.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ದ್ವಿಜಶ್ರೇಷ್ಠರೇ! ಇದೇ ನಿಮ್ಮ ತಿನ್ನುವಿಕೆಗೆ ಕಾರಣವಾಗುವುದಾದರೆ ನಿಮಗೆ ವೇದವೂ ಪ್ರಮಾಣವಲ್ಲ, ಆರ್ಯಧರ್ಮವೂ ಪ್ರಮಾಣವಲ್ಲ; ಆದ್ದರಿಂದ ಇಲ್ಲಿ ಇಂತಹ ಸ್ಥಿತಿಯಲ್ಲಿ ಇದನ್ನು ಭಕ್ಷಿಸುವುದರಲ್ಲಿ ನಾನು ದೋಷವನ್ನು ಕಾಣುವುದಿಲ್ಲ.'",
+  "tatparya_en": "The dog-cooker said: 'O best of Brāhmaṇas, if this is your reason for eating, then neither the Veda nor the noble dharma governs you; hence in such a case as this, I see no fault in the food or in your eating it.'"
+ },
+ "90": {
+  "anvaya_iast": "bhakṣamāṇasya pātakaṃ na dṛṣṭam; surāṃ tu pītvā patati iti śabdaḥ; yathā anyonyakāryāṇi tathā eva; lepamātreṇa kṛtaṃ na hinasti.",
+  "tatparya_kn": "ವಿಶ್ವಾಮಿತ್ರನು ಹೇಳಿದನು: 'ಆಪತ್ತಿನಲ್ಲಿ ಭಕ್ಷ್ಯ-ಅಭಕ್ಷ್ಯಗಳನ್ನು ತಿಂದವನಿಗೆ ಮಹಾಪಾತಕವು ಶಾಸ್ತ್ರದಲ್ಲಿ ಕಂಡುಬಂದಿಲ್ಲ; ಆದರೆ ಸುರಾಪಾನ ಮಾಡಿದರೆ ಪತಿತನಾಗುತ್ತಾನೆಂಬ ವೇದವಚನವಿದೆ. ಪರಸ್ಪರ ವ್ಯವಹಾರಗಳಂತೆ ಇದೂ ಕೂಡ; ಲೇಪಮಾತ್ರದ ದೋಷದಿಂದ ಪ್ರಾಯಶ್ಚಿತ್ತ-ತಪಸ್ಸುಳ್ಳವನಿಗೆ ಹಾನಿಯಾಗುವುದಿಲ್ಲ.'",
+  "tatparya_en": "Viśvāmitra said: 'No mortal fall is declared for one who eats in distress, whereas the scripture says one falls by drinking liquor; like other reciprocal necessities, a mere external taint does not destroy one who acts rightly.'"
+ },
+ "91": {
+  "anvaya_iast": "pādau mūlaṃ samabhavat, śiraḥ vṛntākaṃ ucyate, śephāt tu gṛñjanaṃ jātam, palāṇḍuḥ tu aṇḍasaṃbhavaḥ.",
+  "tatparya_kn": "ಚಂಡಾಲನು ಹೇಳಿದನು: 'ನಾಯಿಯ ಪಾದಗಳಿಂದ ಮೂಲಂಗಿಯೂ, ತಲೆಯಿಂದ ಬದನೆಕಾಯಿಯೂ, ಶಿಶ್ನದಿಂದ ಗಜ್ಜರಿಯೂ (ಗೃಂಜನವೂ), ವೃಷಣಗಳಿಂದ ಈರುಳ್ಳಿಯೂ ಹುಟ್ಟಿದವೆಂದು ಹೇಳುತ್ತಾರೆ;",
+  "tatparya_en": "The dog-cooker said: 'The radish sprang from the dog's feet, the eggplant is said to be its head, the red garlic-turnip arose from its phallus, and the onion from its testicles;"
+ },
+ "92": {
+  "anvaya_iast": "bhūsura, śvaromajaḥ śaivyaśākaḥ, dvijasaṃbhavaṃ laśunam, karṇāt cukkināmā parṇaśākaḥ ajani.",
+  "tatparya_kn": "ಭೂಸುರರೇ! ನಾಯಿಯ ರೋಮದಿಂದ ಶೈವ್ಯಶಾಕವೂ, ಹಲ್ಲುಗಳಿಂದ ಬೆಳ್ಳುಳ್ಳಿಯೂ, ಕಿವಿಯಿಂದ ಚುಕ್ಕಿ ಎಂಬ ಸೊಪ್ಪೂ ಹುಟ್ಟಿದವು.",
+  "tatparya_en": "O god on earth, the śaivya herb grew from the dog's hair, garlic sprang from its teeth, and the leafy herb named cukki arose from its ear."
+ },
+ "93": {
+  "anvaya_iast": "asthānataḥ hīnataḥ kutsitāt vā (utpannaṃ) tat sādhuvṛttaṃ vidvāṃsaṃ bādhate; punaḥ yaḥ abhiṣaṅgāt śvānaṃ labhate, tena api daṇḍaḥ sahitavyaḥ eva.",
+  "tatparya_kn": "ಅಸ್ಥಾನದಿಂದಲೋ, ಹೀನವಾದುದರಿಂದಲೋ, ನಿಂದಿತವಾದುದರಿಂದಲೋ ಹುಟ್ಟಿದ ಆ ಪದಾರ್ಥಗಳೇ ಸದಾಚಾರಿ ವಿದ್ವಾಂಸನನ್ನು ಬಾಧಿಸುವಾಗ, ಆಸಕ್ತಿಯಿಂದ ನಾಯಿಯನ್ನೇ ತಿನ್ನುವವನು ದಂಡನೆಯನ್ನು ಸಹಿಸಲೇಬೇಕಾಗುತ್ತದೆ.'",
+  "tatparya_en": "When things born from an impure place, a low source, or a despised origin trouble a learned man of good conduct, surely he who out of attachment takes the dog itself must endure the penalty.'"
+ },
+ "94": {
+  "anvaya_iast": "tadā mātaṅgaḥ kauśikaṃ evam uktvā nivavṛte; kṛtabuddhiḥ viśvāmitraḥ śvajāghanīṃ jahāra eva.",
+  "tatparya_kn": "ಭೀಷ್ಮರು ಹೇಳಿದರು: ಆಗ ಚಂಡಾಲನು ಕೌಶಿಕನಿಗೆ ಹೀಗೆ ಹೇಳಿ ಸುಮ್ಮನಾದನು; ದೃಢನಿಶ್ಚಯ ಮಾಡಿಕೊಂಡಿದ್ದ ವಿಶ್ವಾಮಿತ್ರನು ಆ ನಾಯಿಯ ತೊಡೆಯನ್ನು ತೆಗೆದುಕೊಂಡೇ ಹೊರಟನು.",
+  "tatparya_en": "Bhīṣma said: Having spoken thus to Kauśika, the outcaste desisted; and Viśvāmitra, resolved in mind, carried off the dog's haunch."
+ },
+ "95": {
+  "anvaya_iast": "tataḥ jīvitārthī saḥ mahāmuniḥ śvāṅgaṃ jagrāha; saḥ sadāraḥ tām upāhṛtya vane bhoktum iyeṣa.",
+  "tatparya_kn": "ಅನಂತರ ಜೀವವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಬಯಸಿದ ಆ ಮಹಾಮುನಿಯು ನಾಯಿಯ ಆ ಅಂಗವನ್ನು ತೆಗೆದುಕೊಂಡು, ಪತ್ನಿಯೊಡಗೂಡಿ ಕಾಡಿಗೆ ಬಂದು ಅದನ್ನು ಭಕ್ಷಿಸಲು ಬಯಸಿದನು.",
+  "tatparya_en": "Then that great sage, seeking to preserve life, took the dog's limb; bringing it to the forest with his wife, he desired to eat it."
+ },
+ "96": {
+  "anvaya_iast": "atha asya buddhiḥ abhavat, ahaṃ pūrvaṃ devatāḥ saṃtarpya yathākālaṃ vidhinā śvajāghanīṃ bhakṣayāmi.",
+  "tatparya_kn": "ಆಗ ಅವನಿಗೆ ಹೀಗೆ ಯೋಚನೆ ಬಂತು: 'ಮೊದಲು ದೇವತೆಗಳನ್ನು ತೃಪ್ತಿಪಡಿಸಿ, ಅನಂತರ ಶಾಸ್ತ್ರವಿಧಿಯಂತೆ ಯಥಾಕಾಲದಲ್ಲಿ ನಾನು ಈ ನಾಯಿಯ ತೊಡೆಯನ್ನು ಭಕ್ಷಿಸುತ್ತೇನೆ.'",
+  "tatparya_en": "Then this thought occurred to him: 'First gratifying the deities, I will eat this dog's haunch at the proper time according to rite.'"
+ },
+ "97": {
+  "anvaya_iast": "tataḥ muniḥ agnim upasaṃhṛtya brāhmeṇa vidhinā aindrāgneyena vidhinā svayaṃ caruṃ śrapayata.",
+  "tatparya_kn": "ಅನಂತರ ಆ ಮುನಿಯು ಅಗ್ನಿಯನ್ನು ಪ್ರತಿಷ್ಠಾಪಿಸಿ, ಬ್ರಾಹ್ಮ ವಿಧಿಯಿಂದಲೂ ಇಂದ್ರಾಗ್ನಿ ದೈವತ ವಿಧಿಯಿಂದಲೂ ಸ್ವಯಂ ಚರುವನ್ನು ಬೇಯಿಸಿದನು.",
+  "tatparya_en": "Then, kindling the sacred fire, the sage himself cooked the sacrificial oblation according to the Brāhma rite and the rite sacred to Indra and Agni."
+ },
+ "98": {
+  "anvaya_iast": "bhārata, tataḥ indrādīn devān āhūya vidhikramāt bhāgaṃ bhāgaṃ (dattvā) daivaṃ pitryaṃ ca karma samārabhat.",
+  "tatparya_kn": "ಭರತವಂಶಜನೇ! ಅನಂತರ ಇಂದ್ರಾದಿ ದೇವತೆಗಳನ್ನು ಆಹ್ವಾನಿಸಿ, ವಿಧಿಪೂರ್ವಕವಾಗಿ ಅವರವರ ಭಾಗವನ್ನು ಕೊಟ್ಟು ದೇವಕಾರ್ಯವನ್ನೂ ಪಿತೃಕಾರ್ಯವನ್ನೂ ಆರಂಭಿಸಿದನು.",
+  "tatparya_en": "O Bhārata, summoning Indra and the other gods and offering each his portion in due order, he began the rites for the gods and the ancestors."
+ },
+ "99": {
+  "anvaya_iast": "etasmin eva kāle tu saḥ vāsavaḥ pravavarṣa; sarvāḥ prajāḥ saṃjīvayan oṣadhīḥ ca janayāmāsa.",
+  "tatparya_kn": "ಅದೇ ಸಮಯದಲ್ಲಿ ದೇವೇಂದ್ರನು ಮಳೆ ಸುರಿಸಿದನು; ಎಲ್ಲಾ ಪ್ರಜೆಗಳನ್ನೂ ಬದುಕಿಸುತ್ತಾ ಸಸ್ಯೌಷಧಿಗಳನ್ನು ಬೆಳೆಸಿದನು.",
+  "tatparya_en": "At that very moment Indra poured down rain, reviving all creatures and bringing forth herbs and plants."
+ },
+ "100": {
+  "anvaya_iast": "bhagavān viśvāmitraḥ api tapasā dagdhakilbiṣaḥ mahatā kālena paramādbhutāṃ siddhim avāpa.",
+  "tatparya_kn": "ಭಗವಾನ್ ವಿಶ್ವಾಮಿತ್ರನೂ ಕೂಡ ತನ್ನ ತಪಸ್ಸಿನಿಂದ ಪಾಪಗಳನ್ನೆಲ್ಲಾ ಸುಟ್ಟು, ದೀರ್ಘಕಾಲದಲ್ಲಿ ಪರಮ ಅದ್ಭುತವಾದ ಸಿದ್ಧಿಯನ್ನು ಪಡೆದನು.",
+  "tatparya_en": "And the illustrious Viśvāmitra too, having burned away all impurity through austerity, in course of time attained extraordinary perfection."
+ },
+ "101": {
+  "anvaya_iast": "saḥ dvijasattamaḥ tat karma saṃhṛtya ca tat haviḥ anāsvādya ca devān ca pitṝn ca toṣayāmāsa.",
+  "tatparya_kn": "ಆ ದ್ವಿಜೋತ್ತಮನು ಆ ಕರ್ಮವನ್ನು ಪೂರೈಸಿ, ಆ ಹವಿಸ್ಸನ್ನು ತಾನು ಸ್ವೀಕರಿಸದೆಯೇ ದೇವತೆಗಳನ್ನೂ ಪಿತೃಗಳನ್ನೂ ತೃಪ್ತಿಪಡಿಸಿದನು.",
+  "tatparya_en": "Completing that rite without tasting the oblation himself, that best of Brāhmaṇas satisfied both the gods and the ancestors."
+ },
+ "102": {
+  "anvaya_iast": "evaṃ vidvān adīnātmā vyasanasthaḥ jijīviṣuḥ upāyajñaḥ sarvaiḥ upāyaiḥ dīnam ātmānam uddharet.",
+  "tatparya_kn": "ಹೀಗೆ ವಿಪತ್ತಿನಲ್ಲಿ ಸಿಲುಕಿ ಬದುಕಬಯಸುವ, ದೀನನಾಗದ ಮನಸ್ಸುಳ್ಳ ಉಪಾಯಜ್ಞನಾದ ವಿದ್ವಾಂಸನು ಎಲ್ಲಾ ಉಪಾಯಗಳಿಂದಲೂ ಕುಗ್ಗಿದ ತನ್ನನ್ನು ಉದ್ಧರಿಸಿಕೊಳ್ಳಬೇಕು.",
+  "tatparya_en": "Thus a wise man, undaunted in spirit and desiring to live when fallen into calamity, knowing all expedients, should rescue his distressed self by every means."
+ },
+ "103": {
+  "anvaya_iast": "etāṃ buddhiṃ samāsthāya sadā jīvitavyaṃ bhavet; puruṣaḥ jīvan puṇyam avāpnoti, bhadram aśnute.",
+  "tatparya_kn": "ಇಂತಹ ಬುದ್ಧಿಯನ್ನು ಆಶ್ರಯಿಸಿ ಯಾವಾಗಲೂ ಪ್ರಾಣವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಬೇಕು; ಮನುಷ್ಯನು ಬದುಕಿದ್ದರೆ ಪುಣ್ಯವನ್ನು ಗಳಿಸುತ್ತಾನೆ ಮತ್ತು ಮಂಗಳವನ್ನು ಪಡೆಯುತ್ತಾನೆ.",
+  "tatparya_en": "Relying upon this understanding, one should always strive to stay alive; living on, a man acquires merit and enjoys good fortune."
+ },
+ "104": {
+  "anvaya_iast": "tasmāt kaunteya, viduṣā kṛtātmanā loke asmin dharmādharmaviniścaye buddhim āsthāya vartitavyam.",
+  "tatparya_kn": "ಆದ್ದರಿಂದ ಕೌಂತೇಯನೇ! ವಿದ್ವಾಂಸನೂ ಕೃತಾತ್ಮನೂ ಆದವನು ಈ ಲೋಕದಲ್ಲಿ ಧರ್ಮಾಧರ್ಮಗಳನ್ನು ನಿರ್ಣಯಿಸುವಾಗ ವಿವೇಕಬುದ್ಧಿಯನ್ನು ಆಶ್ರಯಿಸಿ ನಡೆದುಕೊಳ್ಳಬೇಕು.",
+  "tatparya_en": "Therefore, O son of Kuntī, a wise and self-disciplined man in this world must act by relying on discernment when determining right and wrong."
+ }
+}
