@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.39.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 11A (+5,552 VU verses across 128 adhyāyas; 52,523 total)**: Added **Ādi Parva** (Parva 1) Adhyāyas 1–128 (5,552 verses; past halfway across the entire Mahābhārata), with automatic Pune Critical Edition crosswalk resolution.
+
 ## 0.38.0 — 2026-12-05
 - **Mahābhārata Anvaya & Tātparya — Stage 10B (+5,255 VU verses across 88 adhyāyas; 46,971 total)**: Completed **Droṇa Parva** (Parva 7, all 200 adhyāyas, 9,882 verses; 14 of 18 parvas now complete), with automatic Pune Critical Edition crosswalk resolution.
 
