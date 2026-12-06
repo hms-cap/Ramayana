@@ -1,5 +1,12 @@
 [
  [
+  "0.49.1",
+  "2026-12-06",
+  [
+   "Precision Sanskrit search: stopped false cross-word gluing (e.g. dadāsi tasmād for sita) and mid-word noise (rakṣitā, hasitam, parama), separated s vs ś/ṣ and kṣ, promoted exact Anvaya/DCS lemma hits (sīte, rāmo, rāmeṇa), added a Broad match toggle, and fixed Kannada highlighting on joined consonant-final words (ವೃತ್ತಮ್ಸೀತಾಯಾಃ)."
+  ]
+ ],
+ [
   "0.49.0",
   "2026-12-06",
   [

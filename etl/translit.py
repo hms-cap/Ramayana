@@ -342,3 +342,91 @@ def query_variants(q: str) -> list[str]:
             out.append(a)
     return out
 
+
+# --------------------------------------------------------------------------
+# Precision search key — preserves s vs ś/ṣ ('S') and kṣ ('X') while staying
+# forgiving on vowel length, aspiration and dental/retroflex in plain ASCII.
+# Mirrored verbatim in site/static/translit.js.
+# --------------------------------------------------------------------------
+_SEARCH_MAP = {**_LOOSE, "S": "S", "z": "S"}
+
+
+def search_key(slp1: str) -> str:
+    """Consonant-aware search key: keeps s vs ś/ṣ ('S') and kṣ ('X') distinct so
+    'sita' does not match śīta ('Sita'), bhāṣita ('baSita'), or rakṣitā ('raXita')."""
+    s = re.sub(r"[^A-Za-z'~]", "", slp1)
+    out = []
+    i, n = 0, len(s)
+    while i < n:
+        ch = s[i]
+        if ch == "k" and i + 1 < n and s[i + 1] == "z":
+            out.append("X")
+            i += 2
+            continue
+        if ch == "M":
+            nxt = s[i + 1] if i + 1 < n else ""
+            out.append("m" if (not nxt or nxt in _LABIAL_OR_FRICATIVE or nxt in VOWELS) else "n")
+        else:
+            out.append(_SEARCH_MAP.get(ch, ch))
+        i += 1
+    return re.sub(r"(.)\1", r"\1", "".join(out))
+
+
+def ascii_query_to_search(q: str) -> str:
+    """Precision search key for plain ASCII: keeps sh ('S') vs s and ksh/x ('X')
+    distinct while remaining forgiving on vowel length and stop aspiration."""
+    q = re.sub(r"[^a-z]", "", q.lower())
+    q = q.replace("ee", "i").replace("oo", "u").replace("aa", "a")
+    q = q.replace("ou", "au").replace("w", "v")
+    q = q.replace("ksh", "X").replace("x", "X")
+    q = re.sub(r"sh+", "S", q)
+    q = re.sub(r"([bcdgjkptr])h+", r"\1", q)
+    q = re.sub(r"h(?=[kpsSX])", "", q)
+    q = re.sub(r"h$", "", q)
+    q = re.sub(r"m(?=[kgcjtd])", "n", q)
+    q = re.sub(r"n(?=[pb])", "m", q)
+    return re.sub(r"(.)\1", r"\1", q)
+
+
+def query_to_search(q: str) -> str:
+    """Any query (Kannada, Devanāgarī, IAST, plain English) -> precision search key."""
+    q = unicodedata.normalize("NFC", q).strip()
+    if re.search(r"[\u0900-\u097F\u0C80-\u0CFF]", q):
+        return search_key(brahmic_to_slp1(q))
+    if re.search(r"[^\x00-\x7F]", q):
+        if not re.search(r"[śṣŚṢ]", q):
+            q = re.sub(r"sh", "ś", q, flags=re.I)
+        return search_key(iast_to_slp1(q))
+    return ascii_query_to_search(q)
+
+
+def search_query_variants(q: str) -> list[str]:
+    """Return [primary_search_key, ...secondary_variants] for common Indian-English
+    spellings (ru for ṛ, ks for kṣ, ns for ṃs/ṃś, gn/gy for jñ, aum for oṃ)."""
+    primary = query_to_search(q)
+    out = [primary] if primary else []
+    q_norm = unicodedata.normalize("NFC", q).strip()
+    if not q_norm or re.search(r"[^\x00-\x7F]", q_norm):
+        return out
+    low = re.sub(r"[^a-z]", "", q_norm.lower())
+    alts = set()
+    if "ru" in low:
+        alts.add(ascii_query_to_search(low.replace("ru", "ri")))
+    if "ks" in low and "ksh" not in low:
+        alts.add(ascii_query_to_search(low.replace("ks", "ksh")))
+    if "ns" in low:
+        alts.add(ascii_query_to_search(low.replace("ns", "ms")))
+        if "ru" in low:
+            alts.add(ascii_query_to_search(low.replace("ns", "ms").replace("ru", "ri")))
+    if "gn" in low:
+        alts.add(ascii_query_to_search(low.replace("gn", "jn")))
+    if "gy" in low:
+        alts.add(ascii_query_to_search(low.replace("gy", "jn")))
+    if low == "aum":
+        alts.add("om")
+    for a in sorted(alts):
+        if a and a not in out:
+            out.append(a)
+    return out
+
+

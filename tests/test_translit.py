@@ -12,7 +12,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "etl"))
 import meter  # noqa: E402
 from translit import (anusvara_before_stops, ascii_query_to_loose, brahmic_to_slp1, iast_to_slp1, join_for_display,  # noqa: E402
-                      loose_for_index, query_to_loose, query_variants, render, render_prose, slp1_to_iast)
+                      loose_for_index, query_to_loose, query_to_search, query_variants, render, render_prose,
+                      search_key, search_query_variants, slp1_to_iast)
 
 CE = ROOT / "data" / "normalized" / "ce.jsonl"
 
@@ -250,6 +251,49 @@ process.stdout.write(JSON.stringify(qs.map(q=>[T.queryToLoose(q),T.queryVariants
         try:
             res = subprocess.run(["node", "-e", js, str(ROOT / "site" / "static" / "translit.js")],
                                  input=json.dumps(queries), capture_output=True, text=True, check=True)
+        except FileNotFoundError:
+            self.skipTest("node not installed")
+        self.assertEqual(json.loads(res.stdout), py)
+
+    def test_precision_search_key_parity(self):
+        # Consonant/sibilant/kṣ separation guarantees
+        self.assertEqual(query_to_search("sita"), search_key(iast_to_slp1("sītā")))
+        self.assertEqual(query_to_search("seetha"), search_key(iast_to_slp1("sītā")))
+        self.assertNotEqual(query_to_search("sita"), search_key(iast_to_slp1("śīta")))
+        self.assertNotIn(query_to_search("sita"), search_key(iast_to_slp1("rakṣitā")))
+        self.assertNotIn(query_to_search("sita"), search_key(iast_to_slp1("bhāṣitam")))
+        self.assertEqual(query_to_search("shiva"), search_key(iast_to_slp1("śiva")))
+        self.assertEqual(query_to_search("krishna"), search_key(iast_to_slp1("kṛṣṇa")))
+        self.assertEqual(query_to_search("bhīshma"), search_key(iast_to_slp1("bhīṣma")))
+        self.assertEqual(query_to_search("lakshmana"), search_key(iast_to_slp1("lakṣmaṇa")))
+        self.assertEqual(query_to_search("manahshanti"), search_key(iast_to_slp1("manaḥśānti")))
+        self.assertIn(search_key(iast_to_slp1("dharmakṣetre")), search_query_variants("dharmaksetre"))
+        self.assertIn(search_key(iast_to_slp1("kṛṣṇa")), search_query_variants("krushna"))
+        self.assertIn(search_key(iast_to_slp1("ṛṣi")), search_query_variants("rushi"))
+        self.assertIn(search_key(iast_to_slp1("saṃśaya")), search_query_variants("sanshaya"))
+
+        queries = [
+            "sita", "seetha", "shita", "shiva", "siva", "krishna", "krushna", "rushi",
+            "bhishma", "bhīshma", "lakshmana", "dharmaksetre", "rakshita", "manahshanti",
+            "sanshaya", "sansara", "sanskruta", "maricha", "chhandas", "gnana", "aum",
+            "ಸೀತಾ", "ಶೀತ", "ರಕ್ಷಿತಾ", "कृष्णा", "sītā", "śītam",
+        ]
+        slps = [iast_to_slp1(w) for w in ("sītā", "śītam", "rakṣitā", "bhāṣitam", "dharmakṣetre", "kṛṣṇa", "saṃśaya")]
+        py = {
+            "q": [[query_to_search(q), search_query_variants(q)] for q in queries],
+            "s": [search_key(s) for s in slps],
+        }
+        js = r"""
+const fs=require('fs'); require(process.argv[1]); const T=globalThis.Translit;
+const inp=JSON.parse(fs.readFileSync(0,'utf8'));
+process.stdout.write(JSON.stringify({
+  q: inp.q.map(q=>[T.queryToSearch(q),T.searchQueryVariants(q)]),
+  s: inp.s.map(T.searchKey)
+}));
+"""
+        try:
+            res = subprocess.run(["node", "-e", js, str(ROOT / "site" / "static" / "translit.js")],
+                                 input=json.dumps({"q": queries, "s": slps}), capture_output=True, text=True, check=True)
         except FileNotFoundError:
             self.skipTest("node not installed")
         self.assertEqual(json.loads(res.stdout), py)

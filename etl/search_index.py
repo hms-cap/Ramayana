@@ -21,7 +21,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Iterable
 
-from translit import iast_to_slp1, loose_for_index
+from translit import iast_to_slp1, loose_for_index, search_key
 
 # Number of hash shards per work (keeps each fetched shard ~40-150 KB)
 SHARD_COUNTS = {"gita": 1, "ram": 16, "mbh": 48}
@@ -139,19 +139,19 @@ _SLP1_WORD_RE = re.compile(r"[A-Za-z'~]{3,}")
 
 
 def sa_tokens(anvaya_slp1: str, slp1_lemmas: Iterable[str] = ()) -> list[str]:
-    """Loose-normalized tokens from sandhi-split SLP1 Anvaya words + DCS grammatical lemmas."""
+    """Consonant-aware tokens from sandhi-split SLP1 Anvaya words + DCS grammatical lemmas."""
     out, seen = [], set()
     if anvaya_slp1:
         for w in _SLP1_WORD_RE.findall(anvaya_slp1):
-            lk = loose_for_index(w)
-            if len(lk) >= 3 and lk not in seen:
-                seen.add(lk)
-                out.append(lk)
+            sk = search_key(w)
+            if len(sk) >= 3 and sk not in seen:
+                seen.add(sk)
+                out.append(sk)
     for lem in slp1_lemmas:
-        lk = loose_for_index(lem)
-        if len(lk) >= 2 and lk not in seen:
-            seen.add(lk)
-            out.append(lk)
+        sk = search_key(lem)
+        if len(sk) >= 2 and sk not in seen:
+            seen.add(sk)
+            out.append(sk)
     return out
 
 

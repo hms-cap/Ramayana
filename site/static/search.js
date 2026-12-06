@@ -5,7 +5,8 @@
 
   var q = document.getElementById("q");
   var wf = document.getElementById("wf"), edSel = document.getElementById("ed"), kf = document.getElementById("kf");
-  var mf = document.getElementById("mf"), spf = document.getElementById("spf"), fReset = document.getElementById("f-reset");
+  var mf = document.getElementById("mf"), spf = document.getElementById("spf");
+  var broadEl = document.getElementById("broad"), broadWrap = document.getElementById("broad-wrap"), fReset = document.getElementById("f-reset");
   var modeSeg = document.getElementById("mode-seg"), hint = document.getElementById("s-hint");
   var tipsBox = document.getElementById("s-tips"), refBox = document.getElementById("ref-hit"), altBox = document.getElementById("alt-hit");
   var chBox = document.getElementById("ch-hits"), stBox = document.getElementById("st-hits");
@@ -25,7 +26,7 @@
 
   var QUICK_TIPS = {
     ram: [
-      { label: "mārīca", q: "maricha", m: "sanskrit" },
+      { label: "sītā", q: "sita", m: "sanskrit" },
       { label: "rāma lakṣmaṇa", q: "rama lakshmana", m: "sanskrit" },
       { label: "1.1.1", q: "1.1.1", m: "sanskrit" },
       { label: "golden deer", q: "golden deer", m: "meaning" },
@@ -48,10 +49,13 @@
   };
 
   var RECENT_KEY = "vr.search.recent";
+  var SLP_CONS = /[kKgGNcCjJYwWqQRtTdDnpPbBmyrlvzSshL]$/;
+  var SLP_VOWEL = /^[aAiIuUfFxXeEoO]/;
   var mode = "sanskrit";
   var timer = null, reqSeq = 0, activeRunId = 0;
   var shownCount = 0, totalCount = 0, currentEd = "", currentMode = "sanskrit";
-  var currentHlKeys = [], currentEnToks = [], currentKnToks = [], currentAllWorks = false;
+  var currentHlKeys = [], currentLooseKeys = [], currentAllowPhrase = false, currentBroad = false;
+  var currentEnToks = [], currentKnToks = [], currentAllWorks = false;
   var anvCache = {};
 
   // ---------- Worker RPC ----------
@@ -85,13 +89,8 @@
     return [WORKS[WORK]];
   }
 
-  function workHref(workId) {
-    return ROOT + WORKS[workId].pre;
-  }
-
-  function pageSize() {
-    return mode === "meaning" ? 30 : 100;
-  }
+  function workHref(workId) { return ROOT + WORKS[workId].pre; }
+  function pageSize() { return mode === "meaning" ? 30 : 100; }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -109,46 +108,85 @@
     return [["knda", "sa-Knda"]];
   }
 
-  function lineParts(slp1, script, ref) {
-    var savarna = !!(window.VRPrefs && window.VRPrefs.get().savarna);
-    var parts = slp1.split(" / ");
-    return parts.map(function (p, i) {
-      var t = T.render(p, script, savarna);
-      var nb = "\u00a0";
-      var suffix = script === "iast"
-        ? (i === parts.length - 1 ? nb + "||" + nb + ref + nb + "||" : nb + "|")
-        : (i === parts.length - 1 ? nb + "॥" + nb + T.digits(ref, script) + nb + "॥" : nb + "।");
-      return { text: t, suffix: suffix };
-    });
+  function endSuffix(script, ref, isLast) {
+    var nb = "\u00a0";
+    if (script === "iast") return isLast ? nb + "||" + nb + ref + nb + "||" : nb + "|";
+    return isLast ? nb + "॥" + nb + T.digits(ref, script) + nb + "॥" : nb + "।";
   }
 
-  // Highlight matching Sanskrit words without splitting any Indic grapheme cluster
-  function appendHighlighted(parent, text, script, keys) {
-    if (!keys || !keys.length) { parent.appendChild(document.createTextNode(text)); return; }
-    var words = text.split(" ");
-    var wordKeys = words.map(function (w) {
-      return T.looseForIndex(script === "iast" ? T.iastToSlp1(w) : T.brahmicToSlp1(w));
-    });
-    var marks = new Array(words.length);
-    for (var i = 0; i < words.length; i++) {
-      var wk = wordKeys[i];
-      if (!wk) continue;
-      for (var j = 0; j < keys.length; j++) {
-        if (keys[j].length >= 2 && wk.indexOf(keys[j]) >= 0) { marks[i] = true; break; }
-      }
-      if (!marks[i] && i + 1 < words.length) {
-        var pair = wk + wordKeys[i + 1];
-        for (var j2 = 0; j2 < keys.length; j2++) {
-          if (keys[j2].length >= 3 && pair.indexOf(keys[j2]) >= 0 && wk.indexOf(keys[j2]) < 0 && wordKeys[i + 1].indexOf(keys[j2]) < 0) {
-            marks[i] = true; marks[i + 1] = true; break;
+  // Match SLP1 words against search keys with precision word-start (or loose substring in broad mode).
+  // Renders Kannada/Devanāgarī without over-highlighting consonant-final preceding words (e.g. ವೃತ್ತಮ್<mark>ಸೀತಾಯಾಃ</mark>).
+  function renderHighlightedSlpLine(parent, slpLine, script, savarna, isBroadHit, prose) {
+    var slpWords = slpLine.trim().split(/\s+/).filter(Boolean);
+    var keys = isBroadHit ? currentLooseKeys : currentHlKeys;
+    var useSub = isBroadHit || currentAllowPhrase;
+    var marks = new Array(slpWords.length);
+
+    if (keys && keys.length) {
+      var wKeys = slpWords.map(function (w) { return isBroadHit ? T.looseForIndex(w) : T.searchKey(w); });
+      for (var i = 0; i < slpWords.length; i++) {
+        var wk = wKeys[i];
+        if (!wk) continue;
+        for (var j = 0; j < keys.length; j++) {
+          var k = keys[j];
+          if (k.length < 2) continue;
+          if (!useSub) {
+            if (wk.indexOf(k) === 0) { marks[i] = true; break; }
+          } else if (wk.indexOf(k) >= 0) {
+            marks[i] = true; break;
+          }
+        }
+        // Adjacent-word pair highlight ONLY for multi-word / long phrase / broad queries — never single words!
+        if (useSub && !marks[i] && i + 1 < slpWords.length) {
+          var pair = wk + wKeys[i + 1];
+          for (var j2 = 0; j2 < keys.length; j2++) {
+            var k2 = keys[j2];
+            if (k2.length >= 4 && pair.indexOf(k2) >= 0 && wk.indexOf(k2) < 0 && wKeys[i + 1].indexOf(k2) < 0) {
+              marks[i] = true; marks[i + 1] = true; break;
+            }
           }
         }
       }
     }
-    for (var idx = 0; idx < words.length; idx++) {
-      if (idx > 0) parent.appendChild(document.createTextNode(" "));
-      if (marks[idx]) parent.appendChild(el("mark", "s-hl", words[idx]));
-      else parent.appendChild(document.createTextNode(words[idx]));
+
+    var renderFn = prose ? T.renderProse : T.render;
+    if (script === "iast" || prose) {
+      for (var w = 0; w < slpWords.length; w++) {
+        if (w > 0) parent.appendChild(document.createTextNode(" "));
+        var txt = renderFn(slpWords[w], script, savarna);
+        if (marks[w]) parent.appendChild(el("mark", "s-hl", txt));
+        else parent.appendChild(document.createTextNode(txt));
+      }
+      return;
+    }
+
+    // Brahmic verse rendering: keep vowel-fused akṣaras (C + V) together, and join C + C natively
+    // when highlight states match; split cleanly at C | C when only one side is highlighted!
+    var i2 = 0;
+    while (i2 < slpWords.length) {
+      var grp = [slpWords[i2]];
+      var grpMark = !!marks[i2];
+      var sepBefore = i2 > 0 && !(SLP_CONS.test(slpWords[i2 - 1]) || slpWords[i2].charAt(0) === "'");
+      while (i2 + 1 < slpWords.length) {
+        var cur = slpWords[i2], nxt = slpWords[i2 + 1];
+        var consJoin = SLP_CONS.test(cur);
+        var avagJoin = nxt.charAt(0) === "'";
+        if (!consJoin && !avagJoin) break;
+        var vowelFuse = consJoin && SLP_VOWEL.test(nxt);
+        // Must fuse C+V or avagraha to preserve valid Brahmic akṣara; fuse C+C when highlight states match
+        if (vowelFuse || avagJoin || (!!marks[i2 + 1] === grpMark)) {
+          i2++;
+          grp.push(nxt);
+          if (marks[i2]) grpMark = true;
+        } else {
+          break;
+        }
+      }
+      if (sepBefore) parent.appendChild(document.createTextNode(" "));
+      var rendered = T.render(grp.join(" "), script, savarna);
+      if (grpMark) parent.appendChild(el("mark", "s-hl", rendered));
+      else parent.appendChild(document.createTextNode(rendered));
+      i2++;
     }
   }
 
@@ -161,7 +199,7 @@
       if (!tok || /^\s+$/.test(tok)) { parent.appendChild(document.createTextNode(tok)); continue; }
       var hit = false;
       if (lang === "en") {
-        var norm = U.stripDiacritics(tok).toLowerCase().replace(/[^a-z]/g, "");
+        var norm = U.stripDiacritics(tok).replace(/[^a-z]/g, "");
         var st = U.enStem(norm);
         for (var j = 0; j < toks.length; j++) {
           if (st === toks[j] || norm.indexOf(toks[j]) === 0 || (toks[j].length >= 4 && st.indexOf(toks[j]) === 0)) { hit = true; break; }
@@ -214,7 +252,7 @@
           } else if (it.kind === "anv" && entry.a) {
             var pa = el("p", "s-anv-line");
             pa.appendChild(el("span", "s-anv-lbl", "Anvaya: "));
-            appendHighlighted(pa, T.renderProse(entry.a, sc, savarna), sc, currentHlKeys);
+            renderHighlightedSlpLine(pa, entry.a, sc, savarna, false, true);
             it.box.appendChild(pa);
           }
           it.box.hidden = !it.box.childNodes.length;
@@ -226,6 +264,7 @@
   function renderHits(hits, append, runId) {
     if (!append) { list.textContent = ""; shownCount = 0; }
     var scs = activeScripts();
+    var savarna = !!(window.VRPrefs && window.VRPrefs.get().savarna);
     var frag = document.createDocumentFragment();
     var snippetQueue = [];
 
@@ -242,16 +281,18 @@
       if (h.sp) head.appendChild(el("span", "s-meta", h.sp));
       if (h.m && h.m !== "Anuṣṭubh") head.appendChild(el("span", "s-meta", h.m));
       if (h.anv) head.appendChild(el("span", "s-badge s-badge-anv", "Anvaya / root"));
+      if (h.broad) head.appendChild(el("span", "s-badge", "Broad"));
       li.appendChild(head);
 
+      var slpLines = h.slp1.split(" / ");
       scs.forEach(function (sc) {
         var d = el("div", "t t-" + sc[0]); d.lang = sc[1];
         var p = el("p");
-        lineParts(h.slp1, sc[0], ref).forEach(function (lp) {
+        slpLines.forEach(function (slpLine, liIdx) {
           var sp = el("span", "ln");
-          if (currentMode === "sanskrit") appendHighlighted(sp, lp.text, sc[0], currentHlKeys);
-          else sp.appendChild(document.createTextNode(lp.text));
-          sp.appendChild(document.createTextNode(lp.suffix));
+          if (currentMode === "sanskrit") renderHighlightedSlpLine(sp, slpLine, sc[0], savarna, !!h.broad, false);
+          else sp.appendChild(document.createTextNode(T.render(slpLine, sc[0], savarna)));
+          sp.appendChild(document.createTextNode(endSuffix(sc[0], ref, liIdx === slpLines.length - 1)));
           p.appendChild(sp);
         });
         d.appendChild(p); li.appendChild(d);
@@ -292,7 +333,7 @@
     if (totalCount === 0) {
       status.textContent = currentMode === "meaning"
         ? "No translations match. Try another English or Kannada word, or switch to Sanskrit search."
-        : "No verses match. Try fewer letters, a different spelling, or Meaning search.";
+        : "No exact Sanskrit word matches. Try Broad match (for s/ś/ṣ or substrings) or Meaning search.";
       return;
     }
     var base = totalCount > shownCount
@@ -359,17 +400,19 @@
         b.setAttribute("aria-pressed", b.dataset.mode === mode ? "true" : "false");
       });
     }
+    if (broadWrap) broadWrap.hidden = mode !== "sanskrit";
     if (hint) {
       hint.innerHTML = mode === "meaning"
         ? "Meaning mode searches English and Kannada translations (<em>tātparya</em>) across all verses — try <em>detachment</em>, <em>golden deer</em>, <em>ವೈರಾಗ್ಯ</em>, or <em>ಧರ್ಮ</em>."
-        : "Sanskrit mode matches verse text (ignoring vowel length, aspiration and word breaks) plus sandhi-split Anvaya and grammatical roots. Switch to <b>Meaning</b> to search English and Kannada translations.";
+        : "Sanskrit mode matches whole words, word starts, sandhi-split Anvaya, and grammatical roots while keeping <em>s</em> vs <em>ś/ṣ</em> and <em>kṣ</em> distinct. Check <b>Broad match</b> for loose substring search, or switch to <b>Meaning</b> for English and Kannada translations.";
     }
     if (triggerRun && q.value.trim()) run();
   }
 
   function updateResetBtn() {
     if (!fReset) return;
-    var active = (kf && !kf.hidden && kf.value) || (mf && !mf.hidden && mf.value) || (spf && !spf.hidden && spf.value);
+    var active = (kf && !kf.hidden && kf.value) || (mf && !mf.hidden && mf.value) ||
+      (spf && !spf.hidden && spf.value) || (broadEl && mode === "sanskrit" && broadEl.checked);
     fReset.hidden = !active;
   }
 
@@ -431,7 +474,7 @@
       totalCount = res.total;
       if (res.total) {
         renderHits(res.slice, false, runId);
-        updateStatus(0);
+        updateStatus(0, null);
       } else {
         list.textContent = ""; if (moreWrap) moreWrap.hidden = true;
         status.textContent = "Reference " + r.ref + " was not found in this edition.";
@@ -440,25 +483,32 @@
     return true;
   }
 
-  // ---------- Cross-mode suggestion banner ----------
-  function showAltBanner(raw, altCount) {
+  // ---------- Cross-mode & Broad suggestion banners ----------
+  function showAltBanner(raw, altCount, broadCount) {
     if (!altBox) return;
     altBox.textContent = "";
-    if (mode === "sanskrit" && altCount > 0) {
-      altBox.hidden = false;
-      var btn = el("button", "s-alt-btn", altCount.toLocaleString() + (altCount === 1 ? " verse matches" : " verses match") + " in Meaning search — View meaning results →");
-      btn.type = "button";
-      btn.addEventListener("click", function () { setMode("meaning", true); });
-      altBox.appendChild(btn);
-    } else if (mode === "meaning" && totalCount === 0 && raw.length >= 2) {
-      altBox.hidden = false;
-      var btn2 = el("button", "s-alt-btn", "Try searching “" + raw + "” in Sanskrit text instead →");
-      btn2.type = "button";
-      btn2.addEventListener("click", function () { setMode("sanskrit", true); });
-      altBox.appendChild(btn2);
-    } else {
-      altBox.hidden = true;
+    var added = false;
+    if (mode === "sanskrit" && broadCount > 0 && broadEl && !broadEl.checked) {
+      var bBtn = el("button", "s-alt-btn", broadCount.toLocaleString() + (broadCount === 1 ? " verse matches" : " verses match") + " with Broad / loose spelling (s/ś/ṣ or substring) — Enable Broad match →");
+      bBtn.type = "button";
+      bBtn.addEventListener("click", function () { broadEl.checked = true; run(); });
+      altBox.appendChild(bBtn);
+      added = true;
     }
+    if (mode === "sanskrit" && altCount > 0) {
+      var mBtn = el("button", "s-alt-btn", altCount.toLocaleString() + (altCount === 1 ? " verse matches" : " verses match") + " in Meaning search — View meaning results →");
+      mBtn.type = "button";
+      mBtn.addEventListener("click", function () { setMode("meaning", true); });
+      altBox.appendChild(mBtn);
+      added = true;
+    } else if (mode === "meaning" && totalCount === 0 && raw.length >= 2) {
+      var sBtn = el("button", "s-alt-btn", "Try searching “" + raw + "” in Sanskrit text instead →");
+      sBtn.type = "button";
+      sBtn.addEventListener("click", function () { setMode("sanskrit", true); });
+      altBox.appendChild(sBtn);
+      added = true;
+    }
+    altBox.hidden = !added;
   }
 
   // ---------- Main search dispatch ----------
@@ -471,6 +521,7 @@
     if (k && !(wf && wf.value === "all")) params.set("k", k);
     if (mf && mf.value) params.set("mt", mf.value);
     if (spf && spf.value) params.set("sp", spf.value);
+    if (broadEl && mode === "sanskrit" && broadEl.checked) params.set("b", "1");
     history.replaceState(null, "", params.toString() ? "?" + params : location.pathname);
   }
 
@@ -479,6 +530,7 @@
     var meterName = (mf && !mf.hidden && mf.value) || "";
     var speakerName = (spf && !spf.hidden && spf.value) || "";
     var allWorks = !!(wf && wf.value === "all");
+    var broad = !!(broadEl && mode === "sanskrit" && broadEl.checked);
     var runId = ++reqSeq;
     activeRunId = runId;
 
@@ -508,20 +560,29 @@
       currentEnToks = enToks;
       currentKnToks = knToks;
       currentHlKeys = [];
+      currentLooseKeys = [];
     } else {
       var rawTokens = raw.split(/\s+/).filter(Boolean);
-      var joinedVariants = T.queryVariants(raw);
-      var tokenSpecs = rawTokens.map(function (tok) { return T.queryVariants(tok); })
+      var joinedVars = T.searchQueryVariants(raw);
+      var tokenSpecs = rawTokens.map(function (tok) { return T.searchQueryVariants(tok); })
         .filter(function (vs) { return vs.length && vs[0].length >= 2; });
-      if ((!joinedVariants[0] || joinedVariants[0].length < 2) && !tokenSpecs.length) {
+      if ((!joinedVars[0] || joinedVars[0].length < 2) && !tokenSpecs.length) {
         if (moreWrap) moreWrap.hidden = true;
         if (altBox) altBox.hidden = true;
         list.textContent = ""; status.textContent = "Type at least two letters."; return;
       }
-      var hlKeys = [];
+      var hlKeys = [], looseKeys = [];
       tokenSpecs.forEach(function (vs) { vs.forEach(function (v) { if (hlKeys.indexOf(v) < 0) hlKeys.push(v); }); });
-      joinedVariants.forEach(function (v) { if (hlKeys.indexOf(v) < 0) hlKeys.push(v); });
+      joinedVars.forEach(function (v) { if (hlKeys.indexOf(v) < 0) hlKeys.push(v); });
+      rawTokens.forEach(function (tok) {
+        T.queryVariants(tok).forEach(function (v) { if (looseKeys.indexOf(v) < 0) looseKeys.push(v); });
+      });
+      T.queryVariants(raw).forEach(function (v) { if (looseKeys.indexOf(v) < 0) looseKeys.push(v); });
+
       currentHlKeys = hlKeys;
+      currentLooseKeys = looseKeys;
+      currentAllowPhrase = tokenSpecs.length > 1 || (joinedVars[0] && joinedVars[0].length >= 8);
+      currentBroad = broad;
       currentEnToks = [];
       currentKnToks = [];
     }
@@ -538,6 +599,7 @@
       k: k,
       meter: meterName,
       speaker: speakerName,
+      broad: broad,
       page: pageSize()
     }).then(function (res) {
       if (runId !== activeRunId) return;
@@ -547,7 +609,7 @@
       totalCount = res.total;
       renderHits(res.slice, false, runId);
       updateStatus(res.anvCount || 0, res.byWork || null);
-      showAltBanner(raw, res.altCount || 0);
+      showAltBanner(raw, res.altCount || 0, res.broadCount || 0);
       if (res.total > 0) saveRecent(raw, mode);
     }, function () {
       if (runId === activeRunId) status.textContent = "The search index could not be loaded. Check your connection and search again.";
@@ -556,8 +618,8 @@
 
   // ---------- Characters (supports single work or All works) ----------
   var charsCache = {};
-  function spacedLoose(slp1) {
-    return slp1.split(/[\s/]+/).map(function (w) { return T.looseForIndex(w); }).filter(Boolean).join(" ");
+  function spacedSearch(slp1) {
+    return slp1.split(/[\s/]+/).map(function (w) { return T.searchKey(w); }).filter(Boolean).join(" ");
   }
   function loadCharWork(cw) {
     if (charsCache[cw]) return charsCache[cw];
@@ -568,14 +630,14 @@
         return d.s.map(function (entry) {
           var id = entry[0], names = d.c[id];
           if (!names) return null;
-          return { w: cw, id: id, names: names, key: T.looseForIndex(entry[1]), sp: " " + spacedLoose(entry[1]) + " " };
+          return { w: cw, id: id, names: names, sp: " " + spacedSearch(entry[1]) + " ", lkey: T.looseForIndex(entry[1]) };
         }).filter(Boolean);
       }).catch(function () { delete charsCache[cw]; return []; });
     return charsCache[cw];
   }
   function characters(raw, allWorks) {
     if (!chBox) return;
-    var vars = T.queryVariants(raw);
+    var vars = T.searchQueryVariants(raw), lvars = T.queryVariants(raw);
     if (!raw || !vars.length || vars[0].length < 3 || /^\d/.test(raw)) { chBox.hidden = true; return; }
     var cws = allWorks ? ["ram", "mbh"] : [WORK === "ram" ? "ram" : "mbh"];
     Promise.all(cws.map(loadCharWork)).then(function (groups) {
@@ -589,7 +651,11 @@
           var r = rows[i], hit = 0;
           for (var vi = 0; vi < vars.length; vi++) {
             if (r.sp.indexOf(" " + vars[vi] + " ") >= 0 || r.sp.indexOf(" " + vars[vi]) >= 0) { hit = 2; break; }
-            if (r.key.indexOf(vars[vi]) >= 0) hit = 1;
+          }
+          if (!hit) {
+            for (var li = 0; li < lvars.length; li++) {
+              if (r.lkey.indexOf(lvars[li]) >= 0) { hit = 1; break; }
+            }
           }
           if (hit === 2) exact.push(r);
           else if (hit === 1) sub.push(r);
@@ -661,11 +727,13 @@
   kf.addEventListener("change", run);
   if (mf) mf.addEventListener("change", run);
   if (spf) spf.addEventListener("change", run);
+  if (broadEl) broadEl.addEventListener("change", run);
   if (fReset) {
     fReset.addEventListener("click", function () {
       if (kf) kf.value = "";
       if (mf) mf.value = "";
       if (spf) spf.value = "";
+      if (broadEl) broadEl.checked = false;
       updateResetBtn();
       if (q.value.trim()) run();
     });
@@ -688,6 +756,7 @@
   if (p.get("w") === "all" && wf) wf.value = "all";
   if (p.get("ed")) edSel.value = p.get("ed");
   if (p.get("k")) kf.value = p.get("k");
+  if (p.get("b") === "1" && broadEl) broadEl.checked = true;
   renderTips();
   refreshMeta().then(function () {
     if (p.get("mt") && mf) mf.value = p.get("mt");

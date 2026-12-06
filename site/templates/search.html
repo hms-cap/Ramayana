@@ -32,10 +32,13 @@
         <select id="spf" aria-label="Speaker" hidden>
           <option value="">All speakers</option>
         </select>
+        <label class="s-broad" id="broad-wrap" title="Also include loose sibilant (s/ś/ṣ) and mid-word substring matches">
+          <input type="checkbox" id="broad"> Broad match
+        </label>
         <button type="button" id="f-reset" class="s-reset" hidden>Reset</button>
       </div>
     </div>
-    <p class="hint" id="s-hint">Sanskrit mode matches verse text (ignoring vowel length, aspiration and word breaks) plus sandhi-split Anvaya and grammatical roots. Switch to <b>Meaning</b> to search English and Kannada translations.</p>
+    <p class="hint" id="s-hint">Sanskrit mode matches whole words, word starts, sandhi-split Anvaya, and grammatical roots while keeping <em>s</em> vs <em>ś/ṣ</em> and <em>kṣ</em> distinct. Check <b>Broad match</b> for loose substring search, or switch to <b>Meaning</b> for English and Kannada translations.</p>
   </form>
   <div id="s-tips" class="s-tips" hidden></div>
   <div id="ref-hit" class="st-hits" hidden></div>

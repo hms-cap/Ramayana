@@ -240,7 +240,10 @@ main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 .search-mode { flex-shrink: 0; }
 .search-filters { display: flex; gap: 0.4rem; flex-wrap: wrap; align-items: center; flex: 1 1 14rem; }
 .search-filters select { font: 400 0.9rem var(--f-ui); padding: 0.4rem 0.5rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink); max-width: 100%; }
-.search-filters select[hidden], .s-reset[hidden] { display: none; }
+.search-filters select[hidden], .s-reset[hidden], .s-broad[hidden] { display: none; }
+.s-broad { display: inline-flex; align-items: center; gap: 0.35rem; font: 400 0.85rem var(--f-ui); color: var(--muted); padding: 0.35rem 0.55rem; border: 1px solid var(--rule); border-radius: 6px; cursor: pointer; user-select: none; margin: 0; }
+.s-broad input { margin: 0; accent-color: var(--accent); }
+.s-broad:has(input:checked) { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, var(--rule)); background: color-mix(in srgb, var(--accent) 7%, transparent); }
 .s-reset { font: 400 0.85rem var(--f-ui); padding: 0.35rem 0.6rem; border: 1px solid var(--rule); border-radius: 6px; background: transparent; color: var(--muted); cursor: pointer; }
 .s-reset:hover { color: var(--ink); border-color: var(--ink); }
 .s-tips { margin: 0.75rem 0 1rem; display: flex; flex-direction: column; gap: 0.45rem; }
@@ -251,7 +254,7 @@ main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 .s-chip:hover { border-color: var(--accent); color: var(--accent); }
 .s-tip-clr { font: 400 0.78rem var(--f-ui); background: none; border: 0; color: var(--muted); cursor: pointer; padding: 0.2rem 0.4rem; }
 .s-tip-clr:hover { color: var(--ink); text-decoration: underline; }
-.s-alt { margin: 0.75rem 0; }
+.s-alt { margin: 0.75rem 0; display: flex; flex-direction: column; gap: 0.45rem; }
 .s-alt[hidden] { display: none; }
 .s-alt-btn { width: 100%; text-align: left; font: 500 0.95rem var(--f-ui); padding: 0.65rem 0.9rem; border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--rule)); border-radius: 8px; background: color-mix(in srgb, var(--accent) 8%, var(--paper)); color: var(--accent); cursor: pointer; }
 .s-alt-btn:hover { background: color-mix(in srgb, var(--accent) 14%, var(--paper)); }

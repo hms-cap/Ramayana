@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.49.1 — 2026-12-06
+- **Precision Sanskrit search & word-boundary highlighting** (`etl/translit.py`, `etl/search_index.py`, `site/static/translit.js`, `site/static/search-worker.js`, `site/static/search.js`, `site/templates/search.html`, `site/static/style.css`):
+  - Eliminated false cross-word gluing for single-word queries (`sita` no longer matches `dadāsi tasmād` or `rākṣasī tarjanam`; spaceless phrase matching is reserved for multi-word queries and long sandhi strings ≥ 8 letters).
+  - Added consonant-aware `search_key` / `searchKey` keeping dental `s` distinct from palatal/retroflex `ś`/`ṣ` and protecting `kṣ` as its own unit (`sita` no longer matches `śītam`, `rakṣitā`, or `bhāṣitam`, while keeping plain-ASCII aspiration forgiving so `seetha` → `sītā` and `maricha` → `mārīca` still work).
+  - Replaced blind mid-word substring matching in default mode with word-level + promoted DCS lemma & sandhi-split Anvaya matching (`sīte`, `rāmo`, `rāmeṇa`, `śrīrāma` rank right at the top instead of behind `parama`/`āśrama`/`hasitam`).
+  - Added an opt-in **Broad match** toggle (`?b=1`) plus automatic zero-hit Broad/Meaning suggestion banners (e.g., typing `siva` without `h` offers one-click Broad match for `śiva`).
+  - Fixed Kannada/Devanāgarī highlighting at SLP1 word boundaries so visually joined consonant-final pairs like `ವೃತ್ತಮ್ಸೀತಾಯಾಃ` highlight only `ಸೀತಾಯಾಃ` without highlighting `ವೃತ್ತಮ್`.
+
 ## 0.49.0 — 2026-12-06
 - **Search Tiers 2 & 3 upgrades** (`etl/search_index.py`, `site/build.py`, `site/static/search-util.js`, `site/static/search-worker.js`, `site/static/search.js`, `site/templates/search.html`, `site/static/style.css`):
   - **English & Kannada Meaning search** (`Meaning (EN / ಕ)` mode): Prefix-sharded delta-encoded inverted indices across all 121k+ translated verses (Traditional and Critical editions) with IAST-aware English stemming (`krishna`/`kṛṣṇa`, `bhishma`/`bhīṣma`, `teachings`/`teach`), Kannada vibhakti/vocative stemming (`ಧರ್ಮವನ್ನು`, `ಅರ್ಜುನನೇ`, `ರಥದಲ್ಲಿ`), on-demand inline Tātparya snippets with `<mark>` match highlighting, and a smart cross-mode suggestion banner when a Sanskrit query returns 0 hits.

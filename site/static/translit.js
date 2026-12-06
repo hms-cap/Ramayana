@@ -202,10 +202,69 @@
     return out;
   }
 
+  /* Precision search key — preserves s vs ś/ṣ ('S') and kṣ ('X'), mirrored from etl/translit.py */
+  var SEARCH_MAP = {};
+  Object.keys(LOOSE).forEach(function (k) { SEARCH_MAP[k] = LOOSE[k]; });
+  SEARCH_MAP.S = "S"; SEARCH_MAP.z = "S";
+
+  function searchKey(slp1) {
+    var s = slp1.replace(/[^A-Za-z'~]/g, ""), o = "";
+    for (var i = 0; i < s.length; i++) {
+      var ch = s[i];
+      if (ch === "k" && s[i + 1] === "z") { o += "X"; i++; continue; }
+      if (ch === "M") {
+        var n = s[i + 1];
+        o += (n === undefined || LAB_FRIC.indexOf(n) >= 0 || VOWELS.indexOf(n) >= 0) ? "m" : "n";
+      } else o += SEARCH_MAP[ch] !== undefined ? SEARCH_MAP[ch] : ch;
+    }
+    return collapse(o);
+  }
+  function asciiQueryToSearch(q) {
+    q = q.toLowerCase().replace(/[^a-z]/g, "");
+    q = q.replace(/ee/g, "i").replace(/oo/g, "u").replace(/aa/g, "a").replace(/ou/g, "au").replace(/w/g, "v");
+    q = q.replace(/ksh/g, "X").replace(/x/g, "X");
+    q = q.replace(/sh+/g, "S");
+    q = q.replace(/([bcdgjkptr])h+/g, "$1").replace(/h(?=[kpsSX])/g, "").replace(/h$/, "");
+    q = q.replace(/m(?=[kgcjtd])/g, "n").replace(/n(?=[pb])/g, "m");
+    return collapse(q);
+  }
+  function queryToSearch(q) {
+    q = q.normalize("NFC").trim();
+    if (/[ऀ-ॿಀ-೿]/.test(q)) return searchKey(brahmicToSlp1(q));
+    if (/[^\x00-\x7F]/.test(q)) {
+      if (!/[śṣŚṢ]/.test(q)) q = q.replace(/sh/gi, "ś");
+      return searchKey(iastToSlp1(q));
+    }
+    return asciiQueryToSearch(q);
+  }
+  function searchQueryVariants(q) {
+    var primary = queryToSearch(q);
+    var out = primary ? [primary] : [];
+    var qn = q.normalize("NFC").trim();
+    if (!qn || /[^\x00-\x7F]/.test(qn)) return out;
+    var low = qn.toLowerCase().replace(/[^a-z]/g, "");
+    var alts = [];
+    if (low.indexOf("ru") >= 0) alts.push(asciiQueryToSearch(low.replace(/ru/g, "ri")));
+    if (low.indexOf("ks") >= 0 && low.indexOf("ksh") < 0) alts.push(asciiQueryToSearch(low.replace(/ks/g, "ksh")));
+    if (low.indexOf("ns") >= 0) {
+      alts.push(asciiQueryToSearch(low.replace(/ns/g, "ms")));
+      if (low.indexOf("ru") >= 0) alts.push(asciiQueryToSearch(low.replace(/ns/g, "ms").replace(/ru/g, "ri")));
+    }
+    if (low.indexOf("gn") >= 0) alts.push(asciiQueryToSearch(low.replace(/gn/g, "jn")));
+    if (low.indexOf("gy") >= 0) alts.push(asciiQueryToSearch(low.replace(/gy/g, "jn")));
+    if (low === "aum") alts.push("om");
+    alts.sort();
+    for (var i = 0; i < alts.length; i++) {
+      if (alts[i] && out.indexOf(alts[i]) < 0) out.push(alts[i]);
+    }
+    return out;
+  }
+
   global.Translit = {
     iastToSlp1: iastToSlp1, slp1ToIast: slp1ToIast, slp1ToBrahmic: slp1ToBrahmic,
     brahmicToSlp1: brahmicToSlp1, joinForDisplay: joinForDisplay, paraSavarna: paraSavarna, anusvaraBeforeStops: anusvaraBeforeStops,
     render: render, renderProse: renderProse, digits: digits, looseKey: looseKey, looseForIndex: looseForIndex,
-    asciiQueryToLoose: asciiQueryToLoose, queryToLoose: queryToLoose, queryVariants: queryVariants
+    asciiQueryToLoose: asciiQueryToLoose, queryToLoose: queryToLoose, queryVariants: queryVariants,
+    searchKey: searchKey, asciiQueryToSearch: asciiQueryToSearch, queryToSearch: queryToSearch, searchQueryVariants: searchQueryVariants
   };
 })(typeof window !== "undefined" ? window : globalThis);

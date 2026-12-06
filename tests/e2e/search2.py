@@ -79,7 +79,39 @@ with sync_playwright() as p:
     assert pg.locator("#results li").count() > 0
     pg.wait_for_function("document.querySelectorAll('#spf option').length >= 10")
 
-    # 9. Mobile layout check (no horizontal overflow)
+    # 9. Precision search regressions:
+    #    - 'sita' in MBH must NOT match 1.3.116 (dadāsi tasmād / śītam)
+    #    - 'sita' in Ramayana must NOT match rakṣitā/hasitam, and Ram 1.1.60 highlights ONLY ಸೀತಾಯಾಃ (not ವೃತ್ತಮ್)
+    pg.goto(B + "/mbh/search/?q=sita")
+    pg.wait_for_selector("#results li", timeout=20000)
+    mbh_sita = pg.inner_text("#results")
+    mbh_sita_status = pg.inner_text("#status")
+    print("mbh sita:", mbh_sita_status)
+    assert "1.3.116" not in mbh_sita, "MBH 1.3.116 (śītam / dadāsi tasmād) must not match sita"
+    assert "ದದಾಸಿ" not in mbh_sita, "cross-word dadāsi tasmād must not appear for sita"
+
+    pg.goto(B + "/search/?q=sita&k=1")
+    pg.wait_for_selector("#results li", timeout=15000)
+    ram_sita_status = pg.inner_text("#status")
+    print("ram k1 sita:", ram_sita_status)
+    ram_sita_refs = pg.locator("#results a.ref").all_inner_texts()
+    assert "1.1.13" not in ram_sita_refs, "rakṣitā (1.1.13) must not match sita"
+    assert "1.3.4" not in ram_sita_refs, "hasitam/bhāṣitam (1.3.4) must not match sita"
+    assert "1.3.28" not in ram_sita_refs, "cross-word rākṣasī tarjanam (1.3.28) must not match sita"
+    assert "1.1.60" in ram_sita_refs, "1.1.60 (sītāyāḥ) must match sita"
+    # Verify 1.1.60 highlights ಸೀತಾಯಾಃ and NOT ವೃತ್ತಮ್
+    li_60 = pg.locator("#results li", has=pg.locator("a.ref", has_text="1.1.60")).first
+    marks_60 = li_60.locator("mark.s-hl").all_inner_texts()
+    print("ram 1.1.60 marks:", marks_60)
+    assert marks_60 and all("ವೃತ್ತ" not in m and "ಸೀತ" in m for m in marks_60), f"expected only ಸೀತಾಯಾಃ highlighted, got {marks_60}"
+
+    #    - 'siva' (missing 'h') offers Broad match banner and finds śiva when clicked
+    pg.goto(B + "/gita/search/?q=siva")
+    pg.wait_for_selector("#alt-hit .s-alt-btn", timeout=10000)
+    print("gita siva banner:", pg.inner_text("#alt-hit .s-alt-btn"))
+    assert "Broad" in pg.inner_text("#alt-hit .s-alt-btn")
+
+    # 10. Mobile layout check (no horizontal overflow)
     assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth"), "no horizontal overflow"
     print("errors:", errs)
     assert not errs, f"unexpected errors: {errs}"
