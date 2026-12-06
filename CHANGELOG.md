@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.37.0 — 2026-12-05
+- **Mahābhārata Anvaya & Tātparya — Stage 10A (+4,627 VU verses across 112 adhyāyas; 41,716 total)**: Added **Droṇa Parva** (Parva 7) Adhyāyas 1–113 (112 adhyāyas, 4,627 verses; 1,000 Mahābhārata adhyāyas now complete), with automatic Pune Critical Edition crosswalk resolution.
+
 ## 0.36.0 — 2026-12-05
 - **Mahābhārata Anvaya & Tātparya — Stage 9 (+6,739 VU verses across 196 adhyāyas; 37,089 total)**: Added complete **Udyoga Parva** (Parva 5, 196 adhyāyas, 6,739 verses; 13 of 18 parvas now complete), with automatic Pune Critical Edition crosswalk resolution.
 
