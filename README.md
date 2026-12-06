@@ -32,6 +32,7 @@ data/           generated, normalized text (see data/README.md)
 site/           static site generator (Jinja2), templates and assets
   static/translit.js   browser mirror of translit.py (kept identical by tests)
 tests/
+ANVAYA_README.md  Anvaya & Tātparya pipeline, Sanskrit grammar conventions, and caveats
 ```
 
 ## Build and run locally
