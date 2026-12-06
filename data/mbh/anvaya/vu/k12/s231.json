@@ -15,7 +15,7 @@
   "tatparya_en": "Now, seeing this utterly pitiable state of your power, abandoned by kinsmen and friends, do you grieve or do you not grieve?"
  },
  "4": {
-  "anvaya_iast": "pūrvaṃ atulāṃ prītiṃ ātmavaśe sthitān lokān ca prāpya adya imaṃ vinipātaṃ ca (prāpya) śocasi āho na śocasi.",
+  "anvaya_iast": "pūrvam atulāṃ prītim ātmavaśe sthitān lokān ca prāpya adya imaṃ vinipātaṃ ca (prāpya) śocasi āho na śocasi.",
   "tatparya_kn": "ಹಿಂದೆ ಅತುಲನೀಯವಾದ ಸುಖಸಂತೋಷಗಳನ್ನೂ ನಿನ್ನ ವಶದಲ್ಲಿದ್ದ ಲೋಕಗಳನ್ನೂ ಪಡೆದಿದ್ದ ನೀನು ಇಂದು ಈ ಪತನವನ್ನು ಕಂಡು ಶೋಕಿಸುತ್ತಿರುವೆಯೋ ಇಲ್ಲವೋ?",
   "tatparya_en": "Having formerly attained matchless joy and worlds under your sway, and today this downfall, do you grieve or do you not grieve?"
  },
@@ -70,7 +70,7 @@
   "tatparya_en": "Those, however, who turn away from this wisdom or are born again and again, wretched and goaded by those objects, suffer burning anguish."
  },
  "15": {
-  "anvaya_iast": "arthasiddhim anarthaṃ ca, tathā jīvitaṃ maraṇam, sukhaṃ duḥkhaṃ phalaṃ caiva na dveṣmi na ca kāmaye.",
+  "anvaya_iast": "arthasiddhim anarthaṃ ca, tathā jīvitaṃ maraṇam, sukhaṃ duḥkhaṃ phalaṃ ca eva na dveṣmi na ca kāmaye.",
   "tatparya_kn": "ಅರ್ಥಸಿದ್ಧಿಯನ್ನಾಗಲಿ ಅನರ್ಥವನ್ನಾಗಲಿ, ಹಾಗೆಯೇ ಜೀವನವನ್ನಾಗಲಿ ಮರಣವನ್ನಾಗಲಿ, ಸುಖ-ದುಃಖಗಳ ಫಲವನ್ನಾಗಲಿ ನಾನು ದ್ವೇಷಿಸುವುದೂ ಇಲ್ಲ, ಬಯಸುವುದೂ ಇಲ್ಲ.",
   "tatparya_en": "Success and misfortune, likewise life and death, pleasure and pain as fruits—I neither hate nor crave them."
  },
@@ -110,12 +110,12 @@
   "tatparya_en": "Only what is already burned is burned further; only what is already slain is struck down; only what is already doomed perishes ahead; a man receives only what he is destined to receive."
  },
  "23": {
-  "anvaya_iast": "asya dvīpaḥ na (asti), pāraḥ kutaḥ, avāraḥ na saṃpradṛśyate; divyasya asya vidheḥ cintayan antam na prapaśyāmi.",
+  "anvaya_iast": "asya dvīpaḥ na (asti), pāraḥ kutaḥ, avāraḥ na saṃpradṛśyate; divyasya asya vidheḥ cintayan antaṃ na prapaśyāmi.",
   "tatparya_kn": "ಈ ಕಾಲಪ್ರವಾಹಕ್ಕೆ ದ್ವೀಪವಿಲ್ಲ, ಆಚೆದಡವೆಲ್ಲಿ? ಈಚೆದಡವೂ ಕಾಣಿಸುವುದಿಲ್ಲ. ದೈವೀವಿಧಾನವಾದ ಇದನ್ನು ಚಿಂತಿಸುತ್ತಿದ್ದರೂ ಇದರ ಅಂತ್ಯವನ್ನು ನಾನು ಕಾಣಲಾರೆ.",
   "tatparya_en": "There is no island in this ocean—whence its farther shore? Nor is its nearer shore seen; pondering this divine ordinance, I see no end to it."
  },
  "24": {
-  "anvaya_iast": "śacīpate, yadi me paśyataḥ kālaḥ bhūtāni na vināśayet, me harṣaḥ ca darpaḥ ca krodhaḥ caiva syāt.",
+  "anvaya_iast": "śacīpate, yadi me paśyataḥ kālaḥ bhūtāni na vināśayet, me harṣaḥ ca darpaḥ ca krodhaḥ ca eva syāt.",
   "tatparya_kn": "ಶಚೀಪತಿಯೇ! ನಾನು ನೋಡುತ್ತಿರುವಂತೆಯೇ ಕಾಲನು ಪ್ರಾಣಿಗಳನ್ನು ನಾಶಮಾಡದೆ ಇದ್ದಿದ್ದರೆ, ನನಗೆ ಹರ್ಷವೂ ದರ್ಪವೂ ಕ್ರೋಧವೂ ಉಂಟಾಗುತ್ತಿದ್ದವು.",
   "tatparya_en": "O lord of Śacī, if Time did not destroy beings right before my eyes, then I might feel exultation, pride, and anger."
  },
@@ -145,7 +145,7 @@
   "tatparya_en": "Yet, O Śakra, I know the eternal law of this world's course; do you too look upon it thus, and do not become puffed up with wonder at yourself."
  },
  "30": {
-  "anvaya_iast": "prabhavaḥ ca prabhāvaḥ ca kadācana ātmasaṃsthaḥ na (asti); maghavan, adya te cittaṃ yathā purā tathaiva kaumāram eva (asti); samavekṣasva, naiṣṭhikīṃ buddhiṃ vindasva.",
+  "anvaya_iast": "prabhavaḥ ca prabhāvaḥ ca kadācana ātmasaṃsthaḥ na (asti); maghavan, adya te cittaṃ yathā purā tathā eva kaumāram eva (asti); samavekṣasva, naiṣṭhikīṃ buddhiṃ vindasva.",
   "tatparya_kn": "ಉದಯವೂ ಪ್ರಭಾವವೂ ಎಂದಿಗೂ ಸ್ವಾಧೀನದಲ್ಲೇ ಇರುವುದಿಲ್ಲ. ಮಘವನೇ! ನಿನ್ನ ಚಿತ್ತವು ಹಿಂದಿನಂತೆಯೇ ಇಂದೂ ಬಾಲಿಶವಾಗಿಯೇ ಇದೆ; ಸರಿಯಾಗಿ ವಿವೇಚಿಸು ಮತ್ತು ನಿಶ್ಚಲವಾದ ಸದ್ಬುದ್ಧಿಯನ್ನು ಪಡೆ.",
   "tatparya_en": "Neither rise nor power abides in oneself forever. O Maghavan, your mind today is as childish as before; reflect well and acquire steadfast wisdom."
  },
@@ -205,7 +205,7 @@
   "tatparya_en": "But this is not a time for prowess; a time for calm forbearance has arrived. Time establishes all things, and Time likewise brings all to fruition."
  },
  "42": {
-  "anvaya_iast": "ūrjitam garjantaṃ pratapantaṃ ca dānaveśvaraṃ māṃ kālaḥ abhyāgataḥ cet, kam anyaṃ na āgamiṣyati.",
+  "anvaya_iast": "ūrjitaṃ garjantaṃ pratapantaṃ ca dānaveśvaraṃ māṃ kālaḥ abhyāgataḥ cet, kam anyaṃ na āgamiṣyati.",
   "tatparya_kn": "ಮಹಾಬಲಶಾಲಿಯೂ, ಗರ್ಜಿಸುವವನೂ, ತಪಿಸುವವನೂ ಆದ ದಾನವೇಶ್ವರನಾದ ನನ್ನನ್ನೇ ಕಾಲನು ಆವರಿಸಿರುವುದಾದರೆ, ಇನ್ನಾರ ಬಳಿಗೆ ತಾನೇ ಕಾಲನು ಬಾರದಿರುವನು?",
   "tatparya_en": "If Time has overtaken even me—the mighty lord of the Dānavas, roaring and blazing with splendor—whom else will it not reach?"
  },
@@ -230,7 +230,7 @@
   "tatparya_en": "O lord of the immortals, submerged in the hosts of Time, that sovereignty of mine has ceased today, and none of it shines forth in me."
  },
  "47": {
-  "anvaya_iast": "śacīpate, ahaṃ kartā na (asmi), tvaṃ caiva na (asi), anyaḥ kartā na (asti); śakra, lokāḥ paryāyeṇa hi yadṛcchayā bhujyante.",
+  "anvaya_iast": "śacīpate, ahaṃ kartā na (asmi), tvaṃ ca eva na (asi), anyaḥ kartā na (asti); śakra, lokāḥ paryāyeṇa hi yadṛcchayā bhujyante.",
   "tatparya_kn": "ಶಚೀಪತಿಯೇ! ನಾನು ಕರ್ತೃವಲ್ಲ, ನೀನೂ ಅಲ್ಲ, ಮತ್ತೊಬ್ಬನೂ ಕರ್ತೃವಲ್ಲ; ಶಕ್ರನೇ, ಕಾಲಪರ್ಯಾಯದಂತೆ ಲೋಕಗಳು ಆಕಸ್ಮಿಕವಾಗಿ ಒಬ್ಬೊಬ್ಬರಿಂದ ಅನುಭವಿಸಲ್ಪಡುತ್ತವೆ.",
   "tatparya_en": "O lord of Śacī, I am not the doer, nor are you, nor is any other the doer; O Śakra, the worlds are enjoyed in turn as it chances."
  },
@@ -285,7 +285,7 @@
   "tatparya_en": "Others call Him the seasons, months and half-months, days and moments, forenoon and afternoon, and still others the midday."
  },
  "58": {
-  "anvaya_iast": "ekaṃ santaṃ muhūrtam api caiva anekadhā āhuḥ; yasya idaṃ sarvaṃ vaśe (asti), taṃ kālam iti jānīhi.",
+  "anvaya_iast": "ekaṃ santaṃ muhūrtam api ca eva anekadhā āhuḥ; yasya idaṃ sarvaṃ vaśe (asti), taṃ kālam iti jānīhi.",
   "tatparya_kn": "ಒಬ್ಬನೇ ಆಗಿದ್ದರೂ ಆತನನ್ನು ಮುಹೂರ್ತ ಮೊದಲಾಗಿ ಅನೇಕ ವಿಧವಾಗಿ ವರ್ಣಿಸುತ್ತಾರೆ; ಯಾರ ವಶದಲ್ಲಿ ಈ ಸಮಸ್ತ ಜಗತ್ತಿದೆಯೋ ಆತನನ್ನೇ 'ಕಾಲ'ನೆಂದು ತಿಳಿ.",
   "tatparya_en": "Though He is one, they speak of Him as the muhūrta and in manifold ways; know Him to be Time, in whose power all this rests."
  },
@@ -320,7 +320,7 @@
   "tatparya_en": "O Śakra, act not thus again; you ought to be calm and composed. Impelled by Time, she will soon recognize your plight too and pass on to another; O Śakra Śatakratu, let there be no pride in you."
  },
  "65": {
-  "anvaya_iast": "devapa, taṃ kālayogaṃ kṣamasva, āgataṃ viddhi; devarāja, tvaṃ nirlajjaḥ caiva kasmāt vikatthase.",
+  "anvaya_iast": "devapa, taṃ kālayogaṃ kṣamasva, āgataṃ viddhi; devarāja, tvaṃ nirlajjaḥ ca eva kasmāt vikatthase.",
   "tatparya_kn": "ದೇವಪಾಲಕನೇ! ಆ ಕಾಲಯೋಗವನ್ನು ಸಹಿಸಿಕೋ ಮತ್ತು ಅದು ಬಂದೇ ಬರುವುದೆಂದು ತಿಳಿ; ದೇವರಾಜನೇ, ನೀನು ನಾಚಿಕೆಯಿಲ್ಲದೆ ಏತಕ್ಕೆ ಬಡಾಯಿ ಕೊಚ್ಚಿಕೊಳ್ಳುತ್ತಿರುವೆ?",
   "tatparya_en": "O protector of the gods, endure that dispensation of Time and know it has come; O king of the gods, why do you boast so shamelessly?"
  },

@@ -226,14 +226,16 @@ def render(slp1: str, script: str, *, savarna: bool = False) -> str:
 
 
 _PROSE_QUOTE_RE = re.compile(r"(^|[\s(:;,—])'([^']+)'(?=$|[\s.,;:!?)—])")
+_PROSE_DQUOTE_RE = re.compile(r'(^|[\s(:;,—])"([^"]+)"(?=$|[\s.,;:!?)—])')
 
 
 def render_prose(slp1: str, script: str, *, savarna: bool = False) -> str:
     """Render SLP1 prose (e.g. Anvaya) for display in 'deva', 'knda' or 'iast'.
-    Unlike render(), keeps word spaces after consonant-final words, turns paired straight single quotes
+    Unlike render(), keeps word spaces after consonant-final words, turns paired straight quotes
     into curly quotes while preserving word-internal avagrahas, and renders standalone '.' as danda in
     Brahmic scripts (keeping '...' ellipses intact)."""
     s = _PROSE_QUOTE_RE.sub("\\1\u2018\\2\u2019", slp1)
+    s = _PROSE_DQUOTE_RE.sub("\\1\u201c\\2\u201d", s)
     if script == "iast":
         return slp1_to_iast(s)
     savarna = savarna and script == "knda"

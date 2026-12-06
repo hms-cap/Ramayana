@@ -128,7 +128,8 @@
     return slp1ToBrahmic(s, script);
   }
   function renderProse(slp1, script, savarna) {
-    var s = slp1.replace(/(^|[\s(:;,—])'([^']+)'(?=$|[\s.,;:!?)—])/g, "$1\u2018$2\u2019");
+    var s = slp1.replace(/(^|[\s(:;,—])'([^']+)'(?=$|[\s.,;:!?)—])/g, "$1\u2018$2\u2019")
+      .replace(/(^|[\s(:;,—])"([^"]+)"(?=$|[\s.,;:!?)—])/g, "$1\u201c$2\u201d");
     if (script === "iast") return slp1ToIast(s);
     savarna = savarna && script === "knda";
     if (script === "knda" && !savarna) s = anusvaraBeforeStops(s);

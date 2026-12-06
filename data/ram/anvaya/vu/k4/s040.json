@@ -40,7 +40,7 @@
   "tatparya_en": "O tiger among men, declare whatever you deem timely; it is fitting for you to command this army, which stands ready under your control."
  },
  "9": {
-  "anvaya_iast": "eṣām idaṃ kāryaṃ kāmam mama tattvataḥ viditam; tathāpi tu yathā yuktaṃ tathā ājñāpayitum arhasi.",
+  "anvaya_iast": "eṣām idaṃ kāryaṃ kāmaṃ mama tattvataḥ viditam; tathā api tu yathā yuktaṃ tathā ājñāpayitum arhasi.",
   "tatparya_kn": "ಇವರ ಈ ಕಾರ್ಯವು ನನಗೆ ಯಥಾರ್ಥವಾಗಿ ತಿಳಿದೇ ಇದೆಯಾದರೂ, ಹೇಗೆ ಯುಕ್ತವೋ ಹಾಗೆ ನೀನು ಆಜ್ಞಾಪಿಸಬೇಕು.",
   "tatparya_en": "Although this task of theirs is truly known to me, still you ought to issue commands as is proper."
  },
@@ -105,12 +105,12 @@
   "tatparya_en": "the Kālindī, the lovely Yamunā, and the great Yāmuna mountain; the Sarasvatī, the Sindhu, and the Śoṇa with waters clear as jewels;"
  },
  "22": {
-  "anvaya_iast": "mahīṃ śailakānanaśobhitāṃ kālamahīṃ caiva, brahmamālān videhāṃś ca mālavān kāśikosalān.",
+  "anvaya_iast": "mahīṃ śailakānanaśobhitāṃ kālamahīṃ ca eva, brahmamālān videhāṃś ca mālavān kāśikosalān.",
   "tatparya_kn": "ಮಹೀ ನದಿಯನ್ನೂ, ಪರ್ವತ-ಕಾನನಗಳಿಂದ ಶೋಭಿಸುವ ಕಾಲಮಹೀ ನದಿಯನ್ನೂ, ಬ್ರಹ್ಮಮಾಲ, ವಿದೇಹ, ಮಾಲವ ಮತ್ತು ಕಾಶಿ-ಕೋಸಲ ದೇಶಗಳನ್ನೂ,",
   "tatparya_en": "the Mahī and the Kālamahī adorned with mountains and forests; and the lands of Brahmamāla, Videha, Mālava, Kāśi, and Kosala;"
  },
  "23": {
-  "anvaya_iast": "māgadhān ca mahāgrāmān puṇḍrān tathaiva ca aṅgān, kośakārāṇāṃ bhūmiṃ ca rajatākarāṃ bhūmiṃ ca.",
+  "anvaya_iast": "māgadhān ca mahāgrāmān puṇḍrān tathā eva ca aṅgān, kośakārāṇāṃ bhūmiṃ ca rajatākarāṃ bhūmiṃ ca.",
   "tatparya_kn": "ಮಗಧ ದೇಶದ ದೊಡ್ಡ ಗ್ರಾಮಗಳನ್ನೂ, ಪುಂಡ್ರ ಹಾಗೂ ಅಂಗ ದೇಶಗಳನ್ನೂ, ರೇಷ್ಮೆ ಹುಳು ಸಾಕುವವರ (ಕೋಶಕಾರರ) ಪ್ರದೇಶವನ್ನೂ, ಬೆಳ್ಳಿಯ ಗಣಿಗಳಿಂದ ಕೂಡಿದ ಭೂಮಿಯನ್ನೂ,",
   "tatparya_en": "Magadha with its great villages, Puṇḍra, and Aṅga likewise; the land of the silk-weavers (Kośakāras) and the land rich in silver mines."
  },
@@ -125,17 +125,17 @@
   "tatparya_en": "(Search) the mountains plunged into the ocean and the coastal towns, and whatever dwellings rest upon the peak of Mount Mandara."
  },
  "26": {
-  "anvaya_iast": "karṇaprāvaraṇāḥ caiva tathā ca api oṣṭhakarṇakāḥ ghoralohamukhāḥ caiva javanāḥ ca ekapādakāḥ.",
+  "anvaya_iast": "karṇaprāvaraṇāḥ ca eva tathā ca api oṣṭhakarṇakāḥ ghoralohamukhāḥ ca eva javanāḥ ca ekapādakāḥ.",
   "tatparya_kn": "ಕಿವಿಗಳನ್ನೇ ಹೊದಿಕೆಯನ್ನಾಗಿ ಮಾಡಿಕೊಂಡಿರುವ ಕರ್ಣಪ್ರಾವರಣರೂ, ತುಟಿಗಳ ತನಕ ಕಿವಿಗಳಿರುವ ಓಷ್ಠಕರ್ಣಕರೂ, ಭಯಂಕರವಾದ ಕಬ್ಬಿಣದಂತಹ ಮುಖವುಳ್ಳ ಲೋಹಮುಖರೂ, ಅತಿ ವೇಗಶಾಲಿಗಳಾದ ಏಕಪಾದಕರೂ (ಒಂದೇ ಕಾಲಿನವರೂ),",
   "tatparya_en": "There are the Karṇaprāvaraṇas (who wrap themselves in their ears), the Oṣṭhakarṇakas (whose ears reach their lips), the fierce Lohamukhas (iron-faced ones), and the swift Ekapādakas (one-footed ones);"
  },
  "27": {
-  "anvaya_iast": "akṣayāḥ balavantaḥ ca tathaiva puruṣādakāḥ, tīkṣṇacūḍāḥ hemābhāḥ priyadarśanāḥ kirātāḥ ca.",
+  "anvaya_iast": "akṣayāḥ balavantaḥ ca tathā eva puruṣādakāḥ, tīkṣṇacūḍāḥ hemābhāḥ priyadarśanāḥ kirātāḥ ca.",
   "tatparya_kn": "ನಾಶರಹಿತರೂ ಬಲಶಾಲಿಗಳೂ ಆದ ನರಭಕ್ಷಕರೂ, ಚೂಪಾದ ಜುಟ್ಟುಳ್ಳವರೂ ಚಿನ್ನದ ಬಣ್ಣದವರೂ ಸುಂದರ ದರ್ಶನವುಳ್ಳವರೂ ಆದ ಕಿರಾತರೂ,",
   "tatparya_en": "and also the imperishable and mighty man-eaters (Puruṣādakas), and Kirātas with sharp topknots, golden-hued and handsome to behold;"
  },
  "28": {
-  "anvaya_iast": "āmamīnāśanāḥ dvīpavāsinaḥ kirātāḥ cāpi, antarjalacarāḥ ghorāḥ naravyāghrāḥ iti smṛtāḥ.",
+  "anvaya_iast": "āmamīnāśanāḥ dvīpavāsinaḥ kirātāḥ ca api, antarjalacarāḥ ghorāḥ naravyāghrāḥ iti smṛtāḥ.",
   "tatparya_kn": "ಹಸಿ ಮೀನನ್ನು ತಿನ್ನುವ ದ್ವೀಪವಾಸಿ ಕಿರಾತರೂ, ನೀರಿನೊಳಗೆ ಸಂಚರಿಸುವ ಭಯಂಕರರೂ ನರವ್ಯಾಘ್ರರೆಂದು ಪ್ರಸಿದ್ಧರಾದವರೂ (ಅಲ್ಲಿದ್ದಾರೆ).",
   "tatparya_en": "and also island-dwelling Kirātas who eat raw fish, and fierce creatures moving within the waters known as Naravyāghras (man-tigers)."
  },
@@ -190,7 +190,7 @@
   "tatparya_en": "Approaching that great roaring ocean, which resembles a dark storm-cloud and is inhabited by mighty serpents, by a safe crossing,"
  },
  "39": {
-  "anvaya_iast": "tato raktajalaṃ bhīmaṃ lohitaṃ nāma sāgaraṃ gatvā, tāṃ caiva bṛhatīṃ kūṭaśālmalīṃ prekṣyatha.",
+  "anvaya_iast": "tato raktajalaṃ bhīmaṃ lohitaṃ nāma sāgaraṃ gatvā, tāṃ ca eva bṛhatīṃ kūṭaśālmalīṃ prekṣyatha.",
   "tatparya_kn": "ಅನಂತರ ಕೆಂಪು ನೀರಿನಿಂದ ಕೂಡಿದ ಭಯಂಕರವಾದ ಲೋಹಿತನೆಂಬ ಸಾಗರಕ್ಕೆ ಹೋಗಿ, ಆ ಬೃಹತ್ತಾದ ಕೂಟಶಾಲ್ಮಲೀ ವೃಕ್ಷವನ್ನೂ ನೋಡುವಿರಿ.",
   "tatparya_en": "then going to the dreadful red-watered ocean named Lohita, you will behold that gigantic Kūṭaśālmalī tree."
  },
@@ -315,7 +315,7 @@
   "tatparya_en": "Pervaded by the radiance of that golden mountain and of the great-souled sun, the eastern twilight shines crimson."
  },
  "64": {
-  "anvaya_iast": "etat pṛthivyāḥ bhuvanasya ca pūrvaṃ dvāraṃ sūryasyodayanaṃ caiva kṛtam; hi eṣā pūrvā dik ucyate.",
+  "anvaya_iast": "etat pṛthivyāḥ bhuvanasya ca pūrvaṃ dvāraṃ sūryasyodayanaṃ ca eva kṛtam; hi eṣā pūrvā dik ucyate.",
   "tatparya_kn": "ಇದು ಭೂಮಿಯ ಮತ್ತು ಲೋಕದ ಪೂರ್ವದ್ವಾರವಾಗಿಯೂ ಸೂರ್ಯನ ಉದಯಸ್ಥಾನವಾಗಿಯೂ ನಿರ್ಮಿಸಲ್ಪಟ್ಟಿದೆ; ಆದ್ದರಿಂದಲೇ ಈ ದಿಕ್ಕನ್ನು ಪೂರ್ವದಿಕ್ಕೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
   "tatparya_en": "This was made the eastern gateway of the earth and the world, and the rising place of the sun; hence this direction is called the East."
  },

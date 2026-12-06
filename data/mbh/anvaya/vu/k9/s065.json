@@ -75,7 +75,7 @@
   "tatparya_en": "What is wondrous in this—that today, when my thighs are broken, enraged Bhīmasena trampled my head with his foot?"
  },
  "16": {
-  "anvaya_iast": "pratapantaṃ, śriyā juṣṭaṃ, bandhuṣu vartamānaṃ ca (śatruṃ prati) yaḥ naraḥ evaṃ kuryāt, saḥ vai sañjaya! pūruṣaḥ.",
+  "anvaya_iast": "pratapantam, śriyā juṣṭam, bandhuṣu vartamānaṃ ca (śatruṃ prati) yaḥ naraḥ evaṃ kuryāt, saḥ vai sañjaya! pūruṣaḥ.",
   "tatparya_kn": "ಶತ್ರುವು ಪ್ರತಾಪಶಾಲಿಯಾಗಿ, ಶ್ರೀಮಂತಿಕೆಯಿಂದ ಮೆರೆಯುತ್ತಾ, ಬಂಧುಬಳಗದ ನಡುವೆ ಇರುವಾಗಲೇ ಯಾವ ಪುರುಷನು ಹೀಗೆ ಮಾಡುತ್ತಾನೋ, ಅವನೇ ಸಂಜಯನೇ, ನಿಜವಾದ ಪೌರುಷಶಾಲಿ!",
   "tatparya_en": "He who does such a thing while his foe is blazing in power, attended by fortune, and standing amid his kinsmen—he indeed, O Sañjaya, is a true hero!"
  },
@@ -140,7 +140,7 @@
   "tatparya_en": "'High-souled Aśvatthāman, Sātvata Kṛtavarmā, and Kṛpa son of Śaradvat must be told at my word:"
  },
  "29": {
-  "anvaya_iast": "anekaśaḥ adharmeṇa pravṛttānāṃ samayaghnānāṃ pāṇḍavānāṃ viśvāsaṃ yūyaṃ gantum na arhatha (iti).",
+  "anvaya_iast": "anekaśaḥ adharmeṇa pravṛttānāṃ samayaghnānāṃ pāṇḍavānāṃ viśvāsaṃ yūyaṃ gantuṃ na arhatha (iti).",
   "tatparya_kn": "ಅನೇಕ ಬಾರಿ ಅಧರ್ಮದಿಂದ ನಡೆದವರೂ ನಿಯಮಭಂಜಕರೂ ಆದ ಪಾಂಡವರನ್ನು ನೀವು ಎಂದಿಗೂ ನಂಬಬಾರದು.'",
   "tatparya_en": "You must never put trust in the Pāṇḍavas, who have repeatedly acted unrighteously and are destroyers of compacts.'"
  },
@@ -150,17 +150,17 @@
   "tatparya_en": "Your son the king, of unfailing valour, also spoke to the messengers: 'Just as I have been unrighteously slain by Bhīmasena in battle,"
  },
  "31": {
-  "anvaya_iast": "saḥ ahaṃ svargagataṃ droṇaṃ, tathā ubhau karṇaśalyau, mahāvīryaṃ vṛṣasenaṃ, saubalaṃ śakuniṃ ca api.",
+  "anvaya_iast": "saḥ ahaṃ svargagataṃ droṇam, tathā ubhau karṇaśalyau, mahāvīryaṃ vṛṣasenam, saubalaṃ śakuniṃ ca api.",
   "tatparya_kn": "ಹಾಗೆಯೇ ನಾನು ಸ್ವರ್ಗಸ್ಥರಾದ ದ್ರೋಣಾಚಾರ್ಯರು, ಕರ್ಣ ಮತ್ತು ಶಲ್ಯರಿಬ್ಬರೂ, ಮಹಾವೀರನಾದ ವೃಷಸೇನ, ಸುಬಲಪುತ್ರ ಶಕುನಿ,",
   "tatparya_en": "so I shall follow after Droṇa gone to heaven, both Karṇa and Śalya, mighty Vṛṣasena, Śakuni son of Subala,"
  },
  "32": {
-  "anvaya_iast": "mahāvīryaṃ jalasandhaṃ, pārthivaṃ bhagadattaṃ ca, maheṣvāsaṃ somadattaṃ, saindhavaṃ jayadrathaṃ ca.",
+  "anvaya_iast": "mahāvīryaṃ jalasandham, pārthivaṃ bhagadattaṃ ca, maheṣvāsaṃ somadattam, saindhavaṃ jayadrathaṃ ca.",
   "tatparya_kn": "ಮಹಾವೀರ ಜಲಸಂಧ, ಭಗದತ್ತ ಮಹಾರಾಜ, ಮಹಾಧನುರ್ಧಾರಿ ಸೋಮದತ್ತ, ಸಿಂಧುರಾಜ ಜಯದ್ರಥ,",
   "tatparya_en": "mighty Jalasandha, King Bhagadatta, great bowman Somadatta, Jayadratha of Sindhu,"
  },
  "33": {
-  "anvaya_iast": "duḥśāsanapurogān ātmasamān bhrātṝn ca, tathā vikrāntaṃ dauḥśāsaniṃ, lakṣmaṇaṃ ca ubhau ātmajau.",
+  "anvaya_iast": "duḥśāsanapurogān ātmasamān bhrātṝn ca, tathā vikrāntaṃ dauḥśāsanim, lakṣmaṇaṃ ca ubhau ātmajau.",
   "tatparya_kn": "ದುಃಶಾಸನ ಮೊದಲಾದ ನನ್ನಂತೆಯೇ ಇದ್ದ ಸಹೋದರರು, ಪರಾಕ್ರಮಿ ದೌಃಶಾಸನಿ ಹಾಗೂ ಲಕ್ಷ್ಮಣ ಮೊದಲಾದ ನನ್ನ ಪುತ್ರರು—",
   "tatparya_en": "my brothers equal to myself headed by Duḥśāsana, valiant Dauḥśāsani, and both sons—Lakṣmaṇa [and his peers],"
  },

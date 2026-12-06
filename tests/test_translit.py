@@ -150,6 +150,11 @@ class ProseRender(unittest.TestCase):
         self.assertEqual(render_prose(iast_to_slp1("tapo'gnihotraśiṣyeṣu"), "deva"), "तपोऽग्निहोत्रशिष्येषु")
         self.assertEqual(render_prose(iast_to_slp1("tapo-'paharaṇe"), "knda"), "ತಪೋ-ಽಪಹರಣೇ")
         self.assertEqual(render_prose(iast_to_slp1("tapo-'paharaṇe"), "deva"), "तपो-ऽपहरणे")
+        # Paired double quotes become curly double quotes
+        dq = iast_to_slp1('"saumya! ehi" iti')
+        self.assertEqual(render_prose(dq, "knda"), "“ಸೌಮ್ಯ! ಏಹಿ” ಇತಿ")
+        self.assertEqual(render_prose(dq, "deva"), "“सौम्य! एहि” इति")
+        self.assertEqual(render_prose(dq, "iast"), "“saumya! ehi” iti")
 
     def test_period_to_danda_preserves_ellipsis(self):
         s = iast_to_slp1("rāmaḥ gacchati. saḥ... vadati.")
@@ -190,6 +195,7 @@ process.stdout.write(JSON.stringify({out,q}));
         samples = [
             "buddhimān nītimān vāgmī.",
             "'sādhu sādhu' iti rāmaḥ uvāca.",
+            '"saumya! asmākam āśramapadam ehi" iti abruvan ca.',
             "tapo'gnihotraśiṣyeṣu tapo-'paharaṇe ca.",
             "munipuṃgavam saṅgo'stvakarmaṇi; (saḥ) 'aho!' iti... avadat.",
             "nāradaṃ paripapraccha vālmīkir munipuṃgavam.",

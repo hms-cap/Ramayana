@@ -1,5 +1,12 @@
 [
  [
+  "0.47.1",
+  "2026-12-05",
+  [
+   "Anvaya grammar & prose polish: restored 12 Mahābhārata half-verses, fixed grammar/punctuation slips across Rāmāyaṇa/Gītā/Mahābhārata, added curly double-quote rendering in prose, and normalized mo'nusvāraḥ and residual sandhis across 9,890 entries."
+  ]
+ ],
+ [
   "0.47.0",
   "2026-12-05",
   [
