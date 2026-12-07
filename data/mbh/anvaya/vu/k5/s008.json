@@ -65,9 +65,14 @@
   "tatparya_en": "Greatly pleased, that bull among kṣatriyas then asked the attendants: 'Which men of Yudhiṣṭhira's built these pavilions here?'"
  },
  "14": {
-  "anvaya_iast": "sabhākārāḥ ānīyantām, me pradeyārhāḥ hi matāḥ; eṣāṃ pradeyaṃ dāsyāmi, kuntīputraḥ anumanyatām; tataḥ tadā te sacivāḥ rājānaṃ prahṛṣṭaṃ jñātvā, vismitāḥ duryodhanāya tat sarvaṃ kathayanti sma.",
-  "tatparya_kn": "'ಆ ಮಂಟಪನಿರ್ಮಾಪಕರನ್ನು ಇಲ್ಲಿಗೆ ಕರೆತನ್ನಿ; ಅವರು ನನ್ನಿಂದ ಬಹುಮಾನ ಪಡೆಯಲು ಅರ್ಹರೆಂದು ನಾನು ಭಾವಿಸುತ್ತೇನೆ. ಅವರಿಗೆ ನಾನು ಉಡುಗೊರೆಗಳನ್ನು ಕೊಡುತ್ತೇನೆ, ಕುಂತೀಪುತ್ರನು ಇದಕ್ಕೆ ಒಪ್ಪಲಿ.' ಆಗ ಶಲ್ಯರಾಜನು ಅತ್ಯಂತ ಪ್ರಸನ್ನನಾಗಿರುವುದನ್ನು ಅರಿತ ಆ ಮಂತ್ರಿಗಳು ವಿಸ್ಮಿತರಾಗಿ ದುರ್ಯೋಧನನಿಗೆ ಆ ಎಲ್ಲ ಸಂಗತಿಯನ್ನು ತಿಳಿಸಿದರು.",
-  "tatparya_en": "'Let the builders of these halls be brought here, for in my eyes they deserve rich gifts; I shall bestow rewards upon them, with the consent of Kuntī's son.' Perceiving the king to be thoroughly delighted, those ministers marveled and reported everything to Duryodhana."
+  "anvaya_iast": "sabhākārāḥ ānīyantām, me pradeyārhāḥ hi matāḥ; eṣāṃ pradeyaṃ dāsyāmi, kuntīputraḥ anumanyatām.",
+  "tatparya_kn": "'ಆ ಮಂಟಪನಿರ್ಮಾಪಕರನ್ನು ಇಲ್ಲಿಗೆ ಕರೆತನ್ನಿ; ಅವರು ನನ್ನಿಂದ ಬಹುಮಾನ ಪಡೆಯಲು ಅರ್ಹರೆಂದು ನಾನು ಭಾವಿಸುತ್ತೇನೆ. ಅವರಿಗೆ ನಾನು ಉಡುಗೊರೆಗಳನ್ನು ಕೊಡುತ್ತೇನೆ, ಕುಂತೀಪುತ್ರನು ಇದಕ್ಕೆ ಒಪ್ಪಲಿ.'",
+  "tatparya_en": "'Let the builders of these halls be brought here, for in my eyes they deserve rich gifts; I shall bestow rewards upon them, with the consent of Kuntī's son.'"
+ },
+ "14.1": {
+  "anvaya_iast": "tataḥ tadā te sacivāḥ rājānaṃ prahṛṣṭaṃ jñātvā, vismitāḥ duryodhanāya tat sarvaṃ kathayanti sma.",
+  "tatparya_kn": "ಆಗ ಶಲ್ಯರಾಜನು ಅತ್ಯಂತ ಪ್ರಸನ್ನನಾಗಿರುವುದನ್ನು ಅರಿತ ಆ ಮಂತ್ರಿಗಳು ವಿಸ್ಮಿತರಾಗಿ ದುರ್ಯೋಧನನಿಗೆ ಆ ಎಲ್ಲ ಸಂಗತಿಯನ್ನು ತಿಳಿಸಿದರು.",
+  "tatparya_en": "Perceiving the king to be thoroughly delighted, those ministers marveled and reported everything to Duryodhana."
  },
  "16": {
   "anvaya_iast": "yadā śalyaḥ jīvitam api diditsuḥ saṃprahṛṣṭaḥ (abhūt), tatra gūḍhaḥ duryodhanaḥ mātulam ātmānaṃ darśayāmāsa.",

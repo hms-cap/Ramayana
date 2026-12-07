@@ -110,9 +110,14 @@
   "tatparya_en": "All the quarters resounded with the clear blast of kettledrums mingled with the blare of conches, war-cries, the slapping of arms, and shouts."
  },
  "23": {
-  "anvaya_iast": "rājan! tataḥ te śūrāḥ samare parasparaṃ samāsādya animiṣaiḥ netraiḥ parasparam avaikṣanta; manuṣyendra! te yodhāḥ manobhiḥ yuddhaṃ pracakrire; punaḥ anyonyam āhūya te śarīraiḥ api cakrire.",
-  "tatparya_kn": "ರಾಜನೇ! ಅನಂತರ ಆ ಶೂರರು ಯುದ್ಧದಲ್ಲಿ ಪರಸ್ಪರ ಎದುರಾಗಿ ನಿಂತು, ಮಿಟುಕಿಸದ ಕಣ್ಣುಗಳಿಂದ ಒಬ್ಬರನ್ನೊಬ್ಬರು ನೋಡಿದರು; ನರೇಂದ್ರನೇ! ಮೊದಲು ಮನಸ್ಸಿನಲ್ಲೇ ಯುದ್ಧವನ್ನು ಆರಂಭಿಸಿದ ಆ ಯೋಧರು ಅನಂತರ ಪರಸ್ಪರ ಕರೆದು ತಮ್ಮ ದೇಹಬಲ-ಆಯುಧಗಳಿಂದಲೂ ಹೋರಾಡತೊಡಗಿದರು.",
-  "tatparya_en": "O King, those heroes, approaching one another in battle, gazed steadily at each other with unwinking eyes; O ruler of men, those warriors first engaged in combat in their minds, and then, challenging one another, they fought with their bodies as well."
+  "anvaya_iast": "rājan! tataḥ te śūrāḥ samare parasparaṃ samāsādya animiṣaiḥ netraiḥ parasparam avaikṣanta.",
+  "tatparya_kn": "ರಾಜನೇ! ಅನಂತರ ಆ ಶೂರರು ಯುದ್ಧದಲ್ಲಿ ಪರಸ್ಪರ ಎದುರಾಗಿ ನಿಂತು, ಮಿಟುಕಿಸದ ಕಣ್ಣುಗಳಿಂದ ಒಬ್ಬರನ್ನೊಬ್ಬರು ನೋಡಿದರು.",
+  "tatparya_en": "O King, those heroes, approaching one another in battle, gazed steadily at each other with unwinking eyes."
+ },
+ "23.1": {
+  "anvaya_iast": "manuṣyendra! te yodhāḥ manobhiḥ yuddhaṃ pracakrire; punaḥ anyonyam āhūya te śarīraiḥ api cakrire.",
+  "tatparya_kn": "ನರೇಂದ್ರನೇ! ಮೊದಲು ಮನಸ್ಸಿನಲ್ಲೇ ಯುದ್ಧವನ್ನು ಆರಂಭಿಸಿದ ಆ ಯೋಧರು ಅನಂತರ ಪರಸ್ಪರ ಕರೆದು ತಮ್ಮ ದೇಹಬಲ-ಆಯುಧಗಳಿಂದಲೂ ಹೋರಾಡತೊಡಗಿದರು.",
+  "tatparya_en": "O ruler of men, those warriors first engaged in combat in their minds, and then, challenging one another, they fought with their bodies as well."
  },
  "25": {
   "anvaya_iast": "tataḥ itaretaraṃ nighnatāṃ tāvakānāṃ pareṣāṃ ca bhayāvahaṃ ghorarūpaṃ yuddhaṃ pravavṛte.",

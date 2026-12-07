@@ -125,9 +125,14 @@
   "tatparya_en": "Durmukha marched against mighty Sahadeva and pierced him with a shower of arrows as he strove in the great fight."
  },
  "26": {
-  "anvaya_iast": "tataḥ vīraḥ sahadevaḥ mahāraṇe bhṛśatīkṣṇena śareṇa durmukhasya sārathiṃ pātayāmāsa; yuddhadurmadau tau anyonyaṃ samāsādya samare kṛtapratikṛtaiṣiṇau ghoraiḥ śaraiḥ (anyonyaṃ) trāsayetām.",
-  "tatparya_kn": "ಆಗ ವೀರ ಸಹದೇವನು ಮಹಾರಣದಲ್ಲಿ ಅತಿ ತೀಕ್ಷ್ಣವಾದ ಬಾಣದಿಂದ ದುರ್ಮುಖನ ಸಾರಥಿಯನ್ನು ಕೆಳಗುರುಳಿಸಿದನು; ಯುದ್ಧೋನ್ಮತ್ತರಾದ ಅವರಿಬ್ಬರೂ ಪರಸ್ಪರ ಎದುರಾಗಿ ಪ್ರತೀಕಾರ ತೀರಿಸಿಕೊಳ್ಳಲು ಬಯಸುತ್ತಾ ಘೋರ ಬಾಣಗಳಿಂದ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಬೆದರಿಸಿದರು.",
-  "tatparya_en": "Then heroic Sahadeva felled Durmukha's charioteer in the great battle with an exceedingly sharp shaft; meeting one another, those two warriors mad for battle, eager to give blow for blow, terrified each other with dreadful arrows."
+  "anvaya_iast": "tataḥ vīraḥ sahadevaḥ mahāraṇe bhṛśatīkṣṇena śareṇa durmukhasya sārathiṃ pātayāmāsa.",
+  "tatparya_kn": "ಆಗ ವೀರ ಸಹದೇವನು ಮಹಾರಣದಲ್ಲಿ ಅತಿ ತೀಕ್ಷ್ಣವಾದ ಬಾಣದಿಂದ ದುರ್ಮುಖನ ಸಾರಥಿಯನ್ನು ಕೆಳಗುರುಳಿಸಿದನು.",
+  "tatparya_en": "Then heroic Sahadeva felled Durmukha's charioteer in the great battle with an exceedingly sharp shaft."
+ },
+ "26.1": {
+  "anvaya_iast": "yuddhadurmadau tau anyonyaṃ samāsādya samare kṛtapratikṛtaiṣiṇau ghoraiḥ śaraiḥ (anyonyaṃ) trāsayetām.",
+  "tatparya_kn": "ಯುದ್ಧೋನ್ಮತ್ತರಾದ ಅವರಿಬ್ಬರೂ ಪರಸ್ಪರ ಎದುರಾಗಿ ಪ್ರತೀಕಾರ ತೀರಿಸಿಕೊಳ್ಳಲು ಬಯಸುತ್ತಾ ಘೋರ ಬಾಣಗಳಿಂದ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಬೆದರಿಸಿದರು.",
+  "tatparya_en": "Meeting one another in battle, those two warriors mad for combat, eager to give blow for blow, terrified each other with dreadful arrows."
  },
  "28": {
   "anvaya_iast": "svayaṃ rājā yudhiṣṭhiraḥ madrarājānam abhyayāt; māriṣa, madrādhipaḥ tasya cāpaṃ dvidhā ciccheda.",

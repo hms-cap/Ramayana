@@ -350,12 +350,42 @@
     });
   });
 
-  // Open the details of a verse linked by anchor.
+  // Expand or contract an inline sub-numbered variant group (expanded by default).
+  function setSubGroup(grp, open) {
+    var bar = document.querySelector('.vsub-bar[data-sub-grp="' + grp + '"]');
+    if (bar) {
+      bar.classList.toggle("is-collapsed", !open);
+      var btn = bar.querySelector("[data-sub-toggle]");
+      if (btn) btn.setAttribute("aria-expanded", String(open));
+      var ch = bar.querySelector(".vsub-chev");
+      if (ch) ch.textContent = open ? "▾" : "▸";
+      var act = bar.querySelector(".vsub-act");
+      if (act) act.textContent = open ? "Contract" : "Expand";
+    }
+    [].forEach.call(document.querySelectorAll('[data-sub-of="' + grp + '"]'), function (node) {
+      node.hidden = !open;
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-sub-toggle]");
+    if (!btn) return;
+    var grp = btn.dataset.subToggle;
+    var bar = document.querySelector('.vsub-bar[data-sub-grp="' + grp + '"]');
+    var open = bar ? bar.classList.contains("is-collapsed") : false;
+    setSubGroup(grp, open);
+    if (!open && btn.dataset.subScroll && bar) bar.scrollIntoView({ block: "nearest" });
+  });
+
+  // Open the details of a verse linked by anchor (including decimal sub-verses like #v132.1).
   function openFromHash() {
     markRange();
-    var m = /^#v(\d+)$/.exec(location.hash);
+    var m = /^#v(\d+(?:\.\d+)?)$/.exec(location.hash);
     if (!m) return;
     var el = document.getElementById("v" + m[1]);
+    if (el && el.dataset.subOf && el.hidden) {
+      setSubGroup(el.dataset.subOf, true);
+      setTimeout(function () { el.scrollIntoView({ block: "start" }); }, 0);
+    }
     if (el && root.dataset.filter === "shared" && el.classList.contains("v-absent")) { prefs.filter = ""; apply(); }
   }
   // A stotra link (#vA-B, from the Pariśiṣṭa) marks verses A to B and scrolls to A.

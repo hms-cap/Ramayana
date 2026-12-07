@@ -444,13 +444,16 @@
 
   // ---------- Direct verse / chapter reference jump ----------
   function parseRef(raw) {
-    var m = raw.match(/^(\d+)\.(\d+)(?:\.(\d+))?$/);
+    var m = raw.match(/^(\d+)\.(\d+)(?:\.(\d+(?:\.\d+)?))?$/);
     if (!m) return null;
     if (WORK === "gita") {
       if (m[3]) return null;
       return { k: 1, s: +m[1], v: +m[2], ref: m[1] + "." + m[2], isVerse: true };
     }
-    if (m[3]) return { k: +m[1], s: +m[2], v: +m[3], ref: m[1] + "." + m[2] + "." + m[3], isVerse: true };
+    if (m[3]) {
+      var v = m[3].indexOf(".") >= 0 ? m[3] : +m[3];
+      return { k: +m[1], s: +m[2], v: v, ref: m[1] + "." + m[2] + "." + m[3], isVerse: true };
+    }
     return { k: +m[1], s: +m[2], v: 0, ref: m[1] + "." + m[2], isVerse: false };
   }
 

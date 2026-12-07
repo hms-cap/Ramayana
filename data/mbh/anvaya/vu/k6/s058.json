@@ -180,9 +180,14 @@
   "tatparya_kn": "ಪಾಂಡವರು ಹೇಗೂ ನಿಮಗೆ ಸಮಾನಬಲರೆಂದು ನಾನು ಭಾವಿಸುವುದಿಲ್ಲ; ಹಾಗೆಯೇ ರಣರಂಗದಲ್ಲಿ ದ್ರೋಣರಿಗೆ, ಅಶ್ವತ್ಥಾಮನಿಗೆ ಮತ್ತು ಕೃಪಾಚಾರ್ಯರಿಗೂ ಅವರು ಸರಿಸಮಾನರಲ್ಲ."
  },
  "37": {
-  "anvaya_iast": "pitāmaha! vīra! tava pāṇḍusutāḥ nūnam anugrāhyāḥ (santi) yathā imāṃ vadhyamānāṃ varūthinīṃ kṣamase; rājan! pūrvam eva samāgame tvayā saḥ asmi vācyaḥ—na pāṇḍavān saṅkhye yotsye na api pārṣatasātyakī.",
-  "tatparya_kn": "ಪಿತಾಮಹರೇ! ವೀರರೇ! ನಮ್ಮ ಈ ಸೇನೆಯು ಹೀಗೆ ಸಂಹರಿಸಲ್ಪಡುತ್ತಿರುವುದನ್ನು ನೀವು ಸಹಿಸಿಕೊಳ್ಳುತ್ತಿರುವುದನ್ನು ನೋಡಿದರೆ ಪಾಂಡುಪುತ್ರರು ಖಂಡಿತವಾಗಿಯೂ ನಿಮ್ಮ ಅನುಗ್ರಹಕ್ಕೆ ಪಾತ್ರರಾಗಿರಬೇಕು! ರಾಜರೇ, ಮೊದಲಿನ ಸಮಾಗಮದಲ್ಲೇ ನೀವೂ, ಆಚಾರ್ಯರೂ ಸೇರಿ ನನಗೆ 'ನಾನು ಯುದ್ಧದಲ್ಲಿ ಪಾಂಡವರೊಡನೆಯಾಗಲೀ ಧೃಷ್ಟದ್ಯುಮ್ನ-ಸಾತ್ಯಕಿಗಳೊಡನೆಯಾಗಲೀ ಹೋರಾಡುವುದಿಲ್ಲ' ಎಂದು ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಬೇಕಾಗಿತ್ತು.",
-  "tatparya_en": "Surely, O Grandsire, O hero, the sons of Pāṇḍu enjoy your favor, since you tolerate this host being slaughtered thus! O King, you ought to have told me at the very outset before our meeting: \"I will not fight the Pāṇḍavas in battle, nor Dhṛṣṭadyumna and Sātyaki.\""
+  "anvaya_iast": "pitāmaha! vīra! tava pāṇḍusutāḥ nūnam anugrāhyāḥ (santi) yathā imāṃ vadhyamānāṃ varūthinīṃ kṣamase.",
+  "tatparya_kn": "ಪಿತಾಮಹರೇ! ವೀರರೇ! ನಮ್ಮ ಈ ಸೇನೆಯು ಹೀಗೆ ಸಂಹರಿಸಲ್ಪಡುತ್ತಿರುವುದನ್ನು ನೀವು ಸಹಿಸಿಕೊಳ್ಳುತ್ತಿರುವುದನ್ನು ನೋಡಿದರೆ ಪಾಂಡುಪುತ್ರರು ಖಂಡಿತವಾಗಿಯೂ ನಿಮ್ಮ ಅನುಗ್ರಹಕ್ಕೆ ಪಾತ್ರರಾಗಿರಬೇಕು!",
+  "tatparya_en": "Surely, O Grandsire, O hero, the sons of Pāṇḍu enjoy your favor, since you tolerate this host being slaughtered thus!"
+ },
+ "37.1": {
+  "anvaya_iast": "rājan! pūrvam eva samāgame tvayā saḥ asmi vācyaḥ—na pāṇḍavān saṅkhye yotsye, na api pārṣatasātyakī.",
+  "tatparya_kn": "ರಾಜರೇ, ಮೊದಲಿನ ಸಮಾಗಮದಲ್ಲೇ ನೀವು ನನಗೆ 'ನಾನು ಯುದ್ಧದಲ್ಲಿ ಪಾಂಡವರೊಡನೆಯಾಗಲೀ ಧೃಷ್ಟದ್ಯುಮ್ನ-ಸಾತ್ಯಕಿಗಳೊಡನೆಯಾಗಲೀ ಹೋರಾಡುವುದಿಲ್ಲ' ಎಂದು ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಬೇಕಾಗಿತ್ತು.",
+  "tatparya_en": "O King, you ought to have told me at the very outset before our meeting: \"I will not fight the Pāṇḍavas in battle, nor Dhṛṣṭadyumna and Sātyaki.\""
  },
  "39": {
   "anvaya_iast": "tu tubhyam ācāryasya kṛpasya ca vacanaṃ śrutvā karṇena sahitaḥ tadā eva hi kṛtyaṃ cintayānaḥ (abhaviṣyam).",

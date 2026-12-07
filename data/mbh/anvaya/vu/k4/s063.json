@@ -185,9 +185,14 @@
   "tatparya_en": "'Both are renowned for their deeds, both are heroes among kings, both perform wondrous feats, and both are unassailable in battle.'"
  },
  "38": {
-  "anvaya_iast": "bhārata! iti uktaḥ devarājaḥ tu divyena puṣpavarṣeṇa pārthabhīṣmasamāgamaṃ pūjayāmāsa; tataḥ aśvatthāmā abhyetya drutaṃ karṇam abhāṣata; 'aham ekaḥ sametān sarvapāṇḍavān haniṣyāmi' (iti).",
-  "tatparya_kn": "ಭರತವಂಶಜನೇ! ಹೀಗೆ ಕೇಳಿದ ದೇವೇಂದ್ರನು ದಿವ್ಯವಾದ ಪುಷ್ಪವೃಷ್ಟಿಯಿಂದ ಪಾರ್ಥ ಮತ್ತು ಭೀಷ್ಮರ ಸಮಾಗಮವನ್ನು ಪೂಜಿಸಿದನು. ಅನಂತರ ಅಶ್ವತ್ಥಾಮನು ಸಮೀಪಕ್ಕೆ ಬಂದು ವೇಗವಾಗಿ ಕರ್ಣನಿಗೆ ಹೀಗೆಂದನು: 'ನಾನೊಬ್ಬನೇ ಸಕಲ ಪಾಂಡವರನ್ನೂ ಒಟ್ಟಿಗೇ ಕೊಲ್ಲುತ್ತೇನೆ'—",
-  "tatparya_en": "O Bhārata, thus addressed, the king of the gods honored the encounter of Pārtha and Bhīṣma with a divine shower of flowers. Then Aśvatthāman approached and swiftly spoke to Karṇa: 'Single-handedly I shall slay all the Pāṇḍavas assembled together—'"
+  "anvaya_iast": "bhārata! iti uktaḥ devarājaḥ tu divyena puṣpavarṣeṇa pārthabhīṣmasamāgamaṃ pūjayāmāsa.",
+  "tatparya_kn": "ಭರತವಂಶಜನೇ! ಹೀಗೆ ಕೇಳಿದ ದೇವೇಂದ್ರನು ದಿವ್ಯವಾದ ಪುಷ್ಪವೃಷ್ಟಿಯಿಂದ ಪಾರ್ಥ ಮತ್ತು ಭೀಷ್ಮರ ಸಮಾಗಮವನ್ನು ಪೂಜಿಸಿದನು.",
+  "tatparya_en": "O Bhārata, thus addressed, the king of the gods honored the encounter of Pārtha and Bhīṣma with a divine shower of flowers."
+ },
+ "38.1": {
+  "anvaya_iast": "tataḥ aśvatthāmā abhyetya drutaṃ karṇam abhāṣata: 'aham ekaḥ sametān sarvapāṇḍavān haniṣyāmi' (iti).",
+  "tatparya_kn": "ಅನಂತರ ಅಶ್ವತ್ಥಾಮನು ಸಮೀಪಕ್ಕೆ ಬಂದು ವೇಗವಾಗಿ ಕರ್ಣನಿಗೆ ಹೀಗೆಂದನು: 'ನಾನೊಬ್ಬನೇ ಸಕಲ ಪಾಂಡವರನ್ನೂ ಒಟ್ಟಿಗೇ ಕೊಲ್ಲುತ್ತೇನೆ'—",
+  "tatparya_en": "Then Aśvatthāman approached and swiftly spoke to Karṇa: 'Single-handedly I shall slay all the Pāṇḍavas assembled together—'"
  },
  "40": {
   "anvaya_iast": "iti karma me samakṣaṃ sabhāmadhye tvayā uditam; tat tu na kṛtam; sūtaja! ekasmāt bhītaḥ dhāvasi.",

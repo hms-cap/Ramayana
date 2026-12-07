@@ -1,5 +1,12 @@
 [
  [
+  "0.50.1",
+  "2026-12-06",
+  [
+   "Mahābhārata Traditional (Kumbakonam) clumped-verse repair: split 37 multi-śloka unnumbered/bracketed passages (including 1.64.132 with 86 ślokas, 8.90.15 with 24, 13.173.108 with 25, 9.56.2 with 5, plus 33 two-to-three śloka clumps) into 174 sub-numbered inline ślokas (e.g. 1.64.132.1–86) with a visual variant border, Expand/Contract toggle (expanded by default), full per-śloka Anvaya & Kannada/English Tātparya, and search indexing; cleaned 14 single-verse line-join/colophon artifacts."
+  ]
+ ],
+ [
   "0.50.0",
   "2026-12-06",
   [

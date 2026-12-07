@@ -540,9 +540,14 @@
   "tatparya_en": "that great car-warrior pierced Bhīmasena and the commander with sixty shafts; and in battle, O best of the Bharatas, your father Devavrata struck Abhimanyu"
  },
  "109": {
-  "anvaya_iast": "bharataśreṣṭha, tribhiḥ sannataparvabhiḥ ājaghne; bharatānāṃ pitāmahaḥ ājau sātyakiṃ ca śatena, dhṛṣṭadyumnaṃ ca viṃśatyā, kaikeyaṃ ca api pañcabhiḥ (ājaghne); tava pitā devavrataḥ tān ca sarvān maheṣvāsān.",
-  "tatparya_kn": "ಭರತಶ್ರೇಷ್ಠನೇ! ನೇರವಾದ ಗಂಟುಗಳುಳ್ಳ ಮೂರು ಬಾಣಗಳಿಂದ ಅಭಿಮನ್ಯುವನ್ನು ಹೊಡೆದನು; ಭರತರ ಪಿತಾಮಹನಾದ ಭೀಷ್ಮನು ಯುದ್ಧದಲ್ಲಿ ಸಾತ್ಯಕಿಯನ್ನು ನೂರು ಬಾಣಗಳಿಂದಲೂ, ಧೃಷ್ಟದ್ಯುಮ್ನನನ್ನು ಇಪ್ಪತ್ತು ಬಾಣಗಳಿಂದಲೂ, ಕೈಕೇಯನನ್ನು ಐದು ಬಾಣಗಳಿಂದಲೂ ಹೊಡೆದನು; ನಿನ್ನ ತಂದೆಯಾದ ದೇವವ್ರತನು ಆ ಎಲ್ಲ ಮಹಾಧನುರ್ಧಾರಿಗಳನ್ನು,",
-  "tatparya_en": "O best of the Bharatas, with three straight-flying arrows; the grandsire of the Bharatas struck Sātyaki in combat with a hundred shafts, Dhṛṣṭadyumna with twenty, and Kaikeya with five; and your father Devavrata, holding off all those great bowmen"
+  "anvaya_iast": "bharataśreṣṭhaḥ tribhiḥ sannataparvabhiḥ ājaghne; bharatānāṃ pitāmahaḥ ājau sātyakiṃ ca śatena (ājaghne).",
+  "tatparya_kn": "ಭರತಶ್ರೇಷ್ಠನಾದ ಭೀಷ್ಮನು ನೇರವಾದ ಗಂಟುಗಳುಳ್ಳ ಮೂರು ಬಾಣಗಳಿಂದ (ಅಭಿಮನ್ಯುವನ್ನು) ಹೊಡೆದನು; ಭರತರ ಪಿತಾಮಹನಾದ ಆತನು ಯುದ್ಧದಲ್ಲಿ ಸಾತ್ಯಕಿಯನ್ನು ನೂರು ಬಾಣಗಳಿಂದ ಹೊಡೆದನು.",
+  "tatparya_en": "The best of the Bharatas struck him with three straight-flying arrows; and the grandsire of the Bharatas pierced Sātyaki in combat with a hundred shafts."
+ },
+ "109.1": {
+  "anvaya_iast": "dhṛṣṭadyumnaṃ ca viṃśatyā, kaikeyaṃ ca api pañcabhiḥ (ājaghne); tava pitā devavrataḥ tān ca sarvān maheṣvāsān",
+  "tatparya_kn": "ಧೃಷ್ಟದ್ಯುಮ್ನನನ್ನು ಇಪ್ಪತ್ತು ಬಾಣಗಳಿಂದಲೂ, ಕೈಕೇಯನನ್ನು ಐದು ಬಾಣಗಳಿಂದಲೂ ಹೊಡೆದನು; ನಿನ್ನ ತಂದೆಯಾದ ದೇವವ್ರತನು ಆ ಎಲ್ಲ ಮಹಾಧನುರ್ಧಾರಿಗಳನ್ನು—",
+  "tatparya_en": "He struck Dhṛṣṭadyumna with twenty and Kaikeya with five; and your father Devavrata, holding off all those great bowmen"
  },
  "111": {
   "anvaya_iast": "ghoraiḥ śaraiḥ vārayitvā śvetam eva abhidudruve; tataḥ balavān bhīṣmaḥ mṛtyusamaṃ bhārasādhanam uttamam.",

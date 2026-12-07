@@ -273,6 +273,25 @@ def lean_verse(rec: dict, ed: dict | None = None, W: dict | None = None) -> dict
             if f"CE-{tk}-{ts:03d}-{tv:03d}" in MBH_WORD_UIDS:
                 out["wsrc"] = {"url": cw["links"][0]["path"].split("#")[0] + "words.json", "vn": tv,
                                "note": "" if cw["status"] == "match" else cw["status"]}
+    out["sub"] = []
+    if rec.get("sub"):
+        subs = []
+        for sb in rec["sub"]:
+            sub_rec = {
+                "uid": f'{rec["uid"]}.{sb["n"]}',
+                "k": rec["k"], "s": rec["s"], "v": f'{rec["v"]}.{sb["n"]}',
+                "lines": sb["lines"], "meter": sb.get("meter"),
+                "spk": sb.get("spk", []),
+                "source_ref": rec.get("source_ref"),
+            }
+            sv = lean_verse(sub_rec)
+            sv["sub_of"] = rec["v"]
+            subs.append(sv)
+        out["sub"] = subs
+        out["sub_note"] = rec.get("sub_note", "Kumbakonam unnumbered passage")
+        first_ref = subs[0]["ref"]
+        rng = first_ref if len(subs) == 1 else f'{first_ref}–{rec["sub"][-1]["n"]}'
+        out["sub_range_sx"] = sx(to_digits(rng, "knda"), to_digits(rng, "deva"), rng)
     return out
 
 
@@ -320,7 +339,8 @@ def _load_anvaya_file(f: Path) -> dict[int, dict]:
     for vn, entry in raw.items():
         if not isinstance(entry, dict) or not entry.get("anvaya_iast"):
             continue
-        verses[int(vn)] = {
+        key = int(vn) if vn.isdigit() else vn
+        verses[key] = {
             "a": iast_to_slp1(entry["anvaya_iast"]),
             "kn": entry.get("tatparya_kn", ""),
             "en": entry.get("tatparya_en", ""),
@@ -631,6 +651,8 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
                 anvaya_local = ANVAYA.get((W["id"], ed["id"], k, s))
                 for v in verses:
                     v["asrc"] = _anvaya_for_verse(W, ed["id"], k, s, v)
+                    for sv in v.get("sub", ()):
+                        sv["asrc"] = _anvaya_for_verse(W, ed["id"], k, s, sv)
                 gch = mbh_gita_chapter(ed["id"], k, s)
                 page.write_text(env.get_template("sarga.html").render(**ctx(
                     3, ed=summary, kanda=kandas[k - 1], s=s, title=None, verses=verses, prev=prev_key, next=next_key,
@@ -650,6 +672,11 @@ def build_work(W: dict, out: Path, env: Environment) -> dict:
                     anv_e, ce_vu = _anvaya_data_for_search(W, ed["id"], k, s, v)
                     sidx.add_verse(k, s, v["v"], v["slp1"], v.get("meter") or "", spk,
                                    anv_e, ce_vu, _lemmas_for_search(W, ed["id"], v))
+                    for raw_sub, sv in zip(r.get("sub", ()), v.get("sub", ())):
+                        sub_spk = raw_sub["spk"][-1]["t"] if raw_sub.get("spk") else ""
+                        sub_anv, _ = _anvaya_data_for_search(W, ed["id"], k, s, sv)
+                        sidx.add_verse(k, s, sv["v"], sv["slp1"], sv.get("meter") or "", sub_spk,
+                                       sub_anv, None, ())
                 continue
             raw_recs = by_sarga[(k, s)]
             verses = [render_verse(r, ed, W) for r in raw_recs]

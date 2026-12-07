@@ -135,9 +135,14 @@
   "tatparya_en": "While Kṛṣṇa spoke thus, a great outcry arose in the army of Dhṛtarāṣṭra's sons, while others fell completely silent."
  },
  "28": {
-  "anvaya_iast": "dūrāt yudhiṣṭhiraṃ dṛṣṭvā dhārtarāṣṭrasya sainikāḥ mithaḥ saṃkathayāṃcakruḥ: eṣaḥ kulapāṃsanaḥ asau rājā yudhiṣṭhiraḥ bhītaḥ iva sasodaryaḥ śaraṇārthaṃ prayācakaḥ bhīṣmam antikaṃ vyaktam abhyeti.",
-  "tatparya_kn": "ದೂರದಿಂದಲೇ ಯುಧಿಷ್ಠಿರನನ್ನು ಕಂಡು ದುರ್ಯೋಧನನ ಸೈನಿಕರು ಪರಸ್ಪರ ಹೀಗೆ ಮಾತನಾಡಿಕೊಂಡರು: 'ಕುಲಕ್ಕೆ ಕಳಂಕ ತಂದ ಈ ರಾಜ ಯುಧಿಷ್ಠಿರನು ಸ್ಪಷ್ಟವಾಗಿಯೇ ಭಯಭೀತನಾದವನಂತೆ ಸಹೋದರರೊಡನೆ ಶರಣಾಗತಿಯನ್ನು ಬೇಡುತ್ತಾ ಭೀಷ್ಮನ ಬಳಿಗೆ ಬರುತ್ತಿದ್ದಾನೆ!'",
-  "tatparya_en": "Seeing Yudhiṣṭhira from afar, Dhṛtarāṣṭra's soldiers murmured among themselves: 'This disgracer of his lineage, King Yudhiṣṭhira, is clearly coming with his brothers before Bhīṣma in terror as a suppliant seeking refuge!'"
+  "anvaya_iast": "dūrāt yudhiṣṭhiraṃ dṛṣṭvā dhārtarāṣṭrasya sainikāḥ mithaḥ saṃkathayāṃcakruḥ: eṣaḥ hi kulapāṃsanaḥ",
+  "tatparya_kn": "ದೂರದಿಂದಲೇ ಯುಧಿಷ್ಠಿರನನ್ನು ಕಂಡು ದುರ್ಯೋಧನನ ಸೈನಿಕರು ಪರಸ್ಪರ ಹೀಗೆ ಮಾತನಾಡಿಕೊಂಡರು: 'ಕುಲಕ್ಕೆ ಕಳಂಕ ತಂದ ಇವನು—",
+  "tatparya_en": "Seeing Yudhiṣṭhira from afar, Dhṛtarāṣṭra's soldiers murmured among themselves: 'This disgracer of his lineage—"
+ },
+ "28.1": {
+  "anvaya_iast": "asau rājā yudhiṣṭhiraḥ bhītaḥ iva sasodaryaḥ śaraṇārthaṃ prayācakaḥ bhīṣmam antikaṃ vyaktam abhyeti.",
+  "tatparya_kn": "ಆ ರಾಜ ಯುಧಿಷ್ಠಿರನು ಸ್ಪಷ್ಟವಾಗಿಯೇ ಭಯಭೀತನಾದವನಂತೆ ಸಹೋದರರೊಡನೆ ಶರಣಾಗತಿಯನ್ನು ಬೇಡುತ್ತಾ ಭೀಷ್ಮನ ಬಳಿಗೆ ಬರುತ್ತಿದ್ದಾನೆ!'",
+  "tatparya_en": "that King Yudhiṣṭhira is clearly coming with his brothers before Bhīṣma in terror as a suppliant seeking refuge!'"
  },
  "30": {
   "anvaya_iast": "dhanañjaye pāṇḍave vṛkodare ca nakule sahadeve ca nāthe (sati), pāṇḍavaṃ kathaṃ bhītiḥ abhyeti.",

@@ -52,10 +52,14 @@ def validate_adhyaya(ed: str, k: int, s: int, expected_recs: list[dict], *, chec
         return [f"{path}: invalid JSON: {ex}"]
 
     by_v = {str(r["v"]): r for r in expected_recs}
+    for r in expected_recs:
+        for sub in r.get("sub", ()):
+            by_v[f'{r["v"]}.{sub["n"]}'] = sub
     expected_vs = set(by_v.keys())
     actual_vs = set(data.keys())
-    missing = sorted(expected_vs - actual_vs, key=lambda x: int(x) if x.isdigit() else 999999)
-    extra = sorted(actual_vs - expected_vs, key=lambda x: int(x) if x.isdigit() else 999999)
+    vkey = lambda x: tuple(int(p) for p in x.split(".")) if all(p.isdigit() for p in x.split(".")) else (999999,)
+    missing = sorted(expected_vs - actual_vs, key=vkey)
+    extra = sorted(actual_vs - expected_vs, key=vkey)
     if ed == "vu" and missing:
         errs.append(f"mbh {ed} {k}.{s}: missing verses {missing[:10]} (total {len(missing)})")
     if extra:

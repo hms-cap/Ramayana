@@ -1148,6 +1148,57 @@ a.crow:hover .cn { color: var(--accent); }
 [data-script="knda"] .ax-knda, [data-script="deva"] .ax-deva, [data-script="iast"] .ax-iast { display: block; }
 [data-script="knda-deva"] .ax-knda, [data-script="knda-deva"] .ax-deva, [data-script="all"] .ax { display: block; }
 
+/* Sub-numbered Kumbakonam unnumbered / bracketed passages: inline sequence with visual variant line + expand/contract */
+.vsub-bar, .v-sub, .vsub-foot {
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent-soft) 32%, transparent);
+  padding-left: 0.85rem;
+}
+.vsub-bar {
+  list-style: none;
+  margin-top: 0.4rem;
+  padding: 0.35rem 0.65rem 0.35rem 0.85rem;
+  border-radius: 0 12px 0 0;
+  border-bottom: 1px solid var(--rule);
+}
+.vsub-bar.is-collapsed {
+  border-radius: 0 12px 12px 0;
+  border-bottom: 0;
+  margin-bottom: 0.45rem;
+}
+.vsub-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.2rem 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 500 0.78rem/1.4 var(--f-ui);
+  text-align: left;
+  cursor: pointer;
+}
+.vsub-toggle:hover .vsub-act, .vsub-toggle:focus-visible .vsub-act { text-decoration: underline; }
+.vsub-toggle:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+.vsub-chev { flex: none; color: var(--accent); font-size: 0.85rem; width: 0.9rem; text-align: center; }
+.vsub-lbl { flex: 1; min-width: 0; color: var(--muted); }
+.vsub-lbl strong { color: var(--ink); font-weight: 600; }
+.vsub-rng { font-variant-numeric: tabular-nums; }
+.vsub-act { flex: none; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.verse.v-sub { padding-right: 0.45rem; }
+.verse.v-sub[hidden], .vsub-foot[hidden] { display: none; }
+.verse.v-sub .vnum { background: var(--accent-soft); color: var(--accent); }
+.verse.v-sub-last { border-radius: 0 0 12px 0; margin-bottom: 0.45rem; }
+.vsub-foot {
+  list-style: none;
+  padding: 0.25rem 0.65rem 0.4rem 0.85rem;
+  border-radius: 0 0 12px 0;
+  margin-bottom: 0.45rem;
+}
+.vsub-foot-btn { justify-content: flex-end; color: var(--accent); font-weight: 600; font-size: 0.76rem; }
+
 /* Home: pañcāṅga readout and a foldable śloka of the day (v0.21) */
 .pc { margin: 0.7rem 0 0; border-radius: 18px; background: var(--card); box-shadow: 0 0 0 1px var(--rule); padding: 0 0.9rem; }
 .pc[hidden] { display: none; }

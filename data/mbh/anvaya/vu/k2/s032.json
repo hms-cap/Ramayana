@@ -40,9 +40,14 @@
   "tatparya_en": "He waged battle with Sahadeva, O Bhārata; vanquishing him in combat, Sahadeva marched southward."
  },
  "9": {
-  "anvaya_iast": "sekān aparasekān ca (jitvā) vividhāni ratnāni ca (ādāya) tataḥ tena eva sahitaḥ narmadām abhitaḥ yayau; narakātmajaṃ mahābāhuṃ kṣatriyaṃ bhagadattam arjunāya karaṃ dattaṃ śrutvā tatra nyavartata.",
-  "tatparya_kn": "ಸೇಕರನ್ನೂ ಅಪರಸೇಕರನ್ನೂ ಜಯಿಸಿ ನಾನಾ ಬಗೆಯ ರತ್ನಗಳನ್ನು ಪಡೆದು, ಅನಂತರ ಅವನೊಡನೆಯೇ ನರ್ಮದಾ ನದಿಯ ಸುತ್ತಲೂ ಸಾಗಿದನು; ನರಕಾಸುರನ ಮಗನೂ ಮಹಾಬಾಹುವೂ ಆದ ಕ್ಷತ್ರಿಯ ಭಗದತ್ತನು ಈಗಾಗಲೇ ಅರ್ಜುನನಿಗೆ ಕಪ್ಪವನ್ನು ಕೊಟ್ಟಿದ್ದಾನೆಂದು ಕೇಳಿ ಅಲ್ಲಿಂದ ಹಿಂದಿರುಗಿದನು.",
-  "tatparya_en": "Having conquered the Sekas and Aparasekas and collected diverse gems, he proceeded with him toward the Narmadā; and hearing that the mighty-armed Kṣatriya Bhagadatta, son of Naraka, had already paid tribute to Arjuna, he turned back from there."
+  "anvaya_iast": "sekān aparasekān ca (jitvā) vividhāni ratnāni ca (ādāya) tataḥ tena eva sahitaḥ narmadām abhitaḥ yayau.",
+  "tatparya_kn": "ಸೇಕರನ್ನೂ ಅಪರಸೇಕರನ್ನೂ ಜಯಿಸಿ ನಾನಾ ಬಗೆಯ ರತ್ನಗಳನ್ನು ಪಡೆದು, ಅನಂತರ ಅವನೊಡನೆಯೇ ನರ್ಮದಾ ನದಿಯ ಸುತ್ತಲೂ ಸಾಗಿದನು.",
+  "tatparya_en": "Having conquered the Sekas and Aparasekas and collected diverse gems, he then proceeded with him toward the Narmadā."
+ },
+ "9.1": {
+  "anvaya_iast": "narakātmajaṃ mahābāhuṃ kṣatriyaṃ bhagadattam arjunāya karaṃ dattaṃ śrutvā tatra nyavartata.",
+  "tatparya_kn": "ನರಕಾಸುರನ ಮಗನೂ ಮಹಾಬಾಹುವೂ ಆದ ಕ್ಷತ್ರಿಯ ಭಗದತ್ತನು ಈಗಾಗಲೇ ಅರ್ಜುನನಿಗೆ ಕಪ್ಪವನ್ನು ಕೊಟ್ಟಿದ್ದಾನೆಂದು ಕೇಳಿ ಅಲ್ಲಿಂದ ಹಿಂದಿರುಗಿದನು.",
+  "tatparya_en": "Hearing that the mighty-armed Kṣatriya Bhagadatta, son of Naraka, had already paid tribute to Arjuna, he turned back from there."
  },
  "11": {
   "anvaya_iast": "pratāpavān āśvineyaḥ mahatā sainyena vṛtau āvantyau vīrau vindānuvindau samare jigāya.",

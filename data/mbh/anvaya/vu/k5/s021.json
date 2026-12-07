@@ -75,9 +75,14 @@
   "tatparya_en": "'And if those Pāṇḍavas abandon dharma and desire war, upon meeting these foremost Kurus they shall remember my words!'"
  },
  "16": {
-  "anvaya_iast": "rādheya! te vācā kiṃ nu; tat karma smartum arhasi, yadā ekaḥ eva pārthaḥ yudhi ṣaṭ rathān jitavān; dhīra! virāṭanagare kiṃ tvaṃ tatra eva na āgataḥ; bahuśaḥ jīyamānasya te karma tadaiva dṛṣṭam.",
-  "tatparya_kn": "ಭೀಷ್ಮನು ಹೇಳಿದನು: 'ರಾಧೇಯನೇ! ನಿನ್ನ ಬರಿಮಾತಿನಿಂದ ಏನು ಪ್ರಯೋಜನ? ಪಾರ್ಥನೊಬ್ಬನೇ ಯುದ್ಧದಲ್ಲಿ ಆರು ಮಹಾರಥರನ್ನು ಗೆದ್ದ ಆ ಪ್ರಸಂಗವನ್ನು ನೀನು ಸ್ಮರಿಸಬೇಕು. ಧೀರನೇ, ವಿರಾಟನಗರದಲ್ಲಿ ನೀನು ಅಲ್ಲೇ ಏಕೆ ನಿಲ್ಲಲಿಲ್ಲ? ಅನೇಕ ಬಾರಿ ಸೋತ ನಿನ್ನ ಪರಾಕ್ರಮವನ್ನು ಆಗಲೇ ಎಲ್ಲರೂ ನೋಡಿದ್ದಾರೆ.",
-  "tatparya_en": "Bhīṣma said: 'What use is your boasting, O Rādheya? You ought to remember that deed when Pārtha alone defeated six chariot-warriors in battle. O bold one, why did you not stay right there in Virāṭa's city? Your prowess—repeatedly vanquished—was seen right then!"
+  "anvaya_iast": "rādheya! te vācā kiṃ nu; tat karma smartum arhasi, yadā ekaḥ eva pārthaḥ yudhi ṣaṭ rathān jitavān.",
+  "tatparya_kn": "ಭೀಷ್ಮನು ಹೇಳಿದನು: 'ರಾಧೇಯನೇ! ನಿನ್ನ ಬರಿಮಾತಿನಿಂದ ಏನು ಪ್ರಯೋಜನ? ಪಾರ್ಥನೊಬ್ಬನೇ ಯುದ್ಧದಲ್ಲಿ ಆರು ಮಹಾರಥರನ್ನು ಗೆದ್ದ ಆ ಪ್ರಸಂಗವನ್ನು ನೀನು ಸ್ಮರಿಸಬೇಕು.",
+  "tatparya_en": "Bhīṣma said: 'What use is your boasting, O Rādheya? You ought to remember that deed when Pārtha alone defeated six chariot-warriors in battle."
+ },
+ "16.1": {
+  "anvaya_iast": "dhīra! virāṭanagare kiṃ tvaṃ tatra eva na āgataḥ; bahuśaḥ jīyamānasya te karma tadā eva dṛṣṭam.",
+  "tatparya_kn": "ಧೀರನೇ, ವಿರಾಟನಗರದಲ್ಲಿ ನೀನು ಅಲ್ಲೇ ಏಕೆ ನಿಲ್ಲಲಿಲ್ಲ? ಅನೇಕ ಬಾರಿ ಸೋತ ನಿನ್ನ ಪರಾಕ್ರಮವನ್ನು ಆಗಲೇ ಎಲ್ಲರೂ ನೋಡಿದ್ದಾರೆ.",
+  "tatparya_en": "O bold one, why did you not stay right there in Virāṭa's city? Your prowess—repeatedly vanquished—was seen right then!"
  },
  "18": {
   "anvaya_iast": "yat ayaṃ brāhmaṇaḥ abravīt evaṃ na kariṣyāmaḥ cet, tena yudhi hatāḥ dhruvaṃ pāṃsukān bhakṣayiṣyāma.",

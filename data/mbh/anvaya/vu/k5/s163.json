@@ -185,9 +185,14 @@
   "tatparya_en": "Sañjaya said: O King, then Nakula spoke these words: 'O Ulūka, tell Suyodhana, the Kaurava son of Dhṛtarāṣṭra:'"
  },
  "38": {
-  "anvaya_iast": "kauravya! gadataḥ te sarvam eva vākyaṃ yathātathaṃ śrutam; yathā tvaṃ mām anuśāsi tathā kartā asmi. nṛpate! sahadevaḥ api arthavat idaṃ vacaḥ āha: suyodhana! te yā matiḥ, sā te eṣā vṛthā bhaviṣyati.",
-  "tatparya_kn": "'ಕೌರವನೇ! ನೀನು ಹೇಳಿದ ಮಾತೆಲ್ಲವನ್ನೂ ಯಥಾವತ್ತಾಗಿ ಕೇಳಿದ್ದೇನೆ; ನೀನು ನನಗೆ ಹೇಗೆ ಆಜ್ಞಾಪಿಸುತ್ತೀಯೋ ಹಾಗೆಯೇ ನಾನು ಯುದ್ಧ ಮಾಡುತ್ತೇನೆ.' ಓ ರಾಜನೇ! ಸಹದೇವನೂ ಅರ್ಥಗರ್ಭಿತವಾದ ಈ ಮಾತನ್ನು ಹೇಳಿದನು: 'ಸುಯೋಧನನೇ, ನಿನ್ನ ಈ ದುರ್ಬುದ್ಧಿಯ ಸಂಕಲ್ಪವು ನಿನಗೆ ವ್ಯರ್ಥವಾಗಲಿದೆ.'",
-  "tatparya_en": "'O Kaurava, I have heard every word you spoke just as it is; I shall act just as you bid me.' O King, Sahadeva too spoke these meaningful words: 'O Suyodhana, that purpose of yours shall prove utterly vain.'"
+  "anvaya_iast": "kauravya! gadataḥ te sarvam eva vākyaṃ yathātathaṃ śrutam; yathā tvaṃ mām anuśāsi tathā kartā asmi.",
+  "tatparya_kn": "'ಕೌರವನೇ! ನೀನು ಹೇಳಿದ ಮಾತೆಲ್ಲವನ್ನೂ ಯಥಾವತ್ತಾಗಿ ಕೇಳಿದ್ದೇನೆ; ನೀನು ನನಗೆ ಹೇಗೆ ಆಜ್ಞಾಪಿಸುತ್ತೀಯೋ ಹಾಗೆಯೇ ನಾನು ಯುದ್ಧ ಮಾಡುತ್ತೇನೆ.'",
+  "tatparya_en": "'O Kaurava, I have heard every word you spoke just as it is; I shall act just as you bid me.'"
+ },
+ "38.1": {
+  "anvaya_iast": "nṛpate! sahadevaḥ api arthavat idaṃ vacaḥ āha: suyodhana! te yā matiḥ, eṣā te vṛthā bhaviṣyati.",
+  "tatparya_kn": "ಓ ರಾಜನೇ! ಸಹದೇವನೂ ಅರ್ಥಗರ್ಭಿತವಾದ ಈ ಮಾತನ್ನು ಹೇಳಿದನು: 'ಸುಯೋಧನನೇ, ನಿನ್ನ ಈ ದುರ್ಬುದ್ಧಿಯ ಸಂಕಲ್ಪವು ನಿನಗೆ ವ್ಯರ್ಥವಾಗಲಿದೆ.'",
+  "tatparya_en": "O King, Sahadeva too spoke these meaningful words: 'O Suyodhana, that purpose of yours shall prove utterly vain.'"
  },
  "40": {
   "anvaya_iast": "mahārāja! saputrajñātibāndhavaḥ śociṣyase, yat ca tvaṃ hṛṣṭaḥ asmākam imaṃ kleśaṃ vikatthase.",

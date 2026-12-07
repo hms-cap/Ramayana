@@ -467,7 +467,7 @@ self.onmessage = function (ev) {
       var r = msg.ref, hits = [];
       for (var i = 0; i < data.rows.length; i++) {
         var row = data.rows[i];
-        if (row.k === r.k && row.s === r.s && (!r.isVerse || row.v === r.v)) {
+        if (row.k === r.k && row.s === r.s && (!r.isVerse || String(row.v) === String(r.v))) {
           hits.push(packHit(w.id, row, data.meta));
         }
       }

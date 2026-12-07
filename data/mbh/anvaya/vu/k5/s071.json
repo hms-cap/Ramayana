@@ -60,9 +60,14 @@
   "tatparya_en": "The Blessed Lord said: O mighty-armed Bhārata, here I am; speak whatever you wish to say, for I shall surely do everything you ask."
  },
  "13": {
-  "anvaya_iast": "kṛṣṇa! dhṛtarāṣṭrasya saputrasya cikīrṣitaṃ te śrutam; sañjayaḥ māṃ yat abravīt etat hi sakalam; mādhava! mṛdupūrvaṃ sāmamiśraṃ samam ugraṃ ca (abravīt); nyāyam āsthāya na kartum (icchanti), tataḥ vayaṃ ca garhitāḥ.",
-  "tatparya_kn": "ಯುಧಿಷ್ಠಿರನು ಹೇಳಿದನು: ಕೃಷ್ಣನೇ! ಮಕ್ಕಳ ಸಹಿತನಾದ ಧೃತರಾಷ್ಟ್ರನು ಏನು ಮಾಡಬಯಸಿದ್ದಾನೆಂಬುದು ನಿನಗೆ ತಿಳಿದಿದೆ; ಸಂಜಯನು ನನಗೆ ಹೇಳಿದ ಮಾತೆಲ್ಲವೂ ಇದೇ ಆಗಿದೆ. ಮಾಧವನೇ! ಮೊದಲು ಮೃದುವಾಗಿಯೂ, ಸಾಮೋಪಾಯ ಮಿಶ್ರಿತವಾಗಿಯೂ, ಸಮವಾಗಿಯೂ, ಜೊತೆಗೆ ಉಗ್ರವಾಗಿಯೂ ಮಾತನಾಡಿದನು; ನ್ಯಾಯದಂತೆ ನಡೆದುಕೊಳ್ಳದೆ ಉಳಿದುಕೊಂಡು, ಮೇಲಾಗಿ ನಮ್ಮನ್ನೇ ದೂಷಿಸಲಾಯಿತು.",
-  "tatparya_en": "Yudhiṣṭhira said: O Kṛṣṇa, you have heard what Dhṛtarāṣṭra and his son intend; all of it is indeed what Sañjaya told me. O Mādhava, he spoke words beginning gently, mingled with conciliation, balanced yet stern; refusing to act according to justice, they instead reproached us."
+  "anvaya_iast": "kṛṣṇa! dhṛtarāṣṭrasya saputrasya cikīrṣitaṃ te śrutam; sañjayaḥ māṃ yat abravīt etat hi sakalam.",
+  "tatparya_kn": "ಯುಧಿಷ್ಠಿರನು ಹೇಳಿದನು: ಕೃಷ್ಣನೇ! ಮಕ್ಕಳ ಸಹಿತನಾದ ಧೃತರಾಷ್ಟ್ರನು ಏನು ಮಾಡಬಯಸಿದ್ದಾನೆಂಬುದು ನಿನಗೆ ತಿಳಿದಿದೆ; ಸಂಜಯನು ನನಗೆ ಹೇಳಿದ ಮಾತೆಲ್ಲವೂ ಇದೇ ಆಗಿದೆ.",
+  "tatparya_en": "Yudhiṣṭhira said: O Kṛṣṇa, you have heard what Dhṛtarāṣṭra and his son intend; all of it is indeed what Sañjaya told me."
+ },
+ "13.1": {
+  "anvaya_iast": "mādhava! mṛdupūrvaṃ sāmamiśraṃ samam ugraṃ ca (abravīt); nyāyam āsthāya na kartum (icchanti), tataḥ vayaṃ ca garhitāḥ.",
+  "tatparya_kn": "ಮಾಧವನೇ! ಮೊದಲು ಮೃದುವಾಗಿಯೂ, ಸಾಮೋಪಾಯ ಮಿಶ್ರಿತವಾಗಿಯೂ, ಸಮವಾಗಿಯೂ, ಜೊತೆಗೆ ಉಗ್ರವಾಗಿಯೂ ಮಾತನಾಡಿದನು; ನ್ಯಾಯದಂತೆ ನಡೆದುಕೊಳ್ಳದೆ ಉಳಿದುಕೊಂಡು, ಮೇಲಾಗಿ ನಮ್ಮನ್ನೇ ದೂಷಿಸಲಾಯಿತು.",
+  "tatparya_en": "O Mādhava, he spoke words beginning gently, mingled with conciliation, balanced yet stern; refusing to act according to justice, they instead reproached us."
  },
  "15": {
   "anvaya_iast": "tat dhṛtarāṣṭrasya matam; saḥ asya vivṛtāntaraḥ ātmā; dūtaḥ yathoktam ācaṣṭe; anyathā bruvan vadhyaḥ syāt.",

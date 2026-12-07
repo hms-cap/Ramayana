@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.50.1 — 2026-12-06
+- **Mahābhārata Traditional (Kumbakonam) clumped-verse repair & inline sub-numbered variant ślokas** (`etl/fix_vu_clumped.py`, `etl/validate_mbh_at.py`, `data/normalized/mbh/vu.jsonl`, `data/mbh/anvaya/vu/`, `site/build.py`, `site/templates/sarga.html`, `site/static/style.css`, `site/static/app.js`, `site/static/search.js`, `site/static/search-worker.js`, `tests/test_subverses.py`, `tests/e2e/subverses.py`):
+  - Repaired all 51 SARIT-flattened verses in `data/normalized/mbh/vu.jsonl` (stripping leftover `- aa`/`- ab`/`- aḷ`/`- - a`/`- - b`/`- - c`/`- - ab` markers and inline footnotes/colophons).
+  - Split 37 multi-śloka clumped records (`1.64.132` → +86 ślokas, `8.90.15` → +24, `13.173.108` → +25, `9.56.2` → +5 manuscript-`jha` variant ślokas, plus 33 two-to-three śloka clumps) into **174 sub-numbered ślokas** (`1.64.132.1`–`1.64.132.86`, etc.) without shifting any existing print verse numbers (`1.64.133+` unchanged).
+  - Rendered sub-numbered ślokas directly in the main verse sequence (**expanded by default**) with a continuous left visual variant line, an **Expand / Contract** toggle bar (plus bottom contract button for passages ≥ 8 ślokas), full per-śloka Anvaya & Kannada/English Tātparya (`--check-align` verified with 0 errors), bookmark/chant/speaker/metre support, and direct search + ref-jump (`1.64.132.2` → `#v132.2`).
+  - Cleaned 14 single-verse line-join and colophon records (`8.12.44`, `13.98.31`, `2.61.31`, etc.) into proper 2- or 3-line verses with restored metre detection.
+
 ## 0.50.0 — 2026-12-06
 - **Android Trusted Web Activity (TWA) for test audience** (`android/`, `site/.well-known/assetlinks.json`, `site/templates/privacy.html`, `site/manifest.webmanifest`, `site/build.py`, `vercel.json`, `.github/workflows/android-twa.yml`, `tests/test_twa.py`):
   - Added a standalone Gradle Android TWA project (`io.github.hmscap.itihasa`, `compileSdk` 36, `targetSdk` 35, `minSdk` 24, `androidbrowserhelper:2.8.0`) wrapping the live Vercel PWA (`https://ramayana-blond.vercel.app/`) with zero duplicate UI code and automatic `versionName`/`versionCode` sync from `site/static/version.js`.

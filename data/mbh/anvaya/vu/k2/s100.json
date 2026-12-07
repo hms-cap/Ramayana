@@ -5,9 +5,19 @@
   "tatparya_en": "Yudhiṣṭhira said: I take leave of the Bharatas, the aged grandsire Bhīṣma, King Somadatta, and the great king Bāhlīka,"
  },
  "2": {
-  "anvaya_iast": "droṇaṃ kṛpam anyān nṛpāṃś ca aśvatthāmānam eva ca viduraṃ dhṛtarāṣṭraṃ ca sarvaśaḥ dhārtarāṣṭrāṃś ca mahāvīryaṃ saumadattiṃ mahāmatiṃ vikarṇaṃ ca yuyutsuṃ sañjayaṃ ca eva tathā eva anyān sabhāsadaḥ mahābhāgāṃ gāndhārīṃ ca tathā mātaraṃ pṛthāṃ ca—sarvān āmantrya gacchāmi; punar etya vaḥ draṣṭā asmi.",
-  "tatparya_kn": "ದ್ರೋಣ, ಕೃಪಾಚಾರ್ಯ, ಇತರ ರಾಜರು, ಅಶ್ವತ್ಥಾಮ, ವಿದುರ, ಧೃತರಾಷ್ಟ್ರ, ಎಲ್ಲ ಧೃತರಾಷ್ಟ್ರಪುತ್ರರು, ಮಹಾಪರಾಕ್ರಮಿಯಾದ ಭೂರಿಶ್ರವ, ಮಹಾಮತಿಯಾದ ವಿಕರ್ಣ, ಯುಯುತ್ಸು, ಸಂಜಯ ಹಾಗೂ ಇತರ ಎಲ್ಲ ಸಭಾಸದರು, ಮಹಾಭಾಗ್ಯವತಿಯಾದ ಗಾಂಧಾರಿ ಮತ್ತು ತಾಯಿ ಕುಂತಿ—ಎಲ್ಲರನ್ನೂ ಬೀಳ್ಕೊಟ್ಟು ಹೊರಡುತ್ತಿದ್ದೇನೆ; ಪುನಃ ಹಿಂದಿರುಗಿ ಬಂದು ನಿಮ್ಮನ್ನೆಲ್ಲ ನೋಡುವೆನು.",
-  "tatparya_en": "Droṇa, Kṛpa, the other kings, Aśvatthāmā, Vidura, Dhṛtarāṣṭra, all the Dhārtarāṣṭras, mighty Saumadatti (Bhūriśravas), wise Vikarṇa, Yuyutsu, Sañjaya, and all the other assembly members, the illustrious Gāndhārī, and my mother Pṛthā—bidding farewell to all, I depart, and having returned I shall see you again."
+  "anvaya_iast": "droṇaṃ kṛpam anyān nṛpāṃś ca aśvatthāmānam eva ca viduraṃ dhṛtarāṣṭraṃ ca sarvaśaḥ dhārtarāṣṭrāṃś ca (āmantrayāmi);",
+  "tatparya_kn": "ದ್ರೋಣ, ಕೃಪಾಚಾರ್ಯ, ಇತರ ರಾಜರು, ಅಶ್ವತ್ಥಾಮ, ವಿದುರ, ಧೃತರಾಷ್ಟ್ರ ಹಾಗೂ ಎಲ್ಲ ಧೃತರಾಷ್ಟ್ರಪುತ್ರರನ್ನೂ (ಬೀಳ್ಕೊಡುತ್ತಿದ್ದೇನೆ);",
+  "tatparya_en": "Droṇa, Kṛpa, the other kings, Aśvatthāmā as well, Vidura, Dhṛtarāṣṭra, and all the Dhārtarāṣṭras without exception,"
+ },
+ "2.1": {
+  "anvaya_iast": "mahāvīryaṃ saumadattiṃ mahāmatiṃ vikarṇaṃ ca yuyutsuṃ sañjayaṃ ca eva tathā eva anyān sabhāsadaḥ (āmantrayāmi);",
+  "tatparya_kn": "ಮಹಾಪರಾಕ್ರಮಿಯಾದ ಭೂರಿಶ್ರವ (ಸೌಮದತ್ತಿ), ಮಹಾಮತಿಯಾದ ವಿಕರ್ಣ, ಯುಯುತ್ಸು, ಸಂಜಯ ಹಾಗೂ ಇತರ ಎಲ್ಲ ಸಭಾಸದರನ್ನೂ (ಬೀಳ್ಕೊಡುತ್ತಿದ್ದೇನೆ);",
+  "tatparya_en": "mighty Saumadatti (Bhūriśravas), wise Vikarṇa, Yuyutsu, Sañjaya, and all the other members of the assembly as well,"
+ },
+ "2.2": {
+  "anvaya_iast": "mahābhāgāṃ gāndhārīṃ ca tathā mātaraṃ pṛthāṃ ca sarvān āmantrya gacchāmi; punar etya vaḥ draṣṭā asmi.",
+  "tatparya_kn": "ಮಹಾಭಾಗ್ಯವತಿಯಾದ ಗಾಂಧಾರಿ ಮತ್ತು ತಾಯಿ ಕುಂತಿ—ಹೀಗೆ ಎಲ್ಲರನ್ನೂ ಬೀಳ್ಕೊಟ್ಟು ಹೊರಡುತ್ತಿದ್ದೇನೆ; ಪುನಃ ಹಿಂದಿರುಗಿ ಬಂದು ನಿಮ್ಮನ್ನೆಲ್ಲ ನೋಡುವೆನು.",
+  "tatparya_en": "the illustrious Gāndhārī and my mother Pṛthā—bidding farewell to all of you, I depart; having returned, I shall see you again."
  },
  "5": {
   "anvaya_iast": "atha hriyā āsannāḥ te taṃ yudhiṣṭhiraṃ kiñcit na ca ūcuḥ; te tasya dhīmataḥ manobhiḥ eva kalyāṇaṃ dadhyuḥ.",

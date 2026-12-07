@@ -30,9 +30,14 @@
   "tatparya_en": "The expanses between them measure thousands of yojanas; O Bhārata, therein lie sacred provinces, and those are the regions (varṣas)."
  },
  "7": {
-  "anvaya_iast": "teṣu sarvaśaḥ nānājātīni sattvāni vasanti; idaṃ tu bhārataṃ varṣam, tataḥ paraṃ haimavatam; tataḥ himavataḥ paraṃ kiṃpuruṣāvāsaṃ varṣam; hemakūṭāt paraṃ ca eva harivarṣaṃ pracakṣate.",
-  "tatparya_kn": "ಅವುಗಳಲ್ಲಿ ಎಲ್ಲೆಡೆಯೂ ನಾನಾ ಬಗೆಯ ಜೀವಿಗಳು ವಾಸಿಸುತ್ತವೆ. ಇದೇ ಭಾರತವರ್ಷ; ಇದರ ಆಚೆಗೆ ಹೈಮವತವರ್ಷ; ಹಿಮವಂತದ ಆಚೆಗೆ ಕಿಂಪುರುಷಾವಾಸವೆಂಬ ವರ್ಷವಿದೆ; ಹೇಮಕೂಟದ ಆಚೆಗೆ ಹರಿವರ್ಷವೆಂದು ಹೇಳುತ್ತಾರೆ.",
-  "tatparya_en": "In them dwell beings of manifold kinds everywhere. This here is Bhāratavarṣa; beyond it is Haimavata; beyond Himavat is the region Kimpuruṣāvāsa; and beyond Hemakūṭa is what they call Harivarṣa."
+  "anvaya_iast": "teṣu sarvaśaḥ nānājātīni sattvāni vasanti; idaṃ tu bhārataṃ varṣam, tataḥ paraṃ haimavatam.",
+  "tatparya_kn": "ಅವುಗಳಲ್ಲಿ ಎಲ್ಲೆಡೆಯೂ ನಾನಾ ಬಗೆಯ ಜೀವಿಗಳು ವಾಸಿಸುತ್ತವೆ. ಇದೇ ಭಾರತವರ್ಷ; ಇದರ ಆಚೆಗೆ ಹೈಮವತವರ್ಷವಿದೆ.",
+  "tatparya_en": "In them dwell beings of manifold kinds everywhere. This here is Bhāratavarṣa, and beyond it lies Haimavata."
+ },
+ "7.1": {
+  "anvaya_iast": "tataḥ himavataḥ paraṃ kiṃpuruṣāvāsaṃ varṣam; hemakūṭāt paraṃ ca eva harivarṣaṃ pracakṣate.",
+  "tatparya_kn": "ಅದರಾಚೆಗೆ ಹಿಮವಂತದ ಆಚೆ ಕಿಂಪುರುಷಾವಾಸವೆಂಬ ವರ್ಷವಿದೆ; ಹೇಮಕೂಟದ ಆಚೆಗೆ ಹರಿವರ್ಷವೆಂದು ಹೇಳುತ್ತಾರೆ.",
+  "tatparya_en": "Beyond Himavat is the region Kimpuruṣāvāsa; and beyond Hemakūṭa is what they call Harivarṣa."
  },
  "9": {
   "anvaya_iast": "mahābhāga! nīlasya dakṣiṇena, niṣadhasya uttareṇa tu prāgāyataḥ mālyavān nāma parvataḥ (asti).",

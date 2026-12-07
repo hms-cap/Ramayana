@@ -180,9 +180,14 @@
   "tatparya_en": "Having vanquished their foes in both armies, those heroes shone forth like mighty planets blazing in the sky."
  },
  "37": {
-  "anvaya_iast": "tataḥ tava putraḥ duryodhanaḥ rathasahasreṇa yuddhe pāṇḍavaṃ rākṣasaṃ ca ghaṭotkacam abhyayāt; tathā eva sarve pāṇḍavāḥ mahatyā senayā saha raṇe yattau ariṃdamau droṇabhīṣmau pratyudyayuḥ.",
-  "tatparya_kn": "ಆಗ ನಿನ್ನ ಪುತ್ರನಾದ ದುರ್ಯೋಧನನು ಸಾವಿರ ರಥಗಳೊಡನೆ ಯುದ್ಧದಲ್ಲಿ ಪಾಂಡವನಾದ ಭೀಮನನ್ನೂ ರಾಕ್ಷಸ ಘಟೋತ್ಕಚನನ್ನೂ ಎದುರಿಸಿದನು; ಅದೇ ರೀತಿ ಎಲ್ಲ ಪಾಂಡವರೂ ಮಹಾಸೈನ್ಯದೊಡನೆ ಯುದ್ಧಸನ್ನದ್ಧರೂ ಶತ್ರುದಮನರೂ ಆದ ದ್ರೋಣ ಮತ್ತು ಭೀಷ್ಮರನ್ನು ಎದುರಿಸಿ ಮುನ್ನುಗ್ಗಿದರು.",
-  "tatparya_en": "Then your son Duryodhana, with a thousand chariots, advanced in battle against the Pāṇḍava (Bhīma) and the rākṣasa Ghaṭotkaca; likewise all the Pāṇḍavas with a great army marched out against Droṇa and Bhīṣma, those tamers of foes standing ready for combat."
+  "anvaya_iast": "tataḥ tava putraḥ duryodhanaḥ rathasahasreṇa yuddhe pāṇḍavaṃ rākṣasaṃ ca ghaṭotkacam abhyayāt.",
+  "tatparya_kn": "ಆಗ ನಿನ್ನ ಪುತ್ರನಾದ ದುರ್ಯೋಧನನು ಸಾವಿರ ರಥಗಳೊಡನೆ ಯುದ್ಧದಲ್ಲಿ ಪಾಂಡವನಾದ ಭೀಮನನ್ನೂ ರಾಕ್ಷಸ ಘಟೋತ್ಕಚನನ್ನೂ ಎದುರಿಸಿದನು.",
+  "tatparya_en": "Then your son Duryodhana, with a thousand chariots, advanced in battle against the Pāṇḍava (Bhīma) and the rākṣasa Ghaṭotkaca."
+ },
+ "37.1": {
+  "anvaya_iast": "tathā eva sarve pāṇḍavāḥ mahatyā senayā saha raṇe yattau ariṃdamau droṇabhīṣmau pratyudyayuḥ.",
+  "tatparya_kn": "ಅದೇ ರೀತಿ ಎಲ್ಲ ಪಾಂಡವರೂ ಮಹಾಸೈನ್ಯದೊಡನೆ ಯುದ್ಧಸನ್ನದ್ಧರೂ ಶತ್ರುದಮನರೂ ಆದ ದ್ರೋಣ ಮತ್ತು ಭೀಷ್ಮರನ್ನು ಎದುರಿಸಿ ಮುನ್ನುಗ್ಗಿದರು.",
+  "tatparya_en": "Likewise all the Pāṇḍavas with a great army marched out against Droṇa and Bhīṣma, those tamers of foes standing ready for combat."
  },
  "39": {
   "anvaya_iast": "kirīṭī ca kruddhaḥ samantāt pārthivottamān yayau; ārjuniḥ sātyakiḥ ca eva saubalaṃ balaṃ yayatuḥ.",

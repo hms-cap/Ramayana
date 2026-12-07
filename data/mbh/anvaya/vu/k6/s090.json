@@ -345,9 +345,14 @@
   "tatparya_en": "Thus the rākṣasa's limbs, though severed again and again, grew back anew. Filled with rage, Irāvat then struck that mighty rākṣasa"
  },
  "70": {
-  "anvaya_iast": "tīkṣṇena paraśvadhena punaḥ punaḥ ciccheda ca; tena balinā chidyamānaḥ drumaḥ iva saḥ vīraḥ rākṣasaḥ ghoraṃ vyanadat, saḥ śabdaḥ tumulaḥ abhavat; paraśvadhakṣataṃ rakṣaḥ bahu śoṇitaṃ susrāva.",
-  "tatparya_kn": "ಹರಿತವಾದ ಪರಶುವಿನಿಂದ ಪದೇ ಪದೇ ಕತ್ತರಿಸಿದನು; ಬಲಶಾಲಿಯಾದ ಅವನಿಂದ ಕಡಿಯಲ್ಪಡುತ್ತಿದ್ದ ಮರದಂತೆ ಆ ವೀರ ರಾಕ್ಷಸನು ಭಯಂಕರವಾಗಿ ಗರ್ಜಿಸಿದನು, ಆ ಶಬ್ದವು ತುಮುಲವಾಗಿತ್ತು. ಪರಶುವಿನ ಪೆಟ್ಟಿನಿಂದ ಗಾಯಗೊಂಡ ರಾಕ್ಷಸನು ಧಾರಾಳವಾಗಿ ರಕ್ತವನ್ನು ಸುರಿಸಿದನು.",
-  "tatparya_en": "repeatedly with a keen battle-axe. Like a tree being felled by a strong woodsman, that fierce rākṣasa roared terribly, and the sound was deafening. Wounded by the axe, the rākṣasa poured forth torrents of blood."
+  "anvaya_iast": "tīkṣṇena paraśvadhena punaḥ punaḥ ciccheda ca; tena balinā chidyamānaḥ drumaḥ iva saḥ vīraḥ",
+  "tatparya_kn": "ಹರಿತವಾದ ಪರಶುವಿನಿಂದ ಪದೇ ಪದೇ ಕತ್ತರಿಸಿದನು; ಬಲಶಾಲಿಯಾದ ಅವನಿಂದ ಕಡಿಯಲ್ಪಡುತ್ತಿದ್ದ ಮರದಂತೆ ಆ ವೀರ (ರಾಕ್ಷಸನು)—",
+  "tatparya_en": "repeatedly with a keen battle-axe. Like a tree being felled by a strong woodsman, that fierce hero"
+ },
+ "70.1": {
+  "anvaya_iast": "rākṣasaḥ ghoraṃ vyanadat, saḥ śabdaḥ tumulaḥ abhavat; paraśvadhakṣataṃ rakṣaḥ bahu śoṇitaṃ susrāva.",
+  "tatparya_kn": "ರಾಕ್ಷಸನು ಭಯಂಕರವಾಗಿ ಗರ್ಜಿಸಿದನು, ಆ ಶಬ್ದವು ತುಮುಲವಾಗಿತ್ತು. ಪರಶುವಿನ ಪೆಟ್ಟಿನಿಂದ ಗಾಯಗೊಂಡ ಆ ರಾಕ್ಷಸನು ಧಾರಾಳವಾಗಿ ರಕ್ತವನ್ನು ಸುರಿಸಿದನು.",
+  "tatparya_en": "—the rākṣasa—roared terribly, and the sound was deafening. Wounded by the axe, the rākṣasa poured forth torrents of blood."
  },
  "72": {
   "anvaya_iast": "tataḥ balavān cukrodha, saṃyuge vegaṃ ca cakre; tataḥ ārśyaśṛṅgiḥ samare śatrum ūrjitaṃ dṛṣṭvā.",

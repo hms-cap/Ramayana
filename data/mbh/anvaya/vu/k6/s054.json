@@ -455,9 +455,14 @@
   "tatparya_en": "the commander-in-chief of the Pāṇḍavas, Pṛṣata's son (Dhṛṣṭadyumna), cried to his divisions, 'Fight on!'"
  },
  "92": {
-  "anvaya_iast": "senāpativacaḥ śrutvā śikhaṇḍipramukhāḥ gaṇāḥ prahāribhiḥ rathānīkaiḥ bhīmam eva abhyavartanta; dharmarājaḥ pāṇḍavaḥ ca mahatā meghavarṇena nāgānīkena pṛṣṭhataḥ tān sarvān upajagrāha.",
-  "tatparya_kn": "ಸೇನಾಪತಿಯ ಮಾತನ್ನು ಕೇಳಿ ಶಿಖಂಡಿಯೇ ಮೊದಲಾದ ಸೇನಾದಳಗಳು ಪ್ರಹಾರಶೀಲ ರಥಸೈನ್ಯಗಳೊಡನೆ ಭೀಮನ ಕಡೆಗೇ ಮುನ್ನುಗ್ಗಿದವು; ಮತ್ತು ಪಾಂಡವ ಧರ್ಮರಾಜ ಯುಧಿಷ್ಠಿರನು ಮೋಡದ ಬಣ್ಣದ ಮಹಾಗಜಸೈನ್ಯದೊಡನೆ ಅವರೆಲ್ಲರ ಹಿಂಭಾಗದಿಂದ ಬೆಂಬಲವಾಗಿ ನಿಂತನು.",
-  "tatparya_en": "Hearing the commander's call, the divisions led by Śikhaṇḍin advanced toward Bhīma with hard-striking chariot brigades; and King Yudhiṣṭhira, son of Dharma, backed them all up from the rear with a vast, cloud-hued elephant corps."
+  "anvaya_iast": "senāpativacaḥ śrutvā śikhaṇḍipramukhāḥ gaṇāḥ prahāribhiḥ rathānīkaiḥ bhīmam eva abhyavartanta.",
+  "tatparya_kn": "ಸೇನಾಪತಿಯ ಮಾತನ್ನು ಕೇಳಿ ಶಿಖಂಡಿಯೇ ಮೊದಲಾದ ಸೇನಾದಳಗಳು ಪ್ರಹಾರಶೀಲ ರಥಸೈನ್ಯಗಳೊಡನೆ ಭೀಮನ ಕಡೆಗೇ ಮುನ್ನುಗ್ಗಿದವು.",
+  "tatparya_en": "Hearing the commander's call, the divisions led by Śikhaṇḍin advanced toward Bhīma with hard-striking chariot brigades."
+ },
+ "92.1": {
+  "anvaya_iast": "dharmarājaḥ pāṇḍavaḥ ca mahatā meghavarṇena nāgānīkena pṛṣṭhataḥ tān sarvān upajagrāha.",
+  "tatparya_kn": "ಪಾಂಡವ ಧರ್ಮರಾಜ ಯುಧಿಷ್ಠಿರನು ಮೋಡದ ಬಣ್ಣದ ಮಹಾಗಜಸೈನ್ಯದೊಡನೆ ಅವರೆಲ್ಲರ ಹಿಂಭಾಗದಿಂದ ಬೆಂಬಲವಾಗಿ ನಿಂತನು.",
+  "tatparya_en": "And King Yudhiṣṭhira, son of Dharma, backed them all up from the rear with a vast, cloud-hued elephant corps."
  },
  "94": {
   "anvaya_iast": "evaṃ pārṣataḥ sarvāṇi svāni anīkāni saṃnodya satpuruṣaiḥ vṛtaḥ bhīmasenasya pārṣṇiṃ jagrāha.",

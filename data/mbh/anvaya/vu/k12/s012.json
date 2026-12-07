@@ -55,9 +55,14 @@
   "tatparya_en": "The Brāhmaṇa who, disregarding anger, elation, and especially slander, studies the Vedas while honoring his teacher is the student renunciate."
  },
  "12": {
-  "anvaya_iast": "manīṣiṇaḥ sarvān āśramān tulayā dhṛtān āhuḥ; rājan, ekataḥ trayaḥ ca, ekataḥ gṛhasthāśramaḥ; pārtha bhārata, kāmaṃ svargaṃ ca tulayā asamīkṣya, ayaṃ maharṣīṇāṃ panthāḥ, iyaṃ lokavidāṃ gatiḥ.",
-  "tatparya_kn": "ಮಹಾಜ್ಞಾನಿಗಳು ಎಲ್ಲ ಆಶ್ರಮಗಳನ್ನೂ ತಕ್ಕಡಿಯಲ್ಲಿಟ್ಟು ತೂಗಿ ನೋಡಿದ್ದಾರೆಂದು ಹೇಳುತ್ತಾರೆ: ರಾಜನೇ, ಒಂದು ತಟ್ಟೆಯಲ್ಲಿ ಉಳಿದ ಮೂರು ಆಶ್ರಮಗಳು, ಇನ್ನೊಂದು ತಟ್ಟೆಯಲ್ಲಿ ಗೃಹಸ್ಥಾಶ್ರಮ! ಪಾರ್ಥ ಭಾರತನೇ, ಕಾಮವನ್ನೂ ಸ್ವರ್ಗವನ್ನೂ ತೂಗಿ ಪರೀಕ್ಷಿಸದೆಯೇ ಗೃಹಸ್ಥಧರ್ಮವೇ ಮಹರ್ಷಿಗಳ ಮಾರ್ಗವೂ ಲೋಕಜ್ಞರ ಗತಿಯೂ ಆಗಿದೆ.",
-  "tatparya_en": "The wise say all the stages of life have been weighed in the balance: O king, on one side stand the three others, and on the other side the householder's stage alone; without even weighing pleasure and heaven against it, O Pārtha Bhārata, this is the path of the great sages and the course of those who know the world."
+  "anvaya_iast": "manīṣiṇaḥ sarvān āśramān tulayā dhṛtān āhuḥ; rājan, ekataḥ trayaḥ ca, ekataḥ gṛhasthāśramaḥ.",
+  "tatparya_kn": "ಮಹಾಜ್ಞಾನಿಗಳು ಎಲ್ಲ ಆಶ್ರಮಗಳನ್ನೂ ತಕ್ಕಡಿಯಲ್ಲಿಟ್ಟು ತೂಗಿ ನೋಡಿದ್ದಾರೆಂದು ಹೇಳುತ್ತಾರೆ: ರಾಜನೇ, ಒಂದು ತಟ್ಟೆಯಲ್ಲಿ ಉಳಿದ ಮೂರು ಆಶ್ರಮಗಳು, ಇನ್ನೊಂದು ತಟ್ಟೆಯಲ್ಲಿ ಗೃಹಸ್ಥಾಶ್ರಮ!",
+  "tatparya_en": "The wise say all the stages of life have been weighed in the balance: O king, on one side stand the three others, and on the other side the householder's stage alone."
+ },
+ "12.1": {
+  "anvaya_iast": "pārtha bhārata, kāmaṃ svargaṃ ca tulayā samīkṣya, ayaṃ maharṣīṇāṃ panthāḥ, iyaṃ lokavidāṃ gatiḥ.",
+  "tatparya_kn": "ಪಾರ್ಥ ಭಾರತನೇ! ಕಾಮವನ್ನೂ ಸ್ವರ್ಗವನ್ನೂ ತಕ್ಕಡಿಯಲ್ಲಿ ತೂಗಿ ಪರೀಕ್ಷಿಸಿ ನೋಡಿದರೂ, ಈ ಗೃಹಸ್ಥಾಶ್ರಮವೇ ಮಹರ್ಷಿಗಳ ಮಾರ್ಗವೂ ಲೋಕಜ್ಞರ ಗತಿಯೂ ಆಗಿದೆ.",
+  "tatparya_en": "Weighing desire and heaven alike in the balance, O Pārtha, O Bhārata, this is indeed the path of the great sages and the course of those who know the world."
  },
  "14": {
   "anvaya_iast": "bharatarṣabha, iti yaḥ bhāvaṃ kurute saḥ tyāgī; naraḥ gṛhān parityajya vimūḍhavat vanam eti.",

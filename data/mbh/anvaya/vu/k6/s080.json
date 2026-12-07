@@ -50,9 +50,14 @@
   "tatparya_en": "Who here can easily conquer these heroes, proud of their might and provoked to enmity by you? Yet, O King, O hero, staking my very life, I will fight against them with my whole heart."
  },
  "11": {
-  "anvaya_iast": "mahānubhāva! raṇe tavārthāya adya mama jīvitaṃ na rakṣitavyam; tavārthāya sadevadaityān sarvān lokān daheyam, śatrusenāṃ kim u; rājan! (tat) pāṇḍavān yodhayiṣyāmi, te sarvaṃ priyaṃ ca ahaṃ kariṣye; te pituḥ vacanaṃ śrutvā pratītaḥ duryodhanaḥ prītamanāḥ babhūva.",
-  "tatparya_kn": "ಮಹಾನುಭಾವನೇ! ಯುದ್ಧದಲ್ಲಿ ನಿನ್ನ ಸಲುವಾಗಿ ಇಂದು ನಾನು ನನ್ನ ಪ್ರಾಣವನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳಬೇಕಾಗಿಲ್ಲ. ನಿನ್ನ ಹಿತಕ್ಕಾಗಿ ದೇವ-ದೈತ್ಯ ಸಹಿತವಾದ ಎಲ್ಲ ಲೋಕಗಳನ್ನೇ ದಹಿಸಬಲ್ಲೆ, ಇನ್ನು ಶತ್ರುಸೇನೆ ಯಾವ ಲೆಕ್ಕ? ರಾಜನೇ! ಪಾಂಡವರೊಡನೆ ಹೋರಾಡುತ್ತೇನೆ ಮತ್ತು ನಿನಗೆ ಪ್ರಿಯವಾದುದೆಲ್ಲವನ್ನೂ ಮಾಡುತ್ತೇನೆ.' ಸಂಜಯನು ಹೇಳಿದನು: ನಿನ್ನ ಪಿತಾಮಹನಾದ ಭೀಷ್ಮರ ಈ ಮಾತನ್ನು ಕೇಳಿ ದುರ್ಯೋಧನನು ವಿಶ್ವಾಸವುಳ್ಳವನೂ ಪ್ರಸನ್ನಮನಸ್ಕನೂ ಆದನು.",
-  "tatparya_en": "O magnanimous one, in battle for your sake I must not spare my life today. For your sake I could burn all the worlds with gods and daityas—how much more a hostile army! O King, I will fight those Pāṇḍavas and do everything pleasing to you.' Sañjaya said: Hearing those words of your grandsire, Duryodhana felt reassured and became glad at heart."
+  "anvaya_iast": "mahānubhāva! raṇe tavārthāya adya mama jīvitaṃ na rakṣitavyam; tavārthāya sadevadaityān sarvān lokān daheyam, śatrusenāṃ kim u.",
+  "tatparya_kn": "ಮಹಾನುಭಾವನೇ! ಯುದ್ಧದಲ್ಲಿ ನಿನ್ನ ಸಲುವಾಗಿ ಇಂದು ನಾನು ನನ್ನ ಪ್ರಾಣವನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳಬೇಕಾಗಿಲ್ಲ. ನಿನ್ನ ಹಿತಕ್ಕಾಗಿ ದೇವ-ದೈತ್ಯ ಸಹಿತವಾದ ಎಲ್ಲ ಲೋಕಗಳನ್ನೇ ದಹಿಸಬಲ್ಲೆ, ಇನ್ನು ಶತ್ರುಸೇನೆ ಯಾವ ಲೆಕ್ಕ?",
+  "tatparya_en": "O magnanimous one, in battle for your sake I must not spare my life today. For your sake I could burn all the worlds with gods and daityas—how much more a hostile army!"
+ },
+ "11.1": {
+  "anvaya_iast": "rājan! tān pāṇḍavān yodhayiṣyāmi, te sarvaṃ priyaṃ ca ahaṃ kariṣye. te pituḥ vacanaṃ śrutvā pratītaḥ duryodhanaḥ prītamanāḥ babhūva.",
+  "tatparya_kn": "ರಾಜನೇ! ಆ ಪಾಂಡವರೊಡನೆ ಹೋರಾಡುತ್ತೇನೆ ಮತ್ತು ನಿನಗೆ ಪ್ರಿಯವಾದುದೆಲ್ಲವನ್ನೂ ಮಾಡುತ್ತೇನೆ.' ಸಂಜಯನು ಹೇಳಿದನು: ನಿನ್ನ ಪಿತಾಮಹನಾದ ಭೀಷ್ಮರ ಈ ಮಾತನ್ನು ಕೇಳಿ ದುರ್ಯೋಧನನು ವಿಶ್ವಾಸವುಳ್ಳವನೂ ಪ್ರಸನ್ನಮನಸ್ಕನೂ ಆದನು.",
+  "tatparya_en": "O King, I will fight those Pāṇḍavas and do everything pleasing to you.' Sañjaya said: Hearing those words of your grandsire, Duryodhana felt reassured and became glad at heart."
  },
  "13": {
   "anvaya_iast": "tataḥ prahṛṣṭaḥ (saḥ) sarvāṇi sainyāni sarvān nṛpān ca nirgacchata iti āha; tadājñayā tāni gajāśvapādātarathāyutāni drutaṃ viniryayuḥ.",

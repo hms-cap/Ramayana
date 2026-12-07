@@ -135,9 +135,14 @@
   "tatparya_en": "O King, save Dhṛṣṭadyumna I see no other man who can withstand that hero of mighty vows; such is my settled conviction."
  },
  "28": {
-  "anvaya_iast": "kṣiprahastaḥ citrayodhī abhedyakavacaḥ śrīmān yūthapaḥ mātaṅgaḥ iva mama senāpatiḥ mataḥ; arjunena evam ukte tu bhīmaḥ vākyaṃ samādade: rājendra! samāgatāḥ siddhāḥ ṛṣayaḥ ca vadanti yat drupadātmajaḥ śikhaṇḍī vadhārthaṃ samutpannaḥ.",
-  "tatparya_kn": "ಕ್ಷಿಪ್ರಹಸ್ತನೂ ವಿಚಿತ್ರ ಯುದ್ಧಕೌಶಲವುಳ್ಳವನೂ ಅಭೇದ್ಯ ಕವಚಧಾರಿಯೂ ಯೂಥಪತಿ ಗಜದಂತಿರುವ ಶ್ರೀಮಂತನೂ ಆದ ಧೃಷ್ಟದ್ಯುಮ್ನನೇ ನನ್ನ ದೃಷ್ಟಿಯಲ್ಲಿ ಸೇನಾಪತಿ. ಅರ್ಜುನನು ಹೀಗೆ ಹೇಳಿದ ಮೇಲೆ ಭೀಮನು ಮಾತು ಆರಂಭಿಸಿದನು: ರಾಜೇಂದ್ರನೇ! ದ್ರುಪದಪುತ್ರನಾದ ಶಿಖಂಡಿಯು ಭೀಷ್ಮನ ವಧೆಗಾಗಿಯೇ ಹುಟ್ಟಿದ್ದಾನೆಂದು ನೆರೆದಿರುವ ಸಿದ್ಧರೂ ಋಷಿಗಳೂ ಹೇಳುತ್ತಾರೆ;",
-  "tatparya_en": "Swift of hand, skilled in varied combat, clad in impenetrable mail, and glorious like the leader of an elephant herd—he is in my view the commander.' When Arjuna had spoken thus, Bhīma took up the word: 'O best of kings, the assembled Siddhas and sages declare that Drupada's son Śikhaṇḍī was born for the slaying of Bhīṣma;"
+  "anvaya_iast": "kṣiprahastaḥ citrayodhī abhedyakavacaḥ śrīmān yūthapaḥ mātaṅgaḥ iva mama senāpatiḥ mataḥ.",
+  "tatparya_kn": "ಕ್ಷಿಪ್ರಹಸ್ತನೂ ವಿಚಿತ್ರ ಯುದ್ಧಕೌಶಲವುಳ್ಳವನೂ ಅಭೇದ್ಯ ಕವಚಧಾರಿಯೂ ಯೂಥಪತಿ ಗಜದಂತಿರುವ ಶ್ರೀಮಂತನೂ ಆದ ಧೃಷ್ಟದ್ಯುಮ್ನನೇ ನನ್ನ ದೃಷ್ಟಿಯಲ್ಲಿ ಸೇನಾಪತಿ.'",
+  "tatparya_en": "Swift of hand, skilled in varied combat, clad in impenetrable mail, and glorious like the leader of an elephant herd—he is in my view the commander.'"
+ },
+ "28.1": {
+  "anvaya_iast": "arjunena evam ukte tu bhīmaḥ vākyaṃ samādade: rājendra! samāgatāḥ siddhāḥ ṛṣayaḥ ca vadanti yat drupadātmajaḥ śikhaṇḍī vadhārthaṃ samutpannaḥ.",
+  "tatparya_kn": "ಅರ್ಜುನನು ಹೀಗೆ ಹೇಳಿದ ಮೇಲೆ ಭೀಮನು ಮಾತು ಆರಂಭಿಸಿದನು: 'ರಾಜೇಂದ್ರನೇ! ದ್ರುಪದಪುತ್ರನಾದ ಶಿಖಂಡಿಯು ಭೀಷ್ಮನ ವಧೆಗಾಗಿಯೇ ಹುಟ್ಟಿದ್ದಾನೆಂದು ನೆರೆದಿರುವ ಸಿದ್ಧರೂ ಋಷಿಗಳೂ ಹೇಳುತ್ತಾರೆ;",
+  "tatparya_en": "When Arjuna had spoken thus, Bhīma took up the word: 'O best of kings, the assembled Siddhas and sages declare that Drupada's son Śikhaṇḍī was born for the slaying of Bhīṣma;"
  },
  "30": {
   "anvaya_iast": "yasya tu saṅgrāmamadhye divyam astraṃ prakurvataḥ rūpaṃ puruṣāḥ mahātmanaḥ rāmasya iva drakṣyanti.",

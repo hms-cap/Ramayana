@@ -160,9 +160,14 @@
   "tatparya_en": "Having thus established a mutual truce between Śakra and Vṛtra, the radiant sages returned the way they had come."
  },
  "33": {
-  "anvaya_iast": "śakraḥ harṣasamanvitaḥ sadā yuktaḥ ca api abhavat; vṛtrasya vadhasaṃyuktān upāyān anvacintayat; mahendrasya sandhikarmaṇi yaḥ abhisandhiḥ kṛtaḥ, ṛṣibhiḥ tu yat īritaṃ ca mahendraḥ tat anusmaran.",
-  "tatparya_kn": "ಇಂದ್ರನು ಸಂತೋಷದಿಂದ ಕೂಡಿದವನಾಗಿ ಸದಾ ಜಾಗರೂಕನಾಗಿದ್ದು, ವೃತ್ರನ ವಧೆಗೆ ತಕ್ಕ ಉಪಾಯಗಳನ್ನು ಚಿಂತಿಸುತ್ತಿದ್ದನು; ಸಂಧಿಕಾರ್ಯದಲ್ಲಿ ತಾನು ಮಾಡಿಕೊಂಡ ಪ್ರತಿಜ್ಞೆಯನ್ನೂ ಋಷಿಗಳು ಹೇಳಿದ್ದ ಷರತ್ತುಗಳನ್ನೂ ಸ್ಮರಿಸುತ್ತಾ,",
-  "tatparya_en": "Śakra too, filled with joy, remained ever watchful, pondering stratagems for slaying Vṛtra; recalling the pledge he had made in the treaty and the terms proclaimed by the sages,"
+  "anvaya_iast": "śakraḥ harṣasamanvitaḥ sadā yuktaḥ ca api abhavat; vṛtrasya vadhasaṃyuktān upāyān anvacintayat.",
+  "tatparya_kn": "ಇಂದ್ರನು ಸಂತೋಷದಿಂದ ಕೂಡಿದವನಾಗಿ ಸದಾ ಜಾಗರೂಕನಾಗಿದ್ದು, ವೃತ್ರನ ವಧೆಗೆ ತಕ್ಕ ಉಪಾಯಗಳನ್ನು ಚಿಂತಿಸುತ್ತಿದ್ದನು.",
+  "tatparya_en": "Śakra too, filled with joy, remained ever watchful, pondering stratagems for slaying Vṛtra."
+ },
+ "33.1": {
+  "anvaya_iast": "mahendrasya sandhikarmaṇi yaḥ abhisandhiḥ kṛtaḥ, ṛṣibhiḥ tu yat īritaṃ ca, mahendraḥ tat anusmaran,",
+  "tatparya_kn": "ಸಂಧಿಕಾರ್ಯದಲ್ಲಿ ಮಹೇಂದ್ರನು ಮಾಡಿಕೊಂಡ ಪ್ರತಿಜ್ಞೆಯನ್ನೂ ಋಷಿಗಳು ಹೇಳಿದ್ದ ಷರತ್ತುಗಳನ್ನೂ ಸ್ಮರಿಸುತ್ತಾ,",
+  "tatparya_en": "Recalling the pledge he had made in the treaty and the terms proclaimed by the sages,"
  },
  "35": {
   "anvaya_iast": "devarāṭ chidrānveṣī samudvignaḥ sadā vasati; saḥ kadācit samudrānte mahāsuraṃ samapaśyat.",

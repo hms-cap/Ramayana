@@ -185,9 +185,14 @@
   "tatparya_en": "Then, with a great, gleaming white chariot decked with little bells and golden network, swift and thundering like a cloud,"
  },
  "38": {
-  "anvaya_iast": "sūpaskareṇa śubhreṇa vaiyāghreṇa varūthinā śaibyasugrīvayuktena dārukaḥ pratyadṛśyata; tathā eva ratham āsthāya vṛṣṇīnāṃ saṃmataḥ vīraḥ mahārathaḥ hārdikyaḥ kṛtavarmā samadṛśyata.",
-  "tatparya_kn": "ಉತ್ತಮ ಉಪಕರಣಗಳಿಂದ ಕೂಡಿದ, ಹುಲಿಚರ್ಮದಿಂದ ಹೊದಿಸಿದ ರಕ್ಷಣಾಕವಚವುಳ್ಳ, ಶೈಬ್ಯ-ಸುಗ್ರೀವ ಕುದುರೆಗಳನ್ನು ಹೂಡಿದ ರಥವನ್ನು ತಂದ ದಾರುಕನು ಎದುರುಬಂದನು; ಹಾಗೆಯೇ ರಥವನ್ನೇರಿದ ವೃಷ್ಣಿಗಳ ಸಮ್ಮತನಾದ ಮಹಾರಥ ವೀರ ಹಾರ್ದಿಕ್ಯ ಕೃತವರ್ಮನೂ ಕಾಣಿಸಿಕೊಂಡನು.",
-  "tatparya_en": "Well-equipped, bright, covered in tiger-skin with protective railings, and yoked to the steeds Śaibya and Sugrīva—Dāruka appeared driving it; and likewise, mounted on his chariot, appeared the hero Kṛtavarmā, son of Hṛdika, great car-warrior esteemed among the Vṛṣṇis."
+  "anvaya_iast": "sūpaskareṇa śubhreṇa vaiyāghreṇa varūthinā śaibyasugrīvayuktena (rathena) dārukaḥ pratyadṛśyata.",
+  "tatparya_kn": "ಉತ್ತಮ ಉಪಕರಣಗಳಿಂದ ಕೂಡಿದ, ಶುಭ್ರವಾದ, ಹುಲಿಚರ್ಮದಿಂದ ಹೊದಿಸಿದ ರಕ್ಷಣಾಕವಚವುಳ್ಳ, ಶೈಬ್ಯ-ಸುಗ್ರೀವ ಕುದುರೆಗಳನ್ನು ಹೂಡಿದ ರಥವನ್ನು ತಂದ ದಾರುಕನು ಎದುರುಬಂದನು.",
+  "tatparya_en": "Well-equipped, bright, covered in tiger-skin with protective railings, and yoked to the steeds Śaibya and Sugrīva—Dāruka appeared driving that chariot."
+ },
+ "38.1": {
+  "anvaya_iast": "tathā eva ratham āsthāya vṛṣṇīnāṃ saṃmataḥ vīraḥ mahārathaḥ hārdikyaḥ kṛtavarmā samadṛśyata.",
+  "tatparya_kn": "ಹಾಗೆಯೇ ರಥವನ್ನೇರಿದ, ವೃಷ್ಣಿಗಳ ಸಮ್ಮತನಾದ ಮಹಾರಥ ವೀರ ಹಾರ್ದಿಕ್ಯ ಕೃತವರ್ಮನೂ ಕಾಣಿಸಿಕೊಂಡನು.",
+  "tatparya_en": "Likewise, mounted on his chariot, appeared the hero Kṛtavarmā, son of Hṛdika, great car-warrior esteemed among the Vṛṣṇis."
  },
  "40": {
   "anvaya_iast": "upasthitarathaṃ prayāsyantam arindamaṃ śauriṃ mahārājaḥ dhṛtarāṣṭraḥ punar eva abhyabhāṣata.",

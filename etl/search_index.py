@@ -307,7 +307,7 @@ class SearchIndexBuilder:
         self,
         k: int,
         s: int,
-        v: int,
+        v: int | str,
         slp1: str,
         meter_name: str = "",
         raw_speaker: str = "",
