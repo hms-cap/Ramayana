@@ -1,5 +1,12 @@
 [
  [
+  "0.51.0",
+  "2026-12-08",
+  [
+   "Mahābhārata Traditional text proofreading (Phase A — 2,365 fixes, +2,045 metres restored): proofread all 17 Mahābhārata Stotras (221 fixes, including 39 in Viṣṇusahasranāma 13.254 such as 13.254.15 amṛtāṃśūdbhavo / devakīnandanaḥ / trisāmā, and 80 across both Śivasahasranāmas), Mahābhārata Gītās (106 fixes), Daily Quotes (2 fixes), and Bhagavadgītā 2.11 (pāṇḍitāḥ → paṇḍitāḥ); stripped all 95 stray SARIT footnote-ka markers, split 1,940 glued single-line ślokas into metered half-verses, and added transparent 'Corrected' notes in Mahābhārata verse details."
+  ]
+ ],
+ [
   "0.50.1",
   "2026-12-06",
   [

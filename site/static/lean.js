@@ -78,6 +78,19 @@
     row("Verse", ref);
     if (li.dataset.meter) row("Metre", li.dataset.meter);
     (li.dataset.ids || "").split("; ").filter(Boolean).forEach(function (x) { var i = x.indexOf(" "); row(x.slice(0, i), x.slice(i + 1), true); });
+    if (li.dataset.corr) {
+      var dtcr = el("dt"); dtcr.textContent = "Corrected";
+      var ddcr = el("dd", "corr");
+      ddcr.appendChild(document.createTextNode("Typing slips in the digital source, corrected here: "));
+      li.dataset.corr.split(";").filter(Boolean).forEach(function (pair, idx) {
+        var kv = pair.split("|");
+        if (idx) ddcr.appendChild(document.createTextNode("; "));
+        var s = el("s"); s.textContent = kv[0]; ddcr.appendChild(s);
+        ddcr.appendChild(document.createTextNode(" \u2192 " + (kv[1] || "")));
+      });
+      ddcr.appendChild(document.createTextNode("."));
+      dl.appendChild(dtcr); dl.appendChild(ddcr);
+    }
     if (li.dataset.cwl) {                                  // link to the same verse in the other text
       var parts = li.dataset.cwl.split("|"), root = (document.querySelector(".reader") || {}).dataset.wroot || "";
       var dtc = el("dt"); dtc.textContent = parts[0]; dtc.setAttribute("data-ed", li.dataset.cwo);

@@ -242,7 +242,8 @@ def lean_verse(rec: dict, ed: dict | None = None, W: dict | None = None) -> dict
            "meter": rec.get("meter"), "scan": scan, "slp1": " / ".join(slp_lines), "flags": rec.get("flags", []),
            "ids": [{"label": "GRETIL", "value": rec["gretil_id"]}] if rec.get("gretil_id") else
                   [{"label": "Source", "value": rec["source_ref"]}] if rec.get("source_ref") else [],
-           "crosswalk": None, "wsrc": None}
+           "crosswalk": None, "wsrc": None,
+           "corrected": [c for c in rec.get("corrected", ()) if " / " not in c[1]]}
     # speaker lines ("sañjaya uvāca", etl/split_speakers.py): above the verse (at 0) in all three scripts,
     # or inside it before line i (IAST; lean.js renders the other scripts)
     def spk3(t):
@@ -282,6 +283,7 @@ def lean_verse(rec: dict, ed: dict | None = None, W: dict | None = None) -> dict
                 "k": rec["k"], "s": rec["s"], "v": f'{rec["v"]}.{sb["n"]}',
                 "lines": sb["lines"], "meter": sb.get("meter"),
                 "spk": sb.get("spk", []),
+                "corrected": sb.get("corrected", []),
                 "source_ref": rec.get("source_ref"),
             }
             sv = lean_verse(sub_rec)

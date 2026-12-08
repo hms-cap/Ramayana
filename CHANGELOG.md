@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.51.0 — 2026-12-08
+- **Mahābhārata Traditional (Kumbakonam) OCR & line-break proofreading — Phase A (2,365 verified fixes, +2,045 metres restored)** (`etl/detect_mbh_errata.py`, `etl/apply_mbh_errata.py`, `data/mbh/errata_vu.json`, `data/gita/errata_vu.json`, `data/normalized/mbh/vu.jsonl`, `data/normalized/gita/vu.jsonl`, `site/build.py`, `site/templates/sarga.html`, `site/static/lean.js`, `tests/test_mbh_errata.py`):
+  - Built multi-signal errata detector (`etl/detect_mbh_errata.py`) combining Anvaya, Pune Critical Edition crosswalk, `etl/meter.py` scansion, and SARIT mechanical signatures, plus idempotent applier (`etl/apply_mbh_errata.py`) supporting main verses, sub-verses, and ` / ` line splits.
+  - **All 17 MBH Stotras (817 verses) proofread verse-by-verse:** 221 fixes (191 OCR + 30 stray punctuation/brackets), including 39 in Viṣṇusahasranāma (`13.254`, e.g., `13.254.15` `amutāṃśūdbhavo → amṛtāṃśūdbhavo`, `devakinandanaḥ → devakīnandanaḥ`, `trisāma → trisāmā`, `13.254.14` `devavyāso → vedavyāso`), 50 in Taṇḍi Śivasahasranāma (`13.48`), 36 in Bhīṣmastavarāja (`12.46`), and 30 in Dakṣa Śivasahasranāma (`12.290`).
+  - **MBH Gītās & Daily Quotes + Bhagavadgītā:** 106 verified OCR fixes across MBH Gītās (53 false positives filtered out), 2 fixes in Daily Quotes (`3.314.119`, `12.174.35`), and `BG 2.11` (`pāṇḍitāḥ → paṇḍitāḥ`).
+  - **Corpus-wide mechanical SARIT cleanup:** Stripped all 95 stray footnote-`ka` markers (`ḥka`/`ṃka`) and split 1,940 glued single-line ślokas into metered half-verses (1,901 Anuṣṭubh + 39 longer metres; net +2,045 metres restored).
+  - Surfaced transparent `Corrected` notes (`<s>from</s> → to`) in Mahābhārata verse details (`lean.js`), matching Gītā.
+
 ## 0.50.1 — 2026-12-06
 - **Mahābhārata Traditional (Kumbakonam) clumped-verse repair & inline sub-numbered variant ślokas** (`etl/fix_vu_clumped.py`, `etl/validate_mbh_at.py`, `data/normalized/mbh/vu.jsonl`, `data/mbh/anvaya/vu/`, `site/build.py`, `site/templates/sarga.html`, `site/static/style.css`, `site/static/app.js`, `site/static/search.js`, `site/static/search-worker.js`, `tests/test_subverses.py`, `tests/e2e/subverses.py`):
   - Repaired all 51 SARIT-flattened verses in `data/normalized/mbh/vu.jsonl` (stripping leftover `- aa`/`- ab`/`- aḷ`/`- - a`/`- - b`/`- - c`/`- - ab` markers and inline footnotes/colophons).

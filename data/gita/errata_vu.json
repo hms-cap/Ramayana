@@ -133,6 +133,16 @@
    "by": "Sonnet proofreader findings1, checked by Opus"
   },
   {
+   "uid": "BG-VU-02-011",
+   "ref": "2.11",
+   "mbh_uid": "VU-6-026-011",
+   "from": "pāṇḍitāḥ",
+   "to": "paṇḍitāḥ",
+   "confidence": "high",
+   "evidence": "spurious long ā; Pune, Anvaya, and standard vulgate read paṇḍitāḥ ('the wise')",
+   "by": "Phase A Anvaya+CE cross-check"
+  },
+  {
    "uid": "BG-VU-02-014",
    "ref": "2.14",
    "mbh_uid": "VU-6-026-014",

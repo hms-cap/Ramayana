@@ -368,7 +368,7 @@
    "kind": "stuti",
    "deity": "vishnu",
    "opening": {
-    "vu": "tava kṛṣṇa prasādena nayena na balena ca",
+    "vu": "tava kṛṣṇa prasādena nayena ca balena ca",
     "ce": "tava kṛṣṇa prasādena nayena ca balena ca"
    },
    "loc": {
@@ -872,7 +872,7 @@
    "kind": "namavali",
    "deity": "other",
    "opening": {
-    "vu": "āgeyaścaiva skanadaśca dīptakīrtiranāmayaḥ"
+    "vu": "āgneyaścaiva skandaśca dīptakīrtiranāmayaḥ"
    },
    "loc": {
     "vu": {
