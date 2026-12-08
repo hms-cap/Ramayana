@@ -1,5 +1,12 @@
 [
  [
+  "0.51.1",
+  "2026-12-08",
+  [
+   "Marked all 2,310 verses corrected in Phase A with a small asterisk (*) beside the verse number (tap the verse number to view the original digital-source reading or restored line break) and documented the marker in About → Corrections to the Mahābhārata Traditional Text."
+  ]
+ ],
+ [
   "0.51.0",
   "2026-12-08",
   [

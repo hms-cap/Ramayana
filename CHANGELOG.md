@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.51.1 — 2026-12-08
+- **Phase A correction asterisk (`*`) & About page note** (`site/build.py`, `site/templates/sarga.html`, `site/static/lean.js`, `site/static/style.css`, `site/templates/about.html`, `tests/test_mbh_errata.py`):
+  - Added a small superscript `*` next to the verse number pill on all 2,310 verses corrected in Phase A (2,309 Mahābhārata Traditional verses/sub-verses in `data/mbh/errata_vu.json` + Bhagavadgītā `2.11`).
+  - Updated Mahābhārata verse details (`lean.js`) to also explain restored line breaks on single-line-split verses and link directly to `About → #mbh-corrections`.
+  - Added a **Corrections to the Mahābhārata Traditional Text (`*`)** section to the About page explaining the asterisk, the counts of word/markup fixes and restored line breaks, and how to inspect each change.
+
 ## 0.51.0 — 2026-12-08
 - **Mahābhārata Traditional (Kumbakonam) OCR & line-break proofreading — Phase A (2,365 verified fixes, +2,045 metres restored)** (`etl/detect_mbh_errata.py`, `etl/apply_mbh_errata.py`, `data/mbh/errata_vu.json`, `data/gita/errata_vu.json`, `data/normalized/mbh/vu.jsonl`, `data/normalized/gita/vu.jsonl`, `site/build.py`, `site/templates/sarga.html`, `site/static/lean.js`, `tests/test_mbh_errata.py`):
   - Built multi-signal errata detector (`etl/detect_mbh_errata.py`) combining Anvaya, Pune Critical Edition crosswalk, `etl/meter.py` scansion, and SARIT mechanical signatures, plus idempotent applier (`etl/apply_mbh_errata.py`) supporting main verses, sub-verses, and ` / ` line splits.

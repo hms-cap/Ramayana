@@ -55,10 +55,15 @@
     host.insertBefore(block("deva", "sa-Deva", slp, spk), iast);
 
     // header row: reference pill (opens the details), metre, word-by-word icon
-    var vh = el("div", "vh"), b = el("button", "vnum", { type: "button", "aria-expanded": "false", "aria-controls": "d" + n, title: "Verse details" });
+    var vh = el("div", "vh"), b = el("button", "vnum", { type: "button", "aria-expanded": "false", "aria-controls": "d" + n, title: li.dataset.corrMark ? "Verse details · text corrected from digital source" : "Verse details" });
     [["knda", T.digits(ref, "knda")], ["deva", T.digits(ref, "deva")], ["iast", ref]].forEach(function (x) {
       var s = el("span", "n-" + x[0]); s.textContent = x[1]; b.appendChild(s);
     });
+    if (li.dataset.corrMark) {
+      var ast = el("sup", "vcorr", { "aria-label": "Corrected from digital source" });
+      ast.textContent = "*";
+      b.appendChild(ast);
+    }
     vh.appendChild(b);
     if (li.dataset.meter) { var mt = el("span", "vmeter"); mt.textContent = li.dataset.meter; vh.appendChild(mt); }
     var wi = el("button", "wbw-ic", { type: "button", "aria-expanded": "false" });
@@ -78,17 +83,27 @@
     row("Verse", ref);
     if (li.dataset.meter) row("Metre", li.dataset.meter);
     (li.dataset.ids || "").split("; ").filter(Boolean).forEach(function (x) { var i = x.indexOf(" "); row(x.slice(0, i), x.slice(i + 1), true); });
-    if (li.dataset.corr) {
+    if (li.dataset.corr || li.dataset.corrSplit) {
       var dtcr = el("dt"); dtcr.textContent = "Corrected";
       var ddcr = el("dd", "corr");
-      ddcr.appendChild(document.createTextNode("Typing slips in the digital source, corrected here: "));
-      li.dataset.corr.split(";").filter(Boolean).forEach(function (pair, idx) {
-        var kv = pair.split("|");
-        if (idx) ddcr.appendChild(document.createTextNode("; "));
-        var s = el("s"); s.textContent = kv[0]; ddcr.appendChild(s);
-        ddcr.appendChild(document.createTextNode(" \u2192 " + (kv[1] || "")));
-      });
-      ddcr.appendChild(document.createTextNode("."));
+      var sroot = (document.querySelector(".reader") || {}).dataset.root || "";
+      if (li.dataset.corr) {
+        ddcr.appendChild(document.createTextNode("Typing slips in the digital source, corrected here: "));
+        li.dataset.corr.split(";").filter(Boolean).forEach(function (pair, idx) {
+          var kv = pair.split("|");
+          if (idx) ddcr.appendChild(document.createTextNode("; "));
+          var s = el("s"); s.textContent = kv[0]; ddcr.appendChild(s);
+          ddcr.appendChild(document.createTextNode(" \u2192 " + (kv[1] || "")));
+        });
+        if (li.dataset.corrSplit) ddcr.appendChild(document.createTextNode("; line break restored"));
+        ddcr.appendChild(document.createTextNode(". "));
+      } else {
+        ddcr.appendChild(document.createTextNode("Line break restored (the digital source ran both halves onto one line). "));
+      }
+      var ca = el("a");
+      ca.href = sroot + "about/#mbh-corrections";
+      ca.textContent = "About the corrections";
+      ddcr.appendChild(ca);
       dl.appendChild(dtcr); dl.appendChild(ddcr);
     }
     if (li.dataset.cwl) {                                  // link to the same verse in the other text

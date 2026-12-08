@@ -215,6 +215,7 @@ def render_verse(rec: dict, ed: dict, W: dict | None = None) -> dict:
         "mbh": mbh_place(rec),
         "speaker_at": rec.get("speaker_at"),
         "corrected": rec.get("corrected"),
+        "corr_mark": rec["uid"] in PHASE_A_UIDS,
     }
 
 
@@ -238,12 +239,15 @@ def lean_verse(rec: dict, ed: dict | None = None, W: dict | None = None) -> dict
     if rec.get("meter"):
         met = meter.identify([[iast_to_slp1(p) for p in line] for line in rec["lines"]])
         scan = [" ".join("".join("ऽ" if w == "G" else "।" for w in pada) for pada in line) for line in met["scansion"]]
+    raw_corr = rec.get("corrected", ())
     out = {"uid": rec["uid"], "k": rec["k"], "s": rec["s"], "v": rec["v"], "ref": ref, "iast": lines,
            "meter": rec.get("meter"), "scan": scan, "slp1": " / ".join(slp_lines), "flags": rec.get("flags", []),
            "ids": [{"label": "GRETIL", "value": rec["gretil_id"]}] if rec.get("gretil_id") else
                   [{"label": "Source", "value": rec["source_ref"]}] if rec.get("source_ref") else [],
            "crosswalk": None, "wsrc": None,
-           "corrected": [c for c in rec.get("corrected", ()) if " / " not in c[1]]}
+           "corrected": [c for c in raw_corr if " / " not in c[1]],
+           "corr_split": any(" / " in c[1] for c in raw_corr),
+           "corr_mark": rec["uid"] in PHASE_A_UIDS}
     # speaker lines ("sañjaya uvāca", etl/split_speakers.py): above the verse (at 0) in all three scripts,
     # or inside it before line i (IAST; lean.js renders the other scripts)
     def spk3(t):
@@ -314,6 +318,37 @@ GLOSS: dict[str, str] = {}
 GLOSS_KN: dict[str, str] = {}
 LEMCNT: dict[str, dict[str, list]] = {"ram": {}, "mbh": {}}   # work -> lemma -> occurrences per kāṇḍa / parva (Characters mention counts)
 CHAR_SHELL: list[str] = []                                    # Characters pages the service worker keeps with the shell
+
+
+def _load_phase_a_errata() -> tuple[set[str], dict]:
+    """UIDs corrected in Phase A (marked with a small * next to the verse number) and counts for About."""
+    uids: set[str] = set()
+    mbh_p = ROOT / "data" / "mbh" / "errata_vu.json"
+    mbh_e = json.loads(mbh_p.read_text(encoding="utf-8")).get("errata", []) if mbh_p.exists() else []
+    for e in mbh_e:
+        uids.add(e["uid"])
+    gita_p = ROOT / "data" / "gita" / "errata_vu.json"
+    gita_e = json.loads(gita_p.read_text(encoding="utf-8")).get("errata", []) if gita_p.exists() else []
+    gita_pa = [e for e in gita_e if str(e.get("by", "")).startswith("Phase A")]
+    for e in gita_pa:
+        uids.add(e["uid"])
+        if e.get("mbh_uid"):
+            uids.add(e["mbh_uid"])
+    words_e = [e for e in mbh_e if e.get("kind") != "line_split"]
+    splits_e = [e for e in mbh_e if e.get("kind") == "line_split"]
+    ka_e = [e for e in mbh_e if e.get("phase") == "A4-ka"]
+    stats = {
+        "total": len(mbh_e) + len(gita_pa),
+        "verses": len({e["uid"] for e in mbh_e}) + len({e["uid"] for e in gita_pa}),
+        "words": len(words_e) + len(gita_pa),
+        "word_verses": len({e["uid"] for e in words_e}) + len({e["uid"] for e in gita_pa}),
+        "splits": len(splits_e),
+        "ka": len(ka_e),
+    }
+    return uids, stats
+
+
+PHASE_A_UIDS, PHASE_A_STATS = _load_phase_a_errata()
 
 
 def _count_lemmas(work: str, k: int, units: list) -> None:
@@ -790,7 +825,7 @@ def build(out: Path, only: str | None = None) -> None:
     changes = json.loads((ROOT / "data" / "changes.json").read_text(encoding="utf-8"))
     mbh_rep = ROOT / "data" / "crosswalk" / "mbh" / "report.json"
     _err = json.loads((ROOT / "data" / "gita" / "errata_vu.json").read_text(encoding="utf-8"))["errata"] if (ROOT / "data" / "gita" / "errata_vu.json").exists() else []
-    shared = dict(**ram["base"], gita_errata=len(_err), gita_errata_verses=len({e["uid"] for e in _err}), mbh_cw=json.loads(mbh_rep.read_text()) if mbh_rep.exists() else None, wroot="../", root="../", changes=changes, sources=sources, eds=ram["eds"], ed=ram["eds"][0],
+    shared = dict(**ram["base"], gita_errata=len(_err), gita_errata_verses=len({e["uid"] for e in _err}), mbh_errata=PHASE_A_STATS, mbh_cw=json.loads(mbh_rep.read_text()) if mbh_rep.exists() else None, wroot="../", root="../", changes=changes, sources=sources, eds=ram["eds"], ed=ram["eds"][0],
                   works=[(d["W"], d["eds"]) for d in done],
                   crosswalk=json.loads(cw_report.read_text()) if cw_report.exists() and len(ram["eds"]) > 1 else None)
     for name in ("about", "my", "privacy"):

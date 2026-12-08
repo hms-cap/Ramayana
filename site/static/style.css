@@ -177,6 +177,7 @@ main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 .vnum .n-deva, .vnum .n-iast { display: none; }
 [data-script="deva"] .vnum .n-knda { display: none; } [data-script="deva"] .vnum .n-deva { display: inline; }
 [data-script="iast"] .vnum .n-knda { display: none; } [data-script="iast"] .vnum .n-iast { display: inline; }
+.vnum .vcorr { font: 700 0.78em/0 var(--f-ui); vertical-align: 0.28em; margin-left: 1.5px; opacity: 0.85; }
 .vmeter { font: 500 0.72rem var(--f-ui); color: var(--muted); min-width: 0; overflow-wrap: anywhere; }
 
 .t p { margin: 0; }

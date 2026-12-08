@@ -67,6 +67,30 @@ class TestMbhErrata(unittest.TestCase):
         r_bg = next(x for x in gita if x["uid"] == "BG-VU-02-011")
         self.assertIn("paṇḍitāḥ", " ".join(ln[0] for ln in r_bg["lines"]))
 
+    def test_phase_a_asterisk_uids_and_stats(self):
+        sys.path.insert(0, str(ROOT / "site"))
+        import build  # noqa: E402
+        self.assertIn("VU-13-254-015", build.PHASE_A_UIDS)
+        self.assertIn("VU-1-001-007", build.PHASE_A_UIDS)
+        self.assertIn("VU-6-050-026.1", build.PHASE_A_UIDS)
+        self.assertIn("VU-6-026-011", build.PHASE_A_UIDS)
+        self.assertIn("BG-VU-02-011", build.PHASE_A_UIDS)
+        self.assertNotIn("BG-VU-02-047", build.PHASE_A_UIDS)
+        self.assertNotIn("VU-13-254-001", build.PHASE_A_UIDS)
+        self.assertEqual(build.PHASE_A_STATS["total"], 2365)
+        self.assertEqual(build.PHASE_A_STATS["verses"], 2310)
+        v15 = build.lean_verse(self.by_uid["VU-13-254-015"])
+        self.assertTrue(v15["corr_mark"])
+        self.assertTrue(v15["corr_split"])
+        self.assertEqual(len(v15["corrected"]), 3)
+        v7 = build.lean_verse(self.by_uid["VU-1-001-007"])
+        self.assertTrue(v7["corr_mark"])
+        self.assertTrue(v7["corr_split"])
+        self.assertEqual(v7["corrected"], [])
+        v1 = build.lean_verse(self.by_uid["VU-13-254-001"])
+        self.assertFalse(v1["corr_mark"])
+        self.assertFalse(v1["corr_split"])
+
 
 if __name__ == "__main__":
     unittest.main()
