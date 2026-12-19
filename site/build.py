@@ -121,7 +121,7 @@ def load_recs(W: dict, ed_id: str) -> list[dict]:
 
 
 # the Pariśiṣṭa (appendix) chip beside the two works; its pages are built by build_appendix()
-APPENDIX = dict(id="app", prefix="appendix/", kn_chip="\u0caa\u0cb0\u0cbf\u0cb6\u0cbf\u0cb7\u0ccd\u0c9f", short_en="Pariśiṣṭa", sub_en="Chandas, Characters, Stotras, Gītās", theme="#1F4B3F")
+APPENDIX = dict(id="app", prefix="appendix/", kn_chip="\u0caa\u0cb0\u0cbf\u0cb6\u0cbf\u0cb7\u0ccd\u0c9f", short_en="Pariśiṣṭa", sub_en="Chandas, Characters, Stotras, Gītās, Atlas", theme="#1F4B3F")
 
 
 def load_editions(W=None):
@@ -836,6 +836,7 @@ def build(out: Path, only: str | None = None) -> None:
         build_appendix(out, env, ram["base"])
         build_characters(out, env, ram["base"])
         build_stotras(out, env, ram["base"])
+        build_atlas(out, env, ram["base"])
     write_units(out)
     if only is None:
         write_daily(out)
@@ -1497,9 +1498,25 @@ def build_characters(out: Path, env: Environment, base: dict) -> None:
     print(f"  characters: {sum(len(d['W']['chars']) for d in data.values())} listed, {sum(c['has'] for d in data.values() for c in d['W']['chars'].values())} with pages")
 
 
+def build_atlas(out: Path, env: Environment, base: dict) -> None:
+    """Pariśiṣṭa: Sugrīva's World Map (Kiṣkindhā Kāṇḍa 4.40–43 & 4.46) with contemporary historical maps."""
+    src = ROOT / "data" / "atlas" / "sugriva.json"
+    if not src.exists():
+        return
+    data = json.loads(src.read_text(encoding="utf-8"))
+    dst = out / "data" / "atlas" / "sugriva.json"
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    p = out / "appendix" / "atlas" / "index.html"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    ctx = {**base, "page": "appendix", "chip_on": "app", "wroot": "../../", "root": "../../", "up": "../"}
+    p.write_text(env.get_template("atlas.html").render(**ctx), encoding="utf-8")
+    print(f"  atlas: {len(data.get('places', []))} landmarks, {len(data.get('ancient_maps', []))} ancient maps")
+
+
 def write_pwa(out: Path, done: list) -> None:
     """Service worker (with its shell list), manifest, Digital Asset Links, and the offline download packs."""
-    shell = ["", "about/", "my/", "privacy/", "appendix/", "appendix/chandas/", "appendix/stotras/", "appendix/gitas/", "appendix/upakhyanas/", "data/stotras.json", "data/nav.json"] + CHAR_SHELL
+    shell = ["", "about/", "my/", "privacy/", "appendix/", "appendix/chandas/", "appendix/stotras/", "appendix/gitas/", "appendix/upakhyanas/", "appendix/atlas/", "data/stotras.json", "data/nav.json", "data/atlas/sugriva.json"] + CHAR_SHELL
     for d in done:
         pre = d["W"]["prefix"]
         nu = len(d["W"]["units"])
@@ -1578,5 +1595,6 @@ if __name__ == "__main__":
         build_appendix(out, e, ram)
         build_characters(out, e, ram)
         build_stotras(out, e, ram)
+        build_atlas(out, e, ram)
     else:
         build(Path(a.out), a.only)

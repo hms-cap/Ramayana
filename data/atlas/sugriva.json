@@ -1,0 +1,3862 @@
+{
+  "places": [
+    {
+      "id": "c0",
+      "q": "center",
+      "st": 0,
+      "rg": 0,
+      "cat": "origin",
+      "mj": 1,
+      "x": 580,
+      "y": 470,
+      "en": "Kiṣkindhā",
+      "sa": "kiṣkindhā",
+      "ti": "Kiṣkindhā & Mount Ṛśyamūka",
+      "sub": "Sugrīva's Dispatch of the Four Search Armies",
+      "rf": "4.40.1–19 · 4.46.1–24",
+      "sg": 40,
+      "se": "From Kiṣkindhā, Sugrīva dispatches four vānara armies across the entire earth with a strict one-month deadline to find Sītā. When Rāma later asks how he knows the whole earth (Sarga 4.46), Sugrīva explains that while fleeing Vālī across all four quarters, the earth appeared to him 'like a mirror and a whirling ring of fire, small as a cow's hoofprint.'",
+      "sk": "ಕಿಷ್ಕಿಂಧೆಯಿಂದ ಸುಗ್ರೀವನು ಸೀತಾನ್ವೇಷಣೆಗಾಗಿ ನಾಲ್ಕು ದಿಕ್ಕುಗಳಿಗೂ ಒಂದು ತಿಂಗಳ ಗಡುವಿನೊಂದಿಗೆ ವಾನರ ಸೇನೆಗಳನ್ನು ಕಳುಹಿಸುತ್ತಾನೆ. ವಾಲಿಯ ಭಯದಿಂದ ನಾಲ್ಕೂ ದಿಕ್ಕುಗಳಲ್ಲಿ ಓಡುವಾಗ ಇಡೀ ಭೂಮಂಡಲವನ್ನು ಕನ್ನಡಿಯ ಮೇಲ್ಮೈಯಂತೆ ಪ್ರತ್ಯಕ್ಷವಾಗಿ ಕಂಡಿದ್ದೇನೆ ಎಂದು ಸೂರ್ಯಪುತ್ರನು ರಾಮನಿಗೆ (೪.೪೬) ವಿವರಿಸುತ್ತಾನೆ.",
+      "md": "Identified with Hampi / Anegondi along the Tungabhadrā river in Karnataka (Bellary–Koppal region).",
+      "vs": [
+        {
+          "r": "4.40.11",
+          "s": 40,
+          "v": 11,
+          "i": "jñāyatām saumya vaidehī yadi jīvati vā na vā |\nsa ca deśo mahāprājña yasmin vasati rāvaṇaḥ ||",
+          "tk": "ಸೌಮ್ಯನೂ ಮಹಾಪ್ರಾಜ್ಞನೂ ಆದ ಸುಗ್ರೀವನೇ, ಸೀತೆಯು ಬದುಕಿದ್ದಾಳೆಯೋ ಇಲ್ಲವೋ ಎಂಬುದನ್ನು ಮತ್ತು ರಾವಣನು ವಾಸಿಸುವ ಆ ಪ್ರದೇಶವನ್ನೂ ತಿಳಿದುಕೊಳ್ಳಬೇಕು.",
+          "te": "O gentle and deeply wise one, let it be ascertained whether Vaidehī is alive or not, and also the region in which Rāvaṇa dwells."
+        },
+        {
+          "r": "4.46.13",
+          "s": 46,
+          "v": 13,
+          "i": "ādarśa tala saṃkāśā tato vai pṛthivī mayā |\nalāta cakra pratimā dṛṣṭā goṣpadavat tadā ||",
+          "tk": "ಆಗ ಕನ್ನಡಿಯ ಮೇಲ್ಮೈಯಂತೆಯೂ, ಸುತ್ತುವ ಕೊಳ್ಳಿಚಕ್ರದಂತೆಯೂ ತೋರುತ್ತಿದ್ದ ಇಡೀ ಭೂಮಿಯು ನನ್ನ ದೃಷ್ಟಿಯಲ್ಲಿ ಗೋವಿನ ಹೆಜ್ಜೆಗುರುತಿನಷ್ಟು ಸಣ್ಣದಾಗಿ ಕಂಡಿತು.",
+          "te": "Then indeed the whole earth, gleaming like the surface of a mirror and whirling like a circle of fire, appeared to me as small as a cow's hoofprint."
+        },
+        {
+          "r": "4.46.24",
+          "s": 46,
+          "v": 24,
+          "i": "na viveśa tadā vālī mataṃgasya bhayāt tadā |\nevam mayā tadā rājan pratyakṣam upalakṣitam |\npṛthivī maṇḍalam sarvam guhām asmy āgataḥ tataḥ ||",
+          "tk": "ಆಗ ಮತಂಗರ ಶಾಪದ ಭಯದಿಂದ ವಾಲಿಯು ಅಲ್ಲಿಗೆ ಪ್ರವೇಶಿಸಲಿಲ್ಲ. ಹೇ ರಾಜನೇ, ಹೀಗೆ ಆಗ ನನ್ನಿಂದ ಇಡೀ ಭೂಮಂಡಲವೆಲ್ಲ ಪ್ರತ್ಯಕ್ಷವಾಗಿ ನೋಡಲ್ಪಟ್ಟಿತು; ಆನಂತರ ನಾನು ಈ ಗುಹೆಗೆ ಬಂದು ನೆಲೆಸಿದೆನು.",
+          "te": "Vālī did not enter there out of fear of Mataṅga. Thus, O king, the entire orb of the earth was beheld by me in person, and thereafter I came to this cave."
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "q": "east",
+      "st": 1,
+      "rg": 1,
+      "cat": "river",
+      "mj": 1,
+      "x": 634,
+      "y": 412,
+      "en": "Gaṅgā & Rivers",
+      "sa": "bhāgīrathī",
+      "ti": "Bhāgīrathī (Gaṅgā), Sarayū, Yamunā & Eastern Rivers",
+      "sub": "Nine Great Rivers of the Northern & Eastern Plains",
+      "rf": "4.40.20–22",
+      "sg": 40,
+      "se": "Vinata's eastern search begins along the great rivers: Bhāgīrathī (Gaṅgā), Sarayū, Kauśikī (Kosi), Kālindī/Yamunā and Mount Yāmuna, Sarasvatī, Sindhu, jewel-clear Śoṇa, Mahī, and Kālamahī.",
+      "sk": "ವಿನತನ ಪೂರ್ವದ ಶೋಧನೆಯು ಭಾಗೀರಥೀ (ಗಂಗಾ), ಸರಯೂ, ಕೌಶಿಕೀ, ಕಾಲಿಂದೀ/ಯಮುನಾ, ಯಾಮುನ ಪರ್ವತ, ಸರಸ್ವತೀ, ಸಿಂಧು, ರತ್ನದಂತೆ ತಿಳಿನೀರಿನ ಶೋಣ, ಮಹೀ ಮತ್ತು ಕಾಲಮಹೀ ನದಿಗಳ ತೀರಗಳಿಂದ ಆರಂಭವಾಗುತ್ತದೆ.",
+      "md": "Gangetic basin rivers — Gaṅgā, Ghaghara (Sarayū), Kosi (Kauśikī), Yamunā, Son (Śoṇa).",
+      "vs": [
+        {
+          "r": "4.40.20",
+          "s": 40,
+          "v": 20,
+          "i": "mārgadhvam giri durgeṣu vaneṣu ca nadīṣu ca |\nnadīm bhāgīrathīm ramyām sarayūm kauśikīm tathā ||",
+          "tk": "ಗಿರಿ ದುರ್ಗಗಳಲ್ಲಿ, ಕಾಡುಗಳಲ್ಲಿ ಮತ್ತು ನದಿಗಳಲ್ಲಿ ಹುಡುಕಿರಿ; ರಮ್ಯವಾದ ಭಾಗೀರಥೀ ನದಿ, ಸರಯೂ ಮತ್ತು ಕೌಶಿಕೀ ನದಿಗಳಲ್ಲೂ,",
+          "te": "Search in mountain fastnesses, in forests, and along rivers: the lovely river Bhāgīrathī, the Sarayū, and likewise the Kauśikī;"
+        },
+        {
+          "r": "4.40.21",
+          "s": 40,
+          "v": 21,
+          "i": "kāliṃdīm yamunām ramyām yāmunam ca mahāgirim |\nsarasvatīm ca siṃdhum ca śoṇam maṇi nibhodakam ||",
+          "tk": "ಕಾಲಿಂದಿಯನ್ನೂ, ಸುಂದರವಾದ ಯಮುನೆಯನ್ನೂ, ಮಹಾಪರ್ವತವಾದ ಯಾಮುನವನ್ನೂ, ಸರಸ್ವತಿಯನ್ನೂ, ಸಿಂಧು ನದಿಯನ್ನೂ, ರತ್ನಗಳಂತೆ ನಿರ್ಮಲವಾದ ಜಲವುಳ್ಳ ಶೋಣ ನದಿಯನ್ನೂ,",
+          "te": "the Kālindī, the lovely Yamunā, and the great Yāmuna mountain; the Sarasvatī, the Sindhu, and the Śoṇa with waters clear as jewels;"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "q": "east",
+      "st": 2,
+      "rg": 1,
+      "cat": "kingdom",
+      "mj": 0,
+      "x": 698,
+      "y": 432,
+      "en": "Magadha & Kāśi",
+      "sa": "magadhāḥ",
+      "ti": "Eastern Janapadas: Kāśi, Kosala, Videha, Magadha, Aṅga & Puṇḍra",
+      "sub": "Heartland Kingdoms, Silk-Weavers & Silver Mines",
+      "rf": "4.40.22–23",
+      "sg": 40,
+      "se": "Sugrīva names the realms of Brahmamāla, Videha, Mālava, Kāśi, Kosala, Magadha with its great villages, Puṇḍra, Aṅga, the land of silk-weavers (Kośakāras), and the land rich in silver mines.",
+      "sk": "ಬ್ರಹ್ಮಮಾಲ, ವಿದೇಹ, ಮಾಲವ, ಕಾಶಿ, ಕೋಸಲ, ಮಹಾಗ್ರಾಮಗಳಿಂದ ಕೂಡಿದ ಮಗಧ, ಪುಂಡ್ರ, ಅಂಗ, ರೇಷ್ಮೆ ನೇಯ್ಗೆಗಾರರ (ಕೋಶಕಾರರ) ನಾಡು ಮತ್ತು ಬೆಳ್ಳಿಯ ಗಣಿಗಳ ಪ್ರದೇಶಗಳನ್ನು ಹುಡುಕಲು ಆಜ್ಞಾಪಿಸುತ್ತಾನೆ.",
+      "md": "Eastern Uttar Pradesh, Bihar (Magadha, Videha, Aṅga), and northern Bengal (Puṇḍra); Kośakāra may refer to silk-producing Assam/Bengal or China.",
+      "vs": [
+        {
+          "r": "4.40.22",
+          "s": 40,
+          "v": 22,
+          "i": "mahīm kālamahīm caiva śaila kānana śobhitām |\nbrahmamālān videhān ca mālavān kāśi kosalān ||",
+          "tk": "ಮಹೀ ನದಿಯನ್ನೂ, ಪರ್ವತ-ಕಾನನಗಳಿಂದ ಶೋಭಿಸುವ ಕಾಲಮಹೀ ನದಿಯನ್ನೂ, ಬ್ರಹ್ಮಮಾಲ, ವಿದೇಹ, ಮಾಲವ ಮತ್ತು ಕಾಶಿ-ಕೋಸಲ ದೇಶಗಳನ್ನೂ,",
+          "te": "the Mahī and the Kālamahī adorned with mountains and forests; and the lands of Brahmamāla, Videha, Mālava, Kāśi, and Kosala;"
+        },
+        {
+          "r": "4.40.23",
+          "s": 40,
+          "v": 23,
+          "i": "māgadhān ca mahāgrāmān puṇḍrān aṃgān tathaiva ca |\nbhūmim ca kośakārāṇām bhūmim ca rajatākarām ||",
+          "tk": "ಮಗಧ ದೇಶದ ದೊಡ್ಡ ಗ್ರಾಮಗಳನ್ನೂ, ಪುಂಡ್ರ ಹಾಗೂ ಅಂಗ ದೇಶಗಳನ್ನೂ, ರೇಷ್ಮೆ ಹುಳು ಸಾಕುವವರ (ಕೋಶಕಾರರ) ಪ್ರದೇಶವನ್ನೂ, ಬೆಳ್ಳಿಯ ಗಣಿಗಳಿಂದ ಕೂಡಿದ ಭೂಮಿಯನ್ನೂ,",
+          "te": "Magadha with its great villages, Puṇḍra, and Aṅga likewise; the land of the silk-weavers (Kośakāras) and the land rich in silver mines."
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "q": "east",
+      "st": 3,
+      "rg": 1,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 746,
+      "y": 468,
+      "en": "Mount Mandara",
+      "sa": "mandaraḥ",
+      "ti": "Mount Mandara & Coastal Towns",
+      "sub": "Ocean-Plunged Hills & Dwellings on Mandara's Peak",
+      "rf": "4.40.25",
+      "sg": 40,
+      "se": "Search the mountains plunging into the eastern sea, the coastal settlements, and all dwellings upon the summit of Mount Mandara.",
+      "sk": "ಸಮುದ್ರದಲ್ಲಿ ಮುಳುಗಿರುವ ಪರ್ವತಗಳು, ಕಡಲತೀರದ ಪಟ್ಟಣಗಳು ಮತ್ತು ಮಂದರ ಪರ್ವತದ ಶಿಖರದ ಮೇಲಿರುವ ನಿವಾಸಗಳನ್ನೆಲ್ಲ ಶೋಧಿಸಬೇಕು.",
+      "md": "Mandāra Hill in Banka district (Bihar) and the Bay of Bengal littoral.",
+      "vs": [
+        {
+          "r": "4.40.25",
+          "s": 40,
+          "v": 25,
+          "i": "samudram avagāḍhān ca parvatān pattanāni ca |\nmaṃdarasya ca ye koṭim saṃśritāḥ kecit ālayāḥ ||",
+          "tk": "ಸಮುದ್ರದೊಳಗೆ ಇಳಿದಿರುವ ಪರ್ವತಗಳನ್ನೂ ಪಟ್ಟಣಗಳನ್ನೂ, ಮಂದರ ಪರ್ವತದ ಶಿಖರವನ್ನು ಆಶ್ರಯಿಸಿರುವ ಯಾವ ಯಾವ ನಿವಾಸಗಳಿವೆಯೋ ಅವುಗಳನ್ನೂ (ಹುಡುಕಬೇಕು).",
+          "te": "(Search) the mountains plunged into the ocean and the coastal towns, and whatever dwellings rest upon the peak of Mount Mandara."
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "q": "east",
+      "st": 4,
+      "rg": 2,
+      "cat": "people",
+      "mj": 0,
+      "x": 792,
+      "y": 412,
+      "en": "Kirātas & Tribes",
+      "sa": "kirātāḥ",
+      "ti": "Eastern Border Tribes & Island Kirātas",
+      "sub": "Karṇaprāvaraṇas, Ekapādakas, Golden Kirātas & Naravyāghras",
+      "rf": "4.40.26–28",
+      "sg": 40,
+      "se": "Wondrous eastern border peoples: Karṇaprāvaraṇas (who wrap themselves in their ears), Oṣṭhakarṇakas, fierce Lohamukhas (iron-faced), swift Ekapādakas (one-footed), man-eating Puruṣādakas, golden-hued Kirātas with sharp topknots, raw-fish island Kirātas, and amphibious Naravyāghras.",
+      "sk": "ಕಿವಿಗಳನ್ನೇ ಹೊದಿಕೆಯಾಗಿಸುವ ಕರ್ಣಪ್ರಾವರಣರು, ಓಷ್ಠಕರ್ಣಕರು, ಲೋಹಮುಖರು, ವೇಗದ ಏಕಪಾದಕರು, ಪುರುಷಾದಕರು, ಬಂಗಾರದ ಬಣ್ಣದ ಕಿರಾತರು, ಹಸಿಮೀನು ತಿನ್ನುವ ದ್ವೀಪವಾಸಿ ಕಿರಾತರು ಮತ್ತು ನೀರಿನಲ್ಲಿ ಸಂಚರಿಸುವ ನರವ್ಯಾಘ್ರರ ನೆಲೆಗಳು.",
+      "md": "Reflects ancient Indian travellers' tales of Tibeto-Burman / NE frontier tribes and Bay of Bengal / Andaman–Nicobar islanders.",
+      "vs": [
+        {
+          "r": "4.40.26",
+          "s": 40,
+          "v": 26,
+          "i": "karṇa prāvaraṇāḥ caiva tathā cāpy oṣṭha karṇakāḥ |\nghora loha mukhāḥ caiva javanāḥ caika pādakāḥ ||",
+          "tk": "ಕಿವಿಗಳನ್ನೇ ಹೊದಿಕೆಯನ್ನಾಗಿ ಮಾಡಿಕೊಂಡಿರುವ ಕರ್ಣಪ್ರಾವರಣರೂ, ತುಟಿಗಳ ತನಕ ಕಿವಿಗಳಿರುವ ಓಷ್ಠಕರ್ಣಕರೂ, ಭಯಂಕರವಾದ ಕಬ್ಬಿಣದಂತಹ ಮುಖವುಳ್ಳ ಲೋಹಮುಖರೂ, ಅತಿ ವೇಗಶಾಲಿಗಳಾದ ಏಕಪಾದಕರೂ (ಒಂದೇ ಕಾಲಿನವರೂ),",
+          "te": "There are the Karṇaprāvaraṇas (who wrap themselves in their ears), the Oṣṭhakarṇakas (whose ears reach their lips), the fierce Lohamukhas (iron-faced ones), and the swift Ekapādakas (one-footed ones);"
+        },
+        {
+          "r": "4.40.27",
+          "s": 40,
+          "v": 27,
+          "i": "akṣayā balavaṃtaḥ ca tathaiva puruṣādakāḥ |\nkirātāḥ tīkṣṇa cūḍāḥ ca hemābhāḥ priya darśanāḥ ||",
+          "tk": "ನಾಶರಹಿತರೂ ಬಲಶಾಲಿಗಳೂ ಆದ ನರಭಕ್ಷಕರೂ, ಚೂಪಾದ ಜುಟ್ಟುಳ್ಳವರೂ ಚಿನ್ನದ ಬಣ್ಣದವರೂ ಸುಂದರ ದರ್ಶನವುಳ್ಳವರೂ ಆದ ಕಿರಾತರೂ,",
+          "te": "and also the imperishable and mighty man-eaters (Puruṣādakas), and Kirātas with sharp topknots, golden-hued and handsome to behold;"
+        },
+        {
+          "r": "4.40.28",
+          "s": 40,
+          "v": 28,
+          "i": "āma mīnāśanāḥ cāpi kirātā dvīpa vāsinaḥ |\naṃtar jala carā ghorā naravyāghrā iti smṛtāḥ ||",
+          "tk": "ಹಸಿ ಮೀನನ್ನು ತಿನ್ನುವ ದ್ವೀಪವಾಸಿ ಕಿರಾತರೂ, ನೀರಿನೊಳಗೆ ಸಂಚರಿಸುವ ಭಯಂಕರರೂ ನರವ್ಯಾಘ್ರರೆಂದು ಪ್ರಸಿದ್ಧರಾದವರೂ (ಅಲ್ಲಿದ್ದಾರೆ).",
+          "te": "and also island-dwelling Kirātas who eat raw fish, and fierce creatures moving within the waters known as Naravyāghras (man-tigers)."
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "q": "east",
+      "st": 5,
+      "rg": 2,
+      "cat": "island",
+      "mj": 1,
+      "x": 804,
+      "y": 514,
+      "en": "Yavadvīpa (Java)",
+      "sa": "yavadvīpaḥ",
+      "ti": "Yavadvīpa (Seven Kingdoms) & Suvarṇarūpyaka",
+      "sub": "The Golden Archipelago of the Eastern Seas",
+      "rf": "4.40.30",
+      "sg": 40,
+      "se": "Search diligently across Yavadvīpa adorned with seven kingdoms, and Suvarṇarūpyaka ('Gold-and-Silver Island') embellished with gold mines — reachable by mountains, leaping, and boats (4.40.29).",
+      "sk": "ಏಳು ರಾಜ್ಯಗಳಿಂದ ಶೋಭಿಸುವ ಯವದ್ವೀಪವನ್ನೂ, ಚಿನ್ನದ ಗಣಿಗಳಿಂದ ಅಲಂಕೃತವಾದ ಸುವರ್ಣರೂಪ್ಯಕ ದ್ವೀಪವನ್ನೂ ಪರ್ವತ, ಲಂಘನ ಮತ್ತು ದೋಣಿಗಳ ಮೂಲಕ ತಲುಪಿ ಶೋಧಿಸಬೇಕು.",
+      "md": "Famous early Sanskrit reference to Maritime Southeast Asia: Java (Yavadvīpa) and Sumatra / Malay Peninsula (Suvarṇadvīpa / Suvarṇabhūmi).",
+      "vs": [
+        {
+          "r": "4.40.30",
+          "s": 40,
+          "v": 30,
+          "i": "yatnavanto yava dvīpam sapta rājyopaśobhitam |\nsuvarṇa rūpyakam dvīpam suvarṇākara maṇḍitam ||",
+          "tk": "ಪ್ರಯತ್ನಶೀಲರಾಗಿ ಏಳು ರಾಜ್ಯಗಳಿಂದ ಶೋಭಿಸುವ ಯವದ್ವೀಪವನ್ನೂ, ಚಿನ್ನದ ಗಣಿಗಳಿಂದ ಅಲಂಕೃತವಾದ ಸುವರ್ಣರೂಪ್ಯಕ ದ್ವೀಪವನ್ನೂ (ಶೋಧಿಸಿರಿ).",
+          "te": "Striving diligently, (search) Yavadvīpa adorned with seven kingdoms, and Suvarṇarūpyaka island embellished with gold mines."
+        }
+      ]
+    },
+    {
+      "id": "e6",
+      "q": "east",
+      "st": 6,
+      "rg": 2,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 858,
+      "y": 552,
+      "en": "Mount Śiśira",
+      "sa": "śiśiraḥ",
+      "ti": "Mount Śiśira",
+      "sub": "Sky-Touching Peak Beyond Yavadvīpa",
+      "rf": "4.40.31",
+      "sg": 40,
+      "se": "Beyond Yavadvīpa rises Mount Śiśira, whose summit touches the sky, frequented by gods and Dānavas.",
+      "sk": "ಯವದ್ವೀಪದ ಆಚೆಗೆ ದೇವತೆಗಳು ಮತ್ತು ದಾನವರಿಂದ ಸೇವಿಸಲ್ಪಡುವ, ಆಕಾಶವನ್ನು ಮುಟ್ಟುವ ಶಿಖರವುಳ್ಳ ಶಿಶಿರ ಎಂಬ ಪರ್ವತವಿದೆ.",
+      "md": "Volcanic peaks of the Indonesian archipelago / eastern ocean mythos.",
+      "vs": [
+        {
+          "r": "4.40.31",
+          "s": 40,
+          "v": 31,
+          "i": "yava dvīpam atikramya śiśiro nāma parvataḥ |\ndivam spṛśati śṛṅgeṇa deva dānava sevitaḥ ||",
+          "tk": "ಯವದ್ವೀಪವನ್ನು ದಾಟಿದ ಮೇಲೆ ದೇವತೆಗಳಿಂದಲೂ ದಾನವರಿಂದಲೂ ಸೇವಿಸಲ್ಪಡುವ ಶಿಶಿರನೆಂಬ ಪರ್ವತವು ತನ್ನ ಶಿಖರದಿಂದ ಆಕಾಶವನ್ನು ಮುಟ್ಟುತ್ತದೆ.",
+          "te": "Beyond Yavadvīpa is a mountain named Śiśira, frequented by gods and Dānavas, which touches the sky with its peak."
+        }
+      ]
+    },
+    {
+      "id": "e7",
+      "q": "east",
+      "st": 7,
+      "rg": 2,
+      "cat": "hazard",
+      "mj": 0,
+      "x": 868,
+      "y": 468,
+      "en": "Shadow Asuras",
+      "sa": "śoṇaḥ",
+      "ti": "Red-Watered Śoṇa & Shadow-Seizing Asuras",
+      "sub": "Billowy Ocean Islands & Famished Asuras",
+      "rf": "4.40.33–37",
+      "sg": 40,
+      "se": "Reaching the swift red-watered river Śoṇa and crossing the wind-tossed roaring ocean to dreadful islands where gigantic, long-famished Asuras — granted a boon by Brahmā — seize shadows.",
+      "sk": "ಕೆಂಪು ನೀರಿನ ವೇಗದ ಶೋಣ ನದಿಯನ್ನು ತಲುಪಿ ಭೀಕರ ಸಮುದ್ರದ ದ್ವೀಪಗಳಿಗೆ ಹೋದಾಗ, ಬ್ರಹ್ಮನ ಅನುಮತಿ ಪಡೆದ ಹಸಿದ ಮಹಾಕಾಯ ಅಸುರರು ನೆರಳನ್ನು ಹಿಡಿದು ಎಳೆಯುತ್ತಾರೆ.",
+      "md": "Cosmological ocean frontier beyond the eastern archipelago.",
+      "vs": [
+        {
+          "r": "4.40.33",
+          "s": 40,
+          "v": 33,
+          "i": "tato rakta jalam prāpya śoṇākhyam śīghra vāhinīm |\ngatvā pāram samudrasya siddha cāraṇa sevitam ||",
+          "tk": "ಅನಂತರ ಕೆಂಪು ನೀರಿನಿಂದ ಕೂಡಿದ ಶೋಣವೆಂಬ ಹೆಸರಿನ ವೇಗವಾಗಿ ಹರಿಯುವ ನದಿಯನ್ನು ತಲುಪಿ, ಸಿದ್ಧ-ಚಾರಣರಿಂದ ಸೇವಿತವಾದ ಸಮುದ್ರದ ಆಚೆ ದಡಕ್ಕೆ ಹೋಗಿ,",
+          "te": "Then, reaching the swift-flowing red-watered river named Śoṇa, and crossing to the far shore of the ocean frequented by Siddhas and Cāraṇas,"
+        },
+        {
+          "r": "4.40.37",
+          "s": 40,
+          "v": 37,
+          "i": "tatrāsurā mahākāyāḥ chāyām gṛhṇanti nityaśaḥ |\nbrahmaṇā samanujñātā dīrgha kālam bubhukṣitāḥ ||",
+          "tk": "ಅಲ್ಲಿ ಬ್ರಹ್ಮನಿಂದ ಅನುಜ್ಞೆಯನ್ನು ಪಡೆದವರೂ, ದೀರ್ಘಕಾಲದಿಂದ ಹಸಿದಿರುವವರೂ, ಮಹಾಕಾಯರೂ ಆದ ಅಸುರರು (ನೆರಳು ಹಿಡಿಯುವವರು) ನಿತ್ಯವೂ ನೆರಳನ್ನು ಹಿಡಿಯುತ್ತಾರೆ.",
+          "te": "There huge-bodied Asuras, long famished and permitted by Brahmā, constantly seize shadows."
+        }
+      ]
+    },
+    {
+      "id": "e8",
+      "q": "east",
+      "st": 8,
+      "rg": 3,
+      "cat": "sea",
+      "mj": 0,
+      "x": 924,
+      "y": 420,
+      "en": "Lohita Sea",
+      "sa": "lohitaḥ sāgaraḥ",
+      "ti": "Lohita (Red) Sea, Kūṭaśālmalī & Garuḍa's Abode",
+      "sub": "Viśvakarman's Palace & the Hanging Mandeha Rākṣasas",
+      "rf": "4.40.39–43",
+      "sg": 40,
+      "se": "Across the dread red-watered Lohita Sea stands the gigantic Kūṭaśālmalī silk-cotton tree and Garuḍa's Kailāsa-like jeweled mansion built by Viśvakarman. Mountain-sized Mandeha rākṣasas hang from cliffs here and fall into the sea every sunrise, scorched by the sun.",
+      "sk": "ಭೀಕರ ಕೆಂಪು ನೀರಿನ ಲೋಹಿತ ಸಾಗರದಲ್ಲಿ ಬೃಹತ್ ಕೂಟಶಾಲ್ಮಲೀ ವೃಕ್ಷವೂ, ವಿಶ್ವಕರ್ಮ ನಿರ್ಮಿತ ಗರುಡನ ರತ್ನಮಯ ನಿವಾಸವೂ ಇವೆ. ಪರ್ವತದಂತಿರುವ ಮಂದೇಹ ರಾಕ್ಷಸರು ಶಿಖರಗಳಿಂದ ನೇತಾಡಿ ಪ್ರತಿದಿನ ಸೂರ್ಯೋದಯಕ್ಕೆ ಸೂರ್ಯತಾಪದಿಂದ ನೀರಿಗೆ ಬೀಳುತ್ತಾರೆ.",
+      "md": "Mythic cosmography (cf. the Vedic/Purāṇic Mandeha demons dispelled by the morning Gāyatrī / Arghya).",
+      "vs": [
+        {
+          "r": "4.40.39",
+          "s": 40,
+          "v": 39,
+          "i": "tato raktajalam bhīmam lohitam nāma sāgaram |\ngatvā prekṣyatha tām caiva bṛhatīm kūṭaśālmalīm ||",
+          "tk": "ಅನಂತರ ಕೆಂಪು ನೀರಿನಿಂದ ಕೂಡಿದ ಭಯಂಕರವಾದ ಲೋಹಿತನೆಂಬ ಸಾಗರಕ್ಕೆ ಹೋಗಿ, ಆ ಬೃಹತ್ತಾದ ಕೂಟಶಾಲ್ಮಲೀ ವೃಕ್ಷವನ್ನೂ ನೋಡುವಿರಿ.",
+          "te": "then going to the dreadful red-watered ocean named Lohita, you will behold that gigantic Kūṭaśālmalī tree."
+        },
+        {
+          "r": "4.40.40",
+          "s": 40,
+          "v": 40,
+          "i": "gṛham ca vainateyasya nānā ratna vibhūṣitam |\ntatra kailāsa saṃkāśam vihitam viśvakarmaṇā ||",
+          "tk": "ಅಲ್ಲಿ ನಾನಾ ರತ್ನಗಳಿಂದ ಅಲಂಕೃತವೂ, ಕೈಲಾಸ ಪರ್ವತಕ್ಕೆ ಸಮಾನವೂ, ವಿಶ್ವಕರ್ಮನಿಂದ ನಿರ್ಮಿತವೂ ಆದ ಗರುಡನ (ವಿನತಾಪುತ್ರನ) ಭವನವನ್ನೂ ಕಾಣುವಿರಿ.",
+          "te": "And there (you will behold) the abode of Garuḍa (son of Vinatā), adorned with various jewels, resembling Mount Kailāsa, and fashioned by Viśvakarman."
+        },
+        {
+          "r": "4.40.41",
+          "s": 40,
+          "v": 41,
+          "i": "tatra śaila nibhā bhīmā mandehā nāma rākṣasāḥ |\nśaila śṛṃgeṣu laṃbante nānā rūpā bhayāvahāḥ ||",
+          "tk": "ಅಲ್ಲಿ ಪರ್ವತದಂತಿರುವವರೂ, ಭೀಕರರೂ, ನಾನಾ ರೂಪಧಾರಿಗಳೂ, ಭಯವನ್ನುಂಟುಮಾಡುವವರೂ ಆದ ಮಂದೇಹರೆಂಬ ರಾಕ್ಷಸರು ಪರ್ವತಶಿಖರಗಳಲ್ಲಿ ನೇತಾಡುತ್ತಿರುತ್ತಾರೆ.",
+          "te": "There fierce, terrifying Rākṣasas of manifold forms named Mandehas, huge as mountains, hang from the mountain peaks."
+        }
+      ]
+    },
+    {
+      "id": "e9",
+      "q": "east",
+      "st": 9,
+      "rg": 3,
+      "cat": "sea",
+      "mj": 1,
+      "x": 954,
+      "y": 488,
+      "en": "Kṣīroda (Milk Sea)",
+      "sa": "kṣīrodaḥ",
+      "ti": "Kṣīroda (Ocean of Milk), Mount Ṛṣabha & Sudarśana Lake",
+      "sub": "Pearl-White Waves, Fragrant Peaks & Silver Lotuses",
+      "rf": "4.40.43–47",
+      "sg": 40,
+      "se": "Beyond the Red Sea stretches Kṣīroda, the Ocean of Milk, gleaming like pale clouds and a pearl necklace. In its midst stands white Mount Ṛṣabha with silver-lotus Sudarśana Lake, where royal swans, gods, Yakṣas, Kinnaras, and Apsarases sport.",
+      "sk": "ಲೋಹಿತ ಸಾಗರದಾಚೆ ಬಿಳಿಯ ಮೋಡದಂತೆಯೂ ಮುತ್ತಿನ ಹಾರದಂತೆಯೂ ಕಾಣುವ ಕ್ಷೀರೋದ ಸಾಗರವಿದೆ. ಅದರ ನಡುವೆ ಬಿಳಿಯ ಋಷಭ ಪರ್ವತ ಮತ್ತು ಬೆಳ್ಳಿಯ ಕಮಲಗಳ ಸುದರ್ಶನ ಸರೋವರವಿದ್ದು, ರಾಜಹಂಸಗಳೂ ದೇವತೆಗಳೂ ಅಪ್ಸರೆಯರೂ ಅಲ್ಲಿ ವಿಹರಿಸುತ್ತಾರೆ.",
+      "md": "Pure Purāṇic/epic cosmography — one of the classic concentric oceans.",
+      "vs": [
+        {
+          "r": "4.40.44",
+          "s": 40,
+          "v": 44,
+          "i": "gatvā drakṣyatha durdharṣā muktā hāram ivormibhiḥ |\ntasya madhye mahā śveta ṛṣabho nāma parvataḥ ||",
+          "tk": "ದುರ್ಧರ್ಷರೇ, ತೆರೆಗಳಿಂದ ಮುತ್ತಿನ ಹಾರದಂತೆ ಶೋಭಿಸುವ ಆ ಸಾಗರವನ್ನು ಹೋಗಿ ಕಾಣುವಿರಿ; ಅದರ ಮಧ್ಯದಲ್ಲಿ ಮಹಾಶ್ವೇತವೂ ಋಷಭನೆಂಬ ಹೆಸರಿನದೂ ಆದ ಪರ್ವತವಿದೆ.",
+          "te": "O invincible ones, going further you will see it looking like a pearl necklace with its waves; in its midst stands a great white mountain named Ṛṣabha,"
+        },
+        {
+          "r": "4.40.46",
+          "s": 40,
+          "v": 46,
+          "i": "nāmnā sudarśanam nāma rājahaṃsaiḥ samākulam |\nvibudhāḥ cāraṇā yakṣāḥ kinnarāḥ sāpsarogaṇāḥ ||",
+          "tk": "ಸುದರ್ಶನವೆಂಬ ಹೆಸರಿನ ಆ ಸರೋವರವು ರಾಜಹಂಸಗಳಿಂದ ತುಂಬಿದೆ; ದೇವತೆಗಳು, ಚಾರಣರು, ಯಕ್ಷರು, ಕಿನ್ನರರು ಮತ್ತು ಅಪ್ಸರೆಯರ ಸಮೂಹವು—",
+          "te": "known by the name Sudarśana and thronged with royal swans; gods, Cāraṇas, Yakṣas, Kinnaras, together with hosts of Apsarases—"
+        }
+      ]
+    },
+    {
+      "id": "e10",
+      "q": "east",
+      "st": 10,
+      "rg": 3,
+      "cat": "hazard",
+      "mj": 0,
+      "x": 992,
+      "y": 548,
+      "en": "Jaloda & Vaḍavā",
+      "sa": "jalodaḥ",
+      "ti": "Jaloda (Freshwater Sea) & Vaḍavāmukha Fire",
+      "sub": "The Submarine Mare's-Head Fire",
+      "rf": "4.40.48–49",
+      "sg": 40,
+      "se": "Past the Milk Ocean lies the swift Freshwater Ocean (Jaloda), terrifying to all creatures, housing the wrath-born submarine fire shaped like a horse's head (Vaḍavāmukha) that consumes the universe.",
+      "sk": "ಕ್ಷೀರಸಾಗರವನ್ನು ದಾಟಿದರೆ ವೇಗವಾಗಿ ಹರಿಯುವ ಜಲೋದ (ಸಿಹಿನೀರಿನ) ಸಾಗರವಿದೆ. ಅಲ್ಲಿ ಕುದುರೆಯ ಮುಖದ ಆಕಾರದ ಕೋಪಜನ್ಯ ವಡವಾಮುಖ ಅಗ್ನಿಯಿದ್ದು, ಅದನ್ನು ಕಂಡ ಜಲಚರಗಳ ಆರ್ತನಾದ ಕೇಳಿಸುತ್ತದೆ.",
+      "md": "Epic cosmography — the submarine fire (Vaḍavānala / Aurva fire) that keeps the ocean from overflowing.",
+      "vs": [
+        {
+          "r": "4.40.48",
+          "s": 40,
+          "v": 48,
+          "i": "jalodam sāgaram śīghram sarva bhūta bhayāvaham |\ntatra tat kopajam tejaḥ kṛtam hayamukham mahat ||",
+          "tk": "ವೇಗಶಾಲಿಯೂ ಸಕಲ ಪ್ರಾಣಿಗಳಿಗೆ ಭಯವನ್ನುಂಟುಮಾಡುವಂತಹದೂ ಆದ ಜಲೋದ (ಸಿಹಿನೀರಿನ) ಸಾಗರವನ್ನು; ಅಲ್ಲಿ ಕೋಪದಿಂದ ಹುಟ್ಟಿದ ಮಹಾ ಹಯಮುಖ (ಬಡಬಾನಲ) ತೇಜಸ್ಸು ನೆಲೆಸಿದೆ.",
+          "te": "the swift Ocean of Fresh Water (Jaloda), terrifying to all beings; there lies that great wrath-born fiery energy shaped like a horse's head."
+        },
+        {
+          "r": "4.40.49",
+          "s": 40,
+          "v": 49,
+          "i": "asyāhuḥ tan mahāvegam odanam sa carācaram |\ntatra vikrośatām nādo bhūtānām sāgaraukasām |\nśrūyate cāsamarthānām dṛṣṭvā tat vaḍavā mukham ||",
+          "tk": "ಚರಾಚರ ಜಗತ್ತನ್ನೇ ಆ ಮಹಾವೇಗದ ಅಗ್ನಿಯ ಆಹಾರವೆಂದು ಹೇಳುತ್ತಾರೆ; ಅಲ್ಲಿ ಆ ಬಡಬಾಮುಖವನ್ನು ನೋಡಿ ಅಸಹಾಯರಾಗಿ ಕೂಗುತ್ತಿರುವ ಸಮುದ್ರವಾಸಿ ಪ್ರಾಣಿಗಳ ಆರ್ತನಾದವೂ ಕೇಳಿಬರುತ್ತದೆ.",
+          "te": "They say the whole universe of moving and unmoving things is food for that fiercely rushing fire; there is heard the cry of helpless ocean-dwelling creatures upon seeing that Mare's Mouth (Vaḍavāmukha)."
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "q": "east",
+      "st": 11,
+      "rg": 3,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 1012,
+      "y": 400,
+      "en": "Jātarūpaśila",
+      "sa": "jātarūpaśilaḥ",
+      "ti": "Mount Jātarūpaśila & Thousand-Headed Ananta",
+      "sub": "13 Yojanas North of Jaloda · Golden Palm Banner",
+      "rf": "4.40.50–54",
+      "sg": 40,
+      "se": "Thirteen yojanas north of Jaloda rises golden Mount Jātarūpaśila. Seated on its summit in blue garments is thousand-headed Ananta (Śeṣa), who upholds the earth, marked by a three-headed golden palm-tree banner erected by the gods.",
+      "sk": "ಜಲೋದ ಸಾಗರದ ಉತ್ತರಕ್ಕೆ ಹದಿಮೂರು ಯೋಜನ ದೂರದಲ್ಲಿ ಬಂಗಾರದ ಜಾತರೂಪಶಿಲ ಪರ್ವತವಿದೆ. ಅದರ ಶಿಖರದಲ್ಲಿ ನೀಲವಸ್ತ್ರಧಾರಿಯೂ ಸಹಸ್ರಶೀರ್ಷನೂ ಆದ ಭೂಧಾರಕ ಅನಂತ (ಶೇಷ) ದೇವನು ಮೂರು ತಲೆಯ ಚಿನ್ನದ ತಾಳೆಮರದ ಧ್ವಜದೊಂದಿಗೆ ವಿರಾಜಿಸುತ್ತಾನೆ.",
+      "md": "Mythic eastern pillar of the earth (Ananta Śeṣa / Balarāma's Tāladhvaja iconography).",
+      "vs": [
+        {
+          "r": "4.40.50",
+          "s": 40,
+          "v": 50,
+          "i": "svādūdasyottare deśe yojanāni trayodaśa |\njātarūpa śilo nāma sumahān kanaka prabhaḥ ||",
+          "tk": "ಸಿಹಿನೀರಿನ ಸಾಗರದ ಉತ್ತರ ದಿಕ್ಕಿನಲ್ಲಿ ಹದಿಮೂರು ಯೋಜನ ದೂರದಲ್ಲಿ ಜಾತರೂಪಶಿಲನೆಂಬ ಮಹಾ ಪರ್ವತವು ಚಿನ್ನದಂತೆ ಪ್ರಕಾಶಿಸುತ್ತಾ ಇದೆ.",
+          "te": "Thirteen yojanas to the north of the Sweet-water Ocean stands a huge mountain named Jātarūpaśila, shining like gold."
+        },
+        {
+          "r": "4.40.52",
+          "s": 40,
+          "v": 52,
+          "i": "āsīnam parvatasyāgre sarva bhūta namaskṛtam |\nsahasra śirasam devam anaṃtam nīla vāsasam ||",
+          "tk": "ಪರ್ವತದ ಶಿಖರದ ಮೇಲೆ ಕುಳಿತಿರುವವನೂ, ಸಕಲ ಭೂತಗಳಿಂದ ನಮಸ್ಕರಿಸಲ್ಪಡುವವನೂ, ಸಾವಿರ ಶಿರಸ್ಸುಳ್ಳವನೂ, ನೀಲವಸ್ತ್ರಧಾರಿಯೂ ಆದ ಅನಂತದೇವನನ್ನು (ಆದಿಶೇಷನನ್ನು) ಕಾಣುವಿರಿ.",
+          "te": "seated on the summit of the mountain, revered by all beings—the thousand-headed god Ananta clad in blue garments."
+        },
+        {
+          "r": "4.40.53",
+          "s": 40,
+          "v": 53,
+          "i": "triśirāḥ kāṃcanaḥ ketuḥ tālaḥ tasya mahātmanaḥ |\nsthāpitaḥ parvatasyāgre virājati sa vedikaḥ ||",
+          "tk": "ಆ ಮಹಾತ್ಮನ ಮೂರು ಶಿರಸ್ಸುಗಳುಳ್ಳ ಚಿನ್ನದ ತಾಳೆಮರದ ಧ್ವಜವು ವೇದಿಕೆಯೊಡನೆ ಪರ್ವತದ ತುದಿಯಲ್ಲಿ ಸ್ಥಾಪಿಸಲ್ಪಟ್ಟು ಪ್ರಕಾಶಿಸುತ್ತಿದೆ.",
+          "te": "A three-headed golden palm-tree banner of that great-souled lord, set up with a platform on the mountain peak, shines forth."
+        }
+      ]
+    },
+    {
+      "id": "e12",
+      "q": "east",
+      "st": 12,
+      "rg": 3,
+      "cat": "cosmic",
+      "mj": 1,
+      "x": 1062,
+      "y": 470,
+      "en": "Udayaparvata",
+      "sa": "udayaparvataḥ",
+      "ti": "Udayaparvata (Sunrise Mountain) & Saumanasa Peak",
+      "sub": "Eastern Gateway of the World · Viṣṇu's First Trivikrama Stride",
+      "rf": "4.40.54–65",
+      "sg": 40,
+      "se": "Beyond lies the 100-yojana golden Sunrise Mountain (Udayaparvata), the eastern gateway of the world. On its eternal golden Saumanasa peak, Viṣṇu placed His first Trivikrama stride (the second on Meru). Vaikhānasa and Vālakhilya sages shine here facing Sudarśana Dvīpa.",
+      "sk": "ಅದರಾಚೆ ನೂರು ಯೋಜನ ವಿಸ್ತಾರವಾದ ಬಂಗಾರದ ಉದಯಪರ್ವತವು ಲೋಕದ ಪೂರ್ವದ್ವಾರವಾಗಿದೆ. ಅದರ ಸೌಮನಸ ಶಿಖರದಲ್ಲಿ ತ್ರಿವಿಕ್ರಮ ವಿಷ್ಣುವು ಮೊದಲ ಹೆಜ್ಜೆಯನ್ನೂ ಮೇರುಶಿಖರದಲ್ಲಿ ಎರಡನೆಯ ಹೆಜ್ಜೆಯನ್ನೂ ಇಟ್ಟನು. ವೈಖಾನಸ-ವಾಲಖಿಲ್ಯ ಋಷಿಗಳು ಇಲ್ಲಿ ಬೆಳಗುತ್ತಾರೆ.",
+      "md": "Cosmic Sunrise Mountain marking the eastern horizon of Jambūdvīpa.",
+      "vs": [
+        {
+          "r": "4.40.54",
+          "s": 40,
+          "v": 54,
+          "i": "pūrvasyām diśi nirmāṇam kṛtam tat tridaśeśvaraiḥ |\ntataḥ param hemamayaḥ śrīmān udaya parvataḥ ||",
+          "tk": "ಪೂರ್ವ ದಿಕ್ಕಿನಲ್ಲಿ ಆ ನಿರ್ಮಾಣವನ್ನು ದೇವೇಂದ್ರಾದಿ ದೇವತೆಗಳು ಮಾಡಿದ್ದಾರೆ; ಅದರ ಆಚೆ ಶೋಭಾಯಮಾನವಾದ ಚಿನ್ನಮಯವಾದ ಉದಯಪರ್ವತವಿದೆ.",
+          "te": "That monument in the eastern quarter was constructed by the lords of the gods; beyond that is the glorious golden Sunrise Mountain (Udayaparvata)."
+        },
+        {
+          "r": "4.40.58",
+          "s": 40,
+          "v": 58,
+          "i": "tatra pūrvam padam kṛtvā purā viṣṇuḥ trivikrame |\ndvitīyam śikharam meroḥ cakāra puruṣottamaḥ ||",
+          "tk": "ಪೂರ್ವದಲ್ಲಿ ತ್ರಿವಿಕ್ರಮಾವತಾರದ ಸಮಯದಲ್ಲಿ ಪುರುಷೋತ್ತಮನಾದ ವಿಷ್ಣುವು ಅಲ್ಲಿ ಮೊದಲ ಹೆಜ್ಜೆಯನ್ನು ಇಟ್ಟು, ಮೇರು ಪರ್ವತದ ಶಿಖರವನ್ನು ಎರಡನೆಯ ಹೆಜ್ಜೆಯನ್ನಾಗಿ ಮಾಡಿದನು.",
+          "te": "There in ancient times, during the Trivikrama incarnation, Viṣṇu, the Supreme Person, placed His first step, and made the summit of Meru His second."
+        },
+        {
+          "r": "4.40.64",
+          "s": 40,
+          "v": 64,
+          "i": "pūrvam etat kṛtam dvāram pṛthivyā bhuvanasya ca |\nsūryasyodayanam caiva pūrvā hy eṣā dik ucyate ||",
+          "tk": "ಇದು ಭೂಮಿಯ ಮತ್ತು ಲೋಕದ ಪೂರ್ವದ್ವಾರವಾಗಿಯೂ ಸೂರ್ಯನ ಉದಯಸ್ಥಾನವಾಗಿಯೂ ನಿರ್ಮಿಸಲ್ಪಟ್ಟಿದೆ; ಆದ್ದರಿಂದಲೇ ಈ ದಿಕ್ಕನ್ನು ಪೂರ್ವದಿಕ್ಕೆಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+          "te": "This was made the eastern gateway of the earth and the world, and the rising place of the sun; hence this direction is called the East."
+        }
+      ]
+    },
+    {
+      "id": "e13",
+      "q": "east",
+      "st": 13,
+      "rg": 3,
+      "cat": "limit",
+      "mj": 0,
+      "x": 1118,
+      "y": 470,
+      "en": "Eastern Void",
+      "sa": "abhāskaram",
+      "ti": "Sunless Eastern Void — Beyond All Mortal Passage",
+      "sub": "Abhāskaram Amaryādam (Boundary of the East)",
+      "rf": "4.40.66–68",
+      "sg": 40,
+      "se": "Beyond Mount Udaya lies the realm of the gods—devoid of sun and moon, shrouded in darkness, invisible and boundless. 'Thus far alone can monkeys go; beyond that we know nothing.'",
+      "sk": "ಉದಯಪರ್ವತದ ಆಚೆ ಚಂದ್ರ-ಸೂರ್ಯರಿಲ್ಲದ, ಕತ್ತಲಿನಿಂದ ಆವೃತವಾದ ಅಗಮ್ಯ ದೇವಲೋಕವಿದೆ. 'ವಾನರರು ಇಲ್ಲಿಯವರೆಗೆ ಮಾತ್ರ ಹೋಗಬಹುದು; ಅದರಾಚೆ ಸೂರ್ಯರಹಿತವೂ ಮೇರೆಯಿಲ್ಲದ್ದೂ ಆದ ಪ್ರದೇಶ ನಮಗೆ ತಿಳಿಯದು.'",
+      "md": "Outer cosmological horizon enclosing the sunlit world.",
+      "vs": [
+        {
+          "r": "4.40.66",
+          "s": 40,
+          "v": 66,
+          "i": "tataḥ param agamyā syāt dik pūrvā tridaśāvṛtā |\nrahitā candra sūryābhyām adṛśyā timirāvṛtā ||",
+          "tk": "ಅದರಾಚೆಗೆ ಪೂರ್ವ ದಿಕ್ಕು ದೇವತೆಗಳಿಂದ ಆವೃತವೂ, ಚಂದ್ರ-ಸೂರ್ಯರಿಲ್ಲದುದೂ, ಕತ್ತಲೆಯಿಂದ ಮುಚ್ಚಲ್ಪಟ್ಟುದೂ, ಅದೃಶ್ಯವೂ, ಅಗಮ್ಯವೂ ಆಗಿರುತ್ತದೆ.",
+          "te": "Beyond that, the eastern quarter is occupied by the gods, devoid of moon and sun, shrouded in darkness, invisible, and impassable."
+        },
+        {
+          "r": "4.40.68",
+          "s": 40,
+          "v": 68,
+          "i": "etāvat vānaraiḥ śakyam gantum vānara puṃgavāḥ |\nabhāskaram amaryādam na jānīmaḥ tataḥ param ||",
+          "tk": "ವಾನರಶ್ರೇಷ್ಠರೇ, ವಾನರರು ಇಲ್ಲಿಯವರೆಗೆ ಮಾತ್ರ ಹೋಗಲು ಸಾಧ್ಯ; ಅದರಾಚೆ ಸೂರ್ಯನಿಲ್ಲದ ಹಾಗೂ ಮೇರೆಯಿಲ್ಲದ ಪ್ರದೇಶದ ಬಗ್ಗೆ ನಮಗೆ ತಿಳಿದಿಲ್ಲ.",
+          "te": "O foremost of monkeys, only thus far can monkeys go; beyond that lies a sunless, boundless realm that we do not know."
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "q": "south",
+      "st": 1,
+      "rg": 1,
+      "cat": "mountain",
+      "mj": 1,
+      "x": 534,
+      "y": 514,
+      "en": "Vindhya & Narmadā",
+      "sa": "vindhyaḥ",
+      "ti": "Thousand-Peaked Vindhya & River Narmadā",
+      "sub": "Opening Landmark of Aṅgada & Hanumān's Southern March",
+      "rf": "4.41.8",
+      "sg": 41,
+      "se": "Sugrīva dispatches Aṅgada, Hanumān, Jāmbavān, and Nīla southward, starting with the thousand-peaked Vindhya range clad in creepers and the lovely river Narmadā frequented by great serpents.",
+      "sk": "ಅಂಗದ, ಹನುಮಾನ್, ಜಾಂಬವಾನ್ ಮತ್ತು ನೀಲರನ್ನು ದಕ್ಷಿಣಕ್ಕೆ ಕಳುಹಿಸುತ್ತಾ ಸುಗ್ರೀವನು ಸಹಸ್ರಶಿಖರಗಳ ವಿಂಧ್ಯಪರ್ವತವನ್ನೂ ಮಹಾಸರ್ಪಗಳಿಂದ ಕೂಡಿದ ನರ್ಮದಾ ನದಿಯನ್ನೂ ಮೊದಲು ಹೆಸರಿಸುತ್ತಾನೆ.",
+      "md": "Vindhya mountains and Narmadā river across central India (Madhya Pradesh / Gujarat).",
+      "vs": [
+        {
+          "r": "4.41.8",
+          "s": 41,
+          "v": 8,
+          "i": "sahasra śirasam viṃdhyam nānā druma latāyutam |\nnarmadām ca nadīm ramyām mahoraga niṣevitām ||",
+          "tk": "ಸಾವಿರಾರು ಶಿಖರಗಳಿಂದಲೂ ನಾನಾ ಬಗೆಯ ಮರಬಳ್ಳಿಗಳಿಂದಲೂ ಕೂಡಿದ ವಿಂಧ್ಯಪರ್ವತವನ್ನೂ, ಮಹಾಸರ್ಪಗಳಿಂದ ಸೇವಿಸಲ್ಪಟ್ಟ ರಮಣೀಯವಾದ ನರ್ಮದಾ ನದಿಯನ್ನೂ,",
+          "te": "The thousand-peaked Vindhya mountain covered with diverse trees and creepers, and the lovely river Narmadā frequented by great serpents;"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "q": "south",
+      "st": 2,
+      "rg": 1,
+      "cat": "river",
+      "mj": 0,
+      "x": 626,
+      "y": 514,
+      "en": "Godāvarī & Kṛṣṇā",
+      "sa": "godāvarī",
+      "ti": "Godāvarī, Kṛṣṇāveṇī & Varadā Rivers",
+      "sub": "Great Rivers of the Deccan Plateau",
+      "rf": "4.41.9",
+      "sg": 41,
+      "se": "Search along the charming Godāvarī (where Rāma and Sītā lived at Pañcavaṭī), the great river Kṛṣṇāveṇī (Kṛṣṇā), and the glorious Varadā (Wardha).",
+      "sk": "ರಮ್ಯವಾದ ಗೋದಾವರೀ, ಮಹಾನದಿಯಾದ ಕೃಷ್ಣವೇಣೀ ಮತ್ತು ಶ್ರೇಷ್ಠವಾದ ವರದಾ ನದಿಗಳ ತೀರಗಳನ್ನು ಶೋಧಿಸಬೇಕು.",
+      "md": "Godāvarī, Kṛṣṇā, and Wardha rivers of Maharashtra, Telangana, Andhra Pradesh, and Karnataka.",
+      "vs": [
+        {
+          "r": "4.41.9",
+          "s": 41,
+          "v": 9,
+          "i": "tato godāvarīm ramyām kṛṣṇāveṇīm mahānadīm |\nvaradām ca mahābhāgām mahoraga niṣevitām |\nmekhalān utkalāṃś caiva daśārṇa nagarāṇy api ||",
+          "tk": "ಅದಾದ ಬಳಿಕ ರಮಣೀಯವಾದ ಗೋದಾವರಿ ನದಿಯನ್ನೂ, ಕೃಷ್ಣವೇಣಿ ಎಂಬ ಮಹಾನದಿಯನ್ನೂ, ಮಹಾಸರ್ಪಗಳಿಂದ ಕೂಡಿದ ಮಹಾಪವಿತ್ರವಾದ ವರದಾ ನದಿಯನ್ನೂ, ಮೇಖಲ ಮತ್ತು ಉತ್ಕಲ ದೇಶಗಳನ್ನೂ ಹಾಗೂ ದಶಾರ್ಣ ನಗರಗಳನ್ನೂ,",
+          "te": "then the charming Godāvarī, the great river Kṛṣṇāveṇī, the glorious Varadā frequented by great serpents, the Mekhalas, the Utkalas, and also the cities of Daśārṇa,"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "q": "south",
+      "st": 3,
+      "rg": 1,
+      "cat": "kingdom",
+      "mj": 0,
+      "x": 668,
+      "y": 558,
+      "en": "Daṇḍaka & Kaliṅga",
+      "sa": "daṇḍakāraṇyam",
+      "ti": "Vidarbha, Kaliṅga, Māhiṣaka & Daṇḍaka Forest",
+      "sub": "Mekhala, Utkala, Daśārṇa, Avantī, Vidarbha, Ṛṣṭika, Vaṅga & Kaliṅga",
+      "rf": "4.41.9–11",
+      "sg": 41,
+      "se": "Search the Mekhalas, Utkalas, cities of Daśārṇa, Abhravantī and Avantī, Vidarbha, Ṛṣṭika, charming Māhiṣaka, Vaṅga, Kaliṅga, Kauśika, and every cave and river of Daṇḍakāraṇya.",
+      "sk": "ಮೇಖಲ, ಉತ್ಕಲ, ದಶಾರ್ಣ, ಅಭ್ರವಂತೀ, ಅವಂತೀ, ವಿದರ್ಭ, ಋಷ್ಟಿಕ, ಮಾಹಿಷಕ, ವಂಗ, ಕಳಿಂಗ, ಕೌಶಿಕ ದೇಶಗಳನ್ನೂ ಪರ್ವತ-ನದಿ-ಗುಹೆಗಳಿಂದ ಕೂಡಿದ ದಂಡಕಾರಣ್ಯವನ್ನೂ ಸಂಪೂರ್ಣವಾಗಿ ಹುಡುಕಬೇಕು.",
+      "md": "Central & Eastern Deccan: Vidarbha (E. Maharashtra), Māhiṣaka (Mysore/Narmadā Mahiṣmatī), Utkala & Kaliṅga (Odisha), Daṇḍaka (Bastar / Godāvarī forests).",
+      "vs": [
+        {
+          "r": "4.41.10",
+          "s": 41,
+          "v": 10,
+          "i": "abhravaṃtīm avaṃtīm ca sarvam evānupaśyata |\nvidarbhān ṛṣṭikān caiva ramyān māhiṣakān api ||",
+          "tk": "ಅಭ್ರವಂತಿ ಮತ್ತು ಅವಂತಿ ದೇಶಗಳನ್ನೂ—ಹೀಗೆ ಎಲ್ಲವನ್ನೂ ಚೆನ್ನಾಗಿ ಹುಡುಕಿ ನೋಡಿರಿ; ವಿದರ್ಭ, ಋಷ್ಟಿಕ ಮತ್ತು ರಮ್ಯವಾದ ಮಾಹಿಷಕ ದೇಶಗಳನ್ನೂ ನೋಡಿರಿ.",
+          "te": "Abhravantī and Avantī—search thoroughly through all of them; and likewise Vidarbha, Ṛṣṭika, and the charming Māhiṣaka country."
+        },
+        {
+          "r": "4.41.11",
+          "s": 41,
+          "v": 11,
+          "i": "tathā vaṅgān kaliṅgāṃś ca kauśikān ca samaṃtataḥ |\nanvīkṣya daṇḍakāraṇyam sa parvata nadī guham ||",
+          "tk": "ಹಾಗೆಯೇ ವಂಗ, ಕಳಿಂಗ ಮತ್ತು ಕೌಶಿಕ ದೇಶಗಳನ್ನು ಎಲ್ಲೆಡೆಯಿಂದಲೂ ಪರಿಶೀಲಿಸಿ, ಪರ್ವತ-ನದಿ-ಗುಹೆಗಳಿಂದ ಕೂಡಿದ ದಂಡಕಾರಣ್ಯವನ್ನೂ,",
+          "te": "Likewise, having searched all around among the Vaṅgas, Kaliṅgas, and Kauśikas, and having examined the Daṇḍaka forest with its mountains, rivers, and caves,"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "q": "south",
+      "st": 4,
+      "rg": 1,
+      "cat": "kingdom",
+      "mj": 0,
+      "x": 514,
+      "y": 560,
+      "en": "Cola, Pāṇḍya, Kerala",
+      "sa": "colāḥ pāṇḍyāḥ",
+      "ti": "Āndhra, Puṇḍra, Cola, Pāṇḍya & Kerala",
+      "sub": "The Five Great Realms of Peninsular South India",
+      "rf": "4.41.12",
+      "sg": 41,
+      "se": "Examine thoroughly the territories of the Āndhras, Puṇḍras, Colas, Pāṇḍyas, and Keralas.",
+      "sk": "ಆಂಧ್ರ, ಪುಂಡ್ರ, ಚೋಳ, ಪಾಂಡ್ಯ ಮತ್ತು ಕೇರಳ ದೇಶಗಳನ್ನೆಲ್ಲಾ ಚೆನ್ನಾಗಿ ಪರೀಕ್ಷಿಸಿ ಹುಡುಕಬೇಕು.",
+      "md": "Classical Tamilakam & South India: Andhra, Chola (Kāverī delta), Pāṇḍya (Madurai / southern Tamil Nadu), and Kerala (Malabar coast).",
+      "vs": [
+        {
+          "r": "4.41.12",
+          "s": 41,
+          "v": 12,
+          "i": "nadīm godāvarīm caiva sarvam evānupaśyata |\ntathaivāndhrān ca puṇḍrān ca colān pāṇḍyān sakeralān ||",
+          "tk": "ಗೋದಾವರಿ ನದಿಯ ಪ್ರದೇಶವನ್ನೂ ಪೂರ್ತಿಯಾಗಿ ಶೋಧಿಸಿರಿ; ಅದೇ ರೀತಿ ಆಂಧ್ರರು, ಪುಂಡ್ರರು, ಚೋಳರು, ಪಾಂಡ್ಯರು ಹಾಗೂ ಕೇರಳರ ದೇಶಗಳನ್ನೂ ಹುಡುಕಿರಿ.",
+          "te": "and the river Godāvarī, inspect everything completely; and likewise the territories of the Āndhras, Puṇḍras, Colas, Pāṇḍyas, and Keralas."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "q": "south",
+      "st": 5,
+      "rg": 1,
+      "cat": "river",
+      "mj": 1,
+      "x": 580,
+      "y": 566,
+      "en": "Kāverī & Ayomukha",
+      "sa": "kāverī",
+      "ti": "Mount Ayomukha & River Kāverī",
+      "sub": "Sandalwood Groves & Limpid Waters of the Kāverī",
+      "rf": "4.41.13–15",
+      "sg": 41,
+      "se": "Visit ore-rich, flowering Mount Ayomukha with its sandalwood groves, and then reach the divine river Kāverī with limpid pools sported in by throngs of Apsarases.",
+      "sk": "ಖನಿಜಗಳಿಂದಲೂ ಚಂದನವನಗಳಿಂದಲೂ ಶೋಭಿಸುವ ಅಯೋಮುಖ ಪರ್ವತವನ್ನು ಹುಡುಕಿ, ಬಳಿಕ ಅಪ್ಸರೆಯರು ವಿಹರಿಸುವ ತಿಳಿನೀರಿನ ದಿವ್ಯ ಕಾವೇರೀ ನದಿಯನ್ನು ಕಾಣುವಿರಿ.",
+      "md": "Kāverī river flowing across Karnataka and Tamil Nadu; Ayomukha is linked to ore-bearing hills of southern Deccan/Western Ghats.",
+      "vs": [
+        {
+          "r": "4.41.13",
+          "s": 41,
+          "v": 13,
+          "i": "ayomukhaḥ ca gaṃtavyaḥ parvato dhātu maṇḍitaḥ |\nvicitra śikharaḥ śrīmān citra puṣpita kānanaḥ ||",
+          "tk": "ಖನಿಜಗಳಿಂದ ಅಲಂಕೃತವಾದ, ವಿಚಿತ್ರ ಶಿಖರಗಳುಳ್ಳ, ಶ್ರೀಮಂತವಾದ ಮತ್ತು ಹೂಬಿಟ್ಟ ಚಿತ್ರವಿಚಿತ್ರ ವನಗಳಿಂದ ಕೂಡಿದ ಅಯೋಮುಖ ಪರ್ವತಕ್ಕೂ ನೀವು ಹೋಗಬೇಕು.",
+          "te": "You must also go to Mount Ayomukha, adorned with mineral ores, glorious with variegated peaks and groves abloom with diverse flowers."
+        },
+        {
+          "r": "4.41.15",
+          "s": 41,
+          "v": 15,
+          "i": "tatra drakṣyatha kāverīm vihṛtām apsaro gaṇaiḥ |\ntasyāsīnam nagasyāgre malayasya mahaujasam ||",
+          "tk": "ಅಪ್ಸರೆಯರ ಸಮೂಹದಿಂದ ವಿಹರಿಸಲ್ಪಡುವ ಕಾವೇರಿ ನದಿಯನ್ನು ಅಲ್ಲಿ ನೋಡುವಿರಿ; ಆ ಮಲಯ ಪರ್ವತದ ತುದಿಯಲ್ಲಿ ಕುಳಿತಿರುವ ಮಹಾತೇಜಸ್ವಿಯೂ,",
+          "te": "you will see the Kāverī there, sported in by throngs of apsaras; and seated upon the crest of that Malaya mountain, the mighty-souled,"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "q": "south",
+      "st": 6,
+      "rg": 1,
+      "cat": "mountain",
+      "mj": 1,
+      "x": 532,
+      "y": 612,
+      "en": "Mount Malaya",
+      "sa": "malayaḥ",
+      "ti": "Mount Malaya & Sage Agastya",
+      "sub": "Sun-Like Foremost of Sages on the Southern Ghats",
+      "rf": "4.41.15–16",
+      "sg": 41,
+      "se": "Seated upon the crest of Mount Malaya you shall behold the mighty-souled, sun-like Sage Agastya; proceed farther only after receiving his gracious permission.",
+      "sk": "ಮಲಯ ಪರ್ವತದ ಶಿಖರದಲ್ಲಿ ಸೂರ್ಯನಂತೆ ತೇಜಸ್ವಿಯಾದ ಮಹಾತ್ಮ ಅಗಸ್ತ್ಯ ಮಹರ್ಷಿಗಳನ್ನು ದರ್ಶಿಸಿ, ಅವರ ಅನುಜ್ಞೆ ಪಡೆದು ಮುಂದೆ ಸಾಗಿರಿ.",
+      "md": "Agastyamalai / Podhigai Hills in the southern Western Ghats (Kerala–Tamil Nadu border).",
+      "vs": [
+        {
+          "r": "4.41.15",
+          "s": 41,
+          "v": 15,
+          "i": "tatra drakṣyatha kāverīm vihṛtām apsaro gaṇaiḥ |\ntasyāsīnam nagasyāgre malayasya mahaujasam ||",
+          "tk": "ಅಪ್ಸರೆಯರ ಸಮೂಹದಿಂದ ವಿಹರಿಸಲ್ಪಡುವ ಕಾವೇರಿ ನದಿಯನ್ನು ಅಲ್ಲಿ ನೋಡುವಿರಿ; ಆ ಮಲಯ ಪರ್ವತದ ತುದಿಯಲ್ಲಿ ಕುಳಿತಿರುವ ಮಹಾತೇಜಸ್ವಿಯೂ,",
+          "te": "you will see the Kāverī there, sported in by throngs of apsaras; and seated upon the crest of that Malaya mountain, the mighty-souled,"
+        },
+        {
+          "r": "4.41.16",
+          "s": 41,
+          "v": 16,
+          "i": "drakṣyathāditya saṃkāśam agastyam ṛṣi sattamam |\ntataḥ tenābhyanujñātāḥ prasannena mahātmanā ||",
+          "tk": "ಸೂರ್ಯನಂತೆ ಪ್ರಕಾಶಿಸುವ ಋಷಿಶ್ರೇಷ್ಠನಾದ ಅಗಸ್ತ್ಯ ಮುನಿಯನ್ನು ದರ್ಶಿಸುವಿರಿ; ಬಳಿಕ ಪ್ರಸನ್ನರಾದ ಆ ಮಹಾತ್ಮರಿಂದ ಅನುಜ್ಞೆಯನ್ನು ಪಡೆದು,",
+          "te": "sun-like foremost of sages, Agastya, you shall behold; then, granted leave by that gracious great soul,"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "q": "south",
+      "st": 7,
+      "rg": 1,
+      "cat": "kingdom",
+      "mj": 0,
+      "x": 628,
+      "y": 612,
+      "en": "Tāmraparṇī & Kavāṭa",
+      "sa": "tāmraparṇī",
+      "ti": "River Tāmraparṇī & the Golden Pāṇḍya Kavāṭa",
+      "sub": "Sandalwood Islands & Pearl-Decked Gateway of the Pāṇḍyas",
+      "rf": "4.41.17–19",
+      "sg": 41,
+      "se": "Cross crocodile-teeming Tāmraparṇī, veiled in sandalwood forests as she plunges into the ocean like a bride into her lover's embrace; there stands the golden, pearl-and-gem-decked gateway (Kavāṭa) of the Pāṇḍyas.",
+      "sk": "ಮೊಸಳೆಗಳಿಂದಲೂ ಚಂದನವನಗಳಿಂದಲೂ ಕೂಡಿದ ತಾಮ್ರಪರ್ಣೀ ನದಿಯು ಪ್ರಿಯತಮನನ್ನು ಸೇರುವ ಯುವತಿಯಂತೆ ಸಮುದ್ರವನ್ನು ಸೇರುತ್ತದೆ. ಅಲ್ಲಿ ಮುತ್ತು-ರತ್ನಗಳಿಂದ ಅಲಂಕೃತವಾದ ಪಾಂಡ್ಯರ ಬಂಗಾರದ ಕವಾಟ (ದ್ವಾರ) ಕಾಣಿಸುತ್ತದೆ.",
+      "md": "Thamirabarani river (Tirunelveli–Thoothukudi, Tamil Nadu) and Korkai / Kavāṭapuram — ancient Pāṇḍya pearl-fishing port.",
+      "vs": [
+        {
+          "r": "4.41.17",
+          "s": 41,
+          "v": 17,
+          "i": "tāmraparṇīm grāha juṣṭām tariṣyatha mahānadīm |\nsā candana vanaiḥ citraiḥ pracchannā dvīpa vāriṇī ||",
+          "tk": "ಮೊಸಳೆಗಳಿಂದ ತುಂಬಿದ ಮಹಾನದಿಯಾದ ತಾಮ್ರಪರ್ಣಿಯನ್ನು ದಾಟುವಿರಿ; ವಿಚಿತ್ರವಾದ ಚಂದನದ ವನಗಳಿಂದ ಮುಚ್ಚಲ್ಪಟ್ಟು ದ್ವೀಪಗಳಿಂದಲೂ ನೀರಿನಿಂದಲೂ ಶೋಭಿಸುವ ಆ ನದಿಯು,",
+          "te": "you will cross the great river Tāmraparṇī, teeming with crocodiles; veiled by wondrous sandalwood forests and abounding in islands and waters,"
+        },
+        {
+          "r": "4.41.18",
+          "s": 41,
+          "v": 18,
+          "i": "kānteva yuvatī kāntam samudram avagāhate |\ntato hemamayam divyam muktā maṇi vibhūṣitam ||",
+          "tk": "ಯುವತಿಯಾದ ಪ್ರೇಯಸಿಯು ಪ್ರಿಯತಮನನ್ನು ಸೇರುವಂತೆ ಸಮುದ್ರವನ್ನು ಪ್ರವೇಶಿಸುತ್ತದೆ. ಅನಂತರ ಬಂಗಾರಮಯವೂ ದಿವ್ಯವೂ ಮುತ್ತು-ರತ್ನಗಳಿಂದ ಅಲಂಕೃತವೂ ಆದ,",
+          "te": "she plunges into the ocean like a young beloved woman into her lover's embrace. Thereafter, golden, divine, and decked with pearls and gems,"
+        },
+        {
+          "r": "4.41.19",
+          "s": 41,
+          "v": 19,
+          "i": "yuktam kavāṭam pāṇḍyānām gatā drakṣyatha vānarāḥ |\ntataḥ samudram āsādya saṃpradhāryārtha niścayam ||",
+          "tk": "ಎಲೈ ವಾನರರೇ, ಅಲ್ಲಿಗೆ ಹೋದ ನೀವು ಪಾಂಡ್ಯರ ಭದ್ರವಾದ ಹೆಬ್ಬಾಗಿಲನ್ನು (ಕವಾಟಪುರವನ್ನು) ನೋಡುವಿರಿ; ಬಳಿಕ ಸಮುದ್ರವನ್ನು ತಲುಪಿ ಮುಂದಿನ ಕರ್ತವ್ಯವನ್ನು ಚೆನ್ನಾಗಿ ನಿಶ್ಚಯಿಸಿಕೊಂಡು,",
+          "te": "O monkeys, having gone there you will behold the fitting gateway of the Pāṇḍyas; then, reaching the ocean and deliberating upon a firm course of action,"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "q": "south",
+      "st": 8,
+      "rg": 2,
+      "cat": "mountain",
+      "mj": 1,
+      "x": 580,
+      "y": 654,
+      "en": "Mount Mahendra",
+      "sa": "mahendraḥ",
+      "ti": "Mount Mahendra (Plunged in the Sea)",
+      "sub": "Golden Sea-Peak Planted by Agastya · Hanumān's Leap Point",
+      "rf": "4.41.20–23",
+      "sg": 41,
+      "se": "Planted in the ocean by Agastya stands golden, resplendent Mount Mahendra, frequented by divine sages, Yakṣas, and Apsarases, and visited by Indra on every lunar festival. (In Sarga 4.67 / Sundara 5.1, Hanumān leaps across the ocean from this very summit!)",
+      "sk": "ಅಗಸ್ತ್ಯರಿಂದ ಸಮುದ್ರದಲ್ಲಿ ಪ್ರತಿಷ್ಠಾಪಿಸಲ್ಪಟ್ಟ ಬಂಗಾರದ ಮಹೇಂದ್ರ ಪರ್ವತವು ಸಾಗರದಲ್ಲಿ ಮುಳುಗಿ ಶೋಭಿಸುತ್ತದೆ; ಪರ್ವದಿನಗಳಲ್ಲಿ ಇಂದ್ರನು ಇಲ್ಲಿಗೆ ಬರುತ್ತಾನೆ. ಇದೇ ಶಿಖರದಿಂದ ಮುಂದೆ ಹನುಮಂತನು ಲಂಕೆಗೆ ಹಾರುತ್ತಾನೆ.",
+      "md": "Mahendragiri near Kanyakumari (southernmost Western Ghats overlooking the Indian Ocean).",
+      "vs": [
+        {
+          "r": "4.41.20",
+          "s": 41,
+          "v": 20,
+          "i": "agastyenāntare tatra sāgare viniveśitaḥ |\ncitra sānu nagaḥ śrīmān mahendraḥ parvatottamaḥ ||",
+          "tk": "ಅಲ್ಲಿ ಸಮುದ್ರದ ನಡುವೆ ಅಗಸ್ತ್ಯ ಮುನಿಯಿಂದ ಪ್ರತಿಷ್ಠಾಪಿಸಲ್ಪಟ್ಟ, ವಿಚಿತ್ರ ತಪ್ಪಲು-ಮರಗಳಿಂದ ಕೂಡಿದ, ಶ್ರೀಮಂತನೂ ಪರ್ವತೋತ್ತಮನೂ ಆದ ಮಹೇಂದ್ರ ಪರ್ವತವು ಇದೆ;",
+          "te": "planted there within the sea by Agastya, glorious with variegated ridges and trees, stands Mahendra, foremost of mountains,"
+        },
+        {
+          "r": "4.41.21",
+          "s": 41,
+          "v": 21,
+          "i": "jāta rūpamayaḥ śrīmān avagāḍho mahārṇavam |\nnānā vidhaiḥ nagaiḥ phullaiḥ latābhiḥ copaśobhitam ||",
+          "tk": "ಸುವರ್ಣಮಯವೂ ಶ್ರೀಮಂತವೂ ಆದ ಆ ಪರ್ವತವು ಮಹಾಸಮುದ್ರದಲ್ಲಿ ನೆಲೆನಿಂತಿದೆ; ನಾನಾ ಬಗೆಯ ಅರಳಿದ ಮರಗಳಿಂದಲೂ ಬಳ್ಳಿಗಳಿಂದಲೂ ಶೋಭಿಸುತ್ತಿರುವ,",
+          "te": "all of gold and resplendent, plunging deep into the great ocean; adorned with diverse flowering trees and creepers,"
+        },
+        {
+          "r": "4.41.23",
+          "s": 41,
+          "v": 23,
+          "i": "tam upaiti sahasrākṣaḥ sadā parvasu parvasu |\ndvīpaḥ tasyāpare pāre śata yojana visṛtaḥ ||",
+          "tk": "ಸಾವಿರ ಕಣ್ಣುಳ್ಳ ಇಂದ್ರನು ಪ್ರತಿ ಪರ್ವದಿನಗಳಲ್ಲೂ ಆ ಪರ್ವತಕ್ಕೆ ಆಗಮಿಸುತ್ತಾನೆ; ಅದರ ಆಚೆಯ ತೀರದಲ್ಲಿ ನೂರು ಯೋಜನ ವಿಸ್ತಾರವುಳ್ಳ ಒಂದು ದ್ವೀಪವಿದೆ.",
+          "te": "the thousand-eyed Indra always visits it on every sacred lunar day; on its farther shore lies an island stretching a hundred yojanas."
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "q": "south",
+      "st": 9,
+      "rg": 2,
+      "cat": "hazard",
+      "mj": 0,
+      "x": 512,
+      "y": 696,
+      "en": "Aṅgārakā",
+      "sa": "aṅgārakā",
+      "ti": "Aṅgārakā — The Shadow-Seizing Rākṣasī",
+      "sub": "Mid-Ocean Hazard of the Southern Sea",
+      "rf": "4.41.26",
+      "sg": 41,
+      "se": "In the midst of the southern ocean dwells Rāvaṇa's dread rākṣasī renowned as Aṅgārakā (later encountered as Siṃhikā in Sundara Kāṇḍa), who seizes a traveller's shadow and devours her prey.",
+      "sk": "ದಕ್ಷಿಣ ಸಮುದ್ರದ ನಡುವೆ ರಾವಣನಿಗೆ ಸೇರಿದ ಅಂಗಾರಕಾ ಎಂಬ ಪ್ರಸಿದ್ಧ ರಾಕ್ಷಸಿಯಿದ್ದು, ನೆರಳನ್ನು ಹಿಡಿದು ಎಳೆದು ಭಕ್ಷಿಸುತ್ತಾಳೆ (ಸುಂದರಕಾಂಡದಲ್ಲಿ ಹನುಮಂತನು ಸಂಹರಿಸುವ ಸಿಂಹಿಕೆಯೇ ಇವಳು).",
+      "md": "Mythic guardian of the sea-strait between India and Laṅkā.",
+      "vs": [
+        {
+          "r": "4.41.26",
+          "s": 41,
+          "v": 26,
+          "i": "dakṣiṇasya samudrasya madhye tasya tu rākṣasī |\naṃgāraketi vikhyātā chāyām ākṣipya bhojinī ||",
+          "tk": "ಆದರೆ ದಕ್ಷಿಣ ಸಮುದ್ರದ ಮಧ್ಯದಲ್ಲಿ, ಅವನಿಗೆ ಅಧೀನಳಾದ 'ಅಂಗಾರಕಾ' ಎಂಬ ಹೆಸರಿನಿಂದ ಪ್ರಸಿದ್ಧಳಾದ, ನೆರಳನ್ನು ಹಿಡಿದು ಭಕ್ಷಿಸುವ ರಾಕ್ಷಸಿಯೊಬ್ಬಳು ಇದ್ದಾಳೆ.",
+          "te": "In the midst of the southern ocean, however, there dwells a rākṣasī belonging to him, renowned as Aṅgārakā, who seizes one's shadow and devours her prey."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "q": "south",
+      "st": 10,
+      "rg": 2,
+      "cat": "island",
+      "mj": 1,
+      "x": 580,
+      "y": 728,
+      "en": "★ Laṅkā (Rāvaṇa)",
+      "sa": "laṅkā",
+      "ti": "Laṅkā — Rāvaṇa's 100-Yojana Island",
+      "sub": "Primary Target: 'Here Especially Seek Sītā With All Your Might'",
+      "rf": "4.41.23–25",
+      "sg": 41,
+      "se": "Across the sea from Mahendra lies a radiant island stretching 100 yojanas, inaccessible to mortals—the abode of wicked Rāvaṇa, lord of rākṣasas. Sugrīva explicitly singles it out: 'There, in particular, Sītā must be sought with all your heart and might.'",
+      "sk": "ಮಹೇಂದ್ರದ ಆಚೆಯ ದಡದಲ್ಲಿ ನೂರು ಯೋಜನ ವಿಸ್ತಾರವಾದ, ಮನುಷ್ಯರಿಗೆ ಅಗಮ್ಯವೂ ತೇಜೋಮಯವೂ ಆದ ದ್ವೀಪವಿದೆ—ಅದೇ ದುರಾತ್ಮ ರಾವಣನ ವಾಸಸ್ಥಾನ. 'ಅಲ್ಲಿ ವಿಶೇಷವಾಗಿ ಪೂರ್ಣಪ್ರಯತ್ನದಿಂದ ಸೀತೆಯನ್ನು ಹುಡುಕಬೇಕು' ಎಂದು ಸುಗ್ರೀವನು ಸೂಚಿಸುತ್ತಾನೆ.",
+      "md": "Traditionally identified with Sri Lanka across the Palk Strait / Gulf of Mannar.",
+      "vs": [
+        {
+          "r": "4.41.24",
+          "s": 41,
+          "v": 24,
+          "i": "agamyo mānuṣaiḥ dīptaḥ tam mārgadhvam samaṃtataḥ |\ntatra sarvātmanā sītā mārgitavyā viśeṣataḥ ||",
+          "tk": "ಮನುಷ್ಯರಿಗೆ ಅಗಮ್ಯವೂ ತೇಜೋಮಯವೂ ಆದ ಆ ದ್ವೀಪವನ್ನು ಎಲ್ಲೆಡೆಯಿಂದಲೂ ಹುಡುಕಿರಿ; ಅಲ್ಲಿ ವಿಶೇಷವಾಗಿ ಪೂರ್ಣಪ್ರಯತ್ನದಿಂದ ಸೀತೆಯನ್ನು ಅನ್ವೇಷಿಸಬೇಕು.",
+          "te": "Inaccessible to mortals and radiant, search that island on every side; there, in particular, Sītā must be sought with all your heart and might."
+        },
+        {
+          "r": "4.41.25",
+          "s": 41,
+          "v": 25,
+          "i": "sa hi deśaḥ tu vadhyasya rāvaṇasya durātmanaḥ |\nrākṣasādhipateḥ vāsaḥ sahasrākṣa samadyuteḥ ||",
+          "tk": "ಏಕೆಂದರೆ ಆ ಪ್ರದೇಶವೇ ವಧಿಸಲು ಯೋಗ್ಯನಾದ, ದುರಾತ್ಮನೂ, ಇಂದ್ರನಿಗೆ ಸಮಾನವಾದ ತೇಜಸ್ಸುಳ್ಳ ರಾಕ್ಷಸಾಧಿಪತಿಯೂ ಆದ ರಾವಣನ ವಾಸಸ್ಥಾನವಾಗಿದೆ.",
+          "te": "For that very region is the abode of the wicked Rāvaṇa, lord of the rākṣasas—who deserves to be slain, though bright in splendour as the thousand-eyed Indra."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "q": "south",
+      "st": 11,
+      "rg": 3,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 662,
+      "y": 762,
+      "en": "Mount Puṣpitaka",
+      "sa": "puṣpitakaḥ",
+      "ti": "Mount Puṣpitaka (Golden Sun Peak & Silver Moon Peak)",
+      "sub": "100 Yojanas Beyond Laṅkā · Invisible to the Ungrateful",
+      "rf": "4.41.28–31",
+      "sg": 41,
+      "se": "A hundred yojanas past Laṅkā in the ocean stands glorious Mount Puṣpitaka, grazing the sky. The Sun attends its golden peak and the Moon its white silver peak; the ungrateful, the cruel, and unbelievers cannot behold it.",
+      "sk": "ಅದರಾಚೆ ಸಮುದ್ರದಲ್ಲಿ ನೂರು ಯೋಜನ ದೂರದಲ್ಲಿ ಪುಷ್ಪಿತಕ ಪರ್ವತವಿದೆ. ಅದರ ಚಿನ್ನದ ಶಿಖರವನ್ನು ಸೂರ್ಯನೂ, ಬೆಳ್ಳಿಯ ಶಿಖರವನ್ನು ಚಂದ್ರನೂ ಸೇವಿಸುತ್ತಾರೆ; ಕೃತಘ್ನರು, ಕ್ರೂರಿಗಳು ಮತ್ತು ನಾಸ್ತಿಕರಿಗೆ ಇದು ಕಾಣಿಸುವುದಿಲ್ಲ.",
+      "md": "Mythic southern-ocean cosmography beyond Laṅkā.",
+      "vs": [
+        {
+          "r": "4.41.28",
+          "s": 41,
+          "v": 28,
+          "i": "tam atikramya lakṣmīvān samudre śata yojane |\ngiriḥ puṣpitako nāma siddha cāraṇa sevitaḥ ||",
+          "tk": "ಆ ದ್ವೀಪವನ್ನು ದಾಟಿದ ಬಳಿಕ ಸಮುದ್ರದಲ್ಲಿ ನೂರು ಯೋಜನ ದೂರದಲ್ಲಿ, ಸಿದ್ಧ-ಚಾರಣರಿಂದ ಸೇವಿಸಲ್ಪಡುವ ಶೋಭಾಯಮಾನವಾದ 'ಪುಷ್ಪಿತಕ' ಎಂಬ ಪರ್ವತವಿದೆ.",
+          "te": "Passing beyond that, at a distance of a hundred yojanas in the ocean, stands a glorious mountain named Puṣpitaka, frequented by siddhas and cāraṇas."
+        },
+        {
+          "r": "4.41.30",
+          "s": 41,
+          "v": 30,
+          "i": "tasyaikam kāṃcanam śṛṃgam sevate yam divākaraḥ |\nśvetam rājatam ekam ca sevate yam niśākaraḥ |\nna tam kṛtaghnāḥ paśyanti na nṛśaṃsā na nāstikāḥ ||",
+          "tk": "ಅದರ ಒಂದು ಬಂಗಾರದ ಶಿಖರವನ್ನು ಸೂರ್ಯನು ಸೇವಿಸುತ್ತಾನೆ; ಮತ್ತೊಂದು ಬೆಳ್ಳಿಯ ಶುಭ್ರ ಶಿಖರವನ್ನು ಚಂದ್ರನು ಸೇವಿಸುತ್ತಾನೆ. ಆ ಪರ್ವತವನ್ನು ಕೃತಘ್ನರು ನೋಡಲಾರರು, ಕ್ರೂರಿಗಳೂ ನಾಸ್ತಿಕರೂ ನೋಡಲಾರರು.",
+          "te": "One golden peak of it the sun attends, and one white silver peak the moon attends; the ungrateful cannot behold it, nor the cruel, nor unbelievers."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "q": "south",
+      "st": 12,
+      "rg": 3,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 496,
+      "y": 774,
+      "en": "Sūryavān & Vaidyuta",
+      "sa": "sūryavān vaidyutaḥ",
+      "ti": "Mounts Sūryavān & Vaidyuta",
+      "sub": "+14 Yojanas Farther · All-Season Wish-Fruit Trees",
+      "rf": "4.41.31–34",
+      "sg": 41,
+      "se": "Fourteen yojanas beyond Puṣpitaka along a hard path rises formidable Sūryavān, and beyond it Vaidyuta, graced with trees yielding all desired fruits in every season and delectable honeys.",
+      "sk": "ಪುಷ್ಪಿತಕದಾಚೆ ದುರ್ಗಮ ದಾರಿಯಲ್ಲಿ ಹದಿನಾಲ್ಕು ಯೋಜನ ದೂರದಲ್ಲಿ ಸೂರ್ಯವಾನ್ ಪರ್ವತವೂ, ಅದರಾಚೆ ಸರ್ವಋತುಗಳಲ್ಲೂ ಇಷ್ಟಫಲಗಳನ್ನು ನೀಡುವ ವೃಕ್ಷಗಳುಳ್ಳ ವಿದ್ಯುತ ಪರ್ವತವೂ ಇವೆ.",
+      "md": "Mythic southern-ocean archipelago.",
+      "vs": [
+        {
+          "r": "4.41.31",
+          "s": 41,
+          "v": 31,
+          "i": "praṇamya śirasā śailam tam vimārgatha vānarāḥ |\ntam atikramya durdharṣam sūryavān nāma parvataḥ ||",
+          "tk": "ವಾನರರೇ, ಆ ಪರ್ವತಕ್ಕೆ ತಲೆಬಾಗಿ ನಮಸ್ಕರಿಸಿ ಅಲ್ಲಿ ಹುಡುಕಿರಿ; ದುರ್ಗಮವಾದ ಆ ಬೆಟ್ಟವನ್ನು ದಾಟಿದ ಬಳಿಕ 'ಸೂರ್ಯವಾನ್' ಎಂಬ ಪರ್ವತವಿದೆ.",
+          "te": "O monkeys, bowing your heads in reverence to that mountain, search it well; passing beyond that formidable peak lies the mountain named Sūryavān."
+        },
+        {
+          "r": "4.41.32",
+          "s": 41,
+          "v": 32,
+          "i": "adhvanā durvigāhena yojanāni caturdaśa |\ntataḥ tam apy atikramya vaidyuto nāma parvataḥ ||",
+          "tk": "ಪ್ರವೇಶಿಸಲು ಕಷ್ಟವಾದ ಹದಿನಾಲ್ಕು ಯೋಜನ ದಾರಿಯನ್ನು ದಾಟಿದ ಮೇಲೆ ಅಲ್ಲಿಗೆ ತಲುಪುವಿರಿ; ಅನಂತರ ಅದನ್ನೂ ದಾಟಿದ ಬಳಿಕ 'ವೈದ್ಯುತ' ಎಂಬ ಪರ್ವತವಿದೆ,",
+          "te": "Fourteen yojanas farther along a path hard to traverse; then, passing beyond that one as well, stands the mountain named Vaidyuta,"
+        },
+        {
+          "r": "4.41.33",
+          "s": 41,
+          "v": 33,
+          "i": "sarva kāma phalaiḥ vṛkṣaiḥ sarva kāla manoharaiḥ |\ntatra bhuktvā varārhāṇi mūlāni ca phalāni ca ||",
+          "tk": "ಎಲ್ಲಾ ಇಷ್ಟಾರ್ಥಗಳನ್ನು ನೀಡುವ ಫಲಗಳುಳ್ಳ, ಎಲ್ಲಾ ಕಾಲದಲ್ಲೂ ಮನೋಹರವಾಗಿರುವ ಮರಗಳಿಂದ ಕೂಡಿದ ಆ ಪರ್ವತದಲ್ಲಿ ಶ್ರೇಷ್ಠವೂ ಯೋಗ್ಯವೂ ಆದ ಗೆಡ್ಡೆಗೆಣಸುಗಳನ್ನೂ ಹಣ್ಣುಗಳನ್ನೂ ತಿಂದು,",
+          "te": "graced with trees yielding all desired fruits and enchanting in every season; there, O monkeys, having eaten the choicest roots and fruits,"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "q": "south",
+      "st": 13,
+      "rg": 3,
+      "cat": "kingdom",
+      "mj": 1,
+      "x": 580,
+      "y": 816,
+      "en": "Kuñjara & Bhogavatī",
+      "sa": "bhogavatī",
+      "ti": "Mount Kuñjara, Agastya's Palace & Bhogavatī Purī",
+      "sub": "Viśvakarman's Golden Abode & Serpent Capital of Vāsuki",
+      "rf": "4.41.34–38",
+      "sg": 41,
+      "se": "On enchanting Mount Kuñjara stands a divine 10-yojana golden palace built by Viśvakarman for Agastya. Nearby lies Bhogavatī Purī—the broad-avenued city of venomous serpents ruled by fierce serpent-king Vāsuki.",
+      "sk": "ಮನೋಹರ ಕುಂಜರ ಪರ್ವತದಲ್ಲಿ ವಿಶ್ವಕರ್ಮನು ಅಗಸ್ತ್ಯರಿಗಾಗಿ ನಿರ್ಮಿಸಿದ ದಿವ್ಯ ಬಂಗಾರದ ಭವನವಿದೆ. ಅಲ್ಲೇ ಘೋರ ಸರ್ಪರಾಜ ವಾಸುಕಿಯು ವಾಸಿಸುವ, ವಿಷಸರ್ಪಗಳಿಂದ ರಕ್ಷಿಸಲ್ಪಟ್ಟ ವಿಶಾಲ ಬೀದಿಗಳ ಭೋಗವತೀ ಪುರಿಯಿದೆ.",
+      "md": "Mythic Nāga underworld capital placed at the deep southern rim of the earth.",
+      "vs": [
+        {
+          "r": "4.41.35",
+          "s": 41,
+          "v": 35,
+          "i": "agastya bhavanam yatra nirmitam viśvakarmaṇā |\ntatra yojana vistāram ucchritam daśa yojanam ||",
+          "tk": "ಅಲ್ಲಿ ವಿಶ್ವಕರ್ಮನಿಂದ ಅಗಸ್ತ್ಯ ಮುನಿಯ ಭವನವು ನಿರ್ಮಿಸಲ್ಪಟ್ಟಿದೆ; ಅಲ್ಲಿ ಒಂದು ಯೋಜನ ವಿಸ್ತಾರವೂ ಹತ್ತು ಯೋಜನ ಎತ್ತರವೂ ಆದ,",
+          "te": "where an abode for Agastya was fashioned by Viśvakarman; there stands a palace one yojana wide and ten yojanas high,"
+        },
+        {
+          "r": "4.41.36",
+          "s": 41,
+          "v": 36,
+          "i": "śaraṇam kāṃcanam divyam nānā ratna vibhūṣitam |\ntatra bhogavatī nāma sarpāṇām ālayaḥ purī ||",
+          "tk": "ನಾನಾ ರತ್ನಗಳಿಂದ ಅಲಂಕೃತವಾದ ಬಂಗಾರದ ದಿವ್ಯವಾದ ನಿವಾಸವಿದೆ; ಅಲ್ಲಿ ಸರ್ಪಗಳ ವಾಸಸ್ಥಾನವಾದ 'ಭೋಗವತಿ' ಎಂಬ ನಗರವಿದೆ.",
+          "te": "a divine golden dwelling adorned with manifold jewels; there lies the city named Bhogavatī, the habitation of serpents."
+        },
+        {
+          "r": "4.41.38",
+          "s": 41,
+          "v": 38,
+          "i": "sarpa rājo mahāghoro yasyām vasati vāsukiḥ |\nniryāya mārgitavyā ca sā ca bhogavatī purī ||",
+          "tk": "ಅಲ್ಲಿ ಮಹಾಭಯಂಕರನಾದ ಸರ್ಪರಾಜ ವಾಸುಕಿಯು ವಾಸಿಸುತ್ತಾನೆ; ಆ ಭೋಗವತಿ ನಗರದ ಒಳಹೊಕ್ಕು ಹೊರಬಂದು ಎಲ್ಲೆಡೆ ಹುಡುಕಬೇಕು.",
+          "te": "wherein dwells Vāsuki, the dreadfully fierce king of serpents; and that city Bhogavatī must be thoroughly searched from end to end."
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "q": "south",
+      "st": 14,
+      "rg": 3,
+      "cat": "limit",
+      "mj": 1,
+      "x": 580,
+      "y": 888,
+      "en": "Ṛṣabha & Pitṛloka",
+      "sa": "pitṛlokaḥ",
+      "ti": "Mount Ṛṣabha, Rohita Gandharvas & Pitṛloka (Yama's Capital)",
+      "sub": "Untouchable Fiery Sandalwood · Dread Darkness of Earth's End",
+      "rf": "4.41.39–45",
+      "sg": 41,
+      "se": "At earth's southern end rises gem-filled bull-shaped Mount Ṛṣabha, where five sun-bright Rohita Gandharvas guard fiery sandalwood that must never be touched. Beyond lies dread Pitṛloka—Yama's capital shrouded in impenetrable darkness: 'Beyond this there is no passage for any living being.'",
+      "sk": "ಭೂಮಿಯ ದಕ್ಷಿಣ ಅಂತ್ಯದಲ್ಲಿ ರತ್ನಮಯ ಋಷಭ ಪರ್ವತವಿದ್ದು, ಐವರು ರೋಹಿತ ಗಂಧರ್ವರು ಮುಟ್ಟಬಾರದ ಅಗ್ನಿತೇಜದ ಚಂದನವನವನ್ನು ಕಾಯುತ್ತಾರೆ. ಅದರಾಚೆ ಗಾಢಾಂಧಕಾರದ ಯಮನ ರಾಜಧಾನಿಯಾದ ಪಿತೃಲೋಕವಿದೆ; ಅದರಾಚೆ ಯಾವ ಜೀವಿಗೂ ಗತಿಯಿಲ್ಲ.",
+      "md": "Cosmological southern boundary — realm of Yama and the ancestors.",
+      "vs": [
+        {
+          "r": "4.41.40",
+          "s": 41,
+          "v": 40,
+          "i": "sarva ratnamayaḥ śrīmān ṛṣabho nāma parvataḥ |\ngośīrṣakam padmakam ca hariśyāmam ca candanam ||",
+          "tk": "ಸರ್ವರತ್ನಮಯವೂ ಶ್ರೀಮಂತವೂ ಆದ 'ಋಷಭ' ಎಂಬ ಪರ್ವತವಿದೆ; ಅಲ್ಲಿ ಗೋಶೀರ್ಷಕ, ಪದ್ಮಕ ಮತ್ತು ಹರಿಶ್ಯಾಮ ಎಂಬ ಬಗೆಯ ಶ್ರೀಗಂಧದ ಮರಗಳು,",
+          "te": "the glorious mountain named Ṛṣabha, teeming with all kinds of gems; where gośīrṣaka, padmaka, and hariśyāma sandalwood"
+        },
+        {
+          "r": "4.41.44",
+          "s": 41,
+          "v": 44,
+          "i": "ante pṛthivyā durdharṣāḥ tataḥ svarga jitaḥ sthitāḥ |\ntataḥ param na vaḥ sevyaḥ pitṛ lokaḥ sudāruṇaḥ ||",
+          "tk": "ಭೂಮಿಯ ಕೊನೆಯ ಭಾಗದಲ್ಲಿ ದುರ್ಜಯರೂ ಸ್ವರ್ಗಲೋಕವನ್ನು ಗೆದ್ದವರೂ ಆದ ಮಹಾತ್ಮರು ನೆಲೆಸಿದ್ದಾರೆ; ಅದಕ್ಕಿಂತ ಮುಂದೆ ಅತ್ಯಂತ ಭಯಂಕರವಾದ ಪಿತೃಲೋಕವಿದ್ದು, ಅಲ್ಲಿಗೆ ನೀವು ಹೋಗಕೂಡದು.",
+          "te": "At the earth's end abide those unconquerable conquerors of heaven; beyond that lies the dread realm of the ancestors, which you must not enter."
+        },
+        {
+          "r": "4.41.45",
+          "s": 41,
+          "v": 45,
+          "i": "rājadhānī yamasyaiṣā kaṣṭena tamasāvṛtā |\netāvat eva yuṣmābhiḥ vīrā vānara puṃgavāḥ |\nśakyam vicetum gantum vā nāto gatimatām gatiḥ ||",
+          "tk": "ಕಷ್ಟಕರವಾದ ಘೋರ ಅಂಧಕಾರದಿಂದ ಆವೃತವಾದ ಇದು ಯಮನ ರಾಜಧಾನಿಯಾಗಿದೆ; ವೀರರಾದ ವಾನರಶ್ರೇಷ್ಠರೇ, ನಿಮಗೆ ಇಲ್ಲಿಯವರೆಗೆ ಮಾತ್ರವೇ ಹುಡುಕಲು ಅಥವಾ ಹೋಗಲು ಸಾಧ್ಯ; ಇದಕ್ಕಿಂತ ಆಚೆಗೆ ಗತಿವಂತರಾದ ಯಾರಿಗೂ ಪ್ರವೇಶವಿಲ್ಲ.",
+          "te": "Shrouded in impenetrable darkness, this is the capital of Yama; O heroic bulls among monkeys, only thus far can you search or go—beyond this there is no passage for any living being."
+        }
+      ]
+    },
+    {
+      "id": "w1",
+      "q": "west",
+      "st": 1,
+      "rg": 1,
+      "cat": "kingdom",
+      "mj": 1,
+      "x": 502,
+      "y": 432,
+      "en": "Saurāṣṭra & West",
+      "sa": "saurāṣṭrāḥ",
+      "ti": "Saurāṣṭra, Bāhlīka, Candracitra & Westward Rivers",
+      "sub": "Suṣeṇa's 200,000-Vānara Western Expedition",
+      "rf": "4.42.6–9",
+      "sg": 42,
+      "se": "Sugrīva bows to his father-in-law Suṣeṇa (Tārā's father) and sends 200,000 monkeys west through Saurāṣṭra, Bāhlīka, Candracitra, westward-flowing cool rivers, punnāga/ketaka groves, ascetic woods, and desert tracts.",
+      "sk": "ತಾರೆಯ ತಂದೆಯಾದ ಸುಷೇಣನಿಗೆ ನಮಸ್ಕರಿಸಿ ಸುಗ್ರೀವನು ಎರಡು ಲಕ್ಷ ವಾನರರನ್ನು ಸೌರಾಷ್ಟ್ರ, ಬಾಹ್ಲೀಕ, ಚಂದ್ರಚಿತ್ರ, ಪಶ್ಚಿಮಾಭಿಮುಖಿ ನದಿಗಳು, ಕೇತಕೀ ವನಗಳು ಮತ್ತು ಮರುಭೂಮಿ ಪ್ರದೇಶಗಳತ್ತ ಕಳುಹಿಸುತ್ತಾನೆ.",
+      "md": "Saurashtra (Gujarat), Thar desert tracts, and western/NW frontier (Bāhlīka = Bactria / Punjab-Vāhīka).",
+      "vs": [
+        {
+          "r": "4.42.6",
+          "s": 42,
+          "v": 6,
+          "i": "suṣeṇa pramukhā yūyam vaidehīm parimārgatha |\nsaurāṣṭrān saha bāhlīkān caṃdracitrān tathaiva ca ||",
+          "tk": "ಸುಷೇಣನ ನೇತೃತ್ವದಲ್ಲಿರುವ ನೀವೆಲ್ಲರೂ ಸೀತಾದೇವಿಯನ್ನು ಹುಡುಕಿರಿ; ಸೌರಾಷ್ಟ್ರ, ಬಾಹ್ಲೀಕ ಹಾಗೂ ಚಂದ್ರಚಿತ್ರ ಪ್ರದೇಶಗಳಲ್ಲಿಯೂ ಹುಡುಕಿರಿ.",
+          "te": "Headed by Suṣeṇa, do you all thoroughly search for Vaidehī—through the lands of Saurāṣṭra along with Bāhlīka, and likewise Candracitra."
+        },
+        {
+          "r": "4.42.8",
+          "s": 42,
+          "v": 8,
+          "i": "tathā ketaka khaṃḍān ca mārgadhvam hari puṃgavāḥ |\npratyak sroto vahāḥ caiva nadyaḥ śītajalāḥ śivāḥ ||",
+          "tk": "ಹಾಗೆಯೇ ಹೇ ಕಪಿಶ್ರೇಷ್ಠರೇ, ಕೇದಗೆ (ಕೇತಕ) ವನಗಳನ್ನೂ, ಪಶ್ಚಿಮಕ್ಕೆ ಹರಿಯುವ ತಂಪಾದ ಹಾಗೂ ಶುದ್ಧವಾದ ನೀರಿನ ಮಂಗಳಕರ ನದಿಗಳನ್ನೂ ಹುಡುಕಿರಿ.",
+          "te": "Likewise, O bulls among monkeys, search the ketaka thickets and the auspicious, cool-watered rivers that flow westward."
+        }
+      ]
+    },
+    {
+      "id": "w2",
+      "q": "west",
+      "st": 2,
+      "rg": 1,
+      "cat": "kingdom",
+      "mj": 0,
+      "x": 446,
+      "y": 496,
+      "en": "Muracīpattana",
+      "sa": "muracīpattanam",
+      "ti": "Western Sea, Muracīpattana, Jaṭāpura & Avantī",
+      "sub": "Coconut-Lined Western Shore & Ancient Sea Ports",
+      "rf": "4.42.10–14",
+      "sg": 42,
+      "se": "Reach the western ocean teeming with whales and crocodiles, roam its ketaka, tamāla, and coconut forests, and search Muracīpattana, lovely Jaṭāpura, Avantī, Aṅgalepā, and the Alakṣita forest.",
+      "sk": "ತಿಮಿಂಗಿಲ-ಮೊಸಳೆಗಳಿಂದ ಕೂಡಿದ ಪಶ್ಚಿಮ ಸಮುದ್ರತೀರದ ತೆಂಗು-ತಮಾಲ ವನಗಳಲ್ಲೂ, ಮುರಚೀಪತ್ತನ, ಜಟಾಪುರ, ಅವಂತೀ, ಅಂಗಲೇಪಾ ಮತ್ತು ಅಲಕ್ಷಿತ ವನಗಳಲ್ಲೂ ಸೀತೆಯನ್ನು ಹುಡುಕಬೇಕು.",
+      "md": "Arabian Sea coast; Muracīpattana is widely linked by scholars to ancient Muziris (Muciri), the famed pepper-trade port on the western coast!",
+      "vs": [
+        {
+          "r": "4.42.11",
+          "s": 42,
+          "v": 11,
+          "i": "timi nakrākula jalam gatvā drakṣyatha vānarāḥ |\ntataḥ ketaka khaṃḍeṣu tamāla gahaneṣu ca ||",
+          "tk": "ವಾನರರೇ, ತಿಮಿಂಗಿಲ ಮತ್ತು ಮೊಸಳೆಗಳಿಂದ ತುಂಬಿದ ನೀರುಳ್ಳ ಆ ಸಮುದ್ರವನ್ನು ತಲುಪಿ ನೋಡುವಿರಿ; ಅನಂತರ ಕೇತಕ ವನಗಳಲ್ಲಿಯೂ, ದಟ್ಟವಾದ ತಮಾಲ ವನಗಳಲ್ಲಿಯೂ...",
+          "te": "O monkeys, going there you will behold that sea whose waters teem with whales and crocodiles; then in the ketaka groves and dense tamāla woods..."
+        },
+        {
+          "r": "4.42.13",
+          "s": 42,
+          "v": 13,
+          "i": "velātala niveṣṭeṣu parvateṣu vaneṣu ca |\nmuracī pattanam caiva ramyam caiva jaṭā puram ||",
+          "tk": "ಸಮುದ್ರತೀರದ ಪರ್ವತಗಳಲ್ಲಿಯೂ ವನಗಳಲ್ಲಿಯೂ, ಮುರಚೀಪಟ್ಟಣದಲ್ಲಿಯೂ, ರಮಣೀಯವಾದ ಜಟಾಪುರದಲ್ಲಿಯೂ (ಹುಡುಕಿರಿ).",
+          "te": "(Search) among the mountains and woods bordering the seashore, as well as Muracīpattana and the lovely Jaṭāpura."
+        },
+        {
+          "r": "4.42.14",
+          "s": 42,
+          "v": 14,
+          "i": "avaṃtīm aṃgalepām ca tathā cālakṣitam vanam |\nrāṣṭrāṇi ca viśālāni pattanāni tataḥ tataḥ ||",
+          "tk": "ಅವಂತೀ, ಅಂಗಲೇಪಾ ದೇಶಗಳನ್ನೂ, ಹಾಗೆಯೇ ಅಲಕ್ಷಿತವೆಂಬ ವನವನ್ನೂ, ಅಲ್ಲಲ್ಲಿರುವ ವಿಶಾಲವಾದ ರಾಷ್ಟ್ರಗಳನ್ನೂ ಪಟ್ಟಣಗಳನ್ನೂ (ಹುಡುಕಿರಿ).",
+          "te": "(Search) Avantī and Aṅgalepā, as well as the Alakṣita forest, and the extensive kingdoms and towns everywhere."
+        }
+      ]
+    },
+    {
+      "id": "w3",
+      "q": "west",
+      "st": 3,
+      "rg": 2,
+      "cat": "mountain",
+      "mj": 1,
+      "x": 420,
+      "y": 412,
+      "en": "Hemagiri (Sindhu)",
+      "sa": "hemagiriḥ",
+      "ti": "Sindhu Confluence & Mount Hemagiri",
+      "sub": "100-Peaked Mountain of Winged Lions Carrying Whales & Elephants",
+      "rf": "4.42.15–19",
+      "sg": 42,
+      "se": "Where the Sindhu (Indus) meets the western ocean stands hundred-peaked golden Mount Hemagiri. On its slopes dwell winged lions that lift whales, great fish, and even elephants up to their cliffside nests.",
+      "sk": "ಸಿಂಧು ನದಿಯು ಸಾಗರವನ್ನು ಸೇರುವ ಸಂಗಮದಲ್ಲಿ ನೂರು ಶಿಖರಗಳ ಹೇಮಗಿರಿ ಪರ್ವತವಿದೆ. ಅದರ ತಪ್ಪಲುಗಳಲ್ಲಿ ರೆಕ್ಕೆಗಳುಳ್ಳ ಸಿಂಹಗಳು ವಾಸಿಸುತ್ತವೆ; ಅವು ತಿಮಿಂಗಿಲ, ದೊಡ್ಡ ಮೀನು ಮತ್ತು ಆನೆಗಳನ್ನೂ ತಮ್ಮ ಗೂಡುಗಳಿಗೆ ಎತ್ತಿಕೊಂಡು ಹೋಗುತ್ತವೆ.",
+      "md": "Indus delta / Makran coastal ranges merging into maritime legend (winged lions / griffin-like motifs).",
+      "vs": [
+        {
+          "r": "4.42.15",
+          "s": 42,
+          "v": 15,
+          "i": "siṃdhu sāgarayoḥ caiva saṃgame tatra parvataḥ |\nmahān hema giriḥ nāma śata śṛṃgo mahādrumaḥ ||",
+          "tk": "ಅಲ್ಲಿ ಸಿಂಧು ನದಿ ಮತ್ತು ಸಾಗರಗಳ ಸಂಗಮದಲ್ಲಿ ನೂರು ಶಿಖರಗಳುಳ್ಳ, ದೊಡ್ಡ ಮರಗಳಿಂದ ಕೂಡಿದ ಹೇಮಗಿರಿ ಎಂಬ ಮಹಾಪರ್ವತವಿದೆ.",
+          "te": "There, at the confluence of the Sindhu and the ocean, stands a mighty mountain named Hemagiri, with a hundred peaks and giant trees."
+        },
+        {
+          "r": "4.42.16",
+          "s": 42,
+          "v": 16,
+          "i": "tatra prastheṣu ramyeṣu siṃhāḥ pakṣa gamāḥ sthitāḥ |\ntimi matsya gajāṃś caiva nīḍāny āropayanti te ||",
+          "tk": "ಅದರ ರಮ್ಯವಾದ ತಪ್ಪಲುಗಳಲ್ಲಿ ರೆಕ್ಕೆಗಳುಳ್ಳ ಸಿಂಹಗಳು ವಾಸಿಸುತ್ತವೆ; ಅವು ತಿಮಿಂಗಿಲ, ಮೀನು ಮತ್ತು ಆನೆಗಳನ್ನೂ ಸಹ ತಮ್ಮ ಗೂಡುಗಳಿಗೆ ಎತ್ತಿಕೊಂಡು ಹೋಗುತ್ತವೆ.",
+          "te": "On its lovely slopes dwell winged lions; they carry up whales, great fish, and even elephants to their nests."
+        }
+      ]
+    },
+    {
+      "id": "w4",
+      "q": "west",
+      "st": 4,
+      "rg": 2,
+      "cat": "island",
+      "mj": 0,
+      "x": 364,
+      "y": 476,
+      "en": "Pāriyātra Cape",
+      "sa": "pāriyātraḥ",
+      "ti": "Pāriyātra Headland — 24 Crore Fiery Gandharvas",
+      "sub": "100-Yojana Golden Promontory · 'Do Not Pluck Any Fruit'",
+      "rf": "4.42.19–24",
+      "sg": 42,
+      "se": "A hundred-yojana golden headland of Pāriyātra juts into the western sea, inhabited by 24 crore (240 million) fiery, shape-shifting Gandharvas who guard its fruits and roots. Search with strict restraint—never provoke them or take any fruit.",
+      "sk": "ಪಶ್ಚಿಮ ಸಮುದ್ರದಲ್ಲಿ ನೂರು ಯೋಜನ ವಿಸ್ತಾರವಾದ ಬಂಗಾರದ ಪಾರಿಯಾತ್ರ ಭೂಶಿರದಲ್ಲಿ ಅಗ್ನಿತೇಜದ ೨೪ ಕೋಟಿ ಗಂಧರ್ವರು ವಾಸಿಸುತ್ತಾರೆ. ಅವರನ್ನು ಕೆಣಕದೆ, ಅಲ್ಲಿನ ಹಣ್ಣುಗಳನ್ನು ಕೀಳದೆ ಸಂಯಮದಿಂದ ಸೀತೆಯನ್ನು ಹುಡುಕಬೇಕು.",
+      "md": "Western oceanic promontory in epic cosmography (distinct from the inland Pāriyātra/Aravalli range).",
+      "vs": [
+        {
+          "r": "4.42.20",
+          "s": 42,
+          "v": 20,
+          "i": "durdarśām pāriyātrasya gatā drakṣyatha vānarāḥ |\nkoṭyaḥ tatra caturviṃśat gaṃdharvāṇām tarasvinām ||",
+          "tk": "ವಾನರರೇ, ಪಾರಿಯಾತ್ರ ಪರ್ವತದ ದುರ್ದರ್ಶವಾದ ಆ ಸುವರ್ಣಭೂಶಿರವನ್ನು ಅಲ್ಲಿಗೆ ಹೋದ ನೀವು ನೋಡುವಿರಿ; ಅಲ್ಲಿ ಬಲಿಷ್ಠರಾದ ಇಪ್ಪತ್ತನಾಲ್ಕು ಕೋಟಿ ಗಂಧರ್ವರು...",
+          "te": "O monkeys, having gone there you will behold that awesome headland of Pāriyātra; there, twenty-four crores of swift Gandharvas..."
+        },
+        {
+          "r": "4.42.22",
+          "s": 42,
+          "v": 22,
+          "i": "nātyāsādayitavyāḥ te vānaraiḥ bhīma vikramaiḥ |\nnādeyam ca phalam tasmāt deśāt kiṃcit plavaṃgamaiḥ ||",
+          "tk": "ಭೀಮಪರಾಕ್ರಮಿಗಳಾದ ವಾನರರು ಅವರ ಸಮೀಪಕ್ಕೆ ಹೋಗಬಾರದು (ಅವರನ್ನು ಕೆಣಕಬಾರದು); ವಾನರರು ಆ ಪ್ರದೇಶದಿಂದ ಯಾವ ಹಣ್ಣನ್ನೂ ತೆಗೆದುಕೊಳ್ಳಬಾರದು.",
+          "te": "Even by monkeys of terrible prowess they should not be provoked or approached too closely; nor should any fruit be taken by the monkeys from that region."
+        }
+      ]
+    },
+    {
+      "id": "w5",
+      "q": "west",
+      "st": 5,
+      "rg": 2,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 344,
+      "y": 546,
+      "en": "Mount Vajra",
+      "sa": "vajraḥ",
+      "ti": "Mount Vajra (The Beryl Thunderbolt Peak)",
+      "sub": "100 Yojanas High in the Western Sea",
+      "rf": "4.42.25–26",
+      "sg": 42,
+      "se": "Gleaming like blue beryl and shaped like a diamond thunderbolt, glorious Mount Vajra rises evenly 100 yojanas from the sea, draped in trees and creepers.",
+      "sk": "ವೈಡೂರ್ಯದಂತೆ ಹೊಳೆಯುವ, ವಜ್ರಾಯುಧದ ಆಕಾರದ ನೂರು ಯೋಜನ ಎತ್ತರದ ವಜ್ರ ಪರ್ವತವು ಸಮುದ್ರದಲ್ಲಿ ನಿಂತಿದ್ದು, ಅದರ ಗುಹೆಗಳನ್ನು ಚೆನ್ನಾಗಿ ಶೋಧಿಸಬೇಕು.",
+      "md": "Mythic jewel-peak of the Western Ocean.",
+      "vs": [
+        {
+          "r": "4.42.25",
+          "s": 42,
+          "v": 25,
+          "i": "tatra vaidūrya varṇābho vajra saṃsthāna saṃsthitaḥ |\nnānā druma latākīrṇo vajraḥ nāma mahāgiriḥ ||",
+          "tk": "ಅಲ್ಲಿ ವೈಡೂರ್ಯದ ಬಣ್ಣದಂತೆ ಕಾಂತಿಯುಳ್ಳ, ವಜ್ರದ ಆಕಾರದಲ್ಲಿ ನಿಂತಿರುವ, ನಾನಾ ಬಗೆಯ ಮರಗಳು ಮತ್ತು ಬಳ್ಳಿಗಳಿಂದ ತುಂಬಿದ 'ವಜ್ರ' ಎಂಬ ಮಹಾಪರ್ವತವಿದೆ.",
+          "te": "There stands a great mountain named Vajra, gleaming like beryl, shaped like a diamond thunderbolt, and covered with diverse trees and creepers."
+        },
+        {
+          "r": "4.42.26",
+          "s": 42,
+          "v": 26,
+          "i": "śrīmān samuditaḥ tatra yojanānām śatam samam |\nguhāḥ tatra vicetavyāḥ prayatnena plavaṃgamāḥ ||",
+          "tk": "ಅಲ್ಲಿ ನೂರು ಯೋಜನಗಳಷ್ಟು ಎತ್ತರವಾಗಿ ಬೆಳೆದು ನಿಂತ ಶೋಭಾಯಮಾನವಾದ ಆ ಪರ್ವತವಿದೆ; ವಾನರರೇ, ಅಲ್ಲಿನ ಗುಹೆಗಳನ್ನು ಪ್ರಯತ್ನಪೂರ್ವಕವಾಗಿ ಹುಡುಕಬೇಕು.",
+          "te": "Glorious, it rises there evenly to a height of a hundred yojanas; O monkeys, its caves must be diligently searched."
+        }
+      ]
+    },
+    {
+      "id": "w6",
+      "q": "west",
+      "st": 6,
+      "rg": 3,
+      "cat": "mountain",
+      "mj": 1,
+      "x": 288,
+      "y": 424,
+      "en": "Mount Cakravān",
+      "sa": "cakravān",
+      "ti": "Mount Cakravān — Forge of the Sudarśana Cakra",
+      "sub": "Where Viṣṇu Slew Pañcajana & Hayagrīva for Conch & Discus",
+      "rf": "4.42.27–29",
+      "sg": 42,
+      "se": "In the fourth quarter of the western sea rises Mount Cakravān, where Viśvakarman forged the thousand-spoked discus and where Viṣṇu slew Pañcajana and Hayagrīva to obtain the Pāñcajanya conch and Sudarśana discus.",
+      "sk": "ಸಮುದ್ರದ ನಾಲ್ಕನೆಯ ಭಾಗದಲ್ಲಿರುವ ಚಕ್ರವಾನ್ ಪರ್ವತದಲ್ಲಿ ವಿಶ್ವಕರ್ಮನು ಸಹಸ್ರಾರ ಚಕ್ರವನ್ನು ನಿರ್ಮಿಸಿದನು; ಅಲ್ಲೇ ಪುರುಷೋತ್ತಮ ವಿಷ್ಣುವು ಪಂಚಜನ ಮತ್ತು ಹಯಗ್ರೀವರನ್ನು ಸಂಹರಿಸಿ ಶಂಖ-ಚಕ್ರಗಳನ್ನು ಪಡೆದನು.",
+      "md": "Pure Vaiṣṇava mythic geography of the Western Sea.",
+      "vs": [
+        {
+          "r": "4.42.27",
+          "s": 42,
+          "v": 27,
+          "i": "catur bhāge samudrasya cakravān nāma parvataḥ |\ntatra cakram sahasrāram nirmitam viśvakarmaṇā ||",
+          "tk": "ಸಮುದ್ರದ ನಾಲ್ಕನೆಯ ಭಾಗದಲ್ಲಿ 'ಚಕ್ರವಾನ್' ಎಂಬ ಪರ್ವತವಿದೆ; ಅಲ್ಲಿ ವಿಶ್ವಕರ್ಮನಿಂದ ಸಾವಿರ ಅರೆಗಳುಳ್ಳ ಚಕ್ರವು ನಿರ್ಮಿಸಲ್ಪಟ್ಟಿತು.",
+          "te": "In the fourth quarter of the ocean lies a mountain named Cakravān; there a thousand-spoked discus was fashioned by Viśvakarman."
+        },
+        {
+          "r": "4.42.28",
+          "s": 42,
+          "v": 28,
+          "i": "tatra paṃcajanam hatvā hayagrīvam ca dānavam |\nājahāra tataḥ cakram śaṃkham ca puruṣottamaḥ ||",
+          "tk": "ಅಲ್ಲಿ ಪುರುಷೋತ್ತಮನಾದ ಮಹಾವಿಷ್ಣುವು ಪಂಚಜನ ಮತ್ತು ಹಯಗ್ರೀವನೆಂಬ ದಾನವರನ್ನು ಸಂಹರಿಸಿ, ಅಲ್ಲಿಂದ ಸುದರ್ಶನ ಚಕ್ರವನ್ನೂ ಪಾಂಚಜನ್ಯ ಶಂಖವನ್ನೂ ತೆಗೆದುಕೊಂಡನು.",
+          "te": "There Puruṣottama (Viṣṇu), having slain Pañcajana and the demon Hayagrīva, carried off the discus and the conch."
+        }
+      ]
+    },
+    {
+      "id": "w7",
+      "q": "west",
+      "st": 7,
+      "rg": 3,
+      "cat": "kingdom",
+      "mj": 0,
+      "x": 264,
+      "y": 514,
+      "en": "Varāha & Prāgjyotiṣa",
+      "sa": "prāgjyotiṣam",
+      "ti": "Mount Varāha & Golden Prāgjyotiṣa",
+      "sub": "64-Yojana Golden Peak · Fortress of Naraka in Varuṇa's Sea",
+      "rf": "4.42.30–32",
+      "sg": 42,
+      "se": "In Varuṇa's fathomless sea rises 64-yojana golden-peaked Mount Varāha, holding the golden city Prāgjyotiṣa where the wicked asura Naraka dwells. (Strikingly, Vālmīki places Prāgjyotiṣa in the far West, unlike later Purāṇas which place it in Assam!)",
+      "sk": "ವರುಣನ ಅಗಾಧ ಸಮುದ್ರದಲ್ಲಿ ೬೪ ಯೋಜನ ವಿಸ್ತಾರದ ಬಂಗಾರದ ವರಾಹ ಪರ್ವತವೂ, ಅಲ್ಲಿ ದುಷ್ಟ ನರಕಾಸುರನು ವಾಸಿಸುವ ಚಿನ್ನದ ಪ್ರಾಗ್ಜ್ಯೋತಿಷ ಪುರಿಯೂ ಇವೆ.",
+      "md": "Notable textual detail: later Purāṇas locate Prāgjyotiṣa in Assam (East), whereas Kiṣkindhā Kāṇḍa 4.42 places Narakāsura's golden city in the far Western Sea!",
+      "vs": [
+        {
+          "r": "4.42.30",
+          "s": 42,
+          "v": 30,
+          "i": "yojanāni catuḥ ṣaṣṭiḥ varāho nāma parvataḥ |\nsuvarṇa śṛṃgaḥ sumahān agādhe varuṇālaye ||",
+          "tk": "ಅಗಾಧವಾದ ವರುಣನ ಆಲಯವಾದ ಸಮುದ್ರದಲ್ಲಿ ಅರುವತ್ತನಾಲ್ಕು ಯೋಜನ ವಿಸ್ತಾರದ, ಚಿನ್ನದ ಶಿಖರವುಳ್ಳ 'ವರಾಹ' ಎಂಬ ಅತ್ಯಂತ ದೊಡ್ಡ ಪರ್ವತವಿದೆ.",
+          "te": "In the fathomless abode of Varuṇa stands a mighty golden-peaked mountain named Varāha, sixty-four yojanas in extent."
+        },
+        {
+          "r": "4.42.31",
+          "s": 42,
+          "v": 31,
+          "i": "tatra prāk jyotiṣam nāma jātarūpamayam puram |\nyasmin vasati duṣṭātmā narako nāma dānavaḥ ||",
+          "tk": "ಅಲ್ಲಿ 'ಪ್ರಾಗ್ಜ್ಯೋತಿಷ' ಎಂಬ ಸುವರ್ಣಮಯವಾದ ಪಟ್ಟಣವಿದೆ; ಅದರಲ್ಲಿ ನರಕನೆಂಬ ದುಷ್ಟಾತ್ಮನಾದ ದಾನವನು ವಾಸಿಸುತ್ತಾನೆ.",
+          "te": "There lies a golden city named Prāgjyotiṣa, wherein dwells the wicked-souled demon named Naraka."
+        }
+      ]
+    },
+    {
+      "id": "w8",
+      "q": "west",
+      "st": 8,
+      "rg": 3,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 216,
+      "y": 456,
+      "en": "Mount Megha",
+      "sa": "meghaḥ",
+      "ti": "Mount Megha — Peak of Indra's Consecration",
+      "sub": "All-Gold Mountain of Roaring Cascades",
+      "rf": "4.42.33–35",
+      "sg": 42,
+      "se": "Beyond Varāha stands wholly golden Mount Megha, resounding with waterfalls and excited elephants, boars, lions, and tigers—the mountain where Indra was consecrated king by the gods.",
+      "sk": "ಅದರಾಚೆ ಜಲಪಾತಗಳ ಘರ್ಜನೆಯಿಂದಲೂ ಆನೆ-ಸಿಂಹ-ಹುಲಿಗಳ ಗರ್ಜನೆಯಿಂದಲೂ ತುಂಬಿದ, ದೇವತೆಗಳು ಇಂದ್ರನಿಗೆ ಪಟ್ಟಾಭಿಷೇಕ ಮಾಡಿದ ಬಂಗಾರದ ಮೇಘ ಪರ್ವತವಿದೆ.",
+      "md": "Mythic western mountain guarded by Mahendra (Indra).",
+      "vs": [
+        {
+          "r": "4.42.33",
+          "s": 42,
+          "v": 33,
+          "i": "tam atikramya śailendram kāṃcanāntara darśanam |\nparvataḥ sarva sauvarṇo dhārā prasravaṇāyutaḥ ||",
+          "tk": "ಒಳಭಾಗದಲ್ಲಿ ಚಿನ್ನದ ಕಾಂತಿಯನ್ನು ಹೊಂದಿರುವ ಆ ಪರ್ವತಶ್ರೇಷ್ಠವನ್ನು ದಾಟಿದ ಮೇಲೆ, ಸಂಪೂರ್ಣವಾಗಿ ಬಂಗಾರದಿಂದ ಕೂಡಿದ ಮತ್ತು ಜಲಧಾರೆ-ಝರಿಗಳಿಂದ ಯುಕ್ತವಾದ ಇನ್ನೊಂದು ಪರ್ವತವಿದೆ.",
+          "te": "Beyond that king of mountains with golden interior recesses, there is a mountain wholly of gold, abounding in torrents and cascades."
+        },
+        {
+          "r": "4.42.35",
+          "s": 42,
+          "v": 35,
+          "i": "yasmin hari hayaḥ śrīmān mahendraḥ pākaśāsanaḥ |\nabhiṣiktaḥ surai rājā megho nāma sa parvataḥ ||",
+          "tk": "ಯಾವ ಪರ್ವತದ ಮೇಲೆ ಹಸಿರು ಕುದುರೆಗಳುಳ್ಳ ಶ್ರೀಮಂತನಾದ, ಪಾಕಾಸುರಶಾಸನನಾದ ಮಹೇಂದ್ರನು ದೇವತೆಗಳಿಂದ ರಾಜನಾಗಿ ಅಭಿಷೇಕಿಸಲ್ಪಟ್ಟನೋ, ಅದೇ 'ಮೇಘ' ಎಂಬ ಪರ್ವತ.",
+          "te": "That mountain on which the glorious Mahendra, lord of bay steeds and chastiser of Pāka, was consecrated king by the gods is named Megha."
+        }
+      ]
+    },
+    {
+      "id": "w9",
+      "q": "west",
+      "st": 9,
+      "rg": 3,
+      "cat": "cosmic",
+      "mj": 1,
+      "x": 194,
+      "y": 384,
+      "en": "King Meru",
+      "sa": "meruḥ",
+      "ti": "60,000 Golden Mountains & King Meru",
+      "sub": "Sun-Blessed Golden Peaks Where Gods Worship Dusk",
+      "rf": "4.42.36–42",
+      "sg": 42,
+      "se": "Beyond Megha rise 60,000 sunlit golden mountains encircling King Meru. By the Sun's boon, everything on Meru stays golden day and night; Viśvedevas, Vasus, and Maruts gather here at evening twilight to attend the Sun before it speeds to Asta.",
+      "sk": "ಮೇಘ ಪರ್ವತದಾಚೆ ಉದಯಸೂರ್ಯನ ಕಾಂತಿಯ ಅರವತ್ತು ಸಾವಿರ ಬಂಗಾರದ ಪರ್ವತಗಳ ನಡುವೆ ಪರ್ವತರಾಜ ಮೇರು ಇದೆ. ಸೂರ್ಯನ ವರದಿಂದ ಅಲ್ಲಿರುವುದೆಲ್ಲ ಹಗಲು-ರಾತ್ರಿ ಚಿನ್ನವಾಗಿಯೇ ಬೆಳಗುತ್ತದೆ; ಸಂಜೆಯಲ್ಲಿ ದೇವತೆಗಳು ಅಲ್ಲಿ ಸೂರ್ಯನನ್ನು ಪೂಜಿಸುತ್ತಾರೆ.",
+      "md": "Cosmic Golden Axis Mountain (placed along the Sun's evening arc between Megha and Astaparvata in Sarga 4.42).",
+      "vs": [
+        {
+          "r": "4.42.36",
+          "s": 42,
+          "v": 36,
+          "i": "tam atikramya śailendram mahendra paripālitam |\nṣaṣṭim giri sahasrāṇi kāṃcanāni gamiṣyatha ||",
+          "tk": "ಮಹೇಂದ್ರನಿಂದ ರಕ್ಷಿಸಲ್ಪಟ್ಟ ಆ ಪರ್ವತಶ್ರೇಷ್ಠವನ್ನು ದಾಟಿದ ನಂತರ, ಅರವತ್ತು ಸಾವಿರ ಬಂಗಾರದ ಪರ್ವತಗಳ ಬಳಿಗೆ ನೀವು ಹೋಗುವಿರಿ.",
+          "te": "Passing beyond that lord of mountains guarded by Mahendra, you will come to sixty thousand golden mountains."
+        },
+        {
+          "r": "4.42.38",
+          "s": 42,
+          "v": 38,
+          "i": "teṣām madhye sthito rājā meruḥ uttama parvataḥ |\nādityena prasannena śailo datta varaḥ purā ||",
+          "tk": "ಅವುಗಳ ಮಧ್ಯದಲ್ಲಿ ಪರ್ವತಗಳ ರಾಜನಾದ ಉತ್ತಮ ಪರ್ವತ ಮೇರುವು ನೆಲೆಸಿದೆ; ಹಿಂದೆ ಪ್ರಸನ್ನನಾದ ಸೂರ್ಯನು ಈ ಪರ್ವತಕ್ಕೆ ವರವನ್ನು ನೀಡಿದ್ದನು.",
+          "te": "In their midst stands King Meru, foremost of mountains; of old, this mountain was granted a boon by the pleased Sun-god."
+        },
+        {
+          "r": "4.42.41",
+          "s": 42,
+          "v": 41,
+          "i": "viśvedevāḥ ca vasavo marutaḥ ca divaukasaḥ |\nāgatya paścimām saṃdhyām merum uttama parvatam ||",
+          "tk": "ವಿಶ್ವೇದೇವತೆಗಳು, ವಸುಗಳು ಮತ್ತು ಮರುತ್ತುಗಳೆಂಬ ದೇವತೆಗಳು ಸಾಯಂಕಾಲದಲ್ಲಿ ಉತ್ತಮ ಪರ್ವತವಾದ ಮೇರುವಿಗೆ ಬಂದು...",
+          "te": "The Viśvedevas, Vasus, Maruts, and other dwellers of heaven, coming at evening twilight to Meru, the foremost mountain..."
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "q": "west",
+      "st": 10,
+      "rg": 3,
+      "cat": "marvel",
+      "mj": 0,
+      "x": 166,
+      "y": 526,
+      "en": "Merusāvarṇi",
+      "sa": "merusāvarṇiḥ",
+      "ti": "Ten-Crested Golden Palm & Sage Merusāvarṇi",
+      "sub": "Monument Between Meru & Asta · Ask the Sage for Sītā",
+      "rf": "4.42.46–49",
+      "sg": 42,
+      "se": "Between Meru and Asta gleams a glorious ten-crested golden palm tree on a wondrous altar. There dwells the Brahmā-like ascetic sage Merusāvarṇi; bow with heads to the ground and ask him for news of Sītā.",
+      "sk": "ಮೇರು ಮತ್ತು ಅಸ್ತ ಪರ್ವತಗಳ ನಡುವೆ ಹತ್ತು ತಲೆಗಳ ಬಂಗಾರದ ತಾಳೆಮರವೂ ಅದ್ಭುತ ವೇದಿಕೆಯೂ ಇವೆ. ಅಲ್ಲಿ ಬ್ರಹ್ಮಸಮಾನರಾದ ಮೇರುಸಾವರ್ಣಿ ಮಹರ್ಷಿಗಳಿಗೆ ಶಿರಬಾಗಿ ನಮಸ್ಕರಿಸಿ ಸೀತೆಯ ಸುದ್ದಿಯನ್ನು ಕೇಳಬೇಕು.",
+      "md": "Mythic western counterpoint to the 3-headed golden palm banner of Ananta in the East (4.40.53).",
+      "vs": [
+        {
+          "r": "4.42.46",
+          "s": 42,
+          "v": 46,
+          "i": "antarā merum astam ca tālo daśa śirā mahān |\njātarūpamayaḥ śrīmān bhrājate citra vedikaḥ ||",
+          "tk": "ಮೇರು ಮತ್ತು ಅಸ್ತಾಚಲ ಪರ್ವತಗಳ ನಡುವೆ ಸುವರ್ಣಮಯವಾದ, ಶೋಭಾಯಮಾನವಾದ, ವಿಚಿತ್ರ ವೇದಿಕೆಯುಳ್ಳ, ಹತ್ತು ತಲೆಗಳುಳ್ಳ (ಹತ್ತು ಶಾಖೆ/ಶಿರವುಳ್ಳ) ಮಹಾ ತಾಳವೃಕ್ಷವು ಪ್ರಕಾಶಿಸುತ್ತದೆ.",
+          "te": "Between Meru and Asta shines a glorious, golden, ten-crested mighty palm tree with a wondrous altar-platform."
+        },
+        {
+          "r": "4.42.48",
+          "s": 42,
+          "v": 48,
+          "i": "yatra tiṣṭhati dharmajñaḥ tapasā svena bhāvitaḥ |\nmeru sāvarṇir ity eṣa khyāto vai brahmaṇā samaḥ ||",
+          "tk": "ಅಲ್ಲಿ ತನ್ನ ತಪಸ್ಸಿನಿಂದ ಪಾವನರಾದ ಧರ್ಮಜ್ಞರಾದ ಮಹರ್ಷಿಗಳು ನೆಲೆಸಿದ್ದಾರೆ; ಅವರು 'ಮೇರುಸಾವರ್ಣಿ' ಎಂದು ಬ್ರಹ್ಮನಿಗೆ ಸಮಾನರಾಗಿ ಪ್ರಸಿದ್ಧರಾಗಿದ್ದಾರೆ.",
+          "te": "There dwells the knower of righteousness, purified by his own austerities, renowned as Merusāvarṇi, verily equal to Brahmā."
+        },
+        {
+          "r": "4.42.49",
+          "s": 42,
+          "v": 49,
+          "i": "praṣṭavyo merusāvarṇiḥ maharṣiḥ sūrya saṃnibhaḥ |\npraṇamya śirasā bhūmau pravṛttim maithilīm prati ||",
+          "tk": "ನೆಲಕ್ಕೆ ತಲೆಯಿಟ್ಟು ನಮಸ್ಕರಿಸಿ, ಸೂರ್ಯನಂತೆ ತೇಜಸ್ವಿಯಾದ ಮೇರುಸಾವರ್ಣಿ ಮಹರ್ಷಿಯನ್ನು ಸೀತಾದೇವಿಯ ಕುರಿತಾದ ವೃತ್ತಾಂತವನ್ನು ಕೇಳಬೇಕು.",
+          "te": "Bowing with heads to the ground, the sun-like great sage Merusāvarṇi should be asked for news concerning Maithilī."
+        }
+      ]
+    },
+    {
+      "id": "w11",
+      "q": "west",
+      "st": 11,
+      "rg": 3,
+      "cat": "cosmic",
+      "mj": 1,
+      "x": 104,
+      "y": 470,
+      "en": "Astaparvata",
+      "sa": "astaparvataḥ",
+      "ti": "Astaparvata (Sunset Mountain) & Varuṇa's Palace",
+      "sub": "10,000 Yojanas from Meru · Viśvakarman's Palace of Varuṇa",
+      "rf": "4.42.42–45",
+      "sg": 42,
+      "se": "Crossing 10,000 yojanas unseen in half a muhūrta, the Sun arrives at towering Astaparvata (the Setting Mountain). Upon its crest stands a sun-bright celestial palace built by Viśvakarman—the abode of noose-holding Varuṇa.",
+      "sk": "ಸೂರ್ಯನು ಹತ್ತು ಸಾವಿರ ಯೋಜನ ದೂರವನ್ನು ಅರ್ಧ ಮುಹೂರ್ತದಲ್ಲಿ ಕ್ರಮಿಸಿ ಅಸ್ತಪರ್ವತವನ್ನು ಸೇರುತ್ತಾನೆ. ಅದರ ಶಿಖರದಲ್ಲಿ ವಿಶ್ವಕರ್ಮ ನಿರ್ಮಿತ ದಿವ್ಯ ಪ್ರಾಸಾದದಲ್ಲಿ ಪಾಶಧಾರಿಯಾದ ವರುಣದೇವನು ವಾಸಿಸುತ್ತಾನೆ.",
+      "md": "Cosmic Sunset Mountain marking the western edge of the sunlit world.",
+      "vs": [
+        {
+          "r": "4.42.43",
+          "s": 42,
+          "v": 43,
+          "i": "yojanānām sahasrāṇi daśa tāni divākaraḥ |\nmuhūrtārdhena tam śīghram abhiyāti śiloccayam ||",
+          "tk": "ಸೂರ್ಯನು ಆ ಹತ್ತು ಸಾವಿರ ಯೋಜನಗಳಷ್ಟು ದೂರವನ್ನು ಕೇವಲ ಅರ್ಧ ಮುಹೂರ್ತದಲ್ಲಿ ವೇಗವಾಗಿ ಕ್ರಮಿಸಿ ಆ ಪರ್ವತವನ್ನು ತಲುಪುತ್ತಾನೆ.",
+          "te": "Those ten thousand yojanas the Sun traverses swiftly in half a muhūrta, reaching that lofty mountain."
+        },
+        {
+          "r": "4.42.44",
+          "s": 42,
+          "v": 44,
+          "i": "śṛṃge tasya mahat divyam bhavanam sūrya saṃnibham |\nprāsāda gaṇa saṃbādham vihitam viśvakarmaṇā ||",
+          "tk": "ಆ ಅಸ್ತಾಚಲ ಪರ್ವತದ ಶಿಖರದಲ್ಲಿ ವಿಶ್ವಕರ್ಮನಿಂದ ನಿರ್ಮಿಸಲ್ಪಟ್ಟ, ಅನೇಕ ಮಹಲುಗಳ ಸಮೂಹದಿಂದ ತುಂಬಿದ, ಸೂರ್ಯನಂತೆ ಪ್ರಕಾಶಿಸುವ ಮಹತ್ತಾದ ದಿವ್ಯಭವನವಿದೆ.",
+          "te": "Upon its summit stands a great, celestial palace, resembling the sun and crowded with clusters of mansions, built by Viśvakarman."
+        },
+        {
+          "r": "4.42.45",
+          "s": 42,
+          "v": 45,
+          "i": "śobhitam tarubhiḥ citraiḥ nānā pakṣi samākulaiḥ |\nniketam pāśa hastasya varuṇasya mahātmanaḥ ||",
+          "tk": "ನಾನಾ ಬಗೆಯ ಪಕ್ಷಿಗಳಿಂದ ತುಂಬಿದ ವಿಚಿತ್ರ ವೃಕ್ಷಗಳಿಂದ ಶೋಭಿಸುವ ಆ ಭವನವು ಪಾಶಹಸ್ತನಾದ ಮಹಾತ್ಮ ವರುಣನ ನಿವಾಸವಾಗಿದೆ.",
+          "te": "Adorned with wondrous trees teeming with manifold birds, it is the abode of the great-souled Varuṇa, who holds the noose in his hand."
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "q": "west",
+      "st": 12,
+      "rg": 3,
+      "cat": "limit",
+      "mj": 0,
+      "x": 46,
+      "y": 470,
+      "en": "Western Void",
+      "sa": "abhāskaram",
+      "ti": "Sunless Western Void — Limit of the Setting Sun",
+      "sub": "Abhāskaram Amaryādam (Boundary of the West)",
+      "rf": "4.42.50–51",
+      "sg": 42,
+      "se": "Only as far as Astaparvata does the Sun dispel darkness for living beings. 'Thus far can monkeys go; beyond that lies a sunless, boundless region which we know not.'",
+      "sk": "ಅಸ್ತಪರ್ವತದವರೆಗೆ ಮಾತ್ರ ಸೂರ್ಯನು ಲೋಕದ ಕತ್ತಲೆಯನ್ನು ಕಳೆದು ಸಂಚರಿಸುತ್ತಾನೆ. 'ಇಲ್ಲಿಯವರೆಗೆ ಮಾತ್ರ ವಾನರರು ಹೋಗಬಹುದು; ಅದರಾಚೆ ಸೂರ್ಯರಹಿತವೂ ಮೇರೆಯಿಲ್ಲದ್ದೂ ಆದ ಪ್ರದೇಶ ನಮಗೆ ತಿಳಿಯದು.'",
+      "md": "Western cosmological horizon.",
+      "vs": [
+        {
+          "r": "4.42.50",
+          "s": 42,
+          "v": 50,
+          "i": "etāvat jīva lokasya bhāskaro rajanī kṣaye |\nkṛtvā vitimiram sarvam astam gacchati parvatam ||",
+          "tk": "ಜೀವಲೋಕದ ಇಷ್ಟೇ ಎಲ್ಲ ಪ್ರದೇಶವನ್ನು ಕತ್ತಲೆಯಿಲ್ಲದಂತೆ (ಬೆಳಗಿಸಿ) ಮಾಡಿ ಸೂರ್ಯನು ಅಸ್ತಪರ್ವತಕ್ಕೆ ತೆರಳುತ್ತಾನೆ.",
+          "te": "Only thus far, having made all this world of living beings free from darkness, does the Sun travel to the setting mountain."
+        },
+        {
+          "r": "4.42.51",
+          "s": 42,
+          "v": 51,
+          "i": "etāvat vānaraiḥ śakyam gantum vānara puṃgavāḥ |\nabhāskaram amaryādam na jānīmaḥ tataḥ param ||",
+          "tk": "ವಾನರಶ್ರೇಷ್ಠರೇ, ವಾನರರಿಂದ ಇಷ್ಟರ ವರೆಗೆ ಮಾತ್ರ ಹೋಗಲು ಸಾಧ್ಯ; ಅದಕ್ಕಿಂತ ಆಚೆಗೆ ಸೂರ್ಯನಿಲ್ಲದ, ಮೇರೆಯಿಲ್ಲದ ಪ್ರದೇಶವಿದ್ದು, ಅದನ್ನು ನಾವು ತಿಳಿಯೆವು.",
+          "te": "O foremost among monkeys, thus far can monkeys go; beyond that lies a sunless, boundless region which we know not."
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "q": "north",
+      "st": 1,
+      "rg": 1,
+      "cat": "kingdom",
+      "mj": 0,
+      "x": 540,
+      "y": 382,
+      "en": "Kurus & Kāmbojas",
+      "sa": "kuravaḥ kāmbojāḥ",
+      "ti": "Northern Peoples: Kurus, Śūrasenas, Kāmbojas, Yavanas & Śakas",
+      "sub": "Śatabali's 100,000-Vānara Northern Expedition",
+      "rf": "4.43.11–12",
+      "sg": 43,
+      "se": "Śatabali leads 100,000 vānaras north through the Mlecchas, Pulindas, Śūrasenas, Prasthālas, Bharatas, Kurus, Madrakas, Kāmbojas, Yavanas, Śaka cities, and Daradas.",
+      "sk": "ಶತಬಲಿಯು ಲಕ್ಷ ವಾನರರೊಂದಿಗೆ ಉತ್ತರದಲ್ಲಿ ಮ್ಲೇಚ್ಛ, ಪುಲಿಂದ, ಶೂರಸೇನ, ಪ್ರಸ್ಥಾಲ, ಭರತ, ಕುರು, ಮದ್ರಕ, ಕಾಂಬೋಜ, ಯವನ, ಶಕ ನಗರಗಳು ಮತ್ತು ದರದ ಪ್ರದೇಶಗಳನ್ನು ಶೋಧಿಸಬೇಕು.",
+      "md": "Northern India & NW corridors: Mathura (Śūrasena), Haryana/Delhi (Kuru), Punjab (Madra), Gandhāra/Pamirs (Kāmboja, Darada = Dards), Indo-Greeks (Yavana), and Scythians (Śaka).",
+      "vs": [
+        {
+          "r": "4.43.11",
+          "s": 43,
+          "v": 11,
+          "i": "tatra mlecchān pulindān ca śūrasenān tathaiva ca |\nprasthālān bharatān caiva kurūṃś ca saha madrakaiḥ ||",
+          "tk": "ಅಲ್ಲಿ ಮ್ಲೇಚ್ಛರು, ಪುಲಿಂದರು, ಶೂರಸೇನರು, ಪ್ರಸ್ಥಾಲರು, ಭರತರು ಹಾಗೂ ಮದ್ರಕರೊಡನೆ ಕುರು ದೇಶದ ಪ್ರದೇಶಗಳನ್ನೂ (ಹುಡುಕಿರಿ).",
+          "te": "Search there among the Mlecchas, Pulindas, Śūrasenas, Prasthālas, Bharatas, and the Kurus along with the Madrakas."
+        },
+        {
+          "r": "4.43.12",
+          "s": 43,
+          "v": 12,
+          "i": "kāṃboja yavanān caiva śakānām pattanāni ca |\nanvīkṣya daradān caiva himavantam vicinvatha ||",
+          "tk": "ಕಾಂಬೋಜರು, ಯವನರು, ಶಕರ ಪಟ್ಟಣಗಳು ಹಾಗೂ ದರದ ಪ್ರದೇಶಗಳನ್ನು ಪರಿಶೀಲಿಸಿ, ಅನಂತರ ಹಿಮವಂತ ಪರ್ವತವನ್ನು ಹುಡುಕಿರಿ.",
+          "te": "Having examined the lands of the Kāmbojas and Yavanas, the cities of the Śakas, and the Daradas, search through the Himavat mountain."
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "q": "north",
+      "st": 2,
+      "rg": 1,
+      "cat": "mountain",
+      "mj": 1,
+      "x": 616,
+      "y": 346,
+      "en": "Himavat",
+      "sa": "himavān",
+      "ti": "Himavat (Himālaya) & Somāśrama",
+      "sub": "Crest-Ornament of the North · Deodar, Lodhra & Padmaka Forests",
+      "rf": "4.43.4, 12–14",
+      "sg": 43,
+      "se": "Search the Himālaya—'crest-ornament of the northern quarter'—across its lodhra, padmaka, and devadāru (deodar cedar) forests, and visit Somāśrama frequented by gods and gandharvas.",
+      "sk": "ಉತ್ತರ ದಿಕ್ಕಿನ ಶಿರೋಭೂಷಣವಾದ ಹಿಮವತ್ಪರ್ವತದ ಲೋಧ್ರ, ಪದ್ಮಕ ಮತ್ತು ದೇವದಾರು ವನಗಳಲ್ಲೂ, ದೇವ-ಗಂಧರ್ವರು ಸೇವಿಸುವ ಸೋಮಾಶ್ರಮದಲ್ಲೂ ಸೀತೆಯನ್ನು ಹುಡುಕಬೇಕು.",
+      "md": "The Himalayan range and its cedar-forested valleys.",
+      "vs": [
+        {
+          "r": "4.43.4",
+          "s": 43,
+          "v": 4,
+          "i": "diśam hy udīcīm vikrānta hima śailāvataṃsikām |\nsarvataḥ parimārgadhvam rāma patnīm yaśasvinīm ||",
+          "tk": "ಹೇ ಪರಾಕ್ರಮಿಯೇ, ಹಿಮಾಲಯ ಪರ್ವತವನ್ನು ಅಲಂಕಾರವಾಗಿ ಹೊಂದಿರುವ ಉತ್ತರ ದಿಕ್ಕಿನಲ್ಲಿ ಎಲ್ಲೆಡೆಯೂ ಯಶಸ್ವಿನಿಯಾದ ರಾಮಪತ್ನಿಯನ್ನು (ಸೀತೆಯನ್ನು) ಚೆನ್ನಾಗಿ ಹುಡುಕಿರಿ.",
+          "te": "O valiant one, thoroughly search everywhere in the northern quarter—which wears the Himālaya mountain as its crest-ornament—for the illustrious wife of Rāma."
+        },
+        {
+          "r": "4.43.13",
+          "s": 43,
+          "v": 13,
+          "i": "lodhra padmaka khaṇḍeṣu devadāru vaneṣu ca |\nrāvaṇaḥ saha vaidehyā mārgitavyaḥ tataḥ tataḥ ||",
+          "tk": "ಲೋಧ್ರ ಮತ್ತು ಪದ್ಮಕ ವೃಕ್ಷಗಳ ಸಮೂಹಗಳಲ್ಲಿಯೂ, ದೇವದಾರು ವನಗಳಲ್ಲಿಯೂ ಸೀತೆಯೊಡನಿರುವ ರಾವಣನನ್ನು ಅಲ್ಲಲ್ಲಿ ಹುಡುಕಬೇಕು.",
+          "te": "In the groves of lodhra and padmaka trees and in the devadāru forests, Rāvaṇa together with Vaidehī must be searched for everywhere."
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "q": "north",
+      "st": 3,
+      "rg": 2,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 508,
+      "y": 312,
+      "en": "Kāla & Devasakha",
+      "sa": "kālaḥ devasakhaḥ",
+      "ti": "Mounts Kāla, Sudarśana & Devasakha",
+      "sub": "Gold-Wombed Trans-Himalayan Peaks & Mountain of Birds",
+      "rf": "4.43.14–18",
+      "sg": 43,
+      "se": "Cross broad-ridged, gold-wombed Mount Kāla, proceed to Mount Sudarśana, and beyond it search Mount Devasakha, teeming with flocks of birds, woodland thickets, and cascades.",
+      "sk": "ವಿಶಾಲ ಶಿಖರಗಳ ಸುವರ್ಣಗರ್ಭದ ಕಾಲ ಪರ್ವತವನ್ನೂ, ಸುದರ್ಶನ ಪರ್ವತವನ್ನೂ ದಾಟಿ, ವಿವಿಧ ಪಕ್ಷಿಗಳ ನೆಲೆಯಾದ ದೇವಸಖ ಪರ್ವತದ ಕಾಡು-ಗುಹೆಗಳನ್ನು ಹುಡುಕಬೇಕು.",
+      "md": "Trans-Himalayan ranges (Karakoram / Kunlun / Pamir highland chains).",
+      "vs": [
+        {
+          "r": "4.43.14",
+          "s": 43,
+          "v": 14,
+          "i": "tataḥ somāśramam gatvā deva gandharva sevitam |\nkālam nāma mahāsānum parvatam tam gamiṣyatha ||",
+          "tk": "ಅನಂತರ ದೇವತೆಗಳು ಮತ್ತು ಗಂಧರ್ವರಿಂದ ಸೇವಿಸಲ್ಪಡುವ ಸೋಮಾಶ್ರಮಕ್ಕೆ ಹೋಗಿ, ವಿಶಾಲವಾದ ಪ್ರಸ್ಥಭೂಮಿಗಳುಳ್ಳ ಕಾಲನೆಂಬ ಪರ್ವತವನ್ನು ತಲುಪುವಿರಿ.",
+          "te": "Then, having gone to Somāśrama, frequented by gods and gandharvas, you will reach that broad-ridged mountain named Kāla."
+        },
+        {
+          "r": "4.43.16",
+          "s": 43,
+          "v": 16,
+          "i": "tam atikramya śailendram hema garbham mahāgirim |\ntataḥ sudarśanam nāma parvatam gantum arhatha ||",
+          "tk": "ಬಂಗಾರದ ಗರ್ಭವನ್ನುಳ್ಳ ಆ ಮಹಾಪರ್ವತರಾಜನನ್ನು ದಾಟಿ, ಅನಂತರ ಸುದರ್ಶನನೆಂಬ ಪರ್ವತಕ್ಕೆ ಹೋಗತಕ್ಕದ್ದು.",
+          "te": "Having crossed that king of mountains, the great gold-wombed peak, you should then proceed to the mountain named Sudarśana."
+        },
+        {
+          "r": "4.43.17",
+          "s": 43,
+          "v": 17,
+          "i": "tato devasakho nāma parvataḥ patagālayaḥ |\nnānā pakṣi samākīrṇo vividha druma bhūṣitaḥ ||",
+          "tk": "ಅನಂತರ ಪಕ್ಷಿಗಳಿಗೆ ಆಶ್ರಯಸ್ಥಾನವಾದ, ನಾನಾ ವಿಧದ ಹಕ್ಕಿಗಳಿಂದ ತುಂಬಿದ, ವಿವಿಧ ವೃಕ್ಷಗಳಿಂದ ಅಲಂಕೃತವಾದ ದೇವಸಖನೆಂಬ ಪರ್ವತವಿದೆ.",
+          "te": "Beyond that lies the mountain named Devasakha, the abode of birds, teeming with diverse flocks and adorned with various trees."
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "q": "north",
+      "st": 4,
+      "rg": 2,
+      "cat": "hazard",
+      "mj": 1,
+      "x": 618,
+      "y": 276,
+      "en": "Barren Desert",
+      "sa": "śūnyam śatayojanam",
+      "ti": "The 100-Yojana Lifeless Wilderness",
+      "sub": "No Mountains, No Rivers, No Trees, No Living Creatures",
+      "rf": "4.43.19–20",
+      "sg": 43,
+      "se": "Beyond Devasakha lies a hair-raising open expanse stretching 100 yojanas on every side—wholly devoid of mountains, rivers, trees, or any living being. Cross it swiftly!",
+      "sk": "ದೇವಸಖದ ಆಚೆ ನಾಲ್ಕೂ ಕಡೆ ನೂರು ಯೋಜನ ವಿಸ್ತಾರವಾದ, ಪರ್ವತ-ನದಿ-ವೃಕ್ಷ-ಪ್ರಾಣಿಗಳೇ ಇಲ್ಲದ ರೋಮಾಂಚಕಾರಿ ನಿರ್ಜನ ಬಯಲಿದೆ. ಅದನ್ನು ವೇಗವಾಗಿ ದಾಟಬೇಕು.",
+      "md": "Remarkably evokes the arid Tibetan plateau / Taklamakan / Gobi desert north of the Himalayas.",
+      "vs": [
+        {
+          "r": "4.43.19",
+          "s": 43,
+          "v": 19,
+          "i": "tam atikramya cākāśam sarvataḥ śata yojanam |\naparvata nadī vṛkṣam sarva sattva vivarjitam ||",
+          "tk": "ಅದನ್ನು ದಾಟಿದ ಮೇಲೆ, ಎಲ್ಲ ಕಡೆ ನೂರು ಯೋಜನ ವಿಸ್ತಾರವುಳ್ಳ, ಪರ್ವತಗಳೂ ನದಿಗಳೂ ವೃಕ್ಷಗಳೂ ಇಲ್ಲದ, ಸಕಲ ಪ್ರಾಣಿಗಳಿಂದ ರಹಿತವಾದ ಶೂನ್ಯ ಬಯಲು ಪ್ರದೇಶವಿದೆ.",
+          "te": "Having passed beyond it, there lies an open expanse stretching a hundred yojanas on every side, devoid of mountains, rivers, and trees, and empty of all living creatures."
+        },
+        {
+          "r": "4.43.20",
+          "s": 43,
+          "v": 20,
+          "i": "tat tu śīghram atikramya kāṃtāram roma harṣaṇam |\nkailāsam pāṇḍuram prāpya hṛṣṭā yūyam bhaviṣyatha ||",
+          "tk": "ರೋಮಾಂಚನವನ್ನುಂಟುಮಾಡುವ ಆ ದುರ್ಗಮ ಪ್ರದೇಶವನ್ನು ಬೇಗನೆ ದಾಟಿ, ಬಿಳಿಯ ಬಣ್ಣದ ಕೈಲಾಸ ಪರ್ವತವನ್ನು ತಲುಪಿ ನೀವು ಸಂತುಷ್ಟರಾಗುವಿರಿ.",
+          "te": "Quickly crossing that hair-raising wilderness and reaching pale-white Kailāsa, you will become delighted."
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "q": "north",
+      "st": 5,
+      "rg": 2,
+      "cat": "mountain",
+      "mj": 1,
+      "x": 522,
+      "y": 242,
+      "en": "Mount Kailāsa",
+      "sa": "kailāsaḥ",
+      "ti": "Mount Kailāsa & Kubera's Palace",
+      "sub": "Pale-White Peak · Jāmbūnada Gold Palace & Swan Lotus-Lake",
+      "rf": "4.43.20–24",
+      "sg": 43,
+      "se": "Crossing the wilderness, you will rejoice upon seeing pale-white Kailāsa. There stands Kubera's (Vaiśravaṇa's) cloud-white palace of Jāmbūnada gold built by Viśvakarman, beside a vast swan-and-lotus lake where the Yakṣa king sports.",
+      "sk": "ಆ ನಿರ್ಜನ ಬಯಲನ್ನು ದಾಟಿದಾಗ ಬಿಳಿಯ ಕೈಲಾಸ ಪರ್ವತವನ್ನು ಕಂಡು ಸಂತೋಷವಾಗುವುದು. ಅಲ್ಲಿ ವಿಶ್ವಕರ್ಮ ನಿರ್ಮಿತ ಜಾಂಬೂನದ ಸ್ವರ್ಣಾಲಂಕೃತ ಕುಬೇರನ ಪ್ರಾಸಾದವೂ, ಹಂಸ-ಕಮಲಗಳಿಂದ ತುಂಬಿದ ವಿಶಾಲ ಸರೋವರವೂ ಇವೆ.",
+      "md": "Mount Kailash & Lake Manasarovar in western Tibet.",
+      "vs": [
+        {
+          "r": "4.43.21",
+          "s": 43,
+          "v": 21,
+          "i": "tatra pāṇḍura meghābham jāmbūnada pariṣkṛtam |\nkubera bhavanam ramyam nirmitam viśvakarmaṇā ||",
+          "tk": "ಅಲ್ಲಿ ಬಿಳಿಯ ಮೋಡದಂತೆ ಕಂಗೊಳಿಸುವ, ಜಾಂಬೂನದ ಚಿನ್ನದಿಂದ ಅಲಂಕೃತವಾದ, ವಿಶ್ವಕರ್ಮನಿಂದ ನಿರ್ಮಿತವಾದ ರಮಣೀಯವಾದ ಕುಬೇರಭವನವಿದೆ.",
+          "te": "There stands the lovely palace of Kubera, gleaming like a white cloud, adorned with jāmbūnada gold, and fashioned by Viśvakarman."
+        },
+        {
+          "r": "4.43.23",
+          "s": 43,
+          "v": 23,
+          "i": "tatra vaiśravaṇo rājā sarva bhūta namaskṛtaḥ |\ndhanado ramate śrīmān guhyakaiḥ saha yakṣa rāṭ ||",
+          "tk": "ಅಲ್ಲಿ ಸಕಲ ಪ್ರಾಣಿಗಳಿಂದಲೂ ನಮಸ್ಕರಿಸಲ್ಪಡುವ, ಶ್ರೀಮಂತನೂ ಯಕ್ಷರಾಜನೂ ಆದ ವೈಶ್ರವಣನೆಂಬ ಧನದ ರಾಜನು ಗುಹ್ಯಕರೊಡನೆ ವಿಹರಿಸುತ್ತಾನೆ.",
+          "te": "There King Vaiśravaṇa, giver of wealth, the glorious sovereign of the yakṣas bowed to by all beings, sports together with the guhyakas."
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "q": "north",
+      "st": 6,
+      "rg": 2,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 652,
+      "y": 222,
+      "en": "Krauñca & Mānasa",
+      "sa": "krauñcaḥ mānasaḥ",
+      "ti": "Mount Krauñca, Kāmaśaila & Mount Mānasa",
+      "sub": "Perilous Cavern of Sun-Like Sages & Treeless Bird-Peak",
+      "rf": "4.43.25–29",
+      "sg": 43,
+      "se": "Enter the treacherous cavern of Mount Krauñca with vigilance, where godlike, sun-radiant sages dwell; then search treeless Kāmaśaila and Mount Mānasa, abode of birds.",
+      "sk": "ಅತ್ಯಂತ ದುರ್ಗಮವಾದ ಕ್ರೌಂಚ ಪರ್ವತದ ಗುಹೆಯನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಪ್ರವೇಶಿಸಬೇಕು—ಅಲ್ಲಿ ಸೂರ್ಯತೇಜದ ಋಷಿಗಳಿದ್ದಾರೆ; ಬಳಿಕ ವೃಕ್ಷರಹಿತ ಕಾಮಶೈಲ ಮತ್ತು ಪಕ್ಷಿಗಳ ನೆಲೆಯಾದ ಮಾನಸ ಪರ್ವತವನ್ನು ಹುಡುಕಬೇಕು.",
+      "md": "Krauñca pass (Himalayan/Tibetan pass linked to Skanda/Paraśurāma) and the Manasarovar highland.",
+      "vs": [
+        {
+          "r": "4.43.25",
+          "s": 43,
+          "v": 25,
+          "i": "krauñcam tu girim āsādya bilam tasya sudurgamam |\napramattaiḥ praveṣṭavyam duṣpraveśam hi tat smṛtam ||",
+          "tk": "ಇನ್ನು ಕ್ರೌಂಚ ಪರ್ವತವನ್ನು ತಲುಪಿ, ಅದರ ಅತ್ಯಂತ ದುರ್ಗಮವಾದ ಗುಹಾಮಾರ್ಗವನ್ನು ನೀವು ಎಚ್ಚರಿಕೆಯಿಂದ ಪ್ರವೇಶಿಸಬೇಕು; ಏಕೆಂದರೆ ಅದು ಪ್ರವೇಶಿಸಲು ಬಹು ಕಷ್ಟಕರವೆಂದು ಪ್ರಸಿದ್ಧವಾಗಿದೆ.",
+          "te": "Upon reaching Mount Krauñca, its exceedingly impassable cavern must be entered with vigilance, for it is known to be very hard to enter."
+        },
+        {
+          "r": "4.43.28",
+          "s": 43,
+          "v": 28,
+          "i": "avṛkṣam kāma śailam ca mānasam vihagālayam |\nna gatiḥ tatra bhūtānām devānām na ca rakṣasām ||",
+          "tk": "ವೃಕ್ಷಗಳಿಲ್ಲದ ಕಾಮಶೈಲವನ್ನೂ, ಪಕ್ಷಿಗಳ ಆಶ್ರಯವಾದ ಮಾನಸ ಪರ್ವತವನ್ನೂ (ಹುಡುಕಿರಿ); ಅಲ್ಲಿ ಪ್ರಾಣಿಗಳಿಗಾಗಲೀ ದೇವತೆಗಳಿಗಾಗಲೀ ರಾಕ್ಷಸರಿಗಾಗಲೀ ಪ್ರವೇಶವಿಲ್ಲ.",
+          "te": "(Search) the treeless Kāmaśaila and Mount Mānasa, the abode of birds; there no living creatures, nor gods, nor rākṣasas have access."
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "q": "north",
+      "st": 7,
+      "rg": 2,
+      "cat": "mountain",
+      "mj": 0,
+      "x": 464,
+      "y": 194,
+      "en": "Mount Maināka",
+      "sa": "mainākaḥ",
+      "ti": "Mount Maināka — Maya's Palace & Aśvamukhīs",
+      "sub": "Palace of Maya Dānava & Dwellings of Horse-Faced Women",
+      "rf": "4.43.29–31",
+      "sg": 43,
+      "se": "Beyond Mount Krauñca stands northern Mount Maināka, holding the palace built by the architect-dānava Maya himself, along with scattered dwellings of the horse-faced women (Aśvamukhīs).",
+      "sk": "ಕ್ರೌಂಚ ಪರ್ವತದ ಆಚೆ ಮೈನಾಕ ಪರ್ವತವಿದ್ದು, ಅಲ್ಲಿ ಮಯ ದಾನವನು ಸ್ವತಃ ನಿರ್ಮಿಸಿದ ಭವನವೂ, ಅಲ್ಲಲ್ಲಿ ಅಶ್ವಮುಖೀ (ಕುದುರೆಮುಖದ) ಸ್ತ್ರೀಯರ ನಿವಾಸಗಳೂ ಇವೆ.",
+      "md": "Northern Himalayan Maināka (distinct from the ocean-submerged Maināka near Laṅkā in Sundara Kāṇḍa).",
+      "vs": [
+        {
+          "r": "4.43.30",
+          "s": 43,
+          "v": 30,
+          "i": "mayasya bhavanam tatra dānavasya svayam kṛtam |\nmainākaḥ tu vicetavyaḥ sa sānu prastha kaṃdaraḥ ||",
+          "tk": "ಅಲ್ಲಿ ದಾನವನಾದ ಮಯನು ಸ್ವತಃ ನಿರ್ಮಿಸಿದ ಭವನವಿದೆ; ಪ್ರಸ್ಥಭೂಮಿಗಳು, ಶಿಖರಗಳು ಹಾಗೂ ಗುಹೆಗಳಿಂದ ಕೂಡಿದ ಮೈನಾಕ ಪರ್ವತವನ್ನು ಹುಡುಕಬೇಕು.",
+          "te": "There stands the palace built by the dānava Maya himself; Maināka, with its ridges, tablelands, and caverns, must be searched."
+        },
+        {
+          "r": "4.43.31",
+          "s": 43,
+          "v": 31,
+          "i": "strīṇām aśva mukhīnām ca niketāḥ tatra tatra tu |\ntam deśam samatikramya āśramam siddha sevitam ||",
+          "tk": "ಅಲ್ಲಲ್ಲಿ ಕುದುರೆಯ ಮುಖವುಳ್ಳ ಸ್ತ್ರೀಯರ ನಿವಾಸಗಳಿವೆ; ಆ ಪ್ರದೇಶವನ್ನು ದಾಟಿದ ಮೇಲೆ ಸಿದ್ಧರಿಂದ ಸೇವಿಸಲ್ಪಟ್ಟ ಆಶ್ರಮವನ್ನು (ತಲುಪುವಿರಿ).",
+          "te": "Here and there are the dwellings of the horse-faced women; passing beyond that region, (you will reach) a hermitage frequented by siddhas."
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "q": "north",
+      "st": 8,
+      "rg": 3,
+      "cat": "marvel",
+      "mj": 0,
+      "x": 580,
+      "y": 184,
+      "en": "Vaikhānasa Lake",
+      "sa": "vaikhānasaṃ saraḥ",
+      "ti": "Siddha Hermitage, Vaikhānasa Lake & Ascetic-Lit Sky",
+      "sub": "Kubera's Elephant Sarvabhauma · Cloudless Sunless Sky Lit by Tapas",
+      "rf": "4.43.31–36",
+      "sg": 43,
+      "se": "Salute the Vaikhānasa and Vālakhilya ascetics and ask news of Sītā. By the golden-lotus Vaikhānasa Lake roams Kubera's elephant Sarvabhauma. Past that lake is a hushed, cloudless sky with neither sun, moon, nor stars—lit solely by the radiant glow of perfected sages!",
+      "sk": "ವೈಖಾನಸ-ವಾಲಖಿಲ್ಯ ಸಿದ್ಧರಿಗೆ ನಮಿಸಿ ಸೀತೆಯ ಸುದ್ದಿ ಕೇಳಿರಿ. ಚಿನ್ನದ ಕಮಲಗಳ ವೈಖಾನಸ ಸರೋವರದ ಬಳಿ ಕುಬೇರನ ಸಾರ್ವಭೌಮ ಆನೆ ಸಂಚರಿಸುತ್ತದೆ. ಅದರಾಚೆ ಸೂರ್ಯ-ಚಂದ್ರ-ನಕ್ಷತ್ರಗಳಿಲ್ಲದ ನಿಶ್ಯಬ್ದ ಆಕಾಶವು ತಪಃಸಿದ್ಧರ ಸ್ವಯಂಪ್ರಭೆಯಿಂದಲೇ ಬೆಳಗುತ್ತದೆ.",
+      "md": "Evocative poetic image of the high polar / sub-arctic twilight merged with ascetic cosmology.",
+      "vs": [
+        {
+          "r": "4.43.33",
+          "s": 43,
+          "v": 33,
+          "i": "praṣṭavyāḥ cāpi sītāyāḥ pravṛttim vinayānvitaiḥ |\nhema puṣkara saṃchannam tatra vaikhānasam saraḥ ||",
+          "tk": "ವಿನಯವಂತರಾದ ನೀವು ಅವರಿಂದ ಸೀತೆಯ ವಾರ್ತೆಯನ್ನೂ ಕೇಳಿ ತಿಳಿಯಬೇಕು; ಅಲ್ಲಿಯೇ ಸುವರ್ಣ ಕಮಲಗಳಿಂದ ಆವೃತವಾದ ವೈಖಾನಸ ಸರೋವರವಿದೆ.",
+          "te": "With humility you should also ask them for news of Sītā; there lies the Vaikhānasa lake, covered over with golden lotuses."
+        },
+        {
+          "r": "4.43.35",
+          "s": 43,
+          "v": 35,
+          "i": "gajaḥ paryeti tam deśam sadā saha kareṇubhiḥ |\ntat saraḥ samatikramya naṣṭa candra divākaram |\nanakṣatra gaṇam vyoma niṣpayodam anāditam ||",
+          "tk": "...ಆನೆಯು ಸದಾ ಹೆಣ್ಣಾನೆಗಳೊಡನೆ ಆ ಪ್ರದೇಶದಲ್ಲಿ ಸಂಚರಿಸುತ್ತದೆ; ಆ ಸರೋವರವನ್ನು ದಾಟಿದ ಮೇಲೆ ಚಂದ್ರ-ಸೂರ್ಯರಿಲ್ಲದ, ನಕ್ಷತ್ರಸಮೂಹವಿಲ್ಲದ, ಮೋಡಗಳಿಲ್ಲದ ಮತ್ತು ಶಬ್ದರಹಿತವಾದ ಆಕಾಶ (ಬಯಲು) ಪ್ರದೇಶವಿದೆ.",
+          "te": "...continually roams that region accompanied by female elephants; having crossed that lake, there is a sky devoid of sun and moon, without constellations, cloudless, and hushed."
+        },
+        {
+          "r": "4.43.36",
+          "s": 43,
+          "v": 36,
+          "i": "gabhastibhiḥ ivārkasya sa tu deśaḥ prakāśate |\nviśrāmyadbhiḥ tapaḥ siddhaiḥ deva kalpaiḥ svayaṃprabhaiḥ ||",
+          "tk": "ಆದರೆ ಆ ಪ್ರದೇಶವು ಅಲ್ಲಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯುತ್ತಿರುವ, ತಪೋಸಿದ್ಧರೂ ದೇವತುಲ್ಯರೂ ಸ್ವಯಂಪ್ರಕಾಶವುಳ್ಳವರೂ ಆದ ಮುನಿಗಳ ತೇಜಸ್ಸಿನಿಂದ ಸೂರ್ಯನ ಕಿರಣಗಳಿಂದ ಎಂಬಂತೆ ಬೆಳಗುತ್ತದೆ.",
+          "te": "Yet that region shines as if by the rays of the sun through the self-luminous, godlike ascetics perfected in penance who rest there."
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "q": "north",
+      "st": 9,
+      "rg": 3,
+      "cat": "river",
+      "mj": 0,
+      "x": 656,
+      "y": 150,
+      "en": "River Śailodā",
+      "sa": "śailodā",
+      "ti": "River Śailodā & the Bending Kīcaka Reeds",
+      "sub": "Living Bamboo Bridges Carrying Siddhas Across",
+      "rf": "4.43.37–38",
+      "sg": 43,
+      "se": "Beyond that self-luminous land flows River Śailodā; along both banks grow tall kīcaka reeds that bend across to carry the siddhas to the farther shore and bring them back.",
+      "sk": "ಆ ಪ್ರದೇಶದಾಚೆ ಶೈಲೋದಾ ನದಿ ಹರಿಯುತ್ತದೆ; ಅದರ ಎರಡೂ ದಂಡೆಗಳಲ್ಲಿರುವ ಕೀಚಕ ಬಿದಿರುಗಳು ಸಿದ್ಧರನ್ನು ಆಚೆ ದಡಕ್ಕೆ ಸಾಗಿಸಿ ಮರಳಿ ಕರೆತರುತ್ತವೆ.",
+      "md": "Classic threshold river into Uttarakuru (sometimes associated by scholars with the Khotan / Tarim river in Central Asia).",
+      "vs": [
+        {
+          "r": "4.43.37",
+          "s": 43,
+          "v": 37,
+          "i": "tam tu deśam atikramya śailodā nāma nimnagā |\nubhayoḥ tīrayoḥ tasyāḥ kīcakā nāma veṇavaḥ ||",
+          "tk": "ಆ ಪ್ರದೇಶವನ್ನು ದಾಟಿದ ಮೇಲೆ ಶೈಲೋದಾ ಎಂಬ ನದಿಯಿದೆ; ಅದರ ಎರಡೂ ದಡಗಳಲ್ಲಿ ಕೀಚಕಗಳೆಂಬ ಬಿದಿರುಗಳಿವೆ.",
+          "te": "Beyond that region flows a river named Śailodā; along both of its banks grow reeds called kīcakas."
+        },
+        {
+          "r": "4.43.38",
+          "s": 43,
+          "v": 38,
+          "i": "te nayaṃti param tīram siddhān pratyānayanti ca |\nuttarāḥ kuravaḥ tatra kṛta puṇya pratiśriyāḥ ||",
+          "tk": "ಆ ಬಿದಿರುಗಳು ಸಿದ್ಧರನ್ನು ಆಚೆಯ ದಡಕ್ಕೆ ಕರೆದೊಯ್ಯುತ್ತವೆ ಮತ್ತು ಮರಳಿ ಕರೆತರುತ್ತವೆ; ಅಲ್ಲಿ ಪುಣ್ಯವಂತರಿಗೆ ಆಶ್ರಯಸ್ಥಾನವಾದ ಉತ್ತರ ಕುರು ದೇಶವಿದೆ.",
+          "te": "Those (reeds) carry the siddhas across to the farther shore and bring them back; there is the land of the Uttarakurus, the abode of those of meritorious deeds."
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "q": "north",
+      "st": 10,
+      "rg": 3,
+      "cat": "cosmic",
+      "mj": 1,
+      "x": 540,
+      "y": 126,
+      "en": "Uttarakuru",
+      "sa": "uttarāḥ kuravaḥ",
+      "ti": "Uttarakuru — The Northern Paradise of Wish-Trees",
+      "sub": "Pearl-Banked Rivers, Kalpavṛkṣa Trees, Eternal Music & Joy",
+      "rf": "4.43.38–52",
+      "sg": 43,
+      "se": "Across Śailodā lies Uttarakuru, abode of the righteous: thousands of golden-lotus rivers with pearl-and-gem sandbanks, wish-trees fruiting garments, ornaments, garlands, and couches, perpetual music and laughter—'There no one is joyless, and lovely virtues grow day by day.'",
+      "sk": "ಶೈಲೋದಾದ ಆಚೆ ಪುಣ್ಯವಂತರ ನೆಲೆಯಾದ ಉತ್ತರಕುರು ಪ್ರದೇಶವಿದೆ: ಮುತ್ತು-ರತ್ನ-ಬಂಗಾರದ ಮರಳುತೀರಗಳ ನದಿಗಳು, ವಸ್ತ್ರ-ಆಭರಣ-ಹಾಸಿಗೆ-ಮಾಲೆಗಳನ್ನೇ ಫಲವಾಗಿ ನೀಡುವ ಕಲ್ಪವೃಕ್ಷಗಳು, ನಿರಂತರ ಸಂಗೀತ-ಆನಂದ—ಅಲ್ಲಿ ದುಃಖಿತರೇ ಇಲ್ಲ.",
+      "md": "Hyperborean-like mythic northern paradise of Indian cosmology (central/northern Eurasia beyond the Himalayas).",
+      "vs": [
+        {
+          "r": "4.43.42",
+          "s": 43,
+          "v": 42,
+          "i": "nistulābhiḥ ca muktābhiḥ maṇibhiḥ ca mahādhanaiḥ |\nudbhūta pulināḥ tatra jātarūpaiḥ ca nimnagāḥ ||",
+          "tk": "ಅಲ್ಲಿ ಅತ್ಯುತ್ತಮವಾದ ಮುತ್ತುಗಳಿಂದಲೂ, ಅಮೂಲ್ಯ ರತ್ನಗಳಿಂದಲೂ, ಬಂಗಾರದಿಂದಲೂ ಕೂಡಿದ ಮರಳುದಿಣ್ಣೆಗಳುಳ್ಳ ನದಿಗಳಿವೆ.",
+          "te": "There the rivers have sandbanks formed of matchless pearls, costly gems, and pure gold."
+        },
+        {
+          "r": "4.43.45",
+          "s": 43,
+          "v": 45,
+          "i": "nānākārāṇi vāsāṃsi phalanty anye nagottamāḥ |\nmuktā vaidūrya citrāṇi bhūṣaṇāni tathaiva ca |\nstrīṇām yāny anurūpāṇi puruṣāṇām tathaiva ca ||",
+          "tk": "ಇತರ ಶ್ರೇಷ್ಠ ವೃಕ್ಷಗಳು ನಾನಾ ಆಕಾರದ ವಸ್ತ್ರಗಳನ್ನು ಫಲವಾಗಿ ನೀಡುತ್ತವೆ; ಹಾಗೆಯೇ ಸ್ತ್ರೀಯರಿಗೂ ಪುರುಷರಿಗೂ ಯೋಗ್ಯವಾದ ಮುತ್ತು-ವೈಡೂರ್ಯಗಳಿಂದ ಚಿತ್ರಿಸಿದ ಆಭರಣಗಳನ್ನೂ ನೀಡುತ್ತವೆ.",
+          "te": "Other splendid trees bear garments of varied forms as fruit, and likewise ornaments inlaid with pearls and beryl suited to both women and men."
+        },
+        {
+          "r": "4.43.52",
+          "s": 43,
+          "v": 52,
+          "i": "tatra nāmuditaḥ kaścin nātra kaścit asat priyaḥ |\nahany ahani vardhante guṇāḥ tatra manoramāḥ ||",
+          "tk": "ಅಲ್ಲಿ ಸಂತೋಷವಿಲ್ಲದವರು ಯಾರೂ ಇಲ್ಲ, ಅಹಿತವನ್ನು ಬಯಸುವವರು ಯಾರೂ ಇಲ್ಲ; ಅಲ್ಲಿ ಮನೋಹರವಾದ ಸದ್ಗುಣಗಳು ದಿನದಿಂದ ದಿನಕ್ಕೆ ವೃದ್ಧಿಸುತ್ತವೆ.",
+          "te": "There no one is joyless, nor is anyone there a lover of what is base; lovely virtues increase there day by day."
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "q": "north",
+      "st": 11,
+      "rg": 3,
+      "cat": "cosmic",
+      "mj": 1,
+      "x": 580,
+      "y": 74,
+      "en": "Somagiri (Śiva & Brahmā)",
+      "sa": "somagiriḥ",
+      "ti": "Northern Ocean & Golden Somagiri",
+      "sub": "Radiant in a Sunless Sky · Abode of Śambhu & Brahmā",
+      "rf": "4.43.53–56",
+      "sg": 43,
+      "se": "Beyond rises the Northern Ocean, in whose midst stands mighty golden Somagiri, beheld by gods in Indra's and Brahmā's heavens. Though sunless, the land shines with solar splendor from this peak where elevenfold Śambhu (Śiva) and Brahmā dwell.",
+      "sk": "ಅದರಾಚೆ ಉತ್ತರ ಸಮುದ್ರದ ನಡುವೆ ಬೃಹತ್ ಬಂಗಾರದ ಸೋಮಗಿರಿ ಪರ್ವತವಿದೆ. ಸೂರ್ಯನಿಲ್ಲದಿದ್ದರೂ ಇದರ ಕಾಂತಿಯಿಂದಲೇ ಆ ಪ್ರದೇಶ ಬೆಳಗುತ್ತದೆ; ಅಲ್ಲಿ ಏಕಾದಶರೂಪಿ ಶಂಭು (ಶಿವ) ಮತ್ತು ಬ್ರಹ್ಮದೇವರು ಬ್ರಹ್ಮರ್ಷಿಗಳೊಂದಿಗೆ ನೆಲೆಸಿದ್ದಾರೆ.",
+      "md": "Mythic Arctic/polar northern axis mountain (some interpreters link its sunless solar glow to the aurora borealis / midnight sun!).",
+      "vs": [
+        {
+          "r": "4.43.53",
+          "s": 43,
+          "v": 53,
+          "i": "tam atikramya śailendram uttaraḥ payasām nidhiḥ |\ntatra soma girir nāma madhye hemamayo mahān ||",
+          "tk": "ಆ ಪರ್ವತರಾಜನನ್ನು ದಾಟಿದ ಮೇಲೆ ಉತ್ತರ ಸಮುದ್ರವಿದೆ; ಅದರ ನಡುವೆ ಬಂಗಾರಮಯವಾದ ಮಹತ್ತಾದ ಸೋಮಗಿರಿ ಎಂಬ ಪರ್ವತವಿದೆ.",
+          "te": "Beyond that king of mountains lies the northern ocean; in its midst stands a mighty golden mountain named Somagiri."
+        },
+        {
+          "r": "4.43.55",
+          "s": 43,
+          "v": 55,
+          "i": "sa tu deśo visūryo 'pi tasya bhāsā prakāśate |\nsūrya lakṣmyābhivijñeyaḥ tapateva vivasvatā ||",
+          "tk": "ಸೂರ್ಯನಿಲ್ಲದಿದ್ದರೂ ಆ ಪ್ರದೇಶವು ಆ ಪರ್ವತದ ಕಾಂತಿಯಿಂದಲೇ ಪ್ರಕಾಶಿಸುತ್ತದೆ ಮತ್ತು ಪ್ರಜ್ವಲಿಸುವ ಸೂರ್ಯನಿಂದ ಎಂಬಂತೆ ಸೂರ್ಯಶೋಭೆಯಿಂದ ಗುರುತಿಸಲ್ಪಡುತ್ತದೆ.",
+          "te": "Though sunless, that region shines by its radiance, recognizable by a solar splendor as if from the blazing sun itself."
+        },
+        {
+          "r": "4.43.56",
+          "s": 43,
+          "v": 56,
+          "i": "bhagavān tatra viśvātmā śambhuḥ ekādaśātmakaḥ |\nbrahmā vasati deveśo brahmarṣi parivāritaḥ ||",
+          "tk": "ಅಲ್ಲಿ ಏಕಾದಶರುದ್ರಸ್ವರೂಪಿಯೂ ವಿಶ್ವಾತ್ಮನೂ ಆದ ಭಗವಾನ್ ಶಂಭುವು ಹಾಗೂ ಬ್ರಹ್ಮರ್ಷಿಗಳಿಂದ ಪರಿವೃತನಾದ ದೇವೇಶನಾದ ಬ್ರಹ್ಮದೇವನೂ ನೆಲೆಸಿದ್ದಾರೆ.",
+          "te": "There dwells the Lord Śambhu, soul of the universe and elevenfold in form, and Brahmā, lord of the gods, attended by brahmarṣis."
+        }
+      ]
+    },
+    {
+      "id": "n12",
+      "q": "north",
+      "st": 12,
+      "rg": 3,
+      "cat": "limit",
+      "mj": 0,
+      "x": 580,
+      "y": 28,
+      "en": "Northern Limit",
+      "sa": "abhāskaram",
+      "ti": "Sunless Northern Limit — Impassable Even to the Gods",
+      "sub": "Abhāskaram Amaryādam (Boundary of the North)",
+      "rf": "4.43.57–59",
+      "sg": 43,
+      "se": "'By no means should you proceed north of the Uttarakurus; Somagiri is impassable even to the gods. Having beheld it, turn back quickly. Beyond that, sunless and boundless, we know nothing.'",
+      "sk": "'ಉತ್ತರಕುರುಗಳ ಉತ್ತರಕ್ಕೆ ಎಂದಿಗೂ ಹೋಗಬೇಡಿ; ಸೋಮಗಿರಿಯು ದೇವತೆಗಳಿಗೂ ದುರ್ಗಮವಾಗಿದೆ. ಅದನ್ನು ನೋಡಿ ಬೇಗನೆ ಹಿಂತಿರುಗಿರಿ. ಅದರಾಚೆ ಸೂರ್ಯರಹಿತವೂ ಮೇರೆಯಿಲ್ಲದ್ದೂ ಆದ ಪ್ರದೇಶ ನಮಗೆ ತಿಳಿಯದು.'",
+      "md": "Northern cosmological boundary of Sugrīva's world.",
+      "vs": [
+        {
+          "r": "4.43.57",
+          "s": 43,
+          "v": 57,
+          "i": "na kathaṃcana gaṃtavyam kurūṇām uttareṇa vaḥ |\nanyeṣām api bhūtānām nānukrāmati vai gatiḥ ||",
+          "tk": "ಉತ್ತರ ಕುರುಗಳ ಆಚೆಗೆ ನೀವು ಎಂದಿಗೂ ಹೋಗಬಾರದು; ಅಲ್ಲಿ ಇತರ ಯಾವ ಪ್ರಾಣಿಗಳ ಗತಿಯೂ ಮುಂದೆ ಸಾಗುವುದಿಲ್ಲ.",
+          "te": "By no means should you proceed north of the Uttarakurus; indeed, the passage of any other beings does not extend beyond there."
+        },
+        {
+          "r": "4.43.58",
+          "s": 43,
+          "v": 58,
+          "i": "sā hi soma giriḥ nāma devānām api durgamaḥ |\ntam ālokya tataḥ kṣipram upāvartitum arhatha ||",
+          "tk": "ಏಕೆಂದರೆ ಸೋಮಗಿರಿ ಎಂಬ ಆ ಸ್ಥಳವು ದೇವತೆಗಳಿಗೂ ದುರ್ಗಮವಾದುದು; ಅದನ್ನು ನೋಡಿದ ತಕ್ಷಣ ನೀವು ಅಲ್ಲಿಂದ ಬೇಗನೆ ಹಿಂತಿರುಗತಕ್ಕದ್ದು.",
+          "te": "For that place named Somagiri is impassable even to the gods; having beheld it, you should quickly turn back from there."
+        },
+        {
+          "r": "4.43.59",
+          "s": 43,
+          "v": 59,
+          "i": "etāvat vānaraiḥ śakyam gaṃtum vānara puṃgavāḥ |\nabhāskaram amaryādam na jānīmaḥ tataḥ param ||",
+          "tk": "ಹೇ ವಾನರಶ್ರೇಷ್ಠರೇ, ವಾನರರಿಂದ ಇಷ್ಟರವರೆಗೆ ಮಾತ್ರ ಹೋಗಲು ಸಾಧ್ಯ; ಅದಕ್ಕಿಂತ ಆಚೆ ಸೂರ್ಯಪ್ರಕಾಶವಿಲ್ಲದ, ಮೇರೆಯಿಲ್ಲದ ಪ್ರದೇಶದ ಬಗ್ಗೆ ನಮಗೆ ತಿಳಿದಿಲ್ಲ.",
+          "te": "O bulls among monkeys, thus far alone can monkeys go; beyond that, sunless and boundless, we know nothing."
+        }
+      ]
+    }
+  ],
+  "hist": {
+    "c0": {
+      "kind": "hist",
+      "era": "~600 – 258 BCE",
+      "ex": [
+        "Maski Edict: Devānāmpriya Aśoka",
+        "Koppal: Gavimath & Palkigundu",
+        "Babylonian Center Disk"
+      ],
+      "maps": [
+        "asoka",
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Aśoka Minor Rock Edicts (~258 BCE)",
+          "t": "Four Mauryan edicts encircle the Kiṣkindhā–Tungabhadrā region: Maski (the famous edict first naming 'Aśoka'), Gavimath & Palkigundu (Koppal), and Nittur/Udegolam (Bellary) — proving major imperial highways crossed this exact corridor."
+        },
+        {
+          "s": "Babylonian Imago Mundi (~600 BCE)",
+          "t": "Just as the Sippar clay world map centers the circular cosmos on Babylon ringed by the Bitter River, Sugrīva anchors the entire pṛthivī-maṇḍala on Kiṣkindhā."
+        }
+      ]
+    },
+    "e1": {
+      "kind": "hist",
+      "era": "~300 BCE – 350 CE",
+      "ex": [
+        "Megasthenes: Ganges · Erannoboas · Kosoanos",
+        "Periplus §63: Ganges",
+        "Peutinger: Ganges"
+      ],
+      "maps": [
+        "eratosthenes",
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Megasthenes / Strabo 15.1.35, 72 (~300 BCE)",
+          "t": "With Arrian (Indica 10), documents the Ganges and its great tributaries — Erannoboas/Sonos (Śoṇa) and Kosoanos (Kauśikī)."
+        },
+        {
+          "s": "Periplus of the Erythraean Sea §63 (~50 CE)",
+          "t": "Describes the Ganges rising like the Nile, with the market town 'Gange' exporting malabathrum, spikenard, pearls, ultra-fine Gangetic muslins, and 'caltis' gold coins."
+        },
+        {
+          "s": "Tabula Peutingeriana (~4th c. CE)",
+          "t": "Draws the Ganges prominently at the eastern edge of the Roman scroll map of the inhabited world."
+        },
+        {
+          "s": "Mahābhārata Jambūkhaṇḍa",
+          "t": "Opens its sacred Bhāratavarṣa river roster with Gaṅgā, Sindhu, and Sarasvatī.",
+          "mbh": {
+            "k": 6,
+            "s": 10,
+            "v": 13,
+            "l": "MBH CE 6.10.13"
+          }
+        }
+      ]
+    },
+    "e2": {
+      "kind": "hist",
+      "era": "~500 BCE – 100 CE",
+      "ex": [
+        "Megasthenes: Prasii / Palibothra",
+        "Pāṇini: Magadha · Kosala · Kāśi",
+        "Arthaśāstra 2.11: Kauśeya Silk"
+      ],
+      "maps": [
+        "asoka",
+        "eratosthenes",
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Pāṇini Aṣṭādhyāyī (~5th–4th c. BCE)",
+          "t": "Grammatically attests the eastern janapadas Magadha, Kosala, and Kāśi as core political realms."
+        },
+        {
+          "s": "Megasthenes (~300 BCE)",
+          "t": "Served at Palibothra (Pāṭaliputra), capital of the Prasii (Prācya, 'Easterners') in Magadha — the largest walled city known to Greek geography."
+        },
+        {
+          "s": "Kauṭilya Arthaśāstra 2.11 (~3rd c. BCE)",
+          "t": "Lists kauśeya (cocoon silk) and cīnapaṭṭa (Chinese silk) — echoing Vālmīki's 'land of silk-weavers (Kośakāras)' (4.40.23)."
+        },
+        {
+          "s": "Khāravela Hāthīgumphā (1st c. BCE) & Periplus §64 (~50 CE)",
+          "t": "Khāravela records campaigns into Magadha; the Periplus tracks raw silk brought overland from Thinae down the Ganges to South India."
+        }
+      ]
+    },
+    "e3": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "MBH 2.48.2: Meru & Mandara",
+        "Bay of Bengal Littoral"
+      ],
+      "maps": [
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Sabhā & Ādi Parvas",
+          "t": "Mandara serves both as the churning mountain of the Milk Ocean (1.16) and a major eastern/northern reference peak paired with Meru.",
+          "mbh": {
+            "k": 2,
+            "s": 48,
+            "v": 2,
+            "l": "MBH CE 2.48.2"
+          }
+        },
+        {
+          "s": "Classical Bengal Coast (~1st c. CE)",
+          "t": "The coastal settlements (pattanāni) below Mandara parallel the flourishing Bay of Bengal ports (Tāmralipti / Gange emporium in Periplus §63)."
+        }
+      ]
+    },
+    "e4": {
+      "kind": "hist",
+      "era": "~300 BCE – 150 CE",
+      "ex": [
+        "Megasthenes: Enotokoitai",
+        "Periplus §62: Kirrhadai",
+        "Ptolemy 7.2: Kirrhadia",
+        "MBH 2.28.44–48"
+      ],
+      "maps": [
+        "eratosthenes",
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Megasthenes (Strabo 15.1.57) & Pliny NH 7.25",
+          "t": "Explicitly describe the Enotokoitai — 'people who sleep wrapped in their huge ears' — a direct Greek calque of Vālmīki's Karṇaprāvaraṇas (4.40.26), alongside swift one-footed tribes!"
+        },
+        {
+          "s": "Periplus of the Erythraean Sea §62 (~50 CE)",
+          "t": "Names the flat-nosed Kirrhadai (Kirātas) trading malabathrum on the eastern frontier, alongside reputedly cannibalistic border peoples."
+        },
+        {
+          "s": "Ptolemy Geographia 7.2 (~150 CE)",
+          "t": "Maps the province of Kirrhadia across northeastern India / Bengal–Arakan (India Extra Gangem)."
+        },
+        {
+          "s": "Mahābhārata Digvijaya",
+          "t": "Verbatim pairs Puruṣādas, Karṇaprāvaraṇas, Ekapādas, and Oṣṭrakarṇikas among coastal and island peoples!",
+          "mbh": {
+            "k": 2,
+            "s": 28,
+            "v": 44,
+            "l": "MBH CE 2.28.44"
+          }
+        }
+      ]
+    },
+    "e5": {
+      "kind": "hist",
+      "era": "~50 – 413 CE",
+      "ex": [
+        "Ptolemy 7.2: Iabadiou · Argyrē",
+        "Periplus §63: Chryse",
+        "Pliny NH 6.23: Chryse & Argyre",
+        "Faxian: Yepoti"
+      ],
+      "maps": [
+        "periplus",
+        "ptolemy"
+      ],
+      "refs": [
+        {
+          "s": "Periplus of the Erythraean Sea §60, §63 (~50 CE)",
+          "t": "Records huge Indian kolandia ships sailing east to the island Chryse ('Golden'), situated 'under the rising sun itself, the last part of the inhabited world toward the east.'"
+        },
+        {
+          "s": "Pliny NH 6.23 (77 CE) & Pomponius Mela 3.70",
+          "t": "Pair Chryse & Argyre ('Islands of Gold and Silver') — an exact Greco-Latin calque of Vālmīki's Suvarṇa-rūpyaka-dvīpa (4.40.30)! In 1877 Schiaparelli reused these names for Mars's Chryse & Argyre Planitiae."
+        },
+        {
+          "s": "Ptolemy Geographia 7.2 (~150 CE)",
+          "t": "Plots Iabadiou — explicitly glossed 'Barley Island' (= Yava-dvīpa!), fertile and rich in gold with western capital Argyrē ('Silver City') — beside Chryse Chersonesus (Golden Peninsula)."
+        },
+        {
+          "s": "Faxian (412–413 CE) & Sembiran Archaeology",
+          "t": "Chinese pilgrim Faxian stayed 5 months in Yepoti (Yavadvīpa) sailing home from Sri Lanka; Indian Rouletted Ware & Kharoṣṭhī potsherds in Bali attest active voyages by 1st c. BCE–1st c. CE."
+        }
+      ]
+    },
+    "e6": {
+      "kind": "cosmo",
+      "era": "~50 – 200 CE",
+      "ex": [
+        "Ptolemy 7.2–3: Beyond Chryse",
+        "Eastern Maritime Frontier"
+      ],
+      "maps": [
+        "ptolemy"
+      ],
+      "refs": [
+        {
+          "s": "Southeast Asian Maritime Horizon",
+          "t": "Positioned directly past Yavadvīpa (4.40.31), marking the threshold where charted islands (Ptolemy's Iabadiou & Golden Chersonese) give way to the mythic outer oceans."
+        }
+      ]
+    },
+    "e7": {
+      "kind": "cosmo",
+      "era": "~200 BCE – 200 CE",
+      "ex": [
+        "Eastern Sea Hazards",
+        "Shadow-Seizing Asuras"
+      ],
+      "maps": [
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Ancient Indian Ocean Sailors' Lore",
+          "t": "Roaring shoals and squall-swept eastern islands beyond Suvarṇadvīpa reflect real navigational dangers of the Malacca/Java Sea passages, mythicized like Siṃhikā/Aṅgārakā in the South (4.41.26)."
+        }
+      ]
+    },
+    "e8": {
+      "kind": "cosmo",
+      "era": "~800 BCE – 200 CE",
+      "ex": [
+        "Taittirīya Āraṇyaka 2.2: Mandehas",
+        "Śālmalīdvīpa Cosmography"
+      ],
+      "maps": [
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Vedic Dawn Cosmology (Taittirīya Āraṇyaka 2.2)",
+          "t": "The Mandeha rākṣasas who battle the rising Sun and plunge into the sea are rooted in Vedic sandhyā-ritual lore; the giant Śālmalī tree echoes Śālmalīdvīpa of the 7-continent Purāṇic world-map."
+        }
+      ]
+    },
+    "e9": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "MBH 1.2.73: Kṣīrodamathana",
+        "Sapta-Samudra (7 Oceans)",
+        "Babylonian Marratu Sea"
+      ],
+      "maps": [
+        "mbh",
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Ādiparva",
+          "t": "Recounts the Churning of the Ocean of Milk (kṣīrodamathana) as a foundational cosmic event.",
+          "mbh": {
+            "k": 1,
+            "s": 2,
+            "v": 73,
+            "l": "MBH CE 1.2.73"
+          }
+        },
+        {
+          "s": "Concentric-Ocean World Maps (~600 BCE – 200 CE)",
+          "t": "The Milk Sea anchors classical Indian 7-ocean maṇḍalas, structurally echoing the encircling cosmic salt river (Marratu) on the Babylonian Imago Mundi."
+        }
+      ]
+    },
+    "e10": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "MBH 1.19.14: Vaḍavāmukha",
+        "Svādūdaka Freshwater Ocean"
+      ],
+      "maps": [
+        "mbh",
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Ādiparva",
+          "t": "Directly names the blazing horse-headed submarine fire (vaḍavāmukhadīptāgni) drinking the ocean's waters.",
+          "mbh": {
+            "k": 1,
+            "s": 19,
+            "v": 14,
+            "l": "MBH CE 1.19.14"
+          }
+        },
+        {
+          "s": "Indian Concentric Cosmography",
+          "t": "Freshwater Jaloda parallels Svādūdaka, the outermost sweet-water ring ocean in early Purāṇic world maps."
+        }
+      ]
+    },
+    "e11": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "MBH 1.32: Ananta Śeṣa",
+        "Three-Headed Golden Palm"
+      ],
+      "maps": [
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Epic Cosmic-Support Motif",
+          "t": "Thousand-headed Ananta Śeṣa sustaining the earth (also in MBH Ādiparva 1.32) is stationed here on the eastern golden peak under a 3-headed palm banner — symmetrically balancing western Merusāvarṇi's 10-headed palm (4.42.46)."
+        }
+      ]
+    },
+    "e12": {
+      "kind": "cosmo",
+      "era": "~600 BCE – 100 CE",
+      "ex": [
+        "Ṛgveda: Viṣṇu Trivikrama",
+        "Periplus §63: Rising Sun",
+        "Babylonian Sunrise Rim"
+      ],
+      "maps": [
+        "babylon",
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Vedic & Ancient Near Eastern Sunrise Gates",
+          "t": "Anchors the eastern end of the Sun's arc (with Viṣṇu's first Trivikrama stride). Compare the Babylonian Imago Mundi's eastern rim 'where the sun is born' and Periplus §63 placing farthest Chryse 'under the rising sun itself.'"
+        }
+      ]
+    },
+    "e13": {
+      "kind": "cosmo",
+      "era": "~600 BCE – 100 CE",
+      "ex": [
+        "Periplus §66: Divine Limits",
+        "Babylonian Outer Void"
+      ],
+      "maps": [
+        "babylon",
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Periplus of the Erythraean Sea §66 (~50 CE)",
+          "t": "Closes with an uncanny parallel to Sugrīva's refrain ('abhāskaram amaryādam', 4.40.68): regions beyond the eastern edge 'cannot be sought out because of some divine influence of the gods.'"
+        },
+        {
+          "s": "Babylonian Imago Mundi (~600 BCE)",
+          "t": "Similarly terminates the charted disk at an impenetrable dark/sunless rim beyond the encircling sea."
+        }
+      ]
+    },
+    "s1": {
+      "kind": "hist",
+      "era": "~50 – 200 CE",
+      "ex": [
+        "Ptolemy 7.1: Ouindion · Namados",
+        "Periplus §42–50: Nammadus · Dachinabades",
+        "MBH 6.10.10, 13"
+      ],
+      "maps": [
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Ptolemy Geographia 7.1 (~150 CE)",
+          "t": "Plots the Ouindion (Vindhya) mountain range across central India (126°–135° E) and the Namados (Narmadā) river emptying into the Gulf of Barygaza."
+        },
+        {
+          "s": "Periplus of the Erythraean Sea §42–50 (~50 CE)",
+          "t": "Gives an eyewitness account of the violent tidal bore at the mouth of the Nammadus near Barygaza (Bharuch) and calls the southern interior Dachinabades (Dakṣiṇāpatha)."
+        },
+        {
+          "s": "Mahābhārata Bhīṣmaparva",
+          "t": "Lists Vindhya among the 7 Kulaparvatas (6.10.10) and Narmadā among India's supreme rivers.",
+          "mbh": {
+            "k": 6,
+            "s": 10,
+            "v": 13,
+            "l": "MBH CE 6.10.13"
+          }
+        }
+      ]
+    },
+    "s2": {
+      "kind": "hist",
+      "era": "~200 BCE – 150 CE",
+      "ex": [
+        "Periplus §51, 62: Paethana · Masalia",
+        "Ptolemy 7.1: Maisolos",
+        "MBH 2.9.20 · 6.10.15"
+      ],
+      "maps": [
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Periplus of the Erythraean Sea §51, §62 (~50 CE)",
+          "t": "Documents Paethana (Paithan on the Godāvarī) and Tagara as inland Deccan trade hubs, and praises the vast muslin production of Masalia (Kṛṣṇā–Godāvarī delta)."
+        },
+        {
+          "s": "Ptolemy Geographia 7.1 (~150 CE)",
+          "t": "Maps the Maisolos river and delta along the eastern Deccan coast."
+        },
+        {
+          "s": "Mahābhārata Sabhā & Bhīṣma Parvas",
+          "t": "Pairs Godāvarī, Kṛṣṇaveṇā, and Kāverī as the great southern rivers.",
+          "mbh": {
+            "k": 2,
+            "s": 9,
+            "v": 20,
+            "l": "MBH CE 2.9.20"
+          }
+        }
+      ]
+    },
+    "s3": {
+      "kind": "hist",
+      "era": "~300 BCE – 100 CE",
+      "ex": [
+        "Aśoka RE XIII: Kaliṅga",
+        "Khāravela: Hāthīgumphā",
+        "Periplus §48, 62: Ozene · Dosarene",
+        "MBH 2.28.43, 48"
+      ],
+      "maps": [
+        "asoka",
+        "eratosthenes",
+        "periplus",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Aśoka Major Rock Edict XIII (~260 BCE)",
+          "t": "Commemorates the pivotal Kaliṅga campaign and Aśoka's turn to Dhammavijaya; Megasthenes/Pliny likewise note the strong military kingdom of the Calingae."
+        },
+        {
+          "s": "Khāravela's Hāthīgumphā Inscription (1st c. BCE)",
+          "t": "Celebrates Kaliṅga's reach from Magadha in the north to pearl tribute received from the Pāṇḍyas in the south."
+        },
+        {
+          "s": "Periplus of the Erythraean Sea §48, §62 (~50 CE)",
+          "t": "Names Ozene (Ujjain / Avantī, former royal seat exporting onyx, agate & cottons) and Dosarene (Daśārṇa, famous for ivory)."
+        },
+        {
+          "s": "Mahābhārata Digvijaya & Jambūkhaṇḍa",
+          "t": "Sahadeva subdues Daṇḍakas & Kaliṅgas (2.28.43, 48); Bhīṣmaparva also lists Māhiṣakas (6.10.57).",
+          "mbh": {
+            "k": 2,
+            "s": 28,
+            "v": 43,
+            "l": "MBH CE 2.28.43"
+          }
+        }
+      ]
+    },
+    "s4": {
+      "kind": "hist",
+      "era": "~300 BCE – 150 CE",
+      "ex": [
+        "Aśoka RE II & XIII: Coḍa · Pāṇḍya · Keralaputa",
+        "Megasthenes: Pandae · Andarae",
+        "Periplus §54–60",
+        "MBH 2.28.48"
+      ],
+      "maps": [
+        "asoka",
+        "eratosthenes",
+        "periplus",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Aśoka Major Rock Edicts II & XIII (~260 BCE)",
+          "t": "Verbatim list the independent southern neighbours Coḍa, Pāṇḍya, Satiyaputa, and Keralaputa (plus Āndhra within imperial borders) — matching Vālmīki 4.41.12 almost word for word!"
+        },
+        {
+          "s": "Megasthenes (~300 BCE) & Periplus §54–60 (~50 CE)",
+          "t": "Megasthenes cites the Pandae and Andarae; the Periplus maps the Kingdom of Cerobothra (Keralaputra), the Pandian Kingdom, and the Coast Country (Cola)."
+        },
+        {
+          "s": "Mahābhārata Sahadeva Digvijaya",
+          "t": "Names Pāṇḍyas, Draviḍas, Coḍas, Keralas, and Āndhras together in the southern campaign.",
+          "mbh": {
+            "k": 2,
+            "s": 28,
+            "v": 48,
+            "l": "MBH CE 2.28.48"
+          }
+        }
+      ]
+    },
+    "s5": {
+      "kind": "hist",
+      "era": "~50 – 200 CE",
+      "ex": [
+        "Ptolemy 7.1: Khaberos · Kaberis",
+        "Periplus §60: Camara",
+        "Sangam: Kāverīpūmpaṭṭinam"
+      ],
+      "maps": [
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Ptolemy Geographia 7.1 (~150 CE)",
+          "t": "Maps the Khaberos river and the great Cola emporium Kaberis (Kāverīpūmpaṭṭinam / Puhār) at its mouth."
+        },
+        {
+          "s": "Periplus of the Erythraean Sea §60 (~50 CE)",
+          "t": "Calls the port Camara — harbor for coastal sangara catamarans and huge ocean-going kolandia ships sailing to the Ganges and Chryse."
+        },
+        {
+          "s": "Mahābhārata Sabhāparva & Sangam Poetry",
+          "t": "Celebrated as 'foremost of rivers' (saridvarā) in MBH and immortalized in the Tamil Sangam poem Paṭṭinappālai.",
+          "mbh": {
+            "k": 2,
+            "s": 9,
+            "v": 20,
+            "l": "MBH CE 2.9.20"
+          }
+        }
+      ]
+    },
+    "s6": {
+      "kind": "hist",
+      "era": "~300 BCE – 150 CE",
+      "ex": [
+        "Ptolemy 7.1: Bettigo (Podhigai)",
+        "Arthaśāstra 2.11: Malaya Sandalwood",
+        "MBH 6.10.10"
+      ],
+      "maps": [
+        "asoka",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Ptolemy Geographia 7.1 (~150 CE)",
+          "t": "Plots the southern range as Bettigo (from Tamil Podhigai / Agastyamalai, 123°–130° E), source of the southern rivers."
+        },
+        {
+          "s": "Kauṭilya Arthaśāstra 2.11 (~3rd c. BCE)",
+          "t": "Catalogues prime sandalwood from Mount Malaya, corroborated by Sangam Tamil reverence for Sage Agattiyar (Agastya) on Podhigai Hill."
+        },
+        {
+          "s": "Mahābhārata Bhīṣmaparva",
+          "t": "Names Malaya among the seven foundational Kulaparvatas of Bhāratavarṣa.",
+          "mbh": {
+            "k": 6,
+            "s": 10,
+            "v": 10,
+            "l": "MBH CE 6.10.10"
+          }
+        }
+      ]
+    },
+    "s7": {
+      "kind": "hist",
+      "era": "~300 BCE – 100 CE",
+      "ex": [
+        "Arthaśāstra 2.11: Tāmraparṇika & Pāṇḍyakavāṭaka",
+        "Periplus §59: Colchi Pearls",
+        "MBH 3.86.11"
+      ],
+      "maps": [
+        "asoka",
+        "periplus",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Kauṭilya Arthaśāstra 2.11 (~3rd c. BCE)",
+          "t": "In the chapter on royal treasury gems, LITERALLY names the top two pearl varieties Tāmraparṇika and Pāṇḍyakavāṭaka — an astonishing verbatim match to Vālmīki's pearl-set kavāṭaṃ pāṇḍyānām (4.41.18–19)!"
+        },
+        {
+          "s": "Periplus of the Erythraean Sea §59 (~50 CE)",
+          "t": "Describes the famous pearl fisheries of Colchi (Korkai at Tāmraparṇī's mouth) ruled by the Pandian Kingdom; Khāravela's Hāthīgumphā inscription likewise records Pāṇḍya pearl tribute."
+        },
+        {
+          "s": "Mahābhārata Tīrthayātrā",
+          "t": "Celebrates the sacred Tāmraparṇī river and Cape Kumārī in the Pāṇḍya realm.",
+          "mbh": {
+            "k": 3,
+            "s": 86,
+            "v": 11,
+            "l": "MBH CE 3.86.11"
+          }
+        }
+      ]
+    },
+    "s8": {
+      "kind": "hist",
+      "era": "~200 BCE – 150 CE",
+      "ex": [
+        "Periplus §58: Cape Comari",
+        "MBH 6.10.10: Mahendra Kulaparvata"
+      ],
+      "maps": [
+        "periplus",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Periplus of the Erythraean Sea §58 (~50 CE)",
+          "t": "Directly below southern Mahendragiri, documents Cape Comari (Kanyakumari) as a famed sacred coastal bathing pilgrimage site dedicated to the Goddess."
+        },
+        {
+          "s": "Mahābhārata Bhīṣmaparva",
+          "t": "Names Mahendra first among the 7 Kulaparvatas (a revered name shared by Mahendragiri in both Tamil Nadu and Odisha).",
+          "mbh": {
+            "k": 6,
+            "s": 10,
+            "v": 10,
+            "l": "MBH CE 6.10.10"
+          }
+        }
+      ]
+    },
+    "s9": {
+      "kind": "cosmo",
+      "era": "~50 – 200 CE",
+      "ex": [
+        "Periplus §59–61: Shallow Strait",
+        "Shadow-Seizing Hazard"
+      ],
+      "maps": [
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Periplus §59–61 Maritime Warning (~50 CE)",
+          "t": "Merchant pilots crossing between Colchi (South India) and Palaesimundu (Sri Lanka) warned of the treacherous shoals of the Argaric Gulf / Adam's Bridge — mythicized here as Rāvaṇa's mid-sea rākṣasī Aṅgārakā."
+        }
+      ]
+    },
+    "s10": {
+      "kind": "hist",
+      "era": "~260 BCE – 350 CE",
+      "ex": [
+        "Aśoka RE II: Tambapaṇṇi",
+        "Ptolemy 7.4 & Peutinger: Taprobane",
+        "Periplus §61: Palaesimundu",
+        "MBH 2.28.46: Tāmradvīpa"
+      ],
+      "maps": [
+        "asoka",
+        "eratosthenes",
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Aśoka Major Rock Edicts II & XIII (~260 BCE)",
+          "t": "Name Tambapaṇṇi (Sri Lanka) as the southernmost diplomatic neighbor where Mauryan medical and Dhamma missions reached."
+        },
+        {
+          "s": "Eratosthenes (~200 BCE), Pliny NH 6.24 & Ptolemy 7.4 (~150 CE)",
+          "t": "Map Insula Taprobane as a grand Indian Ocean island; Pliny (77 CE) even records four Sri Lankan envoys arriving in Rome during Emperor Claudius's reign!"
+        },
+        {
+          "s": "Periplus §61 (~50 CE) & Tabula Peutingeriana (~4th c. CE)",
+          "t": "The Periplus calls it Palaesimundu (formerly Taprobane), famed for pearls, gems, muslins & tortoise-shell; the Roman Peutinger scroll crowns the Indian Ocean with Insula Taprobane."
+        },
+        {
+          "s": "Mahābhārata Sahadeva Digvijaya",
+          "t": "Refers to the southern island as Tāmradvīpa (dvīpaṃ tāmrāhvayam).",
+          "mbh": {
+            "k": 2,
+            "s": 28,
+            "v": 46,
+            "l": "MBH CE 2.28.46"
+          }
+        }
+      ]
+    },
+    "s11": {
+      "kind": "cosmo",
+      "era": "~600 BCE – 200 CE",
+      "ex": [
+        "Southern Ocean Island Lore",
+        "Babylonian Outer Nagû"
+      ],
+      "maps": [
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Outer-Sea Island Cosmography",
+          "t": "100 yojanas past Laṅkā, Sugrīva crosses from charted Sri Lanka into enchanted southern islands — echoing the sacred mythic islands beyond the sea on the Babylonian Imago Mundi (~600 BCE)."
+        }
+      ]
+    },
+    "s12": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "Southern Rim Milestones",
+        "Epic Yojana Progression"
+      ],
+      "maps": [
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Stepwise Cosmological Itinerary",
+          "t": "Advances +14 yojanas farther across the southern sea toward the ancestral rim, maintaining the poet's signature transition from empirical geography to mythic cosmology."
+        }
+      ]
+    },
+    "s13": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "MBH 5.101.1: Bhogavatī (Vāsuki)",
+        "Nāgaloka Cosmography"
+      ],
+      "maps": [
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Udyogaparva",
+          "t": "Nārada shows Mātali Bhogavatī Purī, the resplendent capital of Serpent-King Vāsuki rivaling Indra's Amarāvatī.",
+          "mbh": {
+            "k": 5,
+            "s": 101,
+            "v": 1,
+            "l": "MBH CE 5.101.1"
+          }
+        },
+        {
+          "s": "Southern Agastya & Nāga Threshold",
+          "t": "Links Sage Agastya's southern sea-palace on Mount Kuñjara directly with the threshold of Nāgaloka."
+        }
+      ]
+    },
+    "s14": {
+      "kind": "cosmo",
+      "era": "~800 BCE – 200 CE",
+      "ex": [
+        "Vedic Dakṣiṇā Dik (Yama)",
+        "Eratosthenes/Ptolemy: Southern Torrid Limit"
+      ],
+      "maps": [
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Vedic & Classical Southern World Limits",
+          "t": "From the Ṛgveda onward, the far South is Yama's ancestral realm (Pitṛloka). Similarly, Eratosthenes (~200 BCE) and Ptolemy (~150 CE) closed the southern edge of the oikoumene at an impassable Torrid Zone."
+        }
+      ]
+    },
+    "w1": {
+      "kind": "hist",
+      "era": "~518 BCE – 150 CE",
+      "ex": [
+        "Darius I Behistun: Bāxtriš",
+        "Shiji 123: Daxia",
+        "Periplus §41 & Ptolemy 7.1: Syrastrene",
+        "MBH 6.20.14"
+      ],
+      "maps": [
+        "eratosthenes",
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Behistun (~518 BCE) & Naqsh-e Rustam (DNa, ~490 BCE)",
+          "t": "Achaemenid royal inscriptions of Darius I explicitly name Bāxtriš (Bāhlīka / Bactria) as an eastern imperial satrapy."
+        },
+        {
+          "s": "Zhang Qian / Shiji 123 (~125 BCE)",
+          "t": "Han envoy Zhang Qian describes urban, merchant-rich Daxia (Bactria) south of the Oxus trading goods from India (Shendu)."
+        },
+        {
+          "s": "Periplus §41, §47 (~50 CE) & Ptolemy 7.1 (~150 CE)",
+          "t": "Map Syrastrene (Saurāṣṭra — fertile wheat, rice, sesame & cotton coast with remnants of Alexander's forts) alongside inland Bactrians."
+        },
+        {
+          "s": "Mahābhārata Bhīṣmaparva",
+          "t": "Groups Saurāṣṭrakas alongside the Vṛṣṇi-Bhoja warriors of western India.",
+          "mbh": {
+            "k": 6,
+            "s": 20,
+            "v": 14,
+            "l": "MBH CE 6.20.14"
+          }
+        }
+      ]
+    },
+    "w2": {
+      "kind": "hist",
+      "era": "~100 BCE – 350 CE",
+      "ex": [
+        "Peutinger: Muziris · Templum Augusti",
+        "Ptolemy 7.1: Mouziris",
+        "Periplus §53–56: Muziris",
+        "Sangam: Muciri",
+        "MBH 2.28.45"
+      ],
+      "maps": [
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Sangam Tamil Poetry (Akanānūru 149 · Puranānūru 343)",
+          "t": "Celebrates Muciri, where 'the splendid ships of the Yavanas arrive bringing gold and depart laden with black pepper.'"
+        },
+        {
+          "s": "Periplus §53–56 (~50 CE) & Pliny NH 6.26 (77 CE)",
+          "t": "Details Muziris (Kingdom of Cerobothra, 20 stadia upriver) exporting pepper, pearls, ivory, Gangetic spikenard, diamonds & sapphires — reached in 40 days by monsoon winds from Egypt."
+        },
+        {
+          "s": "Ptolemy 7.1 (~150 CE) & Tabula Peutingeriana (~4th c. CE)",
+          "t": "Ptolemy plots Mouziris emporion; the Roman Peutinger Table explicitly marks Muziris with a Templum Augusti (a Roman Temple of Augustus in Kerala!)."
+        },
+        {
+          "s": "Vienna Muziris Papyrus (2nd c. CE) & Pattanam Excavations",
+          "t": "Papyrus P. Vindob. G 40822 invoices a multimillion-sesterce cargo on the ship Hermapollon; excavations at Pattanam unearthed Roman amphorae, brick wharf & dugout canoe."
+        },
+        {
+          "s": "Mahābhārata Sahadeva Digvijaya",
+          "t": "Verbatim names Muracīpattana along the western maritime coast!",
+          "mbh": {
+            "k": 2,
+            "s": 28,
+            "v": 45,
+            "l": "MBH CE 2.28.45"
+          }
+        }
+      ]
+    },
+    "w3": {
+      "kind": "hist",
+      "era": "~515 BCE – 350 CE",
+      "ex": [
+        "Darius I: Hiduš",
+        "Herodotus 3.102",
+        "Shiji 123: Shendu",
+        "Periplus §38–39: Sinthus · Barbaricum",
+        "Peutinger: Indus"
+      ],
+      "maps": [
+        "eratosthenes",
+        "periplus",
+        "ptolemy"
+      ],
+      "refs": [
+        {
+          "s": "Darius I Persepolis (DPh, ~515 BCE) & Zhang Qian (~125 BCE)",
+          "t": "Persian inscriptions name Hiduš (Sindhu); Han envoy Zhang Qian (Shiji 123) calls India Shendu (Sindhu), noting its elephants and trade."
+        },
+        {
+          "s": "Herodotus Histories 3.102–105 (~430 BCE) & Ctesias (~400 BCE)",
+          "t": "Report gold-rich Indus borderlands guarded by giant winged creatures/griffins — an intriguing parallel to Sugrīva's winged lions on golden Hemagiri (4.42.16)!"
+        },
+        {
+          "s": "Periplus §38–39 (~50 CE) & Tabula Peutingeriana (~4th c. CE)",
+          "t": "Describes the 7-mouthed Sinthus (freshening the sea far offshore) and port Barbaricum trading lapis lazuli, turquoise, silk yarn & indigo; Peutinger prominently maps the Indus."
+        }
+      ]
+    },
+    "w4": {
+      "kind": "hist",
+      "era": "~200 BCE – 150 CE",
+      "ex": [
+        "MBH 6.10.10: Pāriyātra Kulaparvata",
+        "Aravalli / Western Range"
+      ],
+      "maps": [
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Bhīṣmaparva",
+          "t": "Lists Pāriyātra (Aravalli / western Vindhya chain) among the 7 Kulaparvatas; Sugrīva extends the name onto a dramatic western ocean headland.",
+          "mbh": {
+            "k": 6,
+            "s": 10,
+            "v": 10,
+            "l": "MBH CE 6.10.10"
+          }
+        }
+      ]
+    },
+    "w5": {
+      "kind": "cosmo",
+      "era": "~50 – 200 CE",
+      "ex": [
+        "Periplus §56 & Pliny NH 37.20: Indian Beryl",
+        "Arabian Sea Islands"
+      ],
+      "maps": [
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Classical Beryl (Vaidūrya) Lore",
+          "t": "Sugrīva describes Mount Vajra as vaidūrya-hued (4.42.25); Indian beryl (beryllos) was one of the signature luxury gems exported across the Western Sea in Periplus §56 and Pliny NH 37.20."
+        }
+      ]
+    },
+    "w6": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "Sudarśana Cakra Origin",
+        "Western Sea Mythology"
+      ],
+      "maps": [
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Pan-Epic Vaiṣṇava Maritime Myth",
+          "t": "Locates the forging of Viṣṇu's discus and the slaying of Pañcajana & Hayagrīva in the fourth quarter of the Western Sea — a mythic cycle shared across the epics and Harivaṃśa."
+        }
+      ]
+    },
+    "w7": {
+      "kind": "hist",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "MBH 2.23.17: Northeast Prāgjyotiṣa (Assam!)",
+        "Archaic West-Sea Layer"
+      ],
+      "maps": [
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Striking Historical Divergence vs. Mahābhārata!",
+          "t": "In MBH Digvijaya (and all later Purāṇas), Bhagadatta/Naraka's Prāgjyotiṣa is firmly placed in Northeast India (Assam) with Kirātas & Cīnas — whereas Vālmīki 4.42.31 preserves an older, pre-standardized geography locating Narakāsura's golden city in Varuṇa's far Western Sea!",
+          "mbh": {
+            "k": 2,
+            "s": 23,
+            "v": 17,
+            "l": "MBH CE 2.23.17"
+          }
+        }
+      ]
+    },
+    "w8": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "Indra's Consecration Peak",
+        "Ring 3 Western Sea"
+      ],
+      "maps": [
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Sacred Western Ocean Peaks",
+          "t": "Golden cascade-ringed Mount Megha (where the gods consecrated Indra, 4.42.35) bridges the western islands to King Meru and the Sunset rim."
+        }
+      ]
+    },
+    "w9": {
+      "kind": "cosmo",
+      "era": "~600 BCE – 200 CE",
+      "ex": [
+        "MBH 6.7.8: Meru Kanakaparvata",
+        "Atharvaveda: Mahāmeru",
+        "Buddhist Sumeru",
+        "Arrian: Mt. Meros"
+      ],
+      "maps": [
+        "mbh",
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Jambūkhaṇḍa & Buddhist/Jain Maps",
+          "t": "Later epic and Buddhist/Jain cosmographies place golden Sumeru at the exact center of four continents (mahādvīpas). Remarkably, Sugrīva places Meru in the far West near Sunset (4.42.38) — an archaic stratum!",
+          "mbh": {
+            "k": 6,
+            "s": 7,
+            "v": 8,
+            "l": "MBH CE 6.7.8"
+          }
+        },
+        {
+          "s": "Arrian Anabasis 5.1 (~2nd c. CE, citing Alexander's era)",
+          "t": "Records Greeks identifying a northwestern peak called Mount Meros near Nysa with Dionysus's legend."
+        }
+      ]
+    },
+    "w10": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "Ten-Crested Golden Palm",
+        "Meru–Asta Threshold"
+      ],
+      "maps": [
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "East–West Solar Symmetry",
+          "t": "The 10-crested golden palm between Meru and Astaparvata mirrors the 3-headed golden palm on eastern Jātarūpaśila (4.40.52), bracketing the solar axis of Sugrīva's world."
+        }
+      ]
+    },
+    "w11": {
+      "kind": "cosmo",
+      "era": "~600 BCE – 150 CE",
+      "ex": [
+        "Pillars of Herakles / Mt. Atlas",
+        "Varuṇa's Western Gate"
+      ],
+      "maps": [
+        "babylon",
+        "eratosthenes"
+      ],
+      "refs": [
+        {
+          "s": "Mediterranean & Mesopotamian Sunset Thresholds",
+          "t": "Varuṇa's palace atop Sunset Mountain parallels the classical western horizon (Mount Atlas & Pillars of Herakles in Eratosthenes and Strabo) and the western sun-gate of Babylonian cosmography."
+        }
+      ]
+    },
+    "w12": {
+      "kind": "cosmo",
+      "era": "~600 BCE – 100 CE",
+      "ex": [
+        "Pindar Olympian 3: No Passage Beyond",
+        "Babylonian Bitter River"
+      ],
+      "maps": [
+        "babylon",
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Pindar Olympian 3.44 (~476 BCE)",
+          "t": "Declares 'what lies beyond the Pillars of Herakles cannot be trodden by wise or unwise' — the Mediterranean twin of Sugrīva's western boundary refrain 'abhāskaram amaryādam' (4.42.51)."
+        }
+      ]
+    },
+    "n1": {
+      "kind": "hist",
+      "era": "~518 BCE – 100 CE",
+      "ex": [
+        "Darius I: Gadāra · Saka · Yauna",
+        "Aśoka RE XIII: Yona · Kamboja",
+        "Shiji 123: Dayuan · Sai",
+        "MBH 1.165.36"
+      ],
+      "maps": [
+        "asoka",
+        "eratosthenes",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Behistun (~518 BCE) & Naqsh-e Rustam (DNa, ~490 BCE)",
+          "t": "Achaemenid lists of Darius I explicitly attest Gadāra (Gandhāra), Saka (Scythians), and Yauna (Ionian Greeks / Yavanas)."
+        },
+        {
+          "s": "Pāṇini & Aśoka Rock Edict XIII (~260 BCE)",
+          "t": "Pāṇini attests Kuru, Madra, Kamboja, and Yavanānī (Greek script); Aśoka's Edict XIII pairs Yona and Kamboja on the NW frontier; Megasthenes cites the Sourasenoi of Mathura."
+        },
+        {
+          "s": "Zhang Qian / Shiji 123 (~125 BCE) & Scholarly Dating Clue",
+          "t": "Han records map Dayuan (Yona Greeks) and Sai (Śakas) across Central Asia. Naming Yavanas alongside Śaka cities (4.43.12) is a classic clue dating this geographical layer to ~2nd c. BCE–1st c. CE."
+        },
+        {
+          "s": "Mahābhārata Ādiparva",
+          "t": "Groups Daradas (Dards of Gilgit/Kashmir) with border peoples alongside Puṇḍras and Kirātas.",
+          "mbh": {
+            "k": 1,
+            "s": 165,
+            "v": 36,
+            "l": "MBH CE 1.165.36"
+          }
+        }
+      ]
+    },
+    "n2": {
+      "kind": "hist",
+      "era": "~200 BCE – 350 CE",
+      "ex": [
+        "Eratosthenes/Strabo: Emodus · Imaus",
+        "Ptolemy 6–7: Mons Imaus",
+        "Peutinger: Mons Imaus"
+      ],
+      "maps": [
+        "eratosthenes",
+        "ptolemy"
+      ],
+      "refs": [
+        {
+          "s": "Eratosthenes (~200 BCE) & Strabo 15.1.72 (~20 CE)",
+          "t": "Bounded northern Indikē along the great snow wall Emodus / Imaus — directly rendering Sanskrit Himavat."
+        },
+        {
+          "s": "Ptolemy Geographia 6–7 (~150 CE) & Tabula Peutingeriana",
+          "t": "Both major surviving classical map traditions anchor India's northern frontier along Mons Imaus."
+        }
+      ]
+    },
+    "n3": {
+      "kind": "hist",
+      "era": "~200 BCE – 150 CE",
+      "ex": [
+        "Ptolemy 6.15: Imaus / Comedae Passes",
+        "Karakoram–Pamir Corridors"
+      ],
+      "maps": [
+        "ptolemy"
+      ],
+      "refs": [
+        {
+          "s": "Trans-Himalayan Caravan Ranges",
+          "t": "Gold-bearing peaks beyond Himavat reflect the Karakoram, Pamir, and Kunlun passes (Ptolemy's Imaus & Comedae highlands) linking Gandhāra and Kashmir to the Tarim Silk Roads."
+        }
+      ]
+    },
+    "n4": {
+      "kind": "hist",
+      "era": "~125 BCE – 400 CE",
+      "ex": [
+        "Shiji / Han Shu: Shamo (Taklamakan)",
+        "Faxian (399 CE): Lifeless Sands"
+      ],
+      "maps": [
+        "eratosthenes"
+      ],
+      "refs": [
+        {
+          "s": "Han Shiji 123 / Han Shu (~1st c. BCE–1st c. CE) & Faxian (399 CE)",
+          "t": "Chinese Silk Road chronicles and pilgrim Faxian vividly document the barren Taklamakan / Lop Nor & Tibetan Changtang wastes ('Shamo') devoid of trees, rivers, or wildlife — strikingly matching Sugrīva's 100-yojana lifeless expanse (4.43.19)!"
+        }
+      ]
+    },
+    "n5": {
+      "kind": "hist",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "MBH 2.25.4: Mānasa & Guhyakas",
+        "MBH 3.140.10: Kailāsa",
+        "Buddhist: Anavatapta"
+      ],
+      "maps": [
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Sabhā & Vana Parvas",
+          "t": "Arjuna passes Lake Mānasa and Guhyaka guardians on his northern expedition (2.25.4); the Pāṇḍavas later ascend sacred Kailāsa (3.140.10).",
+          "mbh": {
+            "k": 3,
+            "s": 140,
+            "v": 10,
+            "l": "MBH CE 3.140.10"
+          }
+        },
+        {
+          "s": "Buddhist & Jain Sacred Geography",
+          "t": "Reveres Lake Anavatapta (Manasarovar) beside Kailash as the cosmic alpine basin feeding Asia's four great rivers."
+        }
+      ]
+    },
+    "n6": {
+      "kind": "hist",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "MBH 2.25.4: Mānasa Saras",
+        "Krauñcarandhra Pass"
+      ],
+      "maps": [
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Digvijaya",
+          "t": "Arjuna beholds supreme Lake Mānasa immediately before entering the northern borderlands toward Uttarakuru.",
+          "mbh": {
+            "k": 2,
+            "s": 25,
+            "v": 4,
+            "l": "MBH CE 2.25.4"
+          }
+        },
+        {
+          "s": "Himalayan Pass Tradition",
+          "t": "The perilous Krauñca cleft (famed also in Kālidāsa's Meghadūta) reflects narrow high-altitude Himalayan gateways into western Tibet."
+        }
+      ]
+    },
+    "n7": {
+      "kind": "hist",
+      "era": "~50 – 200 CE",
+      "ex": [
+        "Periplus §62: Hippioprosōpoi ('Horse-Faces')",
+        "Epic Kinnara Lore"
+      ],
+      "maps": [
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Periplus of the Erythraean Sea §62 (~50 CE)",
+          "t": "Independently mentions 'Horse-faces' (Hippioprosōpoi) dwelling in the remote Himalayan/northeastern interior — a remarkable classical echo of Vālmīki's aśvamukhī women on northern Maināka (4.43.31)!"
+        }
+      ]
+    },
+    "n8": {
+      "kind": "cosmo",
+      "era": "~500 BCE – 150 CE",
+      "ex": [
+        "Herodotus 4.25: 6-Month Polar Night",
+        "Ascetic-Lit Twilight"
+      ],
+      "maps": [
+        "eratosthenes"
+      ],
+      "refs": [
+        {
+          "s": "Herodotus Histories 4.25 (~430 BCE)",
+          "t": "Relays Scythian accounts of far-northern peoples living through six-month polar darkness — here transformed poetically into a hushed, sunless sky lit solely by the glow of perfected sages (4.43.35–36)."
+        }
+      ]
+    },
+    "n9": {
+      "kind": "hist",
+      "era": "~430 BCE – 150 CE",
+      "ex": [
+        "MBH 2.48.2–4: Śailodā · Kīcaka · Ant-Dug Gold",
+        "Herodotus 3.102–105",
+        "Megasthenes (Strabo 15.1.44)"
+      ],
+      "maps": [
+        "eratosthenes",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Mahābhārata Sabhāparva (Verbatim Match!)",
+          "t": "Names River Śailodā and its kīcaka bamboo reeds between Meru and Mandara, where mountain tribes bring droṇa-measures of pipīlika ('ant-dug') gold!",
+          "mbh": {
+            "k": 2,
+            "s": 48,
+            "v": 2,
+            "l": "MBH CE 2.48.2"
+          }
+        },
+        {
+          "s": "Herodotus 3.102–105 (~430 BCE) & Megasthenes (Strabo 15.1.44)",
+          "t": "Independently report the exact same Central Asian legend of giant gold-digging 'ants' (marmots on the Tibetan/Pamir/Khotan plateau) — linking Śailodā to the Khotan/Yarkand river."
+        }
+      ]
+    },
+    "n10": {
+      "kind": "hist",
+      "era": "~700 BCE – 200 CE",
+      "ex": [
+        "Aitareya Brāhmaṇa 8.14",
+        "Ptolemy 6.16: Ottorokorra",
+        "Pliny NH 6.20: Attacori",
+        "Megasthenes: Hyperboreans",
+        "MBH 2.25.11 · 6.8.2"
+      ],
+      "maps": [
+        "eratosthenes",
+        "periplus",
+        "ptolemy",
+        "mbh"
+      ],
+      "refs": [
+        {
+          "s": "Aitareya Brāhmaṇa 8.14 (~8th–6th c. BCE)",
+          "t": "Earliest Vedic mention of Uttarakuru & Uttaramadra as real trans-Himalayan realms beyond Himavat."
+        },
+        {
+          "s": "Megasthenes (Strabo 15.1.57) & Pliny NH 6.20 (77 CE)",
+          "t": "Megasthenes equated Uttarakurus with the 1,000-year-lived Hyperboreans; Pliny praises the Attacori bordering the Seres in a gentle, sheltered paradise."
+        },
+        {
+          "s": "Ptolemy Geographia 6.16 (~150 CE)",
+          "t": "Literally plots the Ottorokorrai people, plus Ottorokorra city, mountain, and river in Serica (Tarim Basin / NW China)!"
+        },
+        {
+          "s": "Mahābhārata Digvijaya & Jambūkhaṇḍa",
+          "t": "Arjuna halts respectfully at Uttarakuru's gate (2.25.11); Bhīṣmaparva (6.8.2–10) describes the same wish-trees fruiting garments & gems; Pali Buddhist texts make it the northern of the 4 mahādvīpas.",
+          "mbh": {
+            "k": 6,
+            "s": 8,
+            "v": 2,
+            "l": "MBH CE 6.8.2"
+          }
+        }
+      ]
+    },
+    "n11": {
+      "kind": "cosmo",
+      "era": "~400 BCE – 200 CE",
+      "ex": [
+        "Eratosthenes: Northern Scythian Ocean",
+        "Aurora Borealis / Midnight Sun Lore"
+      ],
+      "maps": [
+        "eratosthenes",
+        "babylon"
+      ],
+      "refs": [
+        {
+          "s": "Northern Encircling Ocean & Polar Light",
+          "t": "Eratosthenes (~200 BCE) & Strabo similarly bounded Eurasia with a Northern Ocean above Imaus. Somagiri's 'sunless solar glow' (4.43.55) has long been compared to travelers' tales of the aurora borealis and Arctic midnight sun."
+        }
+      ]
+    },
+    "n12": {
+      "kind": "cosmo",
+      "era": "~600 BCE – 100 CE",
+      "ex": [
+        "Periplus §66: Excessive Cold & Divine Limits",
+        "Babylonian Rim"
+      ],
+      "maps": [
+        "babylon",
+        "periplus"
+      ],
+      "refs": [
+        {
+          "s": "Periplus of the Erythraean Sea §66 (~50 CE)",
+          "t": "Concludes that the farthest northern interior is 'difficult of access because of excessive winters and great cold, or else cannot be sought out because of some divine influence of the gods' — echoing Sugrīva's 'devānām api durgamaḥ' (4.43.58–59)!"
+        }
+      ]
+    }
+  },
+  "ancient_maps": [
+    {
+      "id": "babylon",
+      "title": "Babylonian Imago Mundi",
+      "era": "~600 BCE · Sippar Clay Tablet (British Museum)",
+      "desc": "Oldest surviving world map: a circular disk centered on Babylon, encircled by the cosmic Bitter River (Marratu), with outer triangular mythic regions (nagû) at the rim.",
+      "parallel": "Shares the exact 3-ring maṇḍala topology of Sugrīva's world: familiar center → encircling seas → mythic outer rim → sunless unknown.",
+      "ids": [
+        "c0",
+        "e8",
+        "e9",
+        "e10",
+        "e12",
+        "e13",
+        "s11",
+        "s12",
+        "s14",
+        "w8",
+        "w9",
+        "w10",
+        "w11",
+        "w12",
+        "n11",
+        "n12"
+      ],
+      "chips": [
+        {
+          "id": "c0",
+          "l": "Center (Kiṣkindhā)"
+        },
+        {
+          "id": "e9",
+          "l": "Encircling Seas"
+        },
+        {
+          "id": "e12",
+          "l": "Sunrise Rim"
+        },
+        {
+          "id": "e13",
+          "l": "Sunless Void"
+        }
+      ],
+      "svg": "<svg viewBox=\"0 0 88 64\" class=\"w-full h-full\"><circle cx=\"44\" cy=\"32\" r=\"24\" fill=\"none\" stroke=\"var(--at-west)\" stroke-width=\"4\" opacity=\"0.45\"/><circle cx=\"44\" cy=\"32\" r=\"16\" fill=\"color-mix(in srgb,var(--at-east) 18%,var(--card))\" stroke=\"var(--at-east)\" stroke-width=\"1.2\"/><rect x=\"36\" y=\"27\" width=\"16\" height=\"5\" rx=\"1\" fill=\"var(--w-fill)\"/><polygon points=\"44,1 48,8 40,8\" fill=\"var(--at-hist)\" opacity=\"0.8\"/><polygon points=\"75,32 68,28 68,36\" fill=\"var(--at-hist)\" opacity=\"0.8\"/><polygon points=\"13,32 20,28 20,36\" fill=\"var(--at-hist)\" opacity=\"0.8\"/><polygon points=\"44,63 48,56 40,56\" fill=\"var(--at-hist)\" opacity=\"0.8\"/></svg>"
+    },
+    {
+      "id": "asoka",
+      "title": "Aśoka’s Edicts & Arthaśāstra",
+      "era": "~300 – 250 BCE · Mauryan Empire",
+      "desc": "Rock inscriptions from Kandahar to Karnataka and Kauṭilya's treasury treatise map the real political and trade skeleton of ancient India.",
+      "parallel": "Maski & Koppal edicts sit right at Kiṣkindhā; Rock Edicts II/XIII name Coḍa, Pāṇḍya, Keralaputa, Tambapaṇṇi, Kaliṅga, Yona & Kamboja; Arthaśāstra 2.11 names Tāmraparṇika & Pāṇḍyakavāṭaka pearls!",
+      "ids": [
+        "c0",
+        "e2",
+        "s3",
+        "s4",
+        "s6",
+        "s7",
+        "s10",
+        "n1"
+      ],
+      "chips": [
+        {
+          "id": "c0",
+          "l": "Maski / Koppal"
+        },
+        {
+          "id": "s4",
+          "l": "Coḍa·Pāṇḍya·Kerala"
+        },
+        {
+          "id": "s7",
+          "l": "Pāṇḍyakavāṭaka"
+        },
+        {
+          "id": "s10",
+          "l": "Tambapaṇṇi"
+        },
+        {
+          "id": "n1",
+          "l": "Yona·Kamboja"
+        }
+      ],
+      "svg": "<svg viewBox=\"0 0 88 64\" class=\"w-full h-full\"><path d=\"M24,14 Q44,6 64,16 L54,48 L44,56 L34,48 Z\" fill=\"color-mix(in srgb,var(--at-east) 20%,var(--card))\" stroke=\"var(--at-east)\" stroke-width=\"1.2\"/><circle cx=\"30\" cy=\"18\" r=\"2.6\" fill=\"var(--at-north)\"/><circle cx=\"56\" cy=\"24\" r=\"2.6\" fill=\"var(--at-east)\"/><circle cx=\"44\" cy=\"36\" r=\"3\" fill=\"var(--w-fill)\"/><circle cx=\"44\" cy=\"48\" r=\"2.4\" fill=\"var(--at-south)\"/><circle cx=\"44\" cy=\"58\" r=\"2.6\" fill=\"var(--at-south)\"/><path d=\"M30,18 L56,24 L44,36 L44,58\" fill=\"none\" stroke=\"var(--at-hist)\" stroke-width=\"1.2\" stroke-dasharray=\"2 2\"/></svg>"
+    },
+    {
+      "id": "eratosthenes",
+      "title": "Megasthenes & Eratosthenes",
+      "era": "~300 – 200 BCE · Pāṭaliputra & Alexandria",
+      "desc": "First gridded Mediterranean world map of Indikē, blending Alexander's surveys with ambassador Megasthenes' eyewitness Indica (preserved in Strabo & Arrian).",
+      "parallel": "Bounds India by Imaus (Himavat), Indus, Ganges (Palibothra) & Taprobane — and reports Enotokoitai (Karṇaprāvaraṇas), ant-dug gold (Śailodā), and Hyperboreans (Uttarakuru).",
+      "ids": [
+        "e1",
+        "e2",
+        "e4",
+        "s3",
+        "s4",
+        "s10",
+        "w1",
+        "w3",
+        "w11",
+        "n1",
+        "n2",
+        "n4",
+        "n8",
+        "n9",
+        "n10",
+        "n11"
+      ],
+      "chips": [
+        {
+          "id": "e4",
+          "l": "Enotokoitai"
+        },
+        {
+          "id": "n2",
+          "l": "Imaus"
+        },
+        {
+          "id": "n9",
+          "l": "Ant-Dug Gold"
+        },
+        {
+          "id": "n10",
+          "l": "Hyperboreans"
+        },
+        {
+          "id": "s10",
+          "l": "Taprobane"
+        }
+      ],
+      "svg": "<svg viewBox=\"0 0 88 64\" class=\"w-full h-full\"><g stroke=\"var(--rule)\" stroke-width=\"0.7\" opacity=\"0.7\"><line x1=\"8\" y1=\"16\" x2=\"80\" y2=\"16\"/><line x1=\"8\" y1=\"32\" x2=\"80\" y2=\"32\"/><line x1=\"8\" y1=\"48\" x2=\"80\" y2=\"48\"/><line x1=\"24\" y1=\"6\" x2=\"24\" y2=\"58\"/><line x1=\"44\" y1=\"6\" x2=\"44\" y2=\"58\"/><line x1=\"64\" y1=\"6\" x2=\"64\" y2=\"58\"/></g><polygon points=\"22,20 68,20 52,48 32,44\" fill=\"color-mix(in srgb,var(--at-west) 20%,var(--card))\" stroke=\"var(--at-west)\" stroke-width=\"1.3\"/><ellipse cx=\"48\" cy=\"54\" rx=\"7\" ry=\"3.5\" fill=\"var(--at-south)\" opacity=\"0.65\"/></svg>"
+    },
+    {
+      "id": "mbh",
+      "title": "Mahābhārata Jambūkhaṇḍa & Digvijaya",
+      "era": "~400 BCE – 200 CE · Sabhā & Bhīṣma Parvas",
+      "desc": "Parallel Sanskrit epic cartography (MBH 2.23–28, 2.48, 6.7–10) charting the four quarters of conquest and the rivers, mountains & realms of Jambūdvīpa.",
+      "parallel": "Verbatim matches Muracīpattana, Karṇaprāvaraṇas, Ekapādas, Śailodā & kīcaka reeds, Bhogavatī, and the 7 Kulaparvatas — yet shifts Prāgjyotiṣa to Assam (2.23.17) and Meru to the center (6.7.8)!",
+      "ids": [
+        "e1",
+        "e3",
+        "e4",
+        "e9",
+        "e10",
+        "e11",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s10",
+        "s13",
+        "w1",
+        "w2",
+        "w4",
+        "w6",
+        "w7",
+        "w9",
+        "n1",
+        "n5",
+        "n6",
+        "n9",
+        "n10"
+      ],
+      "chips": [
+        {
+          "id": "w2",
+          "l": "Muracīpattana"
+        },
+        {
+          "id": "w7",
+          "l": "Prāgjyotiṣa Shift"
+        },
+        {
+          "id": "n9",
+          "l": "Śailodā"
+        },
+        {
+          "id": "s13",
+          "l": "Bhogavatī"
+        },
+        {
+          "id": "w9",
+          "l": "Meru"
+        }
+      ],
+      "svg": "<svg viewBox=\"0 0 88 64\" class=\"w-full h-full\"><circle cx=\"44\" cy=\"32\" r=\"24\" fill=\"none\" stroke=\"var(--w-fill)\" stroke-width=\"1.2\" stroke-dasharray=\"3 2\"/><ellipse cx=\"44\" cy=\"18\" rx=\"7\" ry=\"11\" fill=\"color-mix(in srgb,var(--at-north) 25%,var(--card))\" stroke=\"var(--at-north)\" stroke-width=\"1\"/><ellipse cx=\"44\" cy=\"46\" rx=\"7\" ry=\"11\" fill=\"color-mix(in srgb,var(--at-south) 25%,var(--card))\" stroke=\"var(--at-south)\" stroke-width=\"1\"/><ellipse cx=\"30\" cy=\"32\" rx=\"11\" ry=\"7\" fill=\"color-mix(in srgb,var(--at-west) 25%,var(--card))\" stroke=\"var(--at-west)\" stroke-width=\"1\"/><ellipse cx=\"58\" cy=\"32\" rx=\"11\" ry=\"7\" fill=\"color-mix(in srgb,var(--at-east) 25%,var(--card))\" stroke=\"var(--at-east)\" stroke-width=\"1\"/><circle cx=\"44\" cy=\"32\" r=\"5\" fill=\"var(--at-east)\"/></svg>"
+    },
+    {
+      "id": "periplus",
+      "title": "Periplus of the Erythraean Sea & Pliny",
+      "era": "~50 – 77 CE · Alexandrian Merchant & Roman Natural History",
+      "desc": "Eyewitness Indian Ocean merchant sailing manual from Egypt to the Ganges & Chryse, paired with Pliny's encyclopedic geography (Natural History Book 6).",
+      "parallel": "Charts Barbaricum → Syrastrene → Nammadus → Muziris → Colchi → Palaesimundu → Camara → Ganges → Chryse & Argyre (Gold/Silver Isles) + Horse-Faces (§62) + 'divine limits' (§66)!",
+      "ids": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e7",
+        "e12",
+        "e13",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "w1",
+        "w2",
+        "w3",
+        "w5",
+        "w12",
+        "n7",
+        "n10",
+        "n12"
+      ],
+      "chips": [
+        {
+          "id": "w2",
+          "l": "Muziris"
+        },
+        {
+          "id": "e5",
+          "l": "Chryse & Argyre"
+        },
+        {
+          "id": "s7",
+          "l": "Colchi Pearls"
+        },
+        {
+          "id": "n7",
+          "l": "Hippioprosōpoi"
+        },
+        {
+          "id": "e13",
+          "l": "§66 Limits"
+        }
+      ],
+      "svg": "<svg viewBox=\"0 0 88 64\" class=\"w-full h-full\"><path d=\"M14,20 Q28,36 44,50 Q62,38 76,34\" fill=\"none\" stroke=\"var(--at-hist)\" stroke-width=\"2\" stroke-dasharray=\"3 2\"/><path d=\"M28,16 L56,16 L44,44 Z\" fill=\"color-mix(in srgb,var(--at-east) 18%,var(--card))\" stroke=\"var(--at-east)\" stroke-width=\"1.1\"/><circle cx=\"14\" cy=\"20\" r=\"2.4\" fill=\"var(--at-west)\"/><circle cx=\"34\" cy=\"38\" r=\"2.6\" fill=\"var(--at-hist)\"/><circle cx=\"44\" cy=\"50\" r=\"2.8\" fill=\"var(--at-south)\"/><circle cx=\"76\" cy=\"34\" r=\"3\" fill=\"var(--at-east)\"/></svg>"
+    },
+    {
+      "id": "ptolemy",
+      "title": "Ptolemy’s Geographia & Tabula Peutingeriana",
+      "era": "~150 – 350 CE · Alexandria & Roman Road Scroll",
+      "desc": "Earliest coordinate-grid world atlas (Books 6–7) alongside the panoramic Roman road map stretching from Britain to Sri Lanka and the Ganges.",
+      "parallel": "Maps Iabadiou (Yavadvīpa) + Argyrē, Mouziris with a Templum Augusti, Khaberos (Kāverī), Ouindion (Vindhya), Bettigo (Malaya), Kirrhadia, Taprobane, Imaus & Ottorokorra (Uttarakuru in Serica)!",
+      "ids": [
+        "e1",
+        "e4",
+        "e5",
+        "e6",
+        "s1",
+        "s2",
+        "s5",
+        "s6",
+        "s10",
+        "w1",
+        "w2",
+        "w3",
+        "n2",
+        "n3",
+        "n10"
+      ],
+      "chips": [
+        {
+          "id": "e5",
+          "l": "Iabadiou"
+        },
+        {
+          "id": "w2",
+          "l": "Templum Augusti"
+        },
+        {
+          "id": "n10",
+          "l": "Ottorokorra"
+        },
+        {
+          "id": "s6",
+          "l": "Bettigo"
+        },
+        {
+          "id": "s1",
+          "l": "Ouindion"
+        }
+      ],
+      "svg": "<svg viewBox=\"0 0 88 64\" class=\"w-full h-full\"><rect x=\"4\" y=\"10\" width=\"80\" height=\"44\" rx=\"4\" fill=\"color-mix(in srgb,var(--at-hist) 10%,var(--card))\" stroke=\"var(--at-hist)\" stroke-width=\"1.1\"/><path d=\"M10,20 Q44,12 78,20 M10,36 Q44,28 78,36 M10,48 Q44,44 78,48\" fill=\"none\" stroke=\"var(--rule)\" stroke-width=\"0.8\"/><path d=\"M16,38 L38,34 L54,42 L74,28\" fill=\"none\" stroke=\"var(--at-south)\" stroke-width=\"1.6\"/><circle cx=\"38\" cy=\"34\" r=\"2.8\" fill=\"var(--w-fill)\"/><circle cx=\"74\" cy=\"28\" r=\"2.8\" fill=\"var(--at-east)\"/><circle cx=\"54\" cy=\"18\" r=\"2.4\" fill=\"var(--at-north)\"/></svg>"
+    }
+  ],
+  "callouts": [
+    {
+      "id": "e5",
+      "x": 804,
+      "y": 492,
+      "a": "middle",
+      "t": "Iabadiou · Chryse",
+      "hero": 1
+    },
+    {
+      "id": "e4",
+      "x": 812,
+      "y": 390,
+      "a": "middle",
+      "t": "Kirrhadia · Enotokoitai",
+      "hero": 1
+    },
+    {
+      "id": "s10",
+      "x": 616,
+      "y": 726,
+      "a": "start",
+      "t": "Taprobane · Tambapaṇṇi",
+      "hero": 1
+    },
+    {
+      "id": "w2",
+      "x": 420,
+      "y": 492,
+      "a": "end",
+      "t": "Muziris · Templum Augusti",
+      "hero": 1
+    },
+    {
+      "id": "w3",
+      "x": 402,
+      "y": 390,
+      "a": "end",
+      "t": "Sinthus · Barbaricum",
+      "hero": 1
+    },
+    {
+      "id": "n1",
+      "x": 522,
+      "y": 366,
+      "a": "end",
+      "t": "Yona · Saka · Kamboja",
+      "hero": 1
+    },
+    {
+      "id": "n2",
+      "x": 636,
+      "y": 334,
+      "a": "start",
+      "t": "Mons Imaus",
+      "hero": 1
+    },
+    {
+      "id": "n4",
+      "x": 642,
+      "y": 272,
+      "a": "start",
+      "t": "Shamo / Taklamakan",
+      "hero": 1
+    },
+    {
+      "id": "n9",
+      "x": 674,
+      "y": 148,
+      "a": "start",
+      "t": "Śailodā · Ant-Dug Gold",
+      "hero": 1
+    },
+    {
+      "id": "n10",
+      "x": 518,
+      "y": 122,
+      "a": "end",
+      "t": "Ottorokorra · Hyperboreans",
+      "hero": 1
+    },
+    {
+      "id": "c0",
+      "x": 580,
+      "y": 448,
+      "a": "middle",
+      "t": "Aśoka: Maski & Koppal",
+      "hero": 0
+    },
+    {
+      "id": "e1",
+      "x": 634,
+      "y": 392,
+      "a": "middle",
+      "t": "Ganges · Erannoboas",
+      "hero": 0
+    },
+    {
+      "id": "e2",
+      "x": 714,
+      "y": 418,
+      "a": "start",
+      "t": "Palibothra (Megasthenes)",
+      "hero": 0
+    },
+    {
+      "id": "s1",
+      "x": 550,
+      "y": 500,
+      "a": "start",
+      "t": "Ouindion · Namados",
+      "hero": 0
+    },
+    {
+      "id": "s3",
+      "x": 684,
+      "y": 554,
+      "a": "start",
+      "t": "Kaliṅga · Ozene",
+      "hero": 0
+    },
+    {
+      "id": "s4",
+      "x": 496,
+      "y": 558,
+      "a": "end",
+      "t": "Aśoka: Coḍa · Keralaputa",
+      "hero": 0
+    },
+    {
+      "id": "s5",
+      "x": 598,
+      "y": 564,
+      "a": "start",
+      "t": "Khaberos · Camara",
+      "hero": 0
+    },
+    {
+      "id": "s6",
+      "x": 512,
+      "y": 616,
+      "a": "end",
+      "t": "Bettigo (Ptolemy)",
+      "hero": 0
+    },
+    {
+      "id": "s7",
+      "x": 646,
+      "y": 606,
+      "a": "start",
+      "t": "Colchi · Pāṇḍyakavāṭaka",
+      "hero": 0
+    },
+    {
+      "id": "w1",
+      "x": 502,
+      "y": 414,
+      "a": "middle",
+      "t": "Syrastrene · Bāxtriš",
+      "hero": 0
+    },
+    {
+      "id": "w7",
+      "x": 246,
+      "y": 532,
+      "a": "end",
+      "t": "MBH: Assam (NE!)",
+      "hero": 0
+    },
+    {
+      "id": "n7",
+      "x": 444,
+      "y": 192,
+      "a": "end",
+      "t": "Hippioprosōpoi (Periplus)",
+      "hero": 0
+    },
+    {
+      "id": "e13",
+      "x": 1104,
+      "y": 448,
+      "a": "end",
+      "t": "Periplus §66: Divine Limits",
+      "hero": 0
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{% extends "base.html" %}
+{% from "_art.html" import workchips %}
+{% block title %}Sugrīva’s World Map — Pariśiṣṭa — ಇತಿಹಾಸ{% endblock %}
+{% block description %}Interactive 52-landmark atlas of the world described by Sugrīva in Vālmīki Rāmāyaṇa Kiṣkindhā Kāṇḍa (4.40–43, 4.46), overlaid with contemporary ancient maps and historical sources.{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ root }}static/atlas.css">{% endblock %}
+{% block main %}
+{{ workchips(W, works_list, root, chip_on) }}
+<article class="appx atlas-wrap" id="atlas-app" data-src="{{ root }}data/atlas/sugriva.json" data-root="{{ root }}">
+  <header class="atlas-head">
+    <p class="crumbs-l"><a href="{{ root }}appendix/">{{ sx("ಪರಿಶಿಷ್ಟ", "परिशिष्टम्", "Pariśiṣṭa") }}</a> ›</p>
+    <h1>{{ sx("ಸುಗ್ರೀವನ ಭೂಮಂಡಲ", "सुग्रीवभूमण्डलम्", "Sugrīva’s World") }} <small>Kiṣkindhā Kāṇḍa 4.40–43 &amp; 4.46</small></h1>
+    <p class="atlas-sub">Interactive 52-landmark atlas from Vālmīki Rāmāyaṇa, overlaid with contemporary ancient maps, inscriptions, and epic parallels (~600 BCE – 400 CE).</p>
+  </header>
+
+  <!-- Quarter & Ring Filter Bars -->
+  <div class="at-filters">
+    <div id="at-qbar" class="at-strip" role="tablist" aria-label="Filter by quarter">
+      <button data-q="all" type="button" class="at-pill active">All (52)</button>
+      <button data-q="east" type="button" class="at-pill"><span class="at-dot" style="background:var(--at-east)"></span>East · Indra (4.40)</button>
+      <button data-q="south" type="button" class="at-pill"><span class="at-dot" style="background:var(--at-south)"></span>South · Yama (4.41)</button>
+      <button data-q="west" type="button" class="at-pill"><span class="at-dot" style="background:var(--at-west)"></span>West · Varuṇa (4.42)</button>
+      <button data-q="north" type="button" class="at-pill"><span class="at-dot" style="background:var(--at-north)"></span>North · Kubera (4.43)</button>
+    </div>
+
+    <div id="at-rbar" class="at-strip" role="group" aria-label="Filter by cosmological ring">
+      <span class="at-lbl-sm">Ring:</span>
+      <button data-rg="all" type="button" class="at-pill at-pill-sq active">All</button>
+      <button data-rg="1" type="button" class="at-pill at-pill-sq">1 · Bhāratavarṣa</button>
+      <button data-rg="2" type="button" class="at-pill at-pill-sq">2 · Seas &amp; Borders</button>
+      <button data-rg="3" type="button" class="at-pill at-pill-sq">3 · Cosmic Rim</button>
+    </div>
+  </div>
+
+  <!-- Main Workspace -->
+  <div class="at-grid">
+    <!-- Left Column: Interactive SVG Maṇḍala + 4 Expedition Summary Cards -->
+    <section class="at-left">
+      <div class="at-card">
+        <div class="at-toolbar">
+          <div id="at-banner" class="at-banner">Loading Sugrīva’s World Map…</div>
+          <div class="at-toggles">
+            <button id="at-tog-hist" type="button" class="at-tog at-tog-hist on" title="Toggle contemporary classical map names and ancient trade corridors">Classical Maps</button>
+            <button id="at-tog-routes" type="button" class="at-tog on">Routes</button>
+            <button id="at-tog-rings" type="button" class="at-tog on">Rings</button>
+            <button id="at-tog-solar" type="button" class="at-tog on">Solar Arc</button>
+            <button id="at-tog-labels" type="button" class="at-tog">All Labels</button>
+          </div>
+        </div>
+
+        <div id="at-spot" class="at-spot" hidden>
+          <span id="at-spot-text"></span>
+          <button id="at-spot-clear" type="button" class="at-btn">Show All ×</button>
+        </div>
+
+        <div id="at-stage" class="at-stage">
+          <svg id="at-map" viewBox="0 0 1160 940" aria-label="Interactive cosmological map of Sugrīva's world in Kiṣkindhā Kāṇḍa">
+            <defs>
+              <radialGradient id="atBhGrad" cx="50%" cy="50%" r="55%">
+                <stop offset="0%" stop-color="var(--at-east)" stop-opacity="0.22" />
+                <stop offset="100%" stop-color="var(--at-east)" stop-opacity="0.06" />
+              </radialGradient>
+              <radialGradient id="atSeaGrad" cx="50%" cy="50%" r="60%">
+                <stop offset="0%" stop-color="var(--at-west)" stop-opacity="0.03" />
+                <stop offset="100%" stop-color="var(--at-west)" stop-opacity="0.14" />
+              </radialGradient>
+              <radialGradient id="atCosGrad" cx="50%" cy="50%" r="55%">
+                <stop offset="62%" stop-color="var(--w-b)" stop-opacity="0.02" />
+                <stop offset="100%" stop-color="var(--w-b)" stop-opacity="0.14" />
+              </radialGradient>
+            </defs>
+
+            <!-- Cosmological Rings -->
+            <g id="at-layer-rings">
+              <ellipse cx="580" cy="470" rx="554" ry="454" fill="none" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.7" />
+              <ellipse cx="580" cy="470" rx="502" ry="412" fill="url(#atCosGrad)" stroke="var(--rule)" stroke-width="1.4" />
+              <ellipse cx="580" cy="470" rx="294" ry="280" fill="url(#atSeaGrad)" stroke="var(--rule)" stroke-width="1.4" stroke-dasharray="7 5" />
+              <ellipse cx="580" cy="470" rx="188" ry="164" fill="url(#atBhGrad)" stroke="var(--at-east)" stroke-opacity="0.45" stroke-width="1.4" />
+              <g font-size="13" fill="var(--muted)" opacity="0.86" font-weight="600">
+                <text x="692" y="618" text-anchor="start" class="at-lbl-ui">Ring 1 · Bhāratavarṣa</text>
+                <text x="802" y="692" text-anchor="start" class="at-lbl-ui">Ring 2 · Seas &amp; Borders</text>
+                <text x="904" y="196" text-anchor="start" class="at-lbl-ui">Ring 3 · Cosmic Rim</text>
+                <text x="1032" y="114" text-anchor="middle" class="at-lbl-ui" opacity="0.75">Abhāskaram (Sunless Void)</text>
+              </g>
+            </g>
+
+            <!-- Cardinal Compass Axes -->
+            <g stroke="var(--rule)" stroke-width="1" opacity="0.55">
+              <line x1="20" y1="470" x2="1140" y2="470" stroke-dasharray="4 7" />
+              <line x1="580" y1="16" x2="580" y2="924" stroke-dasharray="4 7" />
+            </g>
+
+            <!-- Solar Arc -->
+            <g id="at-layer-solar">
+              <path d="M 1062 470 Q 640 165 194 384 Q 138 418 104 470" fill="none" stroke="var(--at-east)" stroke-width="2" stroke-dasharray="4 6" opacity="0.6" />
+              <text x="820" y="294" font-size="12.5" font-weight="600" fill="var(--at-east)" opacity="0.9" class="at-lbl-ui">☀ Solar Path (Udaya → Meru → Asta)</text>
+            </g>
+
+            <!-- Stylized Geography -->
+            <g id="at-landmasses">
+              <path d="M 484 364 Q 580 324 684 364 Q 736 392 752 456 Q 736 512 688 570 Q 638 622 590 656 Q 580 664 570 656 Q 520 618 476 558 Q 436 502 442 440 Q 450 388 484 364 Z"
+                    fill="color-mix(in srgb, var(--at-east) 18%, var(--card))" stroke="var(--at-east)" stroke-opacity="0.55" stroke-width="1.6" />
+              <path d="M 490 356 Q 580 322 678 358" fill="none" stroke="var(--at-north)" stroke-width="3.2" stroke-linecap="round" opacity="0.72" />
+              <path d="M 580 356 Q 646 396 730 454" fill="none" stroke="var(--at-west)" stroke-width="1.8" opacity="0.58" />
+              <path d="M 528 364 Q 478 392 422 412" fill="none" stroke="var(--at-west)" stroke-width="1.8" opacity="0.55" />
+              <path d="M 588 506 Q 532 512 474 504" fill="none" stroke="var(--at-west)" stroke-width="1.4" opacity="0.48" />
+              <path d="M 520 526 Q 586 520 656 544" fill="none" stroke="var(--at-west)" stroke-width="1.4" opacity="0.48" />
+              <path d="M 530 572 Q 580 568 626 582" fill="none" stroke="var(--at-west)" stroke-width="1.4" opacity="0.48" />
+              <ellipse cx="580" cy="728" rx="25" ry="16" fill="color-mix(in srgb, var(--at-south) 22%, var(--card))" stroke="var(--at-south)" stroke-width="1.6" stroke-opacity="0.75" />
+              <path d="M 780 504 Q 806 496 828 514 Q 814 532 786 520 Z" fill="color-mix(in srgb, var(--at-east) 20%, var(--card))" stroke="var(--at-east)" stroke-width="1.3" stroke-opacity="0.65" />
+              <ellipse cx="858" cy="552" rx="18" ry="11" fill="color-mix(in srgb, var(--at-east) 14%, var(--card))" stroke="var(--at-east)" stroke-width="1.2" stroke-opacity="0.55" />
+            </g>
+
+            <!-- Classical Maps & Trade Corridors -->
+            <g id="at-layer-hist"></g>
+
+            <!-- Cardinal Quarter Banners -->
+            <g font-size="14" font-weight="700" letter-spacing="0.06em">
+              <text x="580" y="928" text-anchor="middle" fill="var(--at-south)" class="at-lbl-ui">SOUTH · DAKṢIṆA · YAMA (4.41)</text>
+              <text x="24" y="346" text-anchor="start" fill="var(--at-west)" class="at-lbl-ui">WEST · PAŚCIMA</text>
+              <text x="24" y="365" text-anchor="start" fill="var(--at-west)" font-size="12.5" opacity="0.88" class="at-lbl-ui">VARUṆA (4.42)</text>
+              <text x="1136" y="346" text-anchor="end" fill="var(--at-east)" class="at-lbl-ui">EAST · PŪRVA</text>
+              <text x="1136" y="365" text-anchor="end" fill="var(--at-east)" font-size="12.5" opacity="0.88" class="at-lbl-ui">INDRA (4.40)</text>
+              <text x="332" y="42" text-anchor="start" fill="var(--at-north)" class="at-lbl-ui">NORTH · UTTARA · KUBERA (4.43)</text>
+            </g>
+
+            <!-- Dynamic Routes, Pins, Labels & Classical Exonyms -->
+            <g id="at-routes"></g>
+            <g id="at-pins"></g>
+            <g id="at-labels"></g>
+            <g id="at-hist-labels"></g>
+          </svg>
+
+          <div class="at-zoom">
+            <button id="at-zin" type="button" title="Zoom in" class="at-btn at-btn-sq">+</button>
+            <button id="at-zout" type="button" title="Zoom out" class="at-btn at-btn-sq">−</button>
+            <button id="at-zfit" type="button" title="Reset view" class="at-btn">Fit</button>
+          </div>
+        </div>
+
+        <div class="at-legend">
+          <div class="at-leg-items">
+            <span><i class="at-dot" style="background:var(--w-fill)"></i>Kiṣkindhā</span>
+            <span><b style="color:var(--at-south)">★</b>Laṅkā</span>
+            <span><b>▲</b>Mountain / Cosmic</span>
+            <span><b>◆</b>Hazard / Limit</span>
+            <span><i class="at-leg-halo"></i>Contemporary map / edict witness</span>
+          </div>
+          <span class="at-keys-hint">Keys: ← / → tour stops</span>
+        </div>
+      </div>
+
+      <!-- Four Expeditions Quick Jump Strip -->
+      <div class="at-exp-grid">
+        <button data-jumpq="east" type="button" class="at-exp-btn">
+          <div class="at-exp-top"><b style="color:var(--at-east)">East · 4.40</b><span>13 stops</span></div>
+          <div class="at-exp-lead">Vinata · 100k vānaras</div>
+          <div class="at-exp-path">Gaṅgā → Yavadvīpa → Udaya</div>
+        </button>
+        <button data-jumpq="south" type="button" class="at-exp-btn">
+          <div class="at-exp-top"><b style="color:var(--at-south)">South · 4.41</b><span>14 stops</span></div>
+          <div class="at-exp-lead">Aṅgada &amp; Hanumān</div>
+          <div class="at-exp-path">Vindhya → ★Laṅkā → Pitṛloka</div>
+        </button>
+        <button data-jumpq="west" type="button" class="at-exp-btn">
+          <div class="at-exp-top"><b style="color:var(--at-west)">West · 4.42</b><span>12 stops</span></div>
+          <div class="at-exp-lead">Suṣeṇa · 200k vānaras</div>
+          <div class="at-exp-path">Sindhu → Meru → Asta</div>
+        </button>
+        <button data-jumpq="north" type="button" class="at-exp-btn">
+          <div class="at-exp-top"><b style="color:var(--at-north)">North · 4.43</b><span>12 stops</span></div>
+          <div class="at-exp-lead">Śatabali · 100k vānaras</div>
+          <div class="at-exp-path">Himavat → Kailāsa → Somagiri</div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Right Column: Inspect / Browse / Ancient Maps -->
+    <aside class="at-card at-aside">
+      <div class="at-tabs" role="tablist" aria-label="Atlas views">
+        <button id="at-tab-inspect" type="button" role="tab" aria-selected="true" class="at-tab">Inspect</button>
+        <button id="at-tab-browse" type="button" role="tab" aria-selected="false" class="at-tab">Browse <span id="at-browse-cnt" class="at-tab-cnt">52</span></button>
+        <button id="at-tab-maps" type="button" role="tab" aria-selected="false" class="at-tab">Ancient Maps <span class="at-tab-cnt">6</span></button>
+      </div>
+
+      <!-- TAB 1: INSPECT -->
+      <div id="at-pane-inspect" class="at-pane">
+        <div class="at-stepper">
+          <div class="at-step-meta">
+            <span id="at-in-dot" class="at-dot"></span>
+            <span id="at-in-step"></span>
+          </div>
+          <div class="at-step-btns">
+            <button id="at-center" type="button" class="at-btn" title="Center map on this landmark">Locate</button>
+            <button id="at-prev" type="button" class="at-btn" title="Previous stop (←)">‹ Prev</button>
+            <button id="at-next" type="button" class="at-btn" title="Next stop (→)">Next ›</button>
+          </div>
+        </div>
+
+        <div class="at-in-head">
+          <div id="at-in-script" class="at-in-script"></div>
+          <div id="at-in-en" class="at-in-en"></div>
+          <div id="at-in-sub" class="at-in-sub"></div>
+          <div id="at-in-pills" class="at-in-pills"></div>
+        </div>
+
+        <div class="at-box at-exp-bar">
+          <div id="at-in-exp"></div>
+          <a id="at-in-sarga" href="#" class="at-link">Open Sarga ↗</a>
+        </div>
+
+        <div id="at-in-hist" class="at-box"></div>
+
+        <h2 class="at-sec-h">Sugrīva’s Account</h2>
+        <p id="at-in-desc-p" class="at-desc-p"></p>
+        <p id="at-in-desc-s" class="at-desc-s"></p>
+
+        <div class="at-box">
+          <div class="at-sec-h">Geography &amp; Cosmology</div>
+          <div id="at-in-modern"></div>
+        </div>
+
+        <div class="at-vs-head">
+          <h2 class="at-sec-h" style="margin:0">Vālmīki Rāmāyaṇa Verses</h2>
+          <span id="at-in-vref" class="at-vs-ref"></span>
+        </div>
+        <div id="at-in-verses" class="at-vs-list"></div>
+      </div>
+
+      <!-- TAB 2: BROWSE ALL -->
+      <div id="at-pane-browse" class="at-pane at-pane-browse" hidden>
+        <div class="at-search-bar">
+          <input id="at-search" type="search" class="at-search-in" placeholder="Search place, Ptolemy, Aśoka, Periplus, Muziris, verse…" aria-label="Search landmarks and contemporary sources">
+          <div id="at-catbar" class="at-strip">
+            <button data-cat="all" type="button" class="at-pill active">All</button>
+            <button data-cat="mountain" type="button" class="at-pill">Mountains</button>
+            <button data-cat="river" type="button" class="at-pill">Rivers</button>
+            <button data-cat="kingdom" type="button" class="at-pill">Kingdoms</button>
+            <button data-cat="island_sea" type="button" class="at-pill">Islands &amp; Seas</button>
+            <button data-cat="hazard_limit" type="button" class="at-pill">Hazards &amp; Limits</button>
+            <button data-cat="cosmic_marvel" type="button" class="at-pill">Cosmic &amp; Marvels</button>
+          </div>
+        </div>
+        <div id="at-dir-list" class="at-dir-list"></div>
+      </div>
+
+      <!-- TAB 3: ANCIENT MAPS -->
+      <div id="at-pane-maps" class="at-pane" hidden>
+        <div class="at-box">
+          <strong style="display:block;margin-bottom:0.2rem;color:var(--ink)">Contemporary Maps &amp; Witnesses (~600 BCE – 400 CE)</strong>
+          <span style="color:var(--muted)">Sugrīva’s gazetteer blends an archaic epic horizon (e.g., placing Prāgjyotiṣa in Varuṇa’s Western Sea, 4.42.31) with trade-era geography matching Mauryan edicts, Indo-Roman ports (<em>Muziris</em>, <em>Colchi</em>), and Southeast Asian voyages (<em>Yavadvīpa</em>). Tap <strong>Highlight on Map</strong> or any place chip to compare directly on the maṇḍala.</span>
+        </div>
+        <div id="at-maps-list" class="at-maps-list"></div>
+      </div>
+    </aside>
+  </div>
+
+  <p class="at-foot-note">Sources: Vālmīki Rāmāyaṇa (Traditional Kiṣkindhā Kāṇḍa 4.40–43, 4.46; Baroda CE 4.39–42) · Mahābhārata (Pune CE) · Aśoka Edicts · Arthaśāstra · Megasthenes/Strabo · Periplus · Pliny · Ptolemy · Tabula Peutingeriana · Shiji. Summaries and historical notes are AI-assisted and unreviewed; see <a href="{{ root }}about/#atlas">About</a>.</p>
+</article>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/atlas.js"></script>{% endblock %}

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.52.0 — 2026-12-19
+- **Pariśiṣṭa → Sugrīva’s World Map (`/appendix/atlas/`)** (`data/atlas/sugriva.json`, `site/templates/atlas.html`, `site/static/atlas.css`, `site/static/atlas.js`, `site/templates/appendix.html`, `site/templates/about.html`, `site/templates/base.html`, `site/build.py`, `tests/test_atlas.py`, `tests/e2e/atlas.py`, `tests/e2e/characters.py`):
+  - Added an interactive 52-landmark cosmological atlas of Sugrīva’s four-quarter dispatch in Kiṣkindhā Kāṇḍa (`4.40–43` & `4.46`) as a first-class Pariśiṣṭa section with hub quick-jump chips (quarters, key landmarks, Ancient Maps) and full offline PWA shell caching.
+  - Supports multi-pointer touch pinch-to-zoom, trackpad `Ctrl+wheel`, Safari gestures, focal-point wheel zoom, double-click zoom, drag-to-pan, and live sync with Itihāsa’s global Kannada/Devanāgarī/IAST script switcher, Classical pañcama (`savarna`), and light/dark/system Navaratna themes.
+  - Includes a toggleable **Classical Maps** overlay (Monsoon Spice & Northern Silk Road corridors, 23 ancient exonyms, and witness halos), per-landmark **Contemporary Maps & Sources** dossiers (~600 BCE – 400 CE) with in-app Rāmāyaṇa (`4.40–43, 4.46`) and Mahābhārata (Pune CE) verse links, searchable exonyms/authors in **Browse**, and an **Ancient Maps (6)** comparison & spotlight tab (Babylonian *Imago Mundi*, Aśoka’s Edicts & *Arthaśāstra*, Megasthenes & Eratosthenes, *Mahābhārata* Jambūkhaṇḍa & Digvijaya, *Periplus* & Pliny, Ptolemy & *Tabula Peutingeriana*).
+
 ## 0.51.1 — 2026-12-08
 - **Phase A correction asterisk (`*`) & About page note** (`site/build.py`, `site/templates/sarga.html`, `site/static/lean.js`, `site/static/style.css`, `site/templates/about.html`, `tests/test_mbh_errata.py`):
   - Added a small superscript `*` next to the verse number pill on all 2,310 verses corrected in Phase A (2,309 Mahābhārata Traditional verses/sub-verses in `data/mbh/errata_vu.json` + Bhagavadgītā `2.11`).
