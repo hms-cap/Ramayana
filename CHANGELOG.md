@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.53.0 — 2026-12-19
+- **Pariśiṣṭa → Individually Browsable Contemporary Ancient Maps & Side-by-Side Visual Comparison (`/appendix/atlas/`)** (`data/atlas/sugriva.json`, `site/templates/atlas.html`, `site/static/atlas.css`, `site/static/atlas.js`, `site/templates/appendix.html`, `tests/test_atlas.py`, `tests/e2e/atlas.py`):
+  - Added a 7-map top switcher making all **6 contemporary historical maps** individually browsable with custom SVG cartographic base layers, **78 clickable interactive sites**, pinch-to-zoom/pan, searchable Browse directory, and tailored historical dossiers linking back to Sugrīva’s counterparts and Mahābhārata verses:
+    1. **Babylonian *Imago Mundi*** (~600 BCE · Sippar clay tablet, Bitter River *Marratu*, 8 outer *nagû*).
+    2. **Aśoka’s Edicts & *Arthaśāstra*** (~300–250 BCE · Mauryan imperial footprint, southern border, *Uttarāpatha*/*Dakṣiṇāpatha*, Maski/Koppal/Girnār/Kandahar/Kaliṅga edicts).
+    3. **Eratosthenes & Megasthenes** (~300–200 BCE · Hellenistic *Diaphragma* graticule, rhomboid *Indikē*, *Taprobane*, *Enotokoitai*, *Hyperboreans*).
+    4. ***Mahābhārata* Jambūkhaṇḍa & Digvijaya** (`MBH 2.23–28, 2.48, 6.7–10` · four-petal *Jambūdvīpa* lotus centered on Mount Meru, highlighting the West → Center shift of Meru and West Sea → NE Assam shift of Prāgjyotiṣa).
+    5. ***Periplus of the Erythraean Sea* & Pliny** (~50–77 CE · Red Sea to Chryse monsoon & *kolandia* trade chart).
+    6. **Ptolemy’s *Geographia* & *Tabula Peutingeriana*** (~150–350 CE · conic latitude/longitude graticule + Roman scroll road to *Mouziris · Templum Augusti*, *Iabadiou*, and *Ottorokorra*).
+  - Added **⇄ Compare Side-by-Side** dual-canvas mode placing **Sugrīva’s World** beside any chosen historical map with independent pinch/scroll zoom on both canvases, synchronized cross-map pin highlighting, and a live side-by-side comparison card.
+
 ## 0.52.0 — 2026-12-19
 - **Pariśiṣṭa → Sugrīva’s World Map (`/appendix/atlas/`)** (`data/atlas/sugriva.json`, `site/templates/atlas.html`, `site/static/atlas.css`, `site/static/atlas.js`, `site/templates/appendix.html`, `site/templates/about.html`, `site/templates/base.html`, `site/build.py`, `tests/test_atlas.py`, `tests/e2e/atlas.py`, `tests/e2e/characters.py`):
   - Added an interactive 52-landmark cosmological atlas of Sugrīva’s four-quarter dispatch in Kiṣkindhā Kāṇḍa (`4.40–43` & `4.46`) as a first-class Pariśiṣṭa section with hub quick-jump chips (quarters, key landmarks, Ancient Maps) and full offline PWA shell caching.

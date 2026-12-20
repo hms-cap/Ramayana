@@ -72,7 +72,7 @@ async def main():
         # Ancient Maps tab -> Spotlight Ptolemy -> Clear -> Click Ottorokorra chip
         await pg.click("#at-tab-maps")
         assert await pg.locator("#at-maps-list .at-mcard").count() == 6
-        await pg.locator("#at-maps-list .at-mcard").nth(5).locator(".at-mspot").click()
+        await pg.locator("#at-maps-list .at-mcard").nth(5).locator(".at-mspot", has_text="Highlight").click()
         await pg.wait_for_timeout(340)
         assert await pg.locator("#at-spot").is_visible()
         await pg.click("#at-spot-clear")
@@ -107,6 +107,43 @@ async def main():
         href = await pg.locator("#at-in-verses a.at-link").first.get_attribute("href")
         assert href and "vu/4/43/#v" in href, href
 
+        # Browse all 6 historical maps individually via top map switcher
+        for mid, expected_txt in (
+            ("babylon", "Bitter River"),
+            ("asoka", "Maski"),
+            ("eratosthenes", "Enotokoitai"),
+            ("mbh", "Mount Meru"),
+            ("periplus", "Muziris"),
+            ("ptolemy", "Iabadiou"),
+        ):
+            await pg.click(f"#at-mapbar button[data-map='{mid}']")
+            await pg.wait_for_timeout(140)
+            cnt = await pg.locator("#at-pins .at-pin").count()
+            assert cnt >= 10, (mid, cnt)
+            lbl_txt = await pg.locator("#at-labels").text_content() or ""
+            assert expected_txt in lbl_txt or expected_txt in await pg.locator("#at-in-anc").inner_text()
+            await no_overflow(pg, f"desktop-{mid}")
+
+        # Click a node on Ptolemy (Iabadiou) and verify ancient inspector + pinch-zoom
+        await pg.click('.at-pin[data-node-id="pto_iabadiou"]')
+        await pg.wait_for_timeout(120)
+        assert "Yava-dvīpa" in await pg.locator("#at-in-anc").inner_text()
+        await test_pinch(pg)
+
+        # Open Side-by-Side Compare mode with Mahābhārata and test synchronized highlighting
+        await pg.click("#at-cmp-toggle")
+        await pg.wait_for_timeout(180)
+        assert await pg.locator("#at-compare-wrap").is_visible()
+        await pg.click("#at-cmp-picker button[data-cmp-map='mbh']")
+        await pg.wait_for_timeout(180)
+        await pg.click('#at-ca-pins .at-pin[data-node-id="mbh_pragjyotisa"]')
+        await pg.wait_for_timeout(150)
+        cmp_txt = await pg.locator("#at-cmp-detail").inner_text()
+        assert "Shifted Position" in cmp_txt and "Prāgjyotiṣa" in cmp_txt
+        await no_overflow(pg, "desktop-compare")
+        await pg.click("#at-cmp-exit")
+        await pg.wait_for_timeout(120)
+
         # Deep-link hash from Pariśiṣṭa hub
         await pg.goto(B + "appendix/")
         await pg.click("a[href='atlas/#e5']")
@@ -122,7 +159,7 @@ async def main():
         assert not errs, errs
         await ctx.close()
 
-        # 2. Mobile test (390x844) + dark mode + pinch
+        # 2. Mobile test (390x844) + dark mode + pinch + compare mode
         ctx = await b.new_context(viewport={"width": 390, "height": 844}, service_workers="block")
         pg = await ctx.new_page()
         errs = []
@@ -132,10 +169,18 @@ async def main():
         await pg.goto(B + "appendix/atlas/")
         await pg.wait_for_selector("#at-pins .at-pin")
         await no_overflow(pg, "mobile-light")
+        await pg.click("#at-mapbar button[data-map='ptolemy']")
+        await pg.wait_for_timeout(150)
+        await no_overflow(pg, "mobile-ptolemy")
+        await pg.click("#at-cmp-toggle")
+        await pg.wait_for_timeout(150)
+        await no_overflow(pg, "mobile-compare")
         await pg.evaluate("localStorage.setItem('vr-prefs', JSON.stringify({theme: 'dark'}))")
         await pg.reload()
-        await pg.wait_for_selector("#at-pins .at-pin")
-        await no_overflow(pg, "mobile-dark")
+        await pg.wait_for_selector("#at-ca-pins .at-pin")
+        await no_overflow(pg, "mobile-dark-compare")
+        await pg.click("#at-cmp-exit")
+        await pg.wait_for_timeout(120)
         await test_pinch(pg)
         assert not errs, errs
         await ctx.close()

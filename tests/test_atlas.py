@@ -78,6 +78,35 @@ class SugrivaAtlasData(unittest.TestCase):
         for c in self.callouts:
             self.assertIn(c["id"], self.place_ids, f"Invalid callout {c['id']}")
 
+    def test_ancient_map_nodes_are_browsable_and_valid(self):
+        mbh_ce = set()
+        with open(ROOT / "data/normalized/mbh/ce.jsonl", encoding="utf-8") as f:
+            for line in f:
+                r = json.loads(line)
+                mbh_ce.add((r["k"], r["s"], r["v"]))
+        total_nodes = 0
+        for m in self.maps:
+            self.assertTrue(m.get("short") and m.get("topology") and m.get("compare_note"), m["id"])
+            nodes = m.get("nodes", [])
+            self.assertGreaterEqual(len(nodes), 10, f"{m['id']} has too few browsable nodes")
+            seen = set()
+            for n in nodes:
+                total_nodes += 1
+                self.assertNotIn(n["id"], seen, n["id"])
+                seen.add(n["id"])
+                self.assertGreaterEqual(n["x"], 0)
+                self.assertLessEqual(n["x"], 1160)
+                self.assertGreaterEqual(n["y"], 0)
+                self.assertLessEqual(n["y"], 940)
+                self.assertTrue(n["name"] and n["desc"] and n["cmp"] and n["ref"], n["id"])
+                self.assertTrue(n["sugriva_ids"], f"{n['id']} missing sugriva_ids")
+                for sid in n["sugriva_ids"]:
+                    self.assertIn(sid, self.place_ids, f"Invalid sugriva_id {sid} in {n['id']}")
+                if "mbh" in n:
+                    mb = n["mbh"]
+                    self.assertIn((mb["k"], mb["s"], mb["v"]), mbh_ce, f"Missing MBH CE {mb} in {n['id']}")
+        self.assertGreaterEqual(total_nodes, 75)
+
 
 if __name__ == "__main__":
     unittest.main()

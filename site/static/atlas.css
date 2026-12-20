@@ -34,11 +34,109 @@
 .atlas-head h1 small { font: 500 0.9rem var(--f-ui); color: var(--muted); margin-left: 0.35rem; }
 .atlas-sub { margin: 0; font: 400 0.9rem/1.45 var(--f-ui); color: var(--muted); }
 
+/* Top Map Switcher + Side-by-Side Compare Toggle */
+.at-mapbar-wrap {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.45rem; margin-bottom: 0.7rem; padding: 0.45rem 0.6rem;
+  border-radius: var(--r-cell, 14px); border: 1px solid var(--rule);
+  background: var(--card);
+}
+.at-mapbar {
+  display: flex; align-items: center; gap: 0.32rem;
+  overflow-x: auto; max-width: 100%; padding: 2px 0; flex: 1; min-width: 0;
+  scrollbar-width: none; -ms-overflow-style: none;
+}
+.at-mapbar::-webkit-scrollbar { display: none; }
+.at-mpill {
+  display: inline-flex; align-items: center; gap: 0.3rem; white-space: nowrap;
+  font: 600 0.78rem/1.1 var(--f-ui); padding: 0.38rem 0.66rem;
+  border-radius: 999px; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--muted); cursor: pointer;
+  transition: background-color 140ms, color 140ms, border-color 140ms;
+}
+.at-mpill:hover { color: var(--ink); border-color: var(--at-hist); }
+.at-mpill.active { background: var(--w-fill); color: #FFFFFF; border-color: var(--w-fill); }
+.at-mpill-anc.active { background: var(--at-hist); color: #FFFFFF; border-color: var(--at-hist); }
+
+.at-cmp-toggle {
+  display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; flex-shrink: 0;
+  font: 700 0.78rem/1.1 var(--f-ui); padding: 0.42rem 0.74rem;
+  border-radius: 10px; border: 1px solid color-mix(in srgb, var(--at-hist) 55%, var(--rule));
+  background: color-mix(in srgb, var(--at-hist) 12%, var(--card));
+  color: var(--ink); cursor: pointer;
+  transition: background-color 140ms, color 140ms, border-color 140ms;
+}
+.at-cmp-toggle:hover { border-color: var(--at-hist); }
+.at-cmp-toggle.on { background: var(--at-hist); color: #FFFFFF; border-color: var(--at-hist); }
+
+/* Ancient Map Topology Note (shown when browsing an individual historical map) */
+.at-anc-note {
+  padding: 0.55rem 0.75rem; border-radius: var(--r-cell, 14px);
+  border: 1px solid color-mix(in srgb, var(--at-hist) 35%, var(--rule));
+  background: color-mix(in srgb, var(--at-hist) 7%, var(--card));
+  font: 400 0.8rem/1.46 var(--f-ui); color: var(--ink);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem;
+}
+.at-anc-note[hidden] { display: none; }
+.at-anc-note strong { color: var(--at-hist); }
+
+/* Side-by-Side Visual Comparison Workspace */
+.at-cmp-wrap { display: flex; flex-direction: column; gap: 0.8rem; min-width: 0; }
+.at-cmp-wrap[hidden] { display: none; }
+.at-cmp-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.45rem; padding: 0.5rem 0.7rem;
+  border-radius: var(--r-cell, 14px); border: 1px solid var(--rule); background: var(--card);
+  font: 600 0.78rem var(--f-ui); color: var(--ink);
+}
+.at-cmp-grid {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; min-width: 0;
+}
+@media (min-width: 52rem) {
+  .at-cmp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.at-cmp-grid .at-toolbar { flex-wrap: nowrap; }
+.at-cmp-grid .at-banner { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.at-cmp-grid .at-toggles { flex-shrink: 0; }
+.at-cmp-stage { height: 320px; }
+@media (min-width: 40rem) { .at-cmp-stage { height: 390px; } }
+@media (min-width: 60rem) { .at-cmp-stage { height: 440px; } }
+.at-cmp-svg { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+.at-cmp-svg:active { cursor: grabbing; }
+
+.at-cmp-detail {
+  padding: 0.8rem 0.9rem; display: flex; flex-direction: column; gap: 0.65rem;
+}
+.at-cmp-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.32rem; }
+.at-cmp-cols {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.65rem;
+}
+@media (min-width: 46rem) {
+  .at-cmp-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.at-cmp-col {
+  padding: 0.7rem 0.8rem; border-radius: 12px;
+  border: 1px solid var(--rule); background: var(--paper);
+  font: 400 0.8rem/1.48 var(--f-ui); display: flex; flex-direction: column; gap: 0.32rem;
+}
+.at-cmp-col-title { font: 700 0.96rem/1.3 var(--f-knda); color: var(--ink); }
+html[data-script="deva"] .at-cmp-col-title { font-family: var(--f-deva); }
+html[data-script="iast"] .at-cmp-col-title { font-family: var(--f-text); }
+.at-cmp-col-anc-title { font: 700 0.96rem/1.3 var(--f-ui); color: var(--ink); }
+.at-shift-badge {
+  display: inline-flex; align-items: center; gap: 0.25rem;
+  padding: 0.14rem 0.5rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--at-hist) 18%, var(--card));
+  border: 1px solid color-mix(in srgb, var(--at-hist) 55%, var(--rule));
+  color: var(--at-hist); font: 700 0.72rem var(--f-ui);
+}
+
 /* Quarter & Ring Filter Strip */
 .at-filters {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 0.5rem; margin-bottom: 0.75rem;
 }
+.at-filters[hidden], .at-exp-grid[hidden], #at-single-wrap[hidden] { display: none; }
 .at-strip {
   display: flex; align-items: center; gap: 0.35rem;
   overflow-x: auto; max-width: 100%; padding: 2px 0;
@@ -87,6 +185,7 @@
   border: 1px solid var(--rule); background: var(--paper); color: var(--muted); cursor: pointer;
   transition: background-color 140ms, border-color 140ms, color 140ms;
 }
+.at-tog[hidden] { display: none; }
 .at-tog:hover { color: var(--ink); }
 .at-tog.on {
   border-color: color-mix(in srgb, var(--w-b) 65%, var(--rule));
